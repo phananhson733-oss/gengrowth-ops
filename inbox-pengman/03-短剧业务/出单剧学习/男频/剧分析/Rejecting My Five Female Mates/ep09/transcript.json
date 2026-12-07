@@ -1,0 +1,1295 @@
+{
+  "text": "Do not see that I'm still injured, I can barely move, and you want me to go save Seth. Do people have any conscience at all? Kane, Seth isn't like you. You've got alpha blood, you'll be fine, but he's fragile. Fine, if you save him, I'll marry you. Is this your willing to go that far? You cold-heart bastard! Happy now? Look, you've got what you wanted, now get up and help Seth. Seth hurt himself, I will not waste my blood on him. Kane, don't push it, I already agree to marry you, what more do you want? Exactly, she's sacrificing everything, stop being ungrateful, keep refusing and none of us will marry you. So that's all I am to them, just a blood bag for their precious little Seth.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 7.48,
+      "text": "Do not see that I'm still injured, I can barely move, and you want me to go save Seth.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.67929
+        },
+        {
+          "word": " Do",
+          "start": 0.0,
+          "end": 0.29,
+          "confidence": 0.366406
+        },
+        {
+          "word": " not",
+          "start": 0.29,
+          "end": 0.73,
+          "confidence": 0.368085
+        },
+        {
+          "word": " see",
+          "start": 0.73,
+          "end": 1.17,
+          "confidence": 0.989272
+        },
+        {
+          "word": " that",
+          "start": 1.17,
+          "end": 1.76,
+          "confidence": 0.965926
+        },
+        {
+          "word": " I",
+          "start": 1.76,
+          "end": 1.89,
+          "confidence": 0.976604
+        },
+        {
+          "word": "'m",
+          "start": 1.9,
+          "end": 2.19,
+          "confidence": 0.931555
+        },
+        {
+          "word": " still",
+          "start": 2.19,
+          "end": 2.93,
+          "confidence": 0.995993
+        },
+        {
+          "word": " injured",
+          "start": 2.93,
+          "end": 4.0,
+          "confidence": 0.994524
+        },
+        {
+          "word": ",",
+          "start": 4.0,
+          "end": 4.12,
+          "confidence": 0.127252
+        },
+        {
+          "word": " I",
+          "start": 4.12,
+          "end": 4.17,
+          "confidence": 0.817486
+        },
+        {
+          "word": " can",
+          "start": 4.17,
+          "end": 4.36,
+          "confidence": 0.988619
+        },
+        {
+          "word": " barely",
+          "start": 4.36,
+          "end": 4.73,
+          "confidence": 0.994657
+        },
+        {
+          "word": " move",
+          "start": 4.73,
+          "end": 5.0,
+          "confidence": 0.996983
+        },
+        {
+          "word": ",",
+          "start": 5.0,
+          "end": 5.17,
+          "confidence": 0.384426
+        },
+        {
+          "word": " and",
+          "start": 5.17,
+          "end": 5.45,
+          "confidence": 0.830994
+        },
+        {
+          "word": " you",
+          "start": 5.46,
+          "end": 5.74,
+          "confidence": 0.979772
+        },
+        {
+          "word": " want",
+          "start": 5.74,
+          "end": 6.11,
+          "confidence": 0.994127
+        },
+        {
+          "word": " me",
+          "start": 6.11,
+          "end": 6.29,
+          "confidence": 0.998725
+        },
+        {
+          "word": " to",
+          "start": 6.29,
+          "end": 6.45,
+          "confidence": 0.995363
+        },
+        {
+          "word": " go",
+          "start": 6.47,
+          "end": 6.65,
+          "confidence": 0.972934
+        },
+        {
+          "word": " save",
+          "start": 6.65,
+          "end": 7.01,
+          "confidence": 0.987797
+        },
+        {
+          "word": " Seth",
+          "start": 7.02,
+          "end": 7.43,
+          "confidence": 0.976869
+        },
+        {
+          "word": ".",
+          "start": 7.44,
+          "end": 7.48,
+          "confidence": 0.665502
+        },
+        {
+          "word": "[_TT_374]",
+          "start": 7.48,
+          "end": 7.48,
+          "confidence": 0.0633965
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 7.48,
+      "end": 10.24,
+      "text": "Do people have any conscience at all?",
+      "words": [
+        {
+          "word": " Do",
+          "start": 7.48,
+          "end": 7.64,
+          "confidence": 0.992759
+        },
+        {
+          "word": " people",
+          "start": 7.64,
+          "end": 8.13,
+          "confidence": 0.997369
+        },
+        {
+          "word": " have",
+          "start": 8.14,
+          "end": 8.47,
+          "confidence": 0.997428
+        },
+        {
+          "word": " any",
+          "start": 8.47,
+          "end": 8.71,
+          "confidence": 0.997866
+        },
+        {
+          "word": " conscience",
+          "start": 8.72,
+          "end": 9.55,
+          "confidence": 0.989844
+        },
+        {
+          "word": " at",
+          "start": 9.55,
+          "end": 9.71,
+          "confidence": 0.998275
+        },
+        {
+          "word": " all",
+          "start": 9.71,
+          "end": 9.95,
+          "confidence": 0.995395
+        },
+        {
+          "word": "?",
+          "start": 9.97,
+          "end": 10.24,
+          "confidence": 0.981929
+        },
+        {
+          "word": "[_TT_512]",
+          "start": 10.24,
+          "end": 10.24,
+          "confidence": 0.035332
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 10.24,
+      "end": 13.08,
+      "text": "Kane, Seth isn't like you.",
+      "words": [
+        {
+          "word": " Kane",
+          "start": 10.24,
+          "end": 10.69,
+          "confidence": 0.225892
+        },
+        {
+          "word": ",",
+          "start": 10.69,
+          "end": 10.91,
+          "confidence": 0.646842
+        },
+        {
+          "word": " Seth",
+          "start": 10.91,
+          "end": 11.35,
+          "confidence": 0.995196
+        },
+        {
+          "word": " isn",
+          "start": 11.36,
+          "end": 11.7,
+          "confidence": 0.994366
+        },
+        {
+          "word": "'t",
+          "start": 11.7,
+          "end": 11.92,
+          "confidence": 0.999481
+        },
+        {
+          "word": " like",
+          "start": 11.92,
+          "end": 12.37,
+          "confidence": 0.997855
+        },
+        {
+          "word": " you",
+          "start": 12.37,
+          "end": 12.71,
+          "confidence": 0.998837
+        },
+        {
+          "word": ".",
+          "start": 12.73,
+          "end": 13.08,
+          "confidence": 0.75962
+        },
+        {
+          "word": "[_TT_654]",
+          "start": 13.08,
+          "end": 13.08,
+          "confidence": 0.0380516
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 13.08,
+      "end": 17.2,
+      "text": "You've got alpha blood, you'll be fine, but he's fragile.",
+      "words": [
+        {
+          "word": " You",
+          "start": 13.08,
+          "end": 13.31,
+          "confidence": 0.967412
+        },
+        {
+          "word": "'ve",
+          "start": 13.31,
+          "end": 13.54,
+          "confidence": 0.992138
+        },
+        {
+          "word": " got",
+          "start": 13.54,
+          "end": 13.77,
+          "confidence": 0.998586
+        },
+        {
+          "word": " alpha",
+          "start": 13.77,
+          "end": 14.16,
+          "confidence": 0.655002
+        },
+        {
+          "word": " blood",
+          "start": 14.16,
+          "end": 14.55,
+          "confidence": 0.986231
+        },
+        {
+          "word": ",",
+          "start": 14.55,
+          "end": 14.7,
+          "confidence": 0.740663
+        },
+        {
+          "word": " you",
+          "start": 14.7,
+          "end": 14.93,
+          "confidence": 0.992617
+        },
+        {
+          "word": "'ll",
+          "start": 14.93,
+          "end": 15.16,
+          "confidence": 0.995121
+        },
+        {
+          "word": " be",
+          "start": 15.16,
+          "end": 15.31,
+          "confidence": 0.998296
+        },
+        {
+          "word": " fine",
+          "start": 15.31,
+          "end": 15.61,
+          "confidence": 0.99967
+        },
+        {
+          "word": ",",
+          "start": 15.63,
+          "end": 15.76,
+          "confidence": 0.529689
+        },
+        {
+          "word": " but",
+          "start": 15.77,
+          "end": 16.0,
+          "confidence": 0.99589
+        },
+        {
+          "word": " he",
+          "start": 16.0,
+          "end": 16.13,
+          "confidence": 0.99659
+        },
+        {
+          "word": "'s",
+          "start": 16.15,
+          "end": 16.3,
+          "confidence": 0.997014
+        },
+        {
+          "word": " fragile",
+          "start": 16.3,
+          "end": 16.84,
+          "confidence": 0.995355
+        },
+        {
+          "word": ".",
+          "start": 16.86,
+          "end": 17.2,
+          "confidence": 0.974468
+        },
+        {
+          "word": "[_TT_860]",
+          "start": 17.2,
+          "end": 17.2,
+          "confidence": 0.00990504
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 17.2,
+      "end": 23.6,
+      "text": "Fine, if you save him, I'll marry you.",
+      "words": [
+        {
+          "word": " Fine",
+          "start": 17.2,
+          "end": 17.93,
+          "confidence": 0.963714
+        },
+        {
+          "word": ",",
+          "start": 17.93,
+          "end": 18.29,
+          "confidence": 0.516498
+        },
+        {
+          "word": " if",
+          "start": 18.29,
+          "end": 18.65,
+          "confidence": 0.98174
+        },
+        {
+          "word": " you",
+          "start": 18.65,
+          "end": 19.19,
+          "confidence": 0.998891
+        },
+        {
+          "word": " save",
+          "start": 19.24,
+          "end": 19.92,
+          "confidence": 0.996774
+        },
+        {
+          "word": " him",
+          "start": 19.92,
+          "end": 20.46,
+          "confidence": 0.998458
+        },
+        {
+          "word": ",",
+          "start": 20.46,
+          "end": 20.76,
+          "confidence": 0.84514
+        },
+        {
+          "word": " I",
+          "start": 20.81,
+          "end": 20.99,
+          "confidence": 0.993203
+        },
+        {
+          "word": "'ll",
+          "start": 21.0,
+          "end": 21.54,
+          "confidence": 0.99627
+        },
+        {
+          "word": " marry",
+          "start": 21.54,
+          "end": 22.45,
+          "confidence": 0.996092
+        },
+        {
+          "word": " you",
+          "start": 22.45,
+          "end": 22.99,
+          "confidence": 0.999211
+        },
+        {
+          "word": ".",
+          "start": 22.99,
+          "end": 23.59,
+          "confidence": 0.976703
+        },
+        {
+          "word": "[_TT_1180]",
+          "start": 23.6,
+          "end": 23.6,
+          "confidence": 0.028001
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 23.6,
+      "end": 26.04,
+      "text": "Is this your willing to go that far?",
+      "words": [
+        {
+          "word": " Is",
+          "start": 23.6,
+          "end": 23.75,
+          "confidence": 0.384973
+        },
+        {
+          "word": " this",
+          "start": 23.75,
+          "end": 24.06,
+          "confidence": 0.987314
+        },
+        {
+          "word": " your",
+          "start": 24.06,
+          "end": 24.37,
+          "confidence": 0.950033
+        },
+        {
+          "word": " willing",
+          "start": 24.37,
+          "end": 24.92,
+          "confidence": 0.95313
+        },
+        {
+          "word": " to",
+          "start": 24.92,
+          "end": 25.07,
+          "confidence": 0.997733
+        },
+        {
+          "word": " go",
+          "start": 25.07,
+          "end": 25.22,
+          "confidence": 0.997413
+        },
+        {
+          "word": " that",
+          "start": 25.22,
+          "end": 25.53,
+          "confidence": 0.990095
+        },
+        {
+          "word": " far",
+          "start": 25.53,
+          "end": 25.76,
+          "confidence": 0.99931
+        },
+        {
+          "word": "?",
+          "start": 25.76,
+          "end": 26.03,
+          "confidence": 0.931832
+        },
+        {
+          "word": "[_TT_1302]",
+          "start": 26.04,
+          "end": 26.04,
+          "confidence": 0.186087
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 26.04,
+      "end": 27.04,
+      "text": "You cold-heart bastard!",
+      "words": [
+        {
+          "word": " You",
+          "start": 26.04,
+          "end": 26.17,
+          "confidence": 0.972377
+        },
+        {
+          "word": " cold",
+          "start": 26.17,
+          "end": 26.33,
+          "confidence": 0.983416
+        },
+        {
+          "word": "-",
+          "start": 26.33,
+          "end": 26.38,
+          "confidence": 0.38157
+        },
+        {
+          "word": "heart",
+          "start": 26.38,
+          "end": 26.59,
+          "confidence": 0.964768
+        },
+        {
+          "word": " bastard",
+          "start": 26.59,
+          "end": 26.89,
+          "confidence": 0.978133
+        },
+        {
+          "word": "!",
+          "start": 26.89,
+          "end": 27.04,
+          "confidence": 0.356866
+        },
+        {
+          "word": "[_TT_1352]",
+          "start": 27.04,
+          "end": 27.04,
+          "confidence": 0.172799
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 27.04,
+      "end": 28.04,
+      "text": "Happy now?",
+      "words": [
+        {
+          "word": " Happy",
+          "start": 27.04,
+          "end": 27.49,
+          "confidence": 0.92341
+        },
+        {
+          "word": " now",
+          "start": 27.49,
+          "end": 27.76,
+          "confidence": 0.992106
+        },
+        {
+          "word": "?",
+          "start": 27.76,
+          "end": 28.04,
+          "confidence": 0.605515
+        },
+        {
+          "word": "[_TT_1402]",
+          "start": 28.04,
+          "end": 28.04,
+          "confidence": 0.516197
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 28.04,
+      "end": 34.64,
+      "text": "Look, you've got what you wanted, now get up and help Seth.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 28.04,
+          "end": 28.04,
+          "confidence": 0.999992
+        },
+        {
+          "word": " Look",
+          "start": 28.04,
+          "end": 28.54,
+          "confidence": 0.941334
+        },
+        {
+          "word": ",",
+          "start": 28.54,
+          "end": 28.79,
+          "confidence": 0.837316
+        },
+        {
+          "word": " you",
+          "start": 28.79,
+          "end": 29.16,
+          "confidence": 0.994101
+        },
+        {
+          "word": "'ve",
+          "start": 29.17,
+          "end": 29.54,
+          "confidence": 0.629703
+        },
+        {
+          "word": " got",
+          "start": 29.54,
+          "end": 29.92,
+          "confidence": 0.999453
+        },
+        {
+          "word": " what",
+          "start": 29.92,
+          "end": 30.42,
+          "confidence": 0.997455
+        },
+        {
+          "word": " you",
+          "start": 30.42,
+          "end": 30.8,
+          "confidence": 0.998641
+        },
+        {
+          "word": " wanted",
+          "start": 30.8,
+          "end": 31.56,
+          "confidence": 0.996223
+        },
+        {
+          "word": ",",
+          "start": 31.56,
+          "end": 31.8,
+          "confidence": 0.125583
+        },
+        {
+          "word": " now",
+          "start": 31.82,
+          "end": 32.19,
+          "confidence": 0.968119
+        },
+        {
+          "word": " get",
+          "start": 32.19,
+          "end": 32.57,
+          "confidence": 0.955994
+        },
+        {
+          "word": " up",
+          "start": 32.57,
+          "end": 32.82,
+          "confidence": 0.996557
+        },
+        {
+          "word": " and",
+          "start": 32.82,
+          "end": 33.2,
+          "confidence": 0.989359
+        },
+        {
+          "word": " help",
+          "start": 33.2,
+          "end": 33.68,
+          "confidence": 0.995268
+        },
+        {
+          "word": " Seth",
+          "start": 33.69,
+          "end": 34.19,
+          "confidence": 0.992576
+        },
+        {
+          "word": ".",
+          "start": 34.2,
+          "end": 34.64,
+          "confidence": 0.362242
+        },
+        {
+          "word": "[_TT_330]",
+          "start": 34.64,
+          "end": 34.64,
+          "confidence": 0.0423063
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 34.64,
+      "end": 37.88,
+      "text": "Seth hurt himself, I will not waste my blood on him.",
+      "words": [
+        {
+          "word": " Seth",
+          "start": 34.64,
+          "end": 34.92,
+          "confidence": 0.991181
+        },
+        {
+          "word": " hurt",
+          "start": 34.92,
+          "end": 35.2,
+          "confidence": 0.995782
+        },
+        {
+          "word": " himself",
+          "start": 35.2,
+          "end": 35.7,
+          "confidence": 0.990395
+        },
+        {
+          "word": ",",
+          "start": 35.7,
+          "end": 35.84,
+          "confidence": 0.743041
+        },
+        {
+          "word": " I",
+          "start": 35.84,
+          "end": 35.91,
+          "confidence": 0.993553
+        },
+        {
+          "word": " will",
+          "start": 35.91,
+          "end": 36.19,
+          "confidence": 0.949975
+        },
+        {
+          "word": " not",
+          "start": 36.19,
+          "end": 36.4,
+          "confidence": 0.999397
+        },
+        {
+          "word": " waste",
+          "start": 36.4,
+          "end": 36.75,
+          "confidence": 0.998938
+        },
+        {
+          "word": " my",
+          "start": 36.75,
+          "end": 36.89,
+          "confidence": 0.997322
+        },
+        {
+          "word": " blood",
+          "start": 36.89,
+          "end": 37.24,
+          "confidence": 0.999148
+        },
+        {
+          "word": " on",
+          "start": 37.24,
+          "end": 37.38,
+          "confidence": 0.997927
+        },
+        {
+          "word": " him",
+          "start": 37.38,
+          "end": 37.58,
+          "confidence": 0.999537
+        },
+        {
+          "word": ".",
+          "start": 37.71,
+          "end": 37.88,
+          "confidence": 0.964177
+        },
+        {
+          "word": "[_TT_492]",
+          "start": 37.88,
+          "end": 37.88,
+          "confidence": 0.0428647
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 37.88,
+      "end": 41.8,
+      "text": "Kane, don't push it, I already agree to marry you, what more do you want?",
+      "words": [
+        {
+          "word": " Kane",
+          "start": 37.88,
+          "end": 38.12,
+          "confidence": 0.971236
+        },
+        {
+          "word": ",",
+          "start": 38.12,
+          "end": 38.24,
+          "confidence": 0.799825
+        },
+        {
+          "word": " don",
+          "start": 38.24,
+          "end": 38.42,
+          "confidence": 0.994951
+        },
+        {
+          "word": "'t",
+          "start": 38.42,
+          "end": 38.53,
+          "confidence": 0.999836
+        },
+        {
+          "word": " push",
+          "start": 38.54,
+          "end": 38.78,
+          "confidence": 0.992856
+        },
+        {
+          "word": " it",
+          "start": 38.78,
+          "end": 38.9,
+          "confidence": 0.998055
+        },
+        {
+          "word": ",",
+          "start": 38.9,
+          "end": 39.02,
+          "confidence": 0.462741
+        },
+        {
+          "word": " I",
+          "start": 39.02,
+          "end": 39.08,
+          "confidence": 0.993341
+        },
+        {
+          "word": " already",
+          "start": 39.08,
+          "end": 39.49,
+          "confidence": 0.98407
+        },
+        {
+          "word": " agree",
+          "start": 39.49,
+          "end": 39.8,
+          "confidence": 0.830143
+        },
+        {
+          "word": " to",
+          "start": 39.8,
+          "end": 39.92,
+          "confidence": 0.99556
+        },
+        {
+          "word": " marry",
+          "start": 39.92,
+          "end": 40.22,
+          "confidence": 0.998584
+        },
+        {
+          "word": " you",
+          "start": 40.22,
+          "end": 40.4,
+          "confidence": 0.991391
+        },
+        {
+          "word": ",",
+          "start": 40.4,
+          "end": 40.52,
+          "confidence": 0.62887
+        },
+        {
+          "word": " what",
+          "start": 40.52,
+          "end": 40.76,
+          "confidence": 0.985019
+        },
+        {
+          "word": " more",
+          "start": 40.76,
+          "end": 41.0,
+          "confidence": 0.993521
+        },
+        {
+          "word": " do",
+          "start": 41.0,
+          "end": 41.12,
+          "confidence": 0.994575
+        },
+        {
+          "word": " you",
+          "start": 41.12,
+          "end": 41.3,
+          "confidence": 0.997731
+        },
+        {
+          "word": " want",
+          "start": 41.3,
+          "end": 41.51,
+          "confidence": 0.999361
+        },
+        {
+          "word": "?",
+          "start": 41.53,
+          "end": 41.8,
+          "confidence": 0.917709
+        },
+        {
+          "word": "[_TT_688]",
+          "start": 41.8,
+          "end": 41.8,
+          "confidence": 0.0566076
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 41.8,
+      "end": 47.28,
+      "text": "Exactly, she's sacrificing everything, stop being ungrateful, keep refusing and none of",
+      "words": [
+        {
+          "word": " Exactly",
+          "start": 41.8,
+          "end": 42.24,
+          "confidence": 0.987684
+        },
+        {
+          "word": ",",
+          "start": 42.24,
+          "end": 42.36,
+          "confidence": 0.925159
+        },
+        {
+          "word": " she",
+          "start": 42.36,
+          "end": 42.55,
+          "confidence": 0.995004
+        },
+        {
+          "word": "'s",
+          "start": 42.55,
+          "end": 42.67,
+          "confidence": 0.983354
+        },
+        {
+          "word": " sacrificing",
+          "start": 42.67,
+          "end": 43.35,
+          "confidence": 0.991828
+        },
+        {
+          "word": " everything",
+          "start": 43.36,
+          "end": 43.99,
+          "confidence": 0.997269
+        },
+        {
+          "word": ",",
+          "start": 43.99,
+          "end": 44.11,
+          "confidence": 0.869244
+        },
+        {
+          "word": " stop",
+          "start": 44.11,
+          "end": 44.35,
+          "confidence": 0.966261
+        },
+        {
+          "word": " being",
+          "start": 44.38,
+          "end": 44.67,
+          "confidence": 0.999161
+        },
+        {
+          "word": " un",
+          "start": 44.67,
+          "end": 44.79,
+          "confidence": 0.987553
+        },
+        {
+          "word": "gr",
+          "start": 44.79,
+          "end": 44.91,
+          "confidence": 0.962869
+        },
+        {
+          "word": "ateful",
+          "start": 44.91,
+          "end": 45.29,
+          "confidence": 0.997638
+        },
+        {
+          "word": ",",
+          "start": 45.29,
+          "end": 45.48,
+          "confidence": 0.183607
+        },
+        {
+          "word": " keep",
+          "start": 45.48,
+          "end": 45.83,
+          "confidence": 0.923506
+        },
+        {
+          "word": " refusing",
+          "start": 45.83,
+          "end": 46.53,
+          "confidence": 0.915628
+        },
+        {
+          "word": " and",
+          "start": 46.53,
+          "end": 46.78,
+          "confidence": 0.534882
+        },
+        {
+          "word": " none",
+          "start": 46.79,
+          "end": 47.16,
+          "confidence": 0.981954
+        },
+        {
+          "word": " of",
+          "start": 47.16,
+          "end": 47.28,
+          "confidence": 0.896341
+        },
+        {
+          "word": "[_TT_962]",
+          "start": 47.28,
+          "end": 47.28,
+          "confidence": 0.340919
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 47.28,
+      "end": 50.56,
+      "text": "us will marry you.",
+      "words": [
+        {
+          "word": " us",
+          "start": 47.28,
+          "end": 47.66,
+          "confidence": 0.992581
+        },
+        {
+          "word": " will",
+          "start": 47.66,
+          "end": 48.43,
+          "confidence": 0.996088
+        },
+        {
+          "word": " marry",
+          "start": 48.43,
+          "end": 49.39,
+          "confidence": 0.997693
+        },
+        {
+          "word": " you",
+          "start": 49.39,
+          "end": 49.96,
+          "confidence": 0.997956
+        },
+        {
+          "word": ".",
+          "start": 49.96,
+          "end": 50.56,
+          "confidence": 0.784264
+        },
+        {
+          "word": "[_TT_1126]",
+          "start": 50.56,
+          "end": 50.56,
+          "confidence": 0.120238
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 50.56,
+      "end": 54.48,
+      "text": "So that's all I am to them, just a blood bag for their precious little Seth.",
+      "words": [
+        {
+          "word": " So",
+          "start": 50.56,
+          "end": 50.68,
+          "confidence": 0.990055
+        },
+        {
+          "word": " that",
+          "start": 50.68,
+          "end": 50.92,
+          "confidence": 0.991476
+        },
+        {
+          "word": "'s",
+          "start": 50.92,
+          "end": 51.04,
+          "confidence": 0.997223
+        },
+        {
+          "word": " all",
+          "start": 51.04,
+          "end": 51.21,
+          "confidence": 0.996961
+        },
+        {
+          "word": " I",
+          "start": 51.22,
+          "end": 51.28,
+          "confidence": 0.994471
+        },
+        {
+          "word": " am",
+          "start": 51.28,
+          "end": 51.4,
+          "confidence": 0.997
+        },
+        {
+          "word": " to",
+          "start": 51.4,
+          "end": 51.51,
+          "confidence": 0.975063
+        },
+        {
+          "word": " them",
+          "start": 51.52,
+          "end": 51.76,
+          "confidence": 0.922757
+        },
+        {
+          "word": ",",
+          "start": 51.76,
+          "end": 51.88,
+          "confidence": 0.79175
+        },
+        {
+          "word": " just",
+          "start": 51.88,
+          "end": 52.11,
+          "confidence": 0.974128
+        },
+        {
+          "word": " a",
+          "start": 52.12,
+          "end": 52.18,
+          "confidence": 0.990665
+        },
+        {
+          "word": " blood",
+          "start": 52.18,
+          "end": 52.48,
+          "confidence": 0.994287
+        },
+        {
+          "word": " bag",
+          "start": 52.48,
+          "end": 52.66,
+          "confidence": 0.987057
+        },
+        {
+          "word": " for",
+          "start": 52.66,
+          "end": 52.84,
+          "confidence": 0.986995
+        },
+        {
+          "word": " their",
+          "start": 52.84,
+          "end": 53.11,
+          "confidence": 0.991665
+        },
+        {
+          "word": " precious",
+          "start": 53.14,
+          "end": 53.61,
+          "confidence": 0.996181
+        },
+        {
+          "word": " little",
+          "start": 53.66,
+          "end": 53.98,
+          "confidence": 0.96612
+        },
+        {
+          "word": " Seth",
+          "start": 53.98,
+          "end": 54.19,
+          "confidence": 0.737254
+        },
+        {
+          "word": ".",
+          "start": 54.21,
+          "end": 54.48,
+          "confidence": 0.960116
+        },
+        {
+          "word": "[_TT_1322]",
+          "start": 54.48,
+          "end": 54.48,
+          "confidence": 0.165798
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 55.875,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/rejecting/ep09/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 8.234
+      }
+    ],
+    "elapsed_s": 8.234
+  },
+  "source": {
+    "episode": 9,
+    "path": "/Users/pengman/Movies/Rejecting My Five Female Mates/Rejecting My Five Female Mates-0009.mp4",
+    "duration": 55.875,
+    "size": 21268845,
+    "mtime_ns": 1793861610464282874
+  }
+}

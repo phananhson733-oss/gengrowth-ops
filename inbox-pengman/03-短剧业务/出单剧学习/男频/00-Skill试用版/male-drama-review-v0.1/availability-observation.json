@@ -1,0 +1,10 @@
+{
+  "local_files_present": true,
+  "official_format_validation": true,
+  "current_executor_skill_catalog_contains_new_skill": false,
+  "skills_read_new_package_succeeded": false,
+  "skills_read_error": "skill package is not available",
+  "automatic_trigger_exercised": false,
+  "explicit_filesystem_path_evaluation": "in progress in fresh evaluator contexts",
+  "meaning": "local Codex skill files are installed; current tool registry has not exposed the new package; do not claim current UI/automatic availability"
+}

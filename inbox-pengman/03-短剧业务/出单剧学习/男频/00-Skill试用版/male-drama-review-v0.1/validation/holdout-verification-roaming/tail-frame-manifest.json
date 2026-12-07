@@ -1,0 +1,50 @@
+[
+  {
+    "episode": 2,
+    "time_s": 86.399002,
+    "source": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0002.mp4",
+    "image": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_tail_86.399.jpg",
+    "command": [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-ss",
+      "86.399002",
+      "-i",
+      "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0002.mp4",
+      "-frames:v",
+      "1",
+      "-vf",
+      "scale=450:-1",
+      "-q:v",
+      "2",
+      "-y",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_tail_86.399.jpg"
+    ]
+  },
+  {
+    "episode": 3,
+    "time_s": 130.110998,
+    "source": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0003.mp4",
+    "image": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_tail_130.111.jpg",
+    "command": [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-ss",
+      "130.110998",
+      "-i",
+      "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0003.mp4",
+      "-frames:v",
+      "1",
+      "-vf",
+      "scale=450:-1",
+      "-q:v",
+      "2",
+      "-y",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_tail_130.111.jpg"
+    ]
+  }
+]

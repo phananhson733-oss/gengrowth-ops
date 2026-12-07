@@ -1,0 +1,476 @@
+{
+  "destination": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Reborn With Regret, Now My Daughter Takes All",
+  "files": [
+    {
+      "path": "Reborn With Regret, Now My Daughter Takes All_现有20段剧情事件详解.md",
+      "size": 10958,
+      "sha256": "a9e1c98d7d9bb17f19fc80fe1937173c027b578829e5b92ba36d7d4168747421"
+    },
+    {
+      "path": "Reborn With Regret, Now My Daughter Takes All_现有20段剧情学习与选剧参考.md",
+      "size": 12283,
+      "sha256": "371fc801de62d91aac0c7ab69e789f9e87e7a54453b9dc4e8ecea1843648a23c"
+    },
+    {
+      "path": "all-transcripts.txt",
+      "size": 37952,
+      "sha256": "aa76e3f3284d93bcabd6b437b1a29ad5565791d4b49dcc1a1fd1a6352bd378b2"
+    },
+    {
+      "path": "cover-source.webp",
+      "size": 88108,
+      "sha256": "50f4ff4cd83924de07612e34974dd2493ad0ea30aaa555aa14a8905707e4ba59"
+    },
+    {
+      "path": "detail-index.json",
+      "size": 2173,
+      "sha256": "5b198b6a0d4fc2277b7fd9989a5c6d5e30a0054d779dcb6540be96d4c9dfd003"
+    },
+    {
+      "path": "ep01/detail-145-183-2.jpg",
+      "size": 654131,
+      "sha256": "791c5a96c094ea761a668465a02c8439c5d3780507fe1424657d92d4c7143b7d"
+    },
+    {
+      "path": "ep01/detail-210-241-2.jpg",
+      "size": 512102,
+      "sha256": "af1b724764316cf221487c2dfe37a71933f6dab3e11ae4c1b7967bea15358dbc"
+    },
+    {
+      "path": "ep01/transcript.json",
+      "size": 83879,
+      "sha256": "ab8ddd5c8bb42a2df77761f6e5f65b6732ba5ac4d1b771b65b0293aa58abf91b"
+    },
+    {
+      "path": "ep01/transcript.txt",
+      "size": 2818,
+      "sha256": "d7b00491121ed503bf942107b89b6c2726a51e437efa33ff106eb1d0af50094b"
+    },
+    {
+      "path": "ep01/visual-index.json",
+      "size": 886,
+      "sha256": "9f309ea75ece5758b26eeb9e0bca3596c63def232afd8e5d6adeef4b7d62de9b"
+    },
+    {
+      "path": "ep01/visual-sheet.jpg",
+      "size": 197444,
+      "sha256": "7cb538a8273678c4bcdd5a5b3b062f3b04836d640e1e10f68102ce70c2e208e6"
+    },
+    {
+      "path": "ep02/transcript.json",
+      "size": 33011,
+      "sha256": "01ca3f5f839cecc0eead8cb1e2701b39475755acaa3e635c68c871dc81a2a780"
+    },
+    {
+      "path": "ep02/transcript.txt",
+      "size": 1050,
+      "sha256": "70e679716cdb8412244a1c2fe41cd2ec829a3e51c5488cea9913513c1b5155c3"
+    },
+    {
+      "path": "ep02/visual-index.json",
+      "size": 878,
+      "sha256": "61ff3a0f2dc464cd21295c3ac636eeeab56670905e4d789f44145c95ea0c6efa"
+    },
+    {
+      "path": "ep02/visual-sheet.jpg",
+      "size": 229020,
+      "sha256": "5254185d9f2a8b963b943356b30e2d75431fe8f05678acfe81879623f2764c4e"
+    },
+    {
+      "path": "ep03/transcript.json",
+      "size": 55121,
+      "sha256": "07cc2536ebb8cce5fefaa2eb65b5f651f9aadfc5fc0581fd66b2d129b818dfdb"
+    },
+    {
+      "path": "ep03/transcript.txt",
+      "size": 1825,
+      "sha256": "9c32e91ae2c76dad897d1950a6b6294babb5e5a7dd8d707c924ac0208e9b5c81"
+    },
+    {
+      "path": "ep03/visual-index.json",
+      "size": 882,
+      "sha256": "8c59e4ce3e78752ebf28fc0747ed13295def00e2347010b67c663d835c512f10"
+    },
+    {
+      "path": "ep03/visual-sheet.jpg",
+      "size": 220579,
+      "sha256": "837dab91deff0d5dc294478aa618ec2405eeaf35aa68592b3eb22eff8e01e433"
+    },
+    {
+      "path": "ep04/transcript.json",
+      "size": 51224,
+      "sha256": "e1a1a253abca60d8ba91adcb121d59b21e18347ab03a0076b8b4dc2610ca1805"
+    },
+    {
+      "path": "ep04/transcript.txt",
+      "size": 1625,
+      "sha256": "e0353b3c62e13437cb11ec535b405bbd3ecfb3f61ace9108a16fe06b6f564c3f"
+    },
+    {
+      "path": "ep04/visual-index.json",
+      "size": 880,
+      "sha256": "a863b3314dc59ac6aa0e2da2331905d2169a6e85e38b3db49cc399abd6df98e0"
+    },
+    {
+      "path": "ep04/visual-sheet.jpg",
+      "size": 242040,
+      "sha256": "6d35d7e9bf8d259a9c1892347c9ac35185673b7bdf55c40805d84dc3ab26561e"
+    },
+    {
+      "path": "ep05/transcript.json",
+      "size": 55587,
+      "sha256": "3a34d8bf8247c888db0a13b36ee2710966a9dad66caa6ac75c8d9e1c66c83ecc"
+    },
+    {
+      "path": "ep05/transcript.txt",
+      "size": 1852,
+      "sha256": "e01cfce8f98a1b93367a7b2a5b14f515ec1416bf8c9f06f59b279c9ad2326f6f"
+    },
+    {
+      "path": "ep05/visual-index.json",
+      "size": 883,
+      "sha256": "13662c82881a60a4d67a5aa8359a93527e16f54b1a8fe8c551e536347777fd11"
+    },
+    {
+      "path": "ep05/visual-sheet.jpg",
+      "size": 243804,
+      "sha256": "427547a048f6f598a782d128d5d01324f91c91824435fb1d39f8ca333a4661f0"
+    },
+    {
+      "path": "ep06/transcript.json",
+      "size": 81223,
+      "sha256": "61201b37474ef22dd6cd48e64e39b247950409ec317ad7ed3c619b2d7e7048fd"
+    },
+    {
+      "path": "ep06/transcript.txt",
+      "size": 2899,
+      "sha256": "be35625252585d67fd963e316bd865ef883903f3bddb8f3f68b231bb8dca7c92"
+    },
+    {
+      "path": "ep06/visual-index.json",
+      "size": 886,
+      "sha256": "2fb120baa26803ee032f3e470a013119022429353a7fdbc290e650699c7df3d3"
+    },
+    {
+      "path": "ep06/visual-sheet.jpg",
+      "size": 215434,
+      "sha256": "990ec2330790df35853302b7d40f41d5dbf6b73dac99c69dd9100534f3d0df52"
+    },
+    {
+      "path": "ep07/transcript.json",
+      "size": 63837,
+      "sha256": "5e68a8e520aa98c11a6f0d6643382f54e9c742f9c5e347df0593b81306e376f6"
+    },
+    {
+      "path": "ep07/transcript.txt",
+      "size": 2315,
+      "sha256": "c4347a371e519171b3196d7197a1262cf3d7297b61212b467afd9df79cc6f593"
+    },
+    {
+      "path": "ep07/visual-index.json",
+      "size": 882,
+      "sha256": "72b95941a67ced3ca4d30fbe98ca52e36f38da576cd08bd2a5edb5f940677dcd"
+    },
+    {
+      "path": "ep07/visual-sheet.jpg",
+      "size": 225240,
+      "sha256": "fe09aa3f41b602f26f749e7a6b36d9107d60e131adaa92acdb74af81fcf85dbc"
+    },
+    {
+      "path": "ep08/transcript.json",
+      "size": 41012,
+      "sha256": "d950a1b4eeb847aa5ddd54ec00308bec405bb32991b41607e8cded101a580904"
+    },
+    {
+      "path": "ep08/transcript.txt",
+      "size": 1196,
+      "sha256": "0190199e3188620baf33de3f1a3111d5c2a14c6009c60094e27ec9025292a959"
+    },
+    {
+      "path": "ep08/visual-index.json",
+      "size": 884,
+      "sha256": "8fdc7c6547313e72f727d60b5e7a90b2ab2953b208d41ae0ea604003a9546ca0"
+    },
+    {
+      "path": "ep08/visual-sheet.jpg",
+      "size": 216008,
+      "sha256": "72cf13a37889aa5440a247b07e083f39b200d7044260a7c5f26cfa5049e3faea"
+    },
+    {
+      "path": "ep09/transcript.json",
+      "size": 28939,
+      "sha256": "b4847949aa0e95500fd383a649f0885a6108ecb0c09f614cc6f2c268001a78a1"
+    },
+    {
+      "path": "ep09/transcript.txt",
+      "size": 939,
+      "sha256": "e702f775c8e07b2f4604d90c625cce4005e5d9f76bc3d15468f88ec099d0ed0b"
+    },
+    {
+      "path": "ep09/visual-index.json",
+      "size": 878,
+      "sha256": "5270d88963b9c7044c62d00582e7475b0454c823e9e738bce5fe57b588b21ebf"
+    },
+    {
+      "path": "ep09/visual-sheet.jpg",
+      "size": 235154,
+      "sha256": "b1319f8beed479d9f029b16ae4e7ddb4e848bbc59cf665f99dd613c1ae84a3a6"
+    },
+    {
+      "path": "ep10/transcript.json",
+      "size": 48893,
+      "sha256": "66336ba8e3e9ac91924afef1f5b28b440664b120993e04b60c983e97a5692a08"
+    },
+    {
+      "path": "ep10/transcript.txt",
+      "size": 1498,
+      "sha256": "999affe0881e7cd084fd13bc9dceab9f54b3013a900e7d8d976dc49d545bac8e"
+    },
+    {
+      "path": "ep10/visual-index.json",
+      "size": 882,
+      "sha256": "4615ceb2336662d1ba0d8be08e1d1924ebe6325d4743c601300d5951b6dbd94f"
+    },
+    {
+      "path": "ep10/visual-sheet.jpg",
+      "size": 218114,
+      "sha256": "f15d71d54bf50f1b0281f88f6040b4e6e8af14c761b6b31e741be35ba2770e9f"
+    },
+    {
+      "path": "ep11/transcript.json",
+      "size": 41096,
+      "sha256": "3f7ed5a14edd45d3dc756196e32259d4ee5c26eaea0da97b33ca801f4ece5923"
+    },
+    {
+      "path": "ep11/transcript.txt",
+      "size": 1377,
+      "sha256": "3d7d0a5d8aa2df57f93e1e0a5a778fdf5fa07fb06d64ee0aa2e40e4e4ec2e159"
+    },
+    {
+      "path": "ep11/visual-index.json",
+      "size": 885,
+      "sha256": "edf679b80cf9e00d17349e1c17bc3d8b237c5af5179c682cdcb9aa8fbc53d5fd"
+    },
+    {
+      "path": "ep11/visual-sheet.jpg",
+      "size": 223705,
+      "sha256": "756512ae7fe50d6eb6bf15f599890f3c0f5bca3ef6d289525a652b2c1ebde90a"
+    },
+    {
+      "path": "ep12/transcript.json",
+      "size": 55680,
+      "sha256": "098442f140643727b84482da8abd9956083782430b51de4efecf1cd88b8a5879"
+    },
+    {
+      "path": "ep12/transcript.txt",
+      "size": 1889,
+      "sha256": "caae9f47bc4e196a1bc6b5ff456ee1847ead4a2dd68de4197d6626b7422e3dfc"
+    },
+    {
+      "path": "ep12/visual-index.json",
+      "size": 881,
+      "sha256": "45b36e31fddfe577ad1ad4658109a63040da53394a9909785d7c6cde7f3a7d5a"
+    },
+    {
+      "path": "ep12/visual-sheet.jpg",
+      "size": 264234,
+      "sha256": "048160cd10cd640b47d1794d45b4c4e7417bcc8559fbcaecb01f525945c1949b"
+    },
+    {
+      "path": "ep13/detail-70-90-1.jpg",
+      "size": 767004,
+      "sha256": "18a5aaf861a3f66328d2e519a0395fc27951ce5acaf7c9c5cfde092bf610cdb2"
+    },
+    {
+      "path": "ep13/transcript.json",
+      "size": 61342,
+      "sha256": "43ccc1bd425e2d4705a387b07d7d8fac14d3500671e584dd999e5786b7c09718"
+    },
+    {
+      "path": "ep13/transcript.txt",
+      "size": 2034,
+      "sha256": "4155e6da1a9cf8e2fcb883d566ba61218f2b1753a12149bcaa32c742e65a7778"
+    },
+    {
+      "path": "ep13/visual-index.json",
+      "size": 883,
+      "sha256": "bbd1f491adff427b919ca8798c2b18d05d85fd47db96e3d0e1abbbd1028ad0d4"
+    },
+    {
+      "path": "ep13/visual-sheet.jpg",
+      "size": 249886,
+      "sha256": "1400514f003e6adf244ce36e6d8a43e7e96a38516a657d3b5ba27c72e3334623"
+    },
+    {
+      "path": "ep14/transcript.json",
+      "size": 65881,
+      "sha256": "b4599018cabca8e61db6e1422fa8363f45c57bb539268c6da0fa0c36b073bef2"
+    },
+    {
+      "path": "ep14/transcript.txt",
+      "size": 2198,
+      "sha256": "1ecdf9703a74044d8b3dbba05f1ebcb03e20f839c9c97c9e749f2409c15e3d67"
+    },
+    {
+      "path": "ep14/visual-index.json",
+      "size": 881,
+      "sha256": "f75bdd1228395160bfcdde4f616fabdd98e7b64efa3efe4854104b30c7911a80"
+    },
+    {
+      "path": "ep14/visual-sheet.jpg",
+      "size": 235170,
+      "sha256": "a00ff79efba2f23ca019813f549d469f87cc3145f19348a62bffbe6dfc58fa7f"
+    },
+    {
+      "path": "ep15/transcript.json",
+      "size": 92569,
+      "sha256": "49592a35cfc2c4fb02425a91cd928d5e395af4bf65aeaf85dda6b6c31ef1ff11"
+    },
+    {
+      "path": "ep15/transcript.txt",
+      "size": 3203,
+      "sha256": "a60fe2b3f595d1d6c6f6928e80df7b716ea242ca03494e7fcf5ddccb087c80d4"
+    },
+    {
+      "path": "ep15/visual-index.json",
+      "size": 885,
+      "sha256": "01a8008fff4491ce1cd0a5f43b09581b53564ca13931a879fbb0ecbc12208f1e"
+    },
+    {
+      "path": "ep15/visual-sheet.jpg",
+      "size": 240648,
+      "sha256": "1de8729719fe7385c3ff18b42b4034c71aa2122d20e09ff9324e9c6f38a636a7"
+    },
+    {
+      "path": "ep16/transcript.json",
+      "size": 44683,
+      "sha256": "e612a5813d0cf0c59f7b3800384f3a7dc0ac4159351c9578fcb50cc784808d15"
+    },
+    {
+      "path": "ep16/transcript.txt",
+      "size": 1358,
+      "sha256": "370a7bdd5e25b37988ce341bd78ef256f957db5276dc3cc0dfdf4cc22b91ffeb"
+    },
+    {
+      "path": "ep16/visual-index.json",
+      "size": 880,
+      "sha256": "c6b5f20c70d0c689ba014a77d5a9cf99c0e5d2e9c6d3739339e20bd86caff3e7"
+    },
+    {
+      "path": "ep16/visual-sheet.jpg",
+      "size": 229931,
+      "sha256": "7409bffc580f69ddff7d4db45d54022c064b3c82a99bc5b6dcf5d359063ef6d4"
+    },
+    {
+      "path": "ep17/transcript.json",
+      "size": 37073,
+      "sha256": "11c1d481ab8c88c5d03c20ec42e5d55d984d5a6b70eb461d33b3f214b66baaec"
+    },
+    {
+      "path": "ep17/transcript.txt",
+      "size": 1147,
+      "sha256": "c0ac0176a2d62adc27813416747582a20871f2e7191dba662770a4b5372e2953"
+    },
+    {
+      "path": "ep17/visual-index.json",
+      "size": 881,
+      "sha256": "2a4c885e6ac9eb775d56edd2805b0477f81063f5fa8ffc0277f6349650f5ca0b"
+    },
+    {
+      "path": "ep17/visual-sheet.jpg",
+      "size": 224152,
+      "sha256": "7eb3ff2882d6339f0492d06a64e4ac7457ba617243f434d6f09f60cdbbf1ea4a"
+    },
+    {
+      "path": "ep18/detail-28-74-2.jpg",
+      "size": 898390,
+      "sha256": "09f7943bc0328dad2dcccee06802c42ef19cf8fdcea82422c42301b2100e1cee"
+    },
+    {
+      "path": "ep18/transcript.json",
+      "size": 43459,
+      "sha256": "13ad339956699f5bd8a7a96b38359d2b6851ae9d89df6c47bb4bd0bcffc1b966"
+    },
+    {
+      "path": "ep18/transcript.txt",
+      "size": 1401,
+      "sha256": "d66ea780ed4eeb9ec5d11e954c20e9d2f825bd7860d800790d58c7d478a4e4ee"
+    },
+    {
+      "path": "ep18/visual-index.json",
+      "size": 881,
+      "sha256": "8ef9cec44d257c5ecf41eed4159163d92b766ddbc8766f5688a4330be92d5082"
+    },
+    {
+      "path": "ep18/visual-sheet.jpg",
+      "size": 227854,
+      "sha256": "f081f34dfdaeb77e9268b85d0b6b693eae739d38a9f4dda74e00983c3c8965c5"
+    },
+    {
+      "path": "ep19/transcript.json",
+      "size": 75737,
+      "sha256": "a50fbb270f5fa5b28e519353bbddd6b849aea80cb29630a004d996e5c943b1b4"
+    },
+    {
+      "path": "ep19/transcript.txt",
+      "size": 2600,
+      "sha256": "3bdd112476a7d153054504070222f8a2b109411231217f212b4f1a194b894f83"
+    },
+    {
+      "path": "ep19/visual-index.json",
+      "size": 883,
+      "sha256": "a48851a637d5617db07aae8e0dd83e4c6ace999c06ef27976c1ae7d489fc579c"
+    },
+    {
+      "path": "ep19/visual-sheet.jpg",
+      "size": 238714,
+      "sha256": "7b0cf6207f31c542b04651ae6f598b095446e7917e90f286d5c1c7a2c3d5965f"
+    },
+    {
+      "path": "ep20/detail-0-91-5.jpg",
+      "size": 772188,
+      "sha256": "b6ac06960ec6c9d1a556a9a595891e667efb3bcf25f1e9dec3c9c5f8cd7d12a8"
+    },
+    {
+      "path": "ep20/transcript.json",
+      "size": 56595,
+      "sha256": "6f0d3eaafba23d0f2d1be18d032fac83998d600655f4fc3098ed99b8d2ea0fb0"
+    },
+    {
+      "path": "ep20/transcript.txt",
+      "size": 1908,
+      "sha256": "0918f3857bbdfcd743281a92272126885c5ddc15c79db643ac8870a228950ce2"
+    },
+    {
+      "path": "ep20/visual-index.json",
+      "size": 880,
+      "sha256": "8da799942eb13e03ab5eb168442d9fb137f0ef47612e4ddb77f7624d2a8ae3ee"
+    },
+    {
+      "path": "ep20/visual-sheet.jpg",
+      "size": 248992,
+      "sha256": "b4cf6e180ff75f9da930e5dcedd87f2576c02d803d3466536b7ffb8a51b49306"
+    },
+    {
+      "path": "evaluation-method-frozen.md",
+      "size": 7972,
+      "sha256": "fbe5212dd41db79b46b8933ec7d7cd8b07bfd4a6c9cd296fee97d44af6ce2c7a"
+    },
+    {
+      "path": "intake.json",
+      "size": 11624,
+      "sha256": "dc806a6a37fb4515f98aa7d7d18f148c9751fed47d1565aeed84cc053b6eb8a1"
+    },
+    {
+      "path": "reuse-audit.json",
+      "size": 10088,
+      "sha256": "80d5c0bda7357079b0c035b96e717f8f9723e9f2fd007d19fbe34726a36624dd"
+    },
+    {
+      "path": "review-audit.json",
+      "size": 1006,
+      "sha256": "127fc18f61fd842cf13afc753fad2756cc1b32e2d3940807825a9c93c360cd67"
+    }
+  ],
+  "excluded_original_video_and_audio": true
+}

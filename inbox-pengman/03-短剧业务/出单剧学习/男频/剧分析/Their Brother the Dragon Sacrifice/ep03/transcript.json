@@ -1,0 +1,1437 @@
+{
+  "text": "Thank you. Just as I had hoped, the manor was quiet this early. There would be no family around to see me arriving from my secret trip to the capital. Though perhaps I've spoken too soon. They seem angry. And where have you been? There are dragons on the loose boy. You should be guarding this manor with your life, not disappearing like a common coward. Forgive me, my lord. A stable rat dressed as a prince. You probably stole these clothes. You're lying. A thief in fancy clothes. Are the clothes we give you not enough? Could you have to go steal these? Yet again you embarrass our family. Your stolen clothes don't look so nice now. Come on, Kaya. Ignore him. You are just a stable boy. The mud is where you belongs and where you should stay. In three days I will be gone.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 16.04,
+      "text": "Thank you.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.628064
+        },
+        {
+          "word": " Thank",
+          "start": 0.01,
+          "end": 4.36,
+          "confidence": 0.134087
+        },
+        {
+          "word": " you",
+          "start": 4.37,
+          "end": 7.0,
+          "confidence": 0.980539
+        },
+        {
+          "word": ".",
+          "start": 7.0,
+          "end": 16.04,
+          "confidence": 0.775783
+        },
+        {
+          "word": "[_TT_802]",
+          "start": 16.04,
+          "end": 16.04,
+          "confidence": 0.099653
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 16.04,
+      "end": 19.66,
+      "text": "Just as I had hoped, the manor was quiet this early.",
+      "words": [
+        {
+          "word": " Just",
+          "start": 16.05,
+          "end": 16.36,
+          "confidence": 0.991059
+        },
+        {
+          "word": " as",
+          "start": 16.36,
+          "end": 16.52,
+          "confidence": 0.998148
+        },
+        {
+          "word": " I",
+          "start": 16.52,
+          "end": 16.6,
+          "confidence": 0.989904
+        },
+        {
+          "word": " had",
+          "start": 16.6,
+          "end": 16.83,
+          "confidence": 0.945101
+        },
+        {
+          "word": " hoped",
+          "start": 16.83,
+          "end": 17.24,
+          "confidence": 0.997893
+        },
+        {
+          "word": ",",
+          "start": 17.24,
+          "end": 17.39,
+          "confidence": 0.847806
+        },
+        {
+          "word": " the",
+          "start": 17.4,
+          "end": 17.64,
+          "confidence": 0.986218
+        },
+        {
+          "word": " man",
+          "start": 17.64,
+          "end": 17.88,
+          "confidence": 0.615342
+        },
+        {
+          "word": "or",
+          "start": 17.88,
+          "end": 18.04,
+          "confidence": 0.769209
+        },
+        {
+          "word": " was",
+          "start": 18.04,
+          "end": 18.28,
+          "confidence": 0.988729
+        },
+        {
+          "word": " quiet",
+          "start": 18.28,
+          "end": 18.68,
+          "confidence": 0.979244
+        },
+        {
+          "word": " this",
+          "start": 18.68,
+          "end": 18.99,
+          "confidence": 0.987381
+        },
+        {
+          "word": " early",
+          "start": 19.0,
+          "end": 19.4,
+          "confidence": 0.997006
+        },
+        {
+          "word": ".",
+          "start": 19.4,
+          "end": 19.66,
+          "confidence": 0.952463
+        },
+        {
+          "word": "[_TT_983]",
+          "start": 19.66,
+          "end": 19.66,
+          "confidence": 0.11202
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 19.66,
+      "end": 25.44,
+      "text": "There would be no family around to see me arriving from my secret trip to the capital.",
+      "words": [
+        {
+          "word": " There",
+          "start": 19.66,
+          "end": 19.87,
+          "confidence": 0.997284
+        },
+        {
+          "word": " would",
+          "start": 19.93,
+          "end": 20.14,
+          "confidence": 0.992839
+        },
+        {
+          "word": " be",
+          "start": 20.14,
+          "end": 20.23,
+          "confidence": 0.993252
+        },
+        {
+          "word": " no",
+          "start": 20.23,
+          "end": 20.32,
+          "confidence": 0.997255
+        },
+        {
+          "word": " family",
+          "start": 20.32,
+          "end": 20.61,
+          "confidence": 0.995218
+        },
+        {
+          "word": " around",
+          "start": 20.61,
+          "end": 20.9,
+          "confidence": 0.994509
+        },
+        {
+          "word": " to",
+          "start": 20.9,
+          "end": 20.99,
+          "confidence": 0.994014
+        },
+        {
+          "word": " see",
+          "start": 20.99,
+          "end": 21.13,
+          "confidence": 0.987276
+        },
+        {
+          "word": " me",
+          "start": 21.13,
+          "end": 21.21,
+          "confidence": 0.995254
+        },
+        {
+          "word": " arriving",
+          "start": 21.22,
+          "end": 21.6,
+          "confidence": 0.994642
+        },
+        {
+          "word": " from",
+          "start": 21.6,
+          "end": 21.79,
+          "confidence": 0.988521
+        },
+        {
+          "word": " my",
+          "start": 21.79,
+          "end": 21.88,
+          "confidence": 0.990463
+        },
+        {
+          "word": " secret",
+          "start": 21.88,
+          "end": 22.17,
+          "confidence": 0.99779
+        },
+        {
+          "word": " trip",
+          "start": 22.17,
+          "end": 22.36,
+          "confidence": 0.997556
+        },
+        {
+          "word": " to",
+          "start": 22.36,
+          "end": 22.45,
+          "confidence": 0.996067
+        },
+        {
+          "word": " the",
+          "start": 22.45,
+          "end": 22.59,
+          "confidence": 0.992222
+        },
+        {
+          "word": " capital",
+          "start": 22.59,
+          "end": 23.0,
+          "confidence": 0.646652
+        },
+        {
+          "word": ".",
+          "start": 23.0,
+          "end": 25.44,
+          "confidence": 0.702893
+        },
+        {
+          "word": "[_TT_1272]",
+          "start": 25.44,
+          "end": 25.44,
+          "confidence": 0.0162746
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 25.44,
+      "end": 28.68,
+      "text": "Though perhaps I've spoken too soon.",
+      "words": [
+        {
+          "word": " Though",
+          "start": 25.71,
+          "end": 26.02,
+          "confidence": 0.872835
+        },
+        {
+          "word": " perhaps",
+          "start": 26.02,
+          "end": 26.7,
+          "confidence": 0.993871
+        },
+        {
+          "word": " I",
+          "start": 26.7,
+          "end": 26.79,
+          "confidence": 0.989629
+        },
+        {
+          "word": "'ve",
+          "start": 26.79,
+          "end": 27.08,
+          "confidence": 0.869282
+        },
+        {
+          "word": " spoken",
+          "start": 27.08,
+          "end": 27.66,
+          "confidence": 0.99659
+        },
+        {
+          "word": " too",
+          "start": 27.66,
+          "end": 27.95,
+          "confidence": 0.935221
+        },
+        {
+          "word": " soon",
+          "start": 27.95,
+          "end": 28.34,
+          "confidence": 0.998186
+        },
+        {
+          "word": ".",
+          "start": 28.34,
+          "end": 28.68,
+          "confidence": 0.500896
+        },
+        {
+          "word": "[_TT_1434]",
+          "start": 28.68,
+          "end": 28.68,
+          "confidence": 0.199509
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 28.68,
+      "end": 29.68,
+      "text": "They seem angry.",
+      "words": [
+        {
+          "word": " They",
+          "start": 28.68,
+          "end": 28.89,
+          "confidence": 0.455258
+        },
+        {
+          "word": " seem",
+          "start": 28.95,
+          "end": 29.17,
+          "confidence": 0.997739
+        },
+        {
+          "word": " angry",
+          "start": 29.18,
+          "end": 29.49,
+          "confidence": 0.998369
+        },
+        {
+          "word": ".",
+          "start": 29.49,
+          "end": 29.67,
+          "confidence": 0.969673
+        },
+        {
+          "word": "[_TT_1484]",
+          "start": 29.68,
+          "end": 29.68,
+          "confidence": 0.647855
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 29.68,
+      "end": 33.32,
+      "text": "And where have you been?",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 29.68,
+          "end": 29.68,
+          "confidence": 0.999845
+        },
+        {
+          "word": " And",
+          "start": 29.95,
+          "end": 30.17,
+          "confidence": 0.320785
+        },
+        {
+          "word": " where",
+          "start": 30.17,
+          "end": 30.99,
+          "confidence": 0.938677
+        },
+        {
+          "word": " have",
+          "start": 30.99,
+          "end": 31.65,
+          "confidence": 0.996348
+        },
+        {
+          "word": " you",
+          "start": 31.65,
+          "end": 32.13,
+          "confidence": 0.998641
+        },
+        {
+          "word": " been",
+          "start": 32.13,
+          "end": 32.8,
+          "confidence": 0.999523
+        },
+        {
+          "word": "?",
+          "start": 32.8,
+          "end": 33.32,
+          "confidence": 0.98408
+        },
+        {
+          "word": "[_TT_182]",
+          "start": 33.32,
+          "end": 33.32,
+          "confidence": 0.120354
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 33.32,
+      "end": 35.06,
+      "text": "There are dragons on the loose boy.",
+      "words": [
+        {
+          "word": " There",
+          "start": 33.33,
+          "end": 33.6,
+          "confidence": 0.995042
+        },
+        {
+          "word": " are",
+          "start": 33.6,
+          "end": 33.76,
+          "confidence": 0.996749
+        },
+        {
+          "word": " dragons",
+          "start": 33.76,
+          "end": 34.15,
+          "confidence": 0.99158
+        },
+        {
+          "word": " on",
+          "start": 34.15,
+          "end": 34.26,
+          "confidence": 0.997645
+        },
+        {
+          "word": " the",
+          "start": 34.26,
+          "end": 34.41,
+          "confidence": 0.911715
+        },
+        {
+          "word": " loose",
+          "start": 34.41,
+          "end": 34.7,
+          "confidence": 0.859595
+        },
+        {
+          "word": " boy",
+          "start": 34.7,
+          "end": 34.86,
+          "confidence": 0.943591
+        },
+        {
+          "word": ".",
+          "start": 34.86,
+          "end": 35.06,
+          "confidence": 0.79065
+        },
+        {
+          "word": "[_TT_269]",
+          "start": 35.06,
+          "end": 35.06,
+          "confidence": 0.0400674
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 35.06,
+      "end": 40.2,
+      "text": "You should be guarding this manor with your life, not disappearing like a common coward.",
+      "words": [
+        {
+          "word": " You",
+          "start": 35.06,
+          "end": 35.23,
+          "confidence": 0.957828
+        },
+        {
+          "word": " should",
+          "start": 35.33,
+          "end": 35.58,
+          "confidence": 0.996708
+        },
+        {
+          "word": " be",
+          "start": 35.58,
+          "end": 35.69,
+          "confidence": 0.997065
+        },
+        {
+          "word": " guarding",
+          "start": 35.69,
+          "end": 36.15,
+          "confidence": 0.997203
+        },
+        {
+          "word": " this",
+          "start": 36.15,
+          "end": 36.39,
+          "confidence": 0.986944
+        },
+        {
+          "word": " man",
+          "start": 36.39,
+          "end": 36.56,
+          "confidence": 0.902242
+        },
+        {
+          "word": "or",
+          "start": 36.56,
+          "end": 36.67,
+          "confidence": 0.995081
+        },
+        {
+          "word": " with",
+          "start": 36.67,
+          "end": 36.9,
+          "confidence": 0.996706
+        },
+        {
+          "word": " your",
+          "start": 36.9,
+          "end": 37.13,
+          "confidence": 0.992386
+        },
+        {
+          "word": " life",
+          "start": 37.13,
+          "end": 37.36,
+          "confidence": 0.995395
+        },
+        {
+          "word": ",",
+          "start": 37.36,
+          "end": 37.56,
+          "confidence": 0.429142
+        },
+        {
+          "word": " not",
+          "start": 37.56,
+          "end": 37.78,
+          "confidence": 0.982724
+        },
+        {
+          "word": " disappearing",
+          "start": 37.78,
+          "end": 38.68,
+          "confidence": 0.995034
+        },
+        {
+          "word": " like",
+          "start": 38.68,
+          "end": 38.98,
+          "confidence": 0.993974
+        },
+        {
+          "word": " a",
+          "start": 38.98,
+          "end": 39.05,
+          "confidence": 0.997137
+        },
+        {
+          "word": " common",
+          "start": 39.05,
+          "end": 39.5,
+          "confidence": 0.988191
+        },
+        {
+          "word": " coward",
+          "start": 39.5,
+          "end": 39.95,
+          "confidence": 0.972002
+        },
+        {
+          "word": ".",
+          "start": 39.95,
+          "end": 40.2,
+          "confidence": 0.990817
+        },
+        {
+          "word": "[_TT_526]",
+          "start": 40.2,
+          "end": 40.2,
+          "confidence": 0.0574761
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 40.2,
+      "end": 42.92,
+      "text": "Forgive me, my lord.",
+      "words": [
+        {
+          "word": " For",
+          "start": 40.24,
+          "end": 40.6,
+          "confidence": 0.95176
+        },
+        {
+          "word": "give",
+          "start": 40.6,
+          "end": 41.14,
+          "confidence": 0.997929
+        },
+        {
+          "word": " me",
+          "start": 41.14,
+          "end": 41.41,
+          "confidence": 0.998169
+        },
+        {
+          "word": ",",
+          "start": 41.41,
+          "end": 41.68,
+          "confidence": 0.667235
+        },
+        {
+          "word": " my",
+          "start": 41.68,
+          "end": 41.94,
+          "confidence": 0.990722
+        },
+        {
+          "word": " lord",
+          "start": 41.95,
+          "end": 42.49,
+          "confidence": 0.881545
+        },
+        {
+          "word": ".",
+          "start": 42.49,
+          "end": 42.92,
+          "confidence": 0.959994
+        },
+        {
+          "word": "[_TT_662]",
+          "start": 42.92,
+          "end": 42.92,
+          "confidence": 0.015552
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 42.92,
+      "end": 44.96,
+      "text": "A stable rat dressed as a prince.",
+      "words": [
+        {
+          "word": " A",
+          "start": 42.92,
+          "end": 42.99,
+          "confidence": 0.857397
+        },
+        {
+          "word": " stable",
+          "start": 43.19,
+          "end": 43.41,
+          "confidence": 0.991768
+        },
+        {
+          "word": " rat",
+          "start": 43.41,
+          "end": 43.62,
+          "confidence": 0.961313
+        },
+        {
+          "word": " dressed",
+          "start": 43.62,
+          "end": 44.11,
+          "confidence": 0.979025
+        },
+        {
+          "word": " as",
+          "start": 44.11,
+          "end": 44.25,
+          "confidence": 0.995666
+        },
+        {
+          "word": " a",
+          "start": 44.25,
+          "end": 44.32,
+          "confidence": 0.992928
+        },
+        {
+          "word": " prince",
+          "start": 44.32,
+          "end": 44.74,
+          "confidence": 0.983614
+        },
+        {
+          "word": ".",
+          "start": 44.74,
+          "end": 44.96,
+          "confidence": 0.842594
+        },
+        {
+          "word": "[_TT_764]",
+          "start": 44.96,
+          "end": 44.96,
+          "confidence": 0.115071
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 44.96,
+      "end": 47.08,
+      "text": "You probably stole these clothes.",
+      "words": [
+        {
+          "word": " You",
+          "start": 44.96,
+          "end": 45.15,
+          "confidence": 0.99716
+        },
+        {
+          "word": " probably",
+          "start": 45.23,
+          "end": 45.7,
+          "confidence": 0.731819
+        },
+        {
+          "word": " stole",
+          "start": 45.7,
+          "end": 46.04,
+          "confidence": 0.998974
+        },
+        {
+          "word": " these",
+          "start": 46.04,
+          "end": 46.38,
+          "confidence": 0.988917
+        },
+        {
+          "word": " clothes",
+          "start": 46.38,
+          "end": 46.85,
+          "confidence": 0.994308
+        },
+        {
+          "word": ".",
+          "start": 46.85,
+          "end": 47.08,
+          "confidence": 0.923175
+        },
+        {
+          "word": "[_TT_870]",
+          "start": 47.08,
+          "end": 47.08,
+          "confidence": 0.0707921
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 47.08,
+      "end": 48.16,
+      "text": "You're lying.",
+      "words": [
+        {
+          "word": " You",
+          "start": 47.08,
+          "end": 47.29,
+          "confidence": 0.990975
+        },
+        {
+          "word": "'re",
+          "start": 47.35,
+          "end": 47.54,
+          "confidence": 0.986387
+        },
+        {
+          "word": " lying",
+          "start": 47.54,
+          "end": 47.92,
+          "confidence": 0.987514
+        },
+        {
+          "word": ".",
+          "start": 47.92,
+          "end": 48.16,
+          "confidence": 0.460105
+        },
+        {
+          "word": "[_TT_924]",
+          "start": 48.16,
+          "end": 48.16,
+          "confidence": 0.0725721
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 48.16,
+      "end": 50.44,
+      "text": "A thief in fancy clothes.",
+      "words": [
+        {
+          "word": " A",
+          "start": 48.16,
+          "end": 48.25,
+          "confidence": 0.857596
+        },
+        {
+          "word": " thief",
+          "start": 48.43,
+          "end": 48.74,
+          "confidence": 0.999304
+        },
+        {
+          "word": " in",
+          "start": 48.74,
+          "end": 48.92,
+          "confidence": 0.948493
+        },
+        {
+          "word": " fancy",
+          "start": 48.93,
+          "end": 49.42,
+          "confidence": 0.998291
+        },
+        {
+          "word": " clothes",
+          "start": 49.42,
+          "end": 50.11,
+          "confidence": 0.996763
+        },
+        {
+          "word": ".",
+          "start": 50.11,
+          "end": 50.44,
+          "confidence": 0.94506
+        },
+        {
+          "word": "[_TT_1038]",
+          "start": 50.44,
+          "end": 50.44,
+          "confidence": 0.0608934
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 50.44,
+      "end": 52.8,
+      "text": "Are the clothes we give you not enough?",
+      "words": [
+        {
+          "word": " Are",
+          "start": 50.44,
+          "end": 50.63,
+          "confidence": 0.975813
+        },
+        {
+          "word": " the",
+          "start": 50.71,
+          "end": 50.84,
+          "confidence": 0.991123
+        },
+        {
+          "word": " clothes",
+          "start": 50.84,
+          "end": 51.32,
+          "confidence": 0.99478
+        },
+        {
+          "word": " we",
+          "start": 51.32,
+          "end": 51.44,
+          "confidence": 0.982624
+        },
+        {
+          "word": " give",
+          "start": 51.45,
+          "end": 51.72,
+          "confidence": 0.99242
+        },
+        {
+          "word": " you",
+          "start": 51.72,
+          "end": 51.92,
+          "confidence": 0.995976
+        },
+        {
+          "word": " not",
+          "start": 51.92,
+          "end": 52.12,
+          "confidence": 0.966512
+        },
+        {
+          "word": " enough",
+          "start": 52.12,
+          "end": 52.53,
+          "confidence": 0.999394
+        },
+        {
+          "word": "?",
+          "start": 52.53,
+          "end": 52.8,
+          "confidence": 0.967846
+        },
+        {
+          "word": "[_TT_1156]",
+          "start": 52.8,
+          "end": 52.8,
+          "confidence": 0.156951
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 52.8,
+      "end": 61.96,
+      "text": "Could you have to go steal these?",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 52.8,
+          "end": 52.8,
+          "confidence": 0.999976
+        },
+        {
+          "word": " Could",
+          "start": 53.07,
+          "end": 54.36,
+          "confidence": 0.0444893
+        },
+        {
+          "word": " you",
+          "start": 54.36,
+          "end": 55.3,
+          "confidence": 0.989842
+        },
+        {
+          "word": " have",
+          "start": 55.3,
+          "end": 56.57,
+          "confidence": 0.906255
+        },
+        {
+          "word": " to",
+          "start": 56.57,
+          "end": 57.2,
+          "confidence": 0.996215
+        },
+        {
+          "word": " go",
+          "start": 57.2,
+          "end": 57.83,
+          "confidence": 0.976192
+        },
+        {
+          "word": " steal",
+          "start": 57.83,
+          "end": 59.4,
+          "confidence": 0.996472
+        },
+        {
+          "word": " these",
+          "start": 59.4,
+          "end": 60.97,
+          "confidence": 0.998182
+        },
+        {
+          "word": "?",
+          "start": 60.97,
+          "end": 61.96,
+          "confidence": 0.969707
+        },
+        {
+          "word": "[_TT_458]",
+          "start": 61.96,
+          "end": 61.96,
+          "confidence": 0.0313398
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 61.96,
+      "end": 64.08,
+      "text": "Yet again you embarrass our family.",
+      "words": [
+        {
+          "word": " Yet",
+          "start": 61.96,
+          "end": 62.15,
+          "confidence": 0.988182
+        },
+        {
+          "word": " again",
+          "start": 62.23,
+          "end": 62.48,
+          "confidence": 0.996457
+        },
+        {
+          "word": " you",
+          "start": 62.48,
+          "end": 62.67,
+          "confidence": 0.711094
+        },
+        {
+          "word": " embarrass",
+          "start": 62.67,
+          "end": 63.26,
+          "confidence": 0.954888
+        },
+        {
+          "word": " our",
+          "start": 63.26,
+          "end": 63.45,
+          "confidence": 0.997156
+        },
+        {
+          "word": " family",
+          "start": 63.45,
+          "end": 63.84,
+          "confidence": 0.998382
+        },
+        {
+          "word": ".",
+          "start": 63.84,
+          "end": 64.08,
+          "confidence": 0.966446
+        },
+        {
+          "word": "[_TT_564]",
+          "start": 64.08,
+          "end": 64.08,
+          "confidence": 0.0178676
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 64.08,
+      "end": 66.64,
+      "text": "Your stolen clothes don't look so nice now.",
+      "words": [
+        {
+          "word": " Your",
+          "start": 64.08,
+          "end": 64.33,
+          "confidence": 0.590265
+        },
+        {
+          "word": " stolen",
+          "start": 64.35,
+          "end": 64.74,
+          "confidence": 0.991497
+        },
+        {
+          "word": " clothes",
+          "start": 64.74,
+          "end": 65.21,
+          "confidence": 0.999743
+        },
+        {
+          "word": " don",
+          "start": 65.21,
+          "end": 65.41,
+          "confidence": 0.988851
+        },
+        {
+          "word": "'t",
+          "start": 65.41,
+          "end": 65.54,
+          "confidence": 0.999649
+        },
+        {
+          "word": " look",
+          "start": 65.54,
+          "end": 65.8,
+          "confidence": 0.998713
+        },
+        {
+          "word": " so",
+          "start": 65.8,
+          "end": 65.93,
+          "confidence": 0.991526
+        },
+        {
+          "word": " nice",
+          "start": 65.93,
+          "end": 66.19,
+          "confidence": 0.999072
+        },
+        {
+          "word": " now",
+          "start": 66.19,
+          "end": 66.39,
+          "confidence": 0.992191
+        },
+        {
+          "word": ".",
+          "start": 66.39,
+          "end": 66.64,
+          "confidence": 0.972813
+        },
+        {
+          "word": "[_TT_692]",
+          "start": 66.64,
+          "end": 66.64,
+          "confidence": 0.0474551
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 66.64,
+      "end": 67.64,
+      "text": "Come on, Kaya.",
+      "words": [
+        {
+          "word": " Come",
+          "start": 66.64,
+          "end": 66.89,
+          "confidence": 0.972423
+        },
+        {
+          "word": " on",
+          "start": 66.91,
+          "end": 67.03,
+          "confidence": 0.998306
+        },
+        {
+          "word": ",",
+          "start": 67.03,
+          "end": 67.16,
+          "confidence": 0.653404
+        },
+        {
+          "word": " K",
+          "start": 67.16,
+          "end": 67.22,
+          "confidence": 0.266454
+        },
+        {
+          "word": "aya",
+          "start": 67.22,
+          "end": 67.4,
+          "confidence": 0.309874
+        },
+        {
+          "word": ".",
+          "start": 67.41,
+          "end": 67.63,
+          "confidence": 0.480252
+        },
+        {
+          "word": "[_TT_742]",
+          "start": 67.64,
+          "end": 67.64,
+          "confidence": 0.313287
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 67.64,
+      "end": 68.64,
+      "text": "Ignore him.",
+      "words": [
+        {
+          "word": " Ignore",
+          "start": 67.91,
+          "end": 68.14,
+          "confidence": 0.960452
+        },
+        {
+          "word": " him",
+          "start": 68.14,
+          "end": 68.38,
+          "confidence": 0.997811
+        },
+        {
+          "word": ".",
+          "start": 68.39,
+          "end": 68.63,
+          "confidence": 0.990647
+        },
+        {
+          "word": "[_TT_792]",
+          "start": 68.64,
+          "end": 68.64,
+          "confidence": 0.567986
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 68.64,
+      "end": 70.64,
+      "text": "You are just a stable boy.",
+      "words": [
+        {
+          "word": " You",
+          "start": 68.64,
+          "end": 68.89,
+          "confidence": 0.997293
+        },
+        {
+          "word": " are",
+          "start": 68.91,
+          "end": 69.16,
+          "confidence": 0.979837
+        },
+        {
+          "word": " just",
+          "start": 69.16,
+          "end": 69.49,
+          "confidence": 0.999575
+        },
+        {
+          "word": " a",
+          "start": 69.5,
+          "end": 69.58,
+          "confidence": 0.99838
+        },
+        {
+          "word": " stable",
+          "start": 69.58,
+          "end": 70.1,
+          "confidence": 0.998856
+        },
+        {
+          "word": " boy",
+          "start": 70.1,
+          "end": 70.36,
+          "confidence": 0.992244
+        },
+        {
+          "word": ".",
+          "start": 70.36,
+          "end": 70.64,
+          "confidence": 0.897616
+        },
+        {
+          "word": "[_TT_892]",
+          "start": 70.64,
+          "end": 70.64,
+          "confidence": 0.237434
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 70.64,
+      "end": 79.68,
+      "text": "The mud is where you belongs and where you should stay.",
+      "words": [
+        {
+          "word": " The",
+          "start": 70.91,
+          "end": 71.21,
+          "confidence": 0.99568
+        },
+        {
+          "word": " mud",
+          "start": 71.21,
+          "end": 71.78,
+          "confidence": 0.991337
+        },
+        {
+          "word": " is",
+          "start": 71.78,
+          "end": 72.16,
+          "confidence": 0.99814
+        },
+        {
+          "word": " where",
+          "start": 72.16,
+          "end": 73.12,
+          "confidence": 0.995099
+        },
+        {
+          "word": " you",
+          "start": 73.12,
+          "end": 73.69,
+          "confidence": 0.997284
+        },
+        {
+          "word": " belongs",
+          "start": 73.69,
+          "end": 75.03,
+          "confidence": 0.538754
+        },
+        {
+          "word": " and",
+          "start": 75.03,
+          "end": 75.6,
+          "confidence": 0.939517
+        },
+        {
+          "word": " where",
+          "start": 75.6,
+          "end": 76.56,
+          "confidence": 0.942815
+        },
+        {
+          "word": " you",
+          "start": 76.56,
+          "end": 77.13,
+          "confidence": 0.996833
+        },
+        {
+          "word": " should",
+          "start": 77.13,
+          "end": 78.28,
+          "confidence": 0.996073
+        },
+        {
+          "word": " stay",
+          "start": 78.28,
+          "end": 79.04,
+          "confidence": 0.999382
+        },
+        {
+          "word": ".",
+          "start": 79.04,
+          "end": 79.68,
+          "confidence": 0.993489
+        },
+        {
+          "word": "[_TT_1344]",
+          "start": 79.68,
+          "end": 79.68,
+          "confidence": 0.0207426
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 79.68,
+      "end": 80.76,
+      "text": "In three days I will be gone.",
+      "words": [
+        {
+          "word": " In",
+          "start": 79.68,
+          "end": 79.76,
+          "confidence": 0.889098
+        },
+        {
+          "word": " three",
+          "start": 79.82,
+          "end": 79.97,
+          "confidence": 0.948113
+        },
+        {
+          "word": " days",
+          "start": 79.97,
+          "end": 80.14,
+          "confidence": 0.999619
+        },
+        {
+          "word": " I",
+          "start": 80.14,
+          "end": 80.17,
+          "confidence": 0.778596
+        },
+        {
+          "word": " will",
+          "start": 80.18,
+          "end": 80.35,
+          "confidence": 0.8227
+        },
+        {
+          "word": " be",
+          "start": 80.35,
+          "end": 80.42,
+          "confidence": 0.994393
+        },
+        {
+          "word": " gone",
+          "start": 80.43,
+          "end": 80.6,
+          "confidence": 0.99955
+        },
+        {
+          "word": ".",
+          "start": 80.6,
+          "end": 80.76,
+          "confidence": 0.991482
+        },
+        {
+          "word": "[_TT_1398]",
+          "start": 80.76,
+          "end": 80.76,
+          "confidence": 0.145559
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 81.472,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/brother/ep03/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 8.12
+      }
+    ],
+    "elapsed_s": 8.12
+  },
+  "source": {
+    "episode": 3,
+    "path": "/Users/pengman/Movies/Their Brother the Dragon Sacrifice/Their Brother the Dragon Sacrifice-0003.mp4",
+    "duration": 81.471995,
+    "size": 31217131,
+    "mtime_ns": 1793862766779944999
+  }
+}

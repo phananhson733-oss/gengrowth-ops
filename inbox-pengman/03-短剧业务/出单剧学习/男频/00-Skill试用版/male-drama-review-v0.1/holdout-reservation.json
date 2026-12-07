@@ -1,0 +1,206 @@
+[
+  {
+    "title": "Roaming the World Untamed",
+    "already_used_episode_numbers": [
+      1
+    ],
+    "unused_later_files": [
+      {
+        "episode": 2,
+        "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0002.mp4",
+        "size": 33686492,
+        "mtime_ns": 1793862178955506208,
+        "content_opened_for_this_check": false,
+        "status": "used once as case-level continuation evaluation after rule freeze"
+      },
+      {
+        "episode": 3,
+        "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0003.mp4",
+        "size": 49165536,
+        "mtime_ns": 1793862185331027499,
+        "content_opened_for_this_check": false,
+        "status": "used once as case-level continuation evaluation after rule freeze"
+      },
+      {
+        "episode": 4,
+        "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0004.mp4",
+        "size": 74574595,
+        "mtime_ns": 1793862206430060333,
+        "content_opened_for_this_check": false,
+        "status": "reserved; no content opened"
+      },
+      {
+        "episode": 5,
+        "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0005.mp4",
+        "size": 43211099,
+        "mtime_ns": 1793862202416843749,
+        "content_opened_for_this_check": false,
+        "status": "reserved; no content opened"
+      },
+      {
+        "episode": 6,
+        "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0006.mp4",
+        "size": 21165049,
+        "mtime_ns": 1793862208683979708,
+        "content_opened_for_this_check": false,
+        "status": "reserved; no content opened"
+      },
+      {
+        "episode": 7,
+        "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0007.mp4",
+        "size": 35653122,
+        "mtime_ns": 1793862214946559624,
+        "content_opened_for_this_check": false,
+        "status": "reserved; no content opened"
+      },
+      {
+        "episode": 8,
+        "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0008.mp4",
+        "size": 74395578,
+        "mtime_ns": 1793862233520454541,
+        "content_opened_for_this_check": false,
+        "status": "reserved; no content opened"
+      },
+      {
+        "episode": 9,
+        "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0009.mp4",
+        "size": 62008873,
+        "mtime_ns": 1793862231751416666,
+        "content_opened_for_this_check": false,
+        "status": "reserved; no content opened"
+      },
+      {
+        "episode": 10,
+        "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0010.mp4",
+        "size": 56410974,
+        "mtime_ns": 1793862235622282083,
+        "content_opened_for_this_check": false,
+        "status": "reserved; no content opened"
+      },
+      {
+        "episode": 11,
+        "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0011.mp4",
+        "size": 46989952,
+        "mtime_ns": 1793862248214826333,
+        "content_opened_for_this_check": false,
+        "status": "reserved; no content opened"
+      },
+      {
+        "episode": 12,
+        "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0012.mp4",
+        "size": 54570179,
+        "mtime_ns": 1793862252896925874,
+        "content_opened_for_this_check": false,
+        "status": "reserved; no content opened"
+      }
+    ],
+    "independence": "same drama first episode has influenced type boundary; not independent whole-drama blind test",
+    "extra_prior_information": "no later plot source read in this study"
+  },
+  {
+    "title": "The Unbreakables_ Super Son Returns",
+    "already_used_episode_numbers": [
+      1
+    ],
+    "unused_later_files": [
+      {
+        "episode": 2,
+        "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0002.mp4",
+        "size": 76652719,
+        "mtime_ns": 1793862036759466124,
+        "content_opened_for_this_check": false,
+        "status": "reserved video; marketing already spoiled some later plot"
+      },
+      {
+        "episode": 3,
+        "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0003.mp4",
+        "size": 44989782,
+        "mtime_ns": 1793862016330051749,
+        "content_opened_for_this_check": false,
+        "status": "reserved video; marketing already spoiled some later plot"
+      },
+      {
+        "episode": 4,
+        "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0004.mp4",
+        "size": 72304871,
+        "mtime_ns": 1793862055799372791,
+        "content_opened_for_this_check": false,
+        "status": "reserved video; marketing already spoiled some later plot"
+      },
+      {
+        "episode": 5,
+        "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0005.mp4",
+        "size": 65382561,
+        "mtime_ns": 1793862064566068249,
+        "content_opened_for_this_check": false,
+        "status": "reserved video; marketing already spoiled some later plot"
+      },
+      {
+        "episode": 6,
+        "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0006.mp4",
+        "size": 72311079,
+        "mtime_ns": 1793862069508731541,
+        "content_opened_for_this_check": false,
+        "status": "reserved video; marketing already spoiled some later plot"
+      },
+      {
+        "episode": 7,
+        "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0007.mp4",
+        "size": 46526362,
+        "mtime_ns": 1793862076604508208,
+        "content_opened_for_this_check": false,
+        "status": "reserved video; marketing already spoiled some later plot"
+      },
+      {
+        "episode": 8,
+        "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0008.mp4",
+        "size": 55977917,
+        "mtime_ns": 1793862094153594416,
+        "content_opened_for_this_check": false,
+        "status": "reserved video; marketing already spoiled some later plot"
+      },
+      {
+        "episode": 9,
+        "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0009.mp4",
+        "size": 46739297,
+        "mtime_ns": 1793862094647631499,
+        "content_opened_for_this_check": false,
+        "status": "reserved video; marketing already spoiled some later plot"
+      },
+      {
+        "episode": 10,
+        "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0010.mp4",
+        "size": 44299067,
+        "mtime_ns": 1793862101347140958,
+        "content_opened_for_this_check": false,
+        "status": "reserved video; marketing already spoiled some later plot"
+      },
+      {
+        "episode": 11,
+        "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0011.mp4",
+        "size": 72800316,
+        "mtime_ns": 1793862128592462916,
+        "content_opened_for_this_check": false,
+        "status": "reserved video; marketing already spoiled some later plot"
+      },
+      {
+        "episode": 12,
+        "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0012.mp4",
+        "size": 56942990,
+        "mtime_ns": 1793862122166247916,
+        "content_opened_for_this_check": false,
+        "status": "reserved video; marketing already spoiled some later plot"
+      },
+      {
+        "episode": 13,
+        "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0013.mp4",
+        "size": 67058832,
+        "mtime_ns": 1793862132494651458,
+        "content_opened_for_this_check": false,
+        "status": "reserved video; marketing already spoiled some later plot"
+      }
+    ],
+    "independence": "same drama first episode has influenced type boundary; not independent whole-drama blind test",
+    "extra_prior_information": "marketing captions revealed some later plot; not wholly unknown"
+  }
+]

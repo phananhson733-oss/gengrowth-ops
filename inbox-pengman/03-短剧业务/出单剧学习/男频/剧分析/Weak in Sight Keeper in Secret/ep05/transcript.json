@@ -1,0 +1,1579 @@
+{
+  "text": "Sickly weakling, I suggest you walk off yourself, save yourself the trouble of crawling after I'm done with you. So much talking, I waste a lot of energy. Looking for death? All that fuss, and this is all you've got. Is that all you can do? Hide! I'm standing right here, and you still can't hit me. No! No! Interesting. That footwork. Was it him on the train? Victor! Luca's shovel. Did he just use basic hand to hand? A sickly weakling, using combat techniques, defeated demerian of the lightning plan. Thanks for going easy on this. Next match, Luca Sevely vs Adrian Walker. Pathetic. One lucky win off a cheap shot, and he's strutting like he owns the ring. Go. You know what to do. You think beating Damien makes you something? You're nothing. There you are. I've been waiting. (gentle music)",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Sickly weakling, I suggest you walk off yourself, save yourself the trouble of crawling after I'm done with you.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.736829
+        },
+        {
+          "word": " Sick",
+          "start": 0.02,
+          "end": 0.77,
+          "confidence": 0.0819311
+        },
+        {
+          "word": "ly",
+          "start": 0.77,
+          "end": 1.14,
+          "confidence": 0.985742
+        },
+        {
+          "word": " weak",
+          "start": 1.15,
+          "end": 1.9,
+          "confidence": 0.706837
+        },
+        {
+          "word": "ling",
+          "start": 1.92,
+          "end": 2.7,
+          "confidence": 0.986781
+        },
+        {
+          "word": ",",
+          "start": 2.7,
+          "end": 2.8,
+          "confidence": 0.458153
+        },
+        {
+          "word": " I",
+          "start": 2.8,
+          "end": 2.85,
+          "confidence": 0.750265
+        },
+        {
+          "word": " suggest",
+          "start": 2.85,
+          "end": 3.19,
+          "confidence": 0.994495
+        },
+        {
+          "word": " you",
+          "start": 3.2,
+          "end": 3.36,
+          "confidence": 0.985868
+        },
+        {
+          "word": " walk",
+          "start": 3.36,
+          "end": 3.52,
+          "confidence": 0.939822
+        },
+        {
+          "word": " off",
+          "start": 3.53,
+          "end": 3.65,
+          "confidence": 0.987443
+        },
+        {
+          "word": " yourself",
+          "start": 3.65,
+          "end": 4.0,
+          "confidence": 0.977286
+        },
+        {
+          "word": ",",
+          "start": 4.0,
+          "end": 4.23,
+          "confidence": 0.388221
+        },
+        {
+          "word": " save",
+          "start": 4.23,
+          "end": 4.72,
+          "confidence": 0.805496
+        },
+        {
+          "word": " yourself",
+          "start": 4.72,
+          "end": 4.99,
+          "confidence": 0.966387
+        },
+        {
+          "word": " the",
+          "start": 5.01,
+          "end": 5.12,
+          "confidence": 0.968867
+        },
+        {
+          "word": " trouble",
+          "start": 5.12,
+          "end": 5.4,
+          "confidence": 0.988964
+        },
+        {
+          "word": " of",
+          "start": 5.4,
+          "end": 5.49,
+          "confidence": 0.959525
+        },
+        {
+          "word": " crawling",
+          "start": 5.52,
+          "end": 5.88,
+          "confidence": 0.954323
+        },
+        {
+          "word": " after",
+          "start": 5.88,
+          "end": 6.21,
+          "confidence": 0.963893
+        },
+        {
+          "word": " I",
+          "start": 6.22,
+          "end": 6.25,
+          "confidence": 0.495086
+        },
+        {
+          "word": "'m",
+          "start": 6.25,
+          "end": 6.32,
+          "confidence": 0.936286
+        },
+        {
+          "word": " done",
+          "start": 6.32,
+          "end": 6.55,
+          "confidence": 0.936375
+        },
+        {
+          "word": " with",
+          "start": 6.56,
+          "end": 6.79,
+          "confidence": 0.993475
+        },
+        {
+          "word": " you",
+          "start": 6.79,
+          "end": 6.99,
+          "confidence": 0.998441
+        },
+        {
+          "word": ".",
+          "start": 7.0,
+          "end": 7.0,
+          "confidence": 0.748864
+        },
+        {
+          "word": "[_TT_350]",
+          "start": 7.0,
+          "end": 7.0,
+          "confidence": 0.111693
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 7.0,
+      "end": 10.5,
+      "text": "So much talking, I waste a lot of energy.",
+      "words": [
+        {
+          "word": " So",
+          "start": 7.03,
+          "end": 7.26,
+          "confidence": 0.885245
+        },
+        {
+          "word": " much",
+          "start": 7.26,
+          "end": 7.78,
+          "confidence": 0.998761
+        },
+        {
+          "word": " talking",
+          "start": 7.79,
+          "end": 8.72,
+          "confidence": 0.865401
+        },
+        {
+          "word": ",",
+          "start": 8.72,
+          "end": 9.0,
+          "confidence": 0.779433
+        },
+        {
+          "word": " I",
+          "start": 9.0,
+          "end": 9.05,
+          "confidence": 0.0719193
+        },
+        {
+          "word": " waste",
+          "start": 9.05,
+          "end": 9.32,
+          "confidence": 0.71737
+        },
+        {
+          "word": " a",
+          "start": 9.32,
+          "end": 9.36,
+          "confidence": 0.982255
+        },
+        {
+          "word": " lot",
+          "start": 9.36,
+          "end": 9.53,
+          "confidence": 0.998492
+        },
+        {
+          "word": " of",
+          "start": 9.53,
+          "end": 9.64,
+          "confidence": 0.998312
+        },
+        {
+          "word": " energy",
+          "start": 9.64,
+          "end": 10.0,
+          "confidence": 0.998757
+        },
+        {
+          "word": ".",
+          "start": 10.0,
+          "end": 10.5,
+          "confidence": 0.843618
+        },
+        {
+          "word": "[_TT_525]",
+          "start": 10.5,
+          "end": 10.5,
+          "confidence": 0.033281
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 10.5,
+      "end": 13.0,
+      "text": "Looking for death?",
+      "words": [
+        {
+          "word": " Looking",
+          "start": 10.51,
+          "end": 11.47,
+          "confidence": 0.927086
+        },
+        {
+          "word": " for",
+          "start": 11.47,
+          "end": 11.88,
+          "confidence": 0.996183
+        },
+        {
+          "word": " death",
+          "start": 11.88,
+          "end": 12.57,
+          "confidence": 0.955466
+        },
+        {
+          "word": "?",
+          "start": 12.57,
+          "end": 13.0,
+          "confidence": 0.77893
+        },
+        {
+          "word": "[_TT_650]",
+          "start": 13.0,
+          "end": 13.0,
+          "confidence": 0.112434
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 18.0,
+      "end": 21.0,
+      "text": "All that fuss, and this is all you've got.",
+      "words": [
+        {
+          "word": " All",
+          "start": 18.0,
+          "end": 18.0,
+          "confidence": 0.88052
+        },
+        {
+          "word": " that",
+          "start": 18.0,
+          "end": 18.0,
+          "confidence": 0.993572
+        },
+        {
+          "word": " fuss",
+          "start": 18.0,
+          "end": 18.0,
+          "confidence": 0.989081
+        },
+        {
+          "word": ",",
+          "start": 18.0,
+          "end": 18.0,
+          "confidence": 0.600489
+        },
+        {
+          "word": " and",
+          "start": 18.0,
+          "end": 18.0,
+          "confidence": 0.974641
+        },
+        {
+          "word": " this",
+          "start": 18.0,
+          "end": 18.0,
+          "confidence": 0.994237
+        },
+        {
+          "word": " is",
+          "start": 18.03,
+          "end": 18.14,
+          "confidence": 0.993945
+        },
+        {
+          "word": " all",
+          "start": 18.15,
+          "end": 18.85,
+          "confidence": 0.998157
+        },
+        {
+          "word": " you",
+          "start": 18.85,
+          "end": 19.55,
+          "confidence": 0.995336
+        },
+        {
+          "word": "'ve",
+          "start": 19.55,
+          "end": 20.25,
+          "confidence": 0.939082
+        },
+        {
+          "word": " got",
+          "start": 20.25,
+          "end": 21.0,
+          "confidence": 0.999397
+        },
+        {
+          "word": ".",
+          "start": 21.0,
+          "end": 21.0,
+          "confidence": 0.604327
+        },
+        {
+          "word": "[_TT_1050]",
+          "start": 21.0,
+          "end": 21.0,
+          "confidence": 0.605269
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 21.0,
+      "end": 24.0,
+      "text": "Is that all you can do? Hide!",
+      "words": [
+        {
+          "word": " Is",
+          "start": 21.03,
+          "end": 21.19,
+          "confidence": 0.902036
+        },
+        {
+          "word": " that",
+          "start": 21.2,
+          "end": 21.59,
+          "confidence": 0.994732
+        },
+        {
+          "word": " all",
+          "start": 21.59,
+          "end": 21.89,
+          "confidence": 0.986647
+        },
+        {
+          "word": " you",
+          "start": 21.89,
+          "end": 22.19,
+          "confidence": 0.993767
+        },
+        {
+          "word": " can",
+          "start": 22.19,
+          "end": 22.49,
+          "confidence": 0.876207
+        },
+        {
+          "word": " do",
+          "start": 22.49,
+          "end": 22.69,
+          "confidence": 0.999033
+        },
+        {
+          "word": "?",
+          "start": 22.69,
+          "end": 23.0,
+          "confidence": 0.759852
+        },
+        {
+          "word": " Hide",
+          "start": 23.0,
+          "end": 23.57,
+          "confidence": 0.43467
+        },
+        {
+          "word": "!",
+          "start": 23.57,
+          "end": 24.0,
+          "confidence": 0.831964
+        },
+        {
+          "word": "[_TT_1200]",
+          "start": 24.0,
+          "end": 24.0,
+          "confidence": 0.766364
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 24.0,
+      "end": 28.0,
+      "text": "I'm standing right here, and you still can't hit me.",
+      "words": [
+        {
+          "word": " I",
+          "start": 24.01,
+          "end": 24.08,
+          "confidence": 0.911294
+        },
+        {
+          "word": "'m",
+          "start": 24.08,
+          "end": 24.25,
+          "confidence": 0.992975
+        },
+        {
+          "word": " standing",
+          "start": 24.25,
+          "end": 24.94,
+          "confidence": 0.998997
+        },
+        {
+          "word": " right",
+          "start": 24.94,
+          "end": 25.37,
+          "confidence": 0.984363
+        },
+        {
+          "word": " here",
+          "start": 25.37,
+          "end": 25.71,
+          "confidence": 0.99923
+        },
+        {
+          "word": ",",
+          "start": 25.71,
+          "end": 25.87,
+          "confidence": 0.747215
+        },
+        {
+          "word": " and",
+          "start": 25.88,
+          "end": 26.14,
+          "confidence": 0.989859
+        },
+        {
+          "word": " you",
+          "start": 26.14,
+          "end": 26.4,
+          "confidence": 0.997893
+        },
+        {
+          "word": " still",
+          "start": 26.4,
+          "end": 26.83,
+          "confidence": 0.989729
+        },
+        {
+          "word": " can",
+          "start": 26.83,
+          "end": 27.09,
+          "confidence": 0.99354
+        },
+        {
+          "word": "'t",
+          "start": 27.09,
+          "end": 27.26,
+          "confidence": 0.998763
+        },
+        {
+          "word": " hit",
+          "start": 27.26,
+          "end": 27.51,
+          "confidence": 0.996354
+        },
+        {
+          "word": " me",
+          "start": 27.52,
+          "end": 27.69,
+          "confidence": 0.999725
+        },
+        {
+          "word": ".",
+          "start": 27.69,
+          "end": 28.0,
+          "confidence": 0.960756
+        },
+        {
+          "word": "[_TT_1400]",
+          "start": 28.0,
+          "end": 28.0,
+          "confidence": 0.638566
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 30.0,
+      "end": 33.0,
+      "text": "No!",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 30.0,
+          "end": 30.0,
+          "confidence": 0.384385
+        },
+        {
+          "word": " No",
+          "start": 30.01,
+          "end": 31.2,
+          "confidence": 0.0551485
+        },
+        {
+          "word": "!",
+          "start": 31.2,
+          "end": 33.0,
+          "confidence": 0.327409
+        },
+        {
+          "word": "[_TT_150]",
+          "start": 33.0,
+          "end": 33.0,
+          "confidence": 0.261853
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 33.0,
+      "end": 35.0,
+      "text": "No!",
+      "words": [
+        {
+          "word": " No",
+          "start": 33.01,
+          "end": 33.8,
+          "confidence": 0.239453
+        },
+        {
+          "word": "!",
+          "start": 33.8,
+          "end": 35.0,
+          "confidence": 0.743057
+        },
+        {
+          "word": "[_TT_250]",
+          "start": 35.0,
+          "end": 35.0,
+          "confidence": 0.344095
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 51.0,
+      "end": 53.0,
+      "text": "Interesting.",
+      "words": [
+        {
+          "word": " Interesting",
+          "start": 51.01,
+          "end": 53.0,
+          "confidence": 0.987951
+        },
+        {
+          "word": ".",
+          "start": 53.0,
+          "end": 53.0,
+          "confidence": 0.78969
+        },
+        {
+          "word": "[_TT_1150]",
+          "start": 53.0,
+          "end": 53.0,
+          "confidence": 0.508112
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 59.0,
+      "end": 62.0,
+      "text": "That footwork.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 59.0,
+          "end": 59.0,
+          "confidence": 0.999996
+        },
+        {
+          "word": " That",
+          "start": 59.01,
+          "end": 59.8,
+          "confidence": 0.959194
+        },
+        {
+          "word": " foot",
+          "start": 59.8,
+          "end": 60.59,
+          "confidence": 0.984164
+        },
+        {
+          "word": "work",
+          "start": 60.6,
+          "end": 61.38,
+          "confidence": 0.971712
+        },
+        {
+          "word": ".",
+          "start": 61.38,
+          "end": 62.0,
+          "confidence": 0.68253
+        },
+        {
+          "word": "[_TT_150]",
+          "start": 62.0,
+          "end": 62.0,
+          "confidence": 0.498583
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 62.0,
+      "end": 65.0,
+      "text": "Was it him on the train?",
+      "words": [
+        {
+          "word": " Was",
+          "start": 62.03,
+          "end": 62.42,
+          "confidence": 0.990106
+        },
+        {
+          "word": " it",
+          "start": 62.42,
+          "end": 62.7,
+          "confidence": 0.99066
+        },
+        {
+          "word": " him",
+          "start": 62.7,
+          "end": 63.12,
+          "confidence": 0.996185
+        },
+        {
+          "word": " on",
+          "start": 63.12,
+          "end": 63.4,
+          "confidence": 0.986162
+        },
+        {
+          "word": " the",
+          "start": 63.4,
+          "end": 63.82,
+          "confidence": 0.996654
+        },
+        {
+          "word": " train",
+          "start": 63.82,
+          "end": 64.52,
+          "confidence": 0.996023
+        },
+        {
+          "word": "?",
+          "start": 64.52,
+          "end": 65.0,
+          "confidence": 0.995233
+        },
+        {
+          "word": "[_TT_300]",
+          "start": 65.0,
+          "end": 65.0,
+          "confidence": 0.525684
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 70.0,
+      "end": 73.0,
+      "text": "Victor! Luca's shovel.",
+      "words": [
+        {
+          "word": " Victor",
+          "start": 70.0,
+          "end": 70.0,
+          "confidence": 0.952393
+        },
+        {
+          "word": "!",
+          "start": 70.01,
+          "end": 71.0,
+          "confidence": 0.500473
+        },
+        {
+          "word": " Luc",
+          "start": 71.0,
+          "end": 71.4,
+          "confidence": 0.152149
+        },
+        {
+          "word": "a",
+          "start": 71.4,
+          "end": 71.53,
+          "confidence": 0.886333
+        },
+        {
+          "word": "'s",
+          "start": 71.53,
+          "end": 71.79,
+          "confidence": 0.260043
+        },
+        {
+          "word": " shovel",
+          "start": 71.79,
+          "end": 72.59,
+          "confidence": 0.705542
+        },
+        {
+          "word": ".",
+          "start": 72.59,
+          "end": 73.0,
+          "confidence": 0.596672
+        },
+        {
+          "word": "[_TT_700]",
+          "start": 73.0,
+          "end": 73.0,
+          "confidence": 0.646952
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 73.0,
+      "end": 76.0,
+      "text": "Did he just use basic hand to hand?",
+      "words": [
+        {
+          "word": " Did",
+          "start": 73.03,
+          "end": 73.3,
+          "confidence": 0.909743
+        },
+        {
+          "word": " he",
+          "start": 73.3,
+          "end": 73.5,
+          "confidence": 0.990764
+        },
+        {
+          "word": " just",
+          "start": 73.5,
+          "end": 73.89,
+          "confidence": 0.501784
+        },
+        {
+          "word": " use",
+          "start": 73.89,
+          "end": 74.19,
+          "confidence": 0.989719
+        },
+        {
+          "word": " basic",
+          "start": 74.19,
+          "end": 74.68,
+          "confidence": 0.966147
+        },
+        {
+          "word": " hand",
+          "start": 74.68,
+          "end": 75.07,
+          "confidence": 0.995771
+        },
+        {
+          "word": " to",
+          "start": 75.07,
+          "end": 75.27,
+          "confidence": 0.546615
+        },
+        {
+          "word": " hand",
+          "start": 75.27,
+          "end": 75.65,
+          "confidence": 0.999104
+        },
+        {
+          "word": "?",
+          "start": 75.65,
+          "end": 76.0,
+          "confidence": 0.985349
+        },
+        {
+          "word": "[_TT_850]",
+          "start": 76.0,
+          "end": 76.0,
+          "confidence": 0.631446
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 76.0,
+      "end": 81.0,
+      "text": "A sickly weakling, using combat techniques, defeated demerian of the lightning plan.",
+      "words": [
+        {
+          "word": " A",
+          "start": 76.01,
+          "end": 76.07,
+          "confidence": 0.765788
+        },
+        {
+          "word": " sick",
+          "start": 76.07,
+          "end": 76.37,
+          "confidence": 0.984993
+        },
+        {
+          "word": "ly",
+          "start": 76.37,
+          "end": 76.51,
+          "confidence": 0.994154
+        },
+        {
+          "word": " weak",
+          "start": 76.51,
+          "end": 76.81,
+          "confidence": 0.978734
+        },
+        {
+          "word": "ling",
+          "start": 76.81,
+          "end": 77.1,
+          "confidence": 0.999539
+        },
+        {
+          "word": ",",
+          "start": 77.1,
+          "end": 77.24,
+          "confidence": 0.633786
+        },
+        {
+          "word": " using",
+          "start": 77.24,
+          "end": 77.61,
+          "confidence": 0.989613
+        },
+        {
+          "word": " combat",
+          "start": 77.61,
+          "end": 78.06,
+          "confidence": 0.995188
+        },
+        {
+          "word": " techniques",
+          "start": 78.06,
+          "end": 78.8,
+          "confidence": 0.993646
+        },
+        {
+          "word": ",",
+          "start": 78.8,
+          "end": 79.0,
+          "confidence": 0.711138
+        },
+        {
+          "word": " defeated",
+          "start": 79.0,
+          "end": 79.43,
+          "confidence": 0.898581
+        },
+        {
+          "word": " dem",
+          "start": 79.43,
+          "end": 79.59,
+          "confidence": 0.212534
+        },
+        {
+          "word": "er",
+          "start": 79.59,
+          "end": 79.69,
+          "confidence": 0.844629
+        },
+        {
+          "word": "ian",
+          "start": 79.69,
+          "end": 79.85,
+          "confidence": 0.458076
+        },
+        {
+          "word": " of",
+          "start": 79.85,
+          "end": 79.95,
+          "confidence": 0.987813
+        },
+        {
+          "word": " the",
+          "start": 79.95,
+          "end": 80.11,
+          "confidence": 0.9873
+        },
+        {
+          "word": " lightning",
+          "start": 80.11,
+          "end": 80.59,
+          "confidence": 0.773739
+        },
+        {
+          "word": " plan",
+          "start": 80.59,
+          "end": 80.8,
+          "confidence": 0.502088
+        },
+        {
+          "word": ".",
+          "start": 80.8,
+          "end": 80.99,
+          "confidence": 0.857354
+        },
+        {
+          "word": "[_TT_1100]",
+          "start": 81.0,
+          "end": 81.0,
+          "confidence": 0.732822
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 81.0,
+      "end": 84.0,
+      "text": "Thanks for going easy on this.",
+      "words": [
+        {
+          "word": " Thanks",
+          "start": 81.03,
+          "end": 81.66,
+          "confidence": 0.989263
+        },
+        {
+          "word": " for",
+          "start": 81.66,
+          "end": 81.99,
+          "confidence": 0.99586
+        },
+        {
+          "word": " going",
+          "start": 81.99,
+          "end": 82.54,
+          "confidence": 0.99272
+        },
+        {
+          "word": " easy",
+          "start": 82.54,
+          "end": 82.98,
+          "confidence": 0.998077
+        },
+        {
+          "word": " on",
+          "start": 82.98,
+          "end": 83.2,
+          "confidence": 0.970813
+        },
+        {
+          "word": " this",
+          "start": 83.2,
+          "end": 83.64,
+          "confidence": 0.741564
+        },
+        {
+          "word": ".",
+          "start": 83.64,
+          "end": 84.0,
+          "confidence": 0.622921
+        },
+        {
+          "word": "[_TT_1250]",
+          "start": 84.0,
+          "end": 84.0,
+          "confidence": 0.542499
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 90.0,
+      "end": 95.0,
+      "text": "Next match, Luca Sevely vs Adrian Walker.",
+      "words": [
+        {
+          "word": " Next",
+          "start": 90.0,
+          "end": 90.0,
+          "confidence": 0.900798
+        },
+        {
+          "word": " match",
+          "start": 90.0,
+          "end": 90.0,
+          "confidence": 0.987019
+        },
+        {
+          "word": ",",
+          "start": 90.0,
+          "end": 90.0,
+          "confidence": 0.49084
+        },
+        {
+          "word": " Luc",
+          "start": 90.0,
+          "end": 90.0,
+          "confidence": 0.922733
+        },
+        {
+          "word": "a",
+          "start": 90.0,
+          "end": 90.0,
+          "confidence": 0.998489
+        },
+        {
+          "word": " Se",
+          "start": 90.0,
+          "end": 90.0,
+          "confidence": 0.126919
+        },
+        {
+          "word": "ve",
+          "start": 90.0,
+          "end": 90.0,
+          "confidence": 0.361409
+        },
+        {
+          "word": "ly",
+          "start": 90.01,
+          "end": 90.02,
+          "confidence": 0.551548
+        },
+        {
+          "word": " vs",
+          "start": 90.03,
+          "end": 90.6,
+          "confidence": 0.348402
+        },
+        {
+          "word": " Adrian",
+          "start": 90.6,
+          "end": 92.32,
+          "confidence": 0.919774
+        },
+        {
+          "word": " Walker",
+          "start": 92.32,
+          "end": 94.06,
+          "confidence": 0.98524
+        },
+        {
+          "word": ".",
+          "start": 94.06,
+          "end": 94.99,
+          "confidence": 0.625087
+        },
+        {
+          "word": "[_TT_300]",
+          "start": 95.0,
+          "end": 95.0,
+          "confidence": 0.647161
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 95.0,
+      "end": 100.0,
+      "text": "Pathetic. One lucky win off a cheap shot, and he's strutting like he owns the ring.",
+      "words": [
+        {
+          "word": " Pat",
+          "start": 95.03,
+          "end": 95.19,
+          "confidence": 0.344457
+        },
+        {
+          "word": "hetic",
+          "start": 95.2,
+          "end": 95.54,
+          "confidence": 0.9877
+        },
+        {
+          "word": ".",
+          "start": 95.54,
+          "end": 95.74,
+          "confidence": 0.727917
+        },
+        {
+          "word": " One",
+          "start": 95.74,
+          "end": 95.94,
+          "confidence": 0.747515
+        },
+        {
+          "word": " lucky",
+          "start": 95.94,
+          "end": 96.28,
+          "confidence": 0.832409
+        },
+        {
+          "word": " win",
+          "start": 96.28,
+          "end": 96.48,
+          "confidence": 0.931445
+        },
+        {
+          "word": " off",
+          "start": 96.48,
+          "end": 96.68,
+          "confidence": 0.953541
+        },
+        {
+          "word": " a",
+          "start": 96.68,
+          "end": 96.74,
+          "confidence": 0.92981
+        },
+        {
+          "word": " cheap",
+          "start": 96.74,
+          "end": 97.08,
+          "confidence": 0.977112
+        },
+        {
+          "word": " shot",
+          "start": 97.08,
+          "end": 97.34,
+          "confidence": 0.989576
+        },
+        {
+          "word": ",",
+          "start": 97.34,
+          "end": 97.48,
+          "confidence": 0.555311
+        },
+        {
+          "word": " and",
+          "start": 97.48,
+          "end": 97.68,
+          "confidence": 0.930441
+        },
+        {
+          "word": " he",
+          "start": 97.68,
+          "end": 97.81,
+          "confidence": 0.979445
+        },
+        {
+          "word": "'s",
+          "start": 97.81,
+          "end": 97.94,
+          "confidence": 0.841394
+        },
+        {
+          "word": " strut",
+          "start": 97.94,
+          "end": 98.28,
+          "confidence": 0.920991
+        },
+        {
+          "word": "ting",
+          "start": 98.28,
+          "end": 98.54,
+          "confidence": 0.993648
+        },
+        {
+          "word": " like",
+          "start": 98.55,
+          "end": 98.81,
+          "confidence": 0.993775
+        },
+        {
+          "word": " he",
+          "start": 98.81,
+          "end": 98.95,
+          "confidence": 0.997765
+        },
+        {
+          "word": " owns",
+          "start": 98.95,
+          "end": 99.22,
+          "confidence": 0.997115
+        },
+        {
+          "word": " the",
+          "start": 99.22,
+          "end": 99.42,
+          "confidence": 0.994829
+        },
+        {
+          "word": " ring",
+          "start": 99.42,
+          "end": 99.69,
+          "confidence": 0.979496
+        },
+        {
+          "word": ".",
+          "start": 99.69,
+          "end": 99.99,
+          "confidence": 0.982146
+        },
+        {
+          "word": "[_TT_550]",
+          "start": 100.0,
+          "end": 100.0,
+          "confidence": 0.473136
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 100.0,
+      "end": 103.0,
+      "text": "Go. You know what to do.",
+      "words": [
+        {
+          "word": " Go",
+          "start": 100.03,
+          "end": 100.26,
+          "confidence": 0.925645
+        },
+        {
+          "word": ".",
+          "start": 100.26,
+          "end": 100.64,
+          "confidence": 0.698093
+        },
+        {
+          "word": " You",
+          "start": 100.64,
+          "end": 101.04,
+          "confidence": 0.824278
+        },
+        {
+          "word": " know",
+          "start": 101.04,
+          "end": 101.56,
+          "confidence": 0.998671
+        },
+        {
+          "word": " what",
+          "start": 101.56,
+          "end": 102.08,
+          "confidence": 0.997914
+        },
+        {
+          "word": " to",
+          "start": 102.08,
+          "end": 102.32,
+          "confidence": 0.998951
+        },
+        {
+          "word": " do",
+          "start": 102.34,
+          "end": 102.6,
+          "confidence": 0.999584
+        },
+        {
+          "word": ".",
+          "start": 102.6,
+          "end": 103.0,
+          "confidence": 0.981109
+        },
+        {
+          "word": "[_TT_700]",
+          "start": 103.0,
+          "end": 103.0,
+          "confidence": 0.525034
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 110.0,
+      "end": 115.0,
+      "text": "You think beating Damien makes you something? You're nothing.",
+      "words": [
+        {
+          "word": " You",
+          "start": 110.0,
+          "end": 110.0,
+          "confidence": 0.882472
+        },
+        {
+          "word": " think",
+          "start": 110.0,
+          "end": 110.0,
+          "confidence": 0.998698
+        },
+        {
+          "word": " beating",
+          "start": 110.0,
+          "end": 110.0,
+          "confidence": 0.973532
+        },
+        {
+          "word": " Damien",
+          "start": 110.0,
+          "end": 110.0,
+          "confidence": 0.311798
+        },
+        {
+          "word": " makes",
+          "start": 110.0,
+          "end": 110.0,
+          "confidence": 0.995308
+        },
+        {
+          "word": " you",
+          "start": 110.0,
+          "end": 110.0,
+          "confidence": 0.99838
+        },
+        {
+          "word": " something",
+          "start": 110.01,
+          "end": 110.98,
+          "confidence": 0.984181
+        },
+        {
+          "word": "?",
+          "start": 110.98,
+          "end": 111.61,
+          "confidence": 0.796028
+        },
+        {
+          "word": " You",
+          "start": 111.61,
+          "end": 112.24,
+          "confidence": 0.724521
+        },
+        {
+          "word": "'re",
+          "start": 112.24,
+          "end": 112.87,
+          "confidence": 0.996255
+        },
+        {
+          "word": " nothing",
+          "start": 112.87,
+          "end": 114.34,
+          "confidence": 0.993443
+        },
+        {
+          "word": ".",
+          "start": 114.34,
+          "end": 114.99,
+          "confidence": 0.89575
+        },
+        {
+          "word": "[_TT_1300]",
+          "start": 115.0,
+          "end": 115.0,
+          "confidence": 0.409833
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 115.0,
+      "end": 118.0,
+      "text": "There you are. I've been waiting.",
+      "words": [
+        {
+          "word": " There",
+          "start": 115.0,
+          "end": 115.0,
+          "confidence": 0.592042
+        },
+        {
+          "word": " you",
+          "start": 115.0,
+          "end": 115.0,
+          "confidence": 0.997798
+        },
+        {
+          "word": " are",
+          "start": 115.0,
+          "end": 115.0,
+          "confidence": 0.999266
+        },
+        {
+          "word": ".",
+          "start": 115.0,
+          "end": 115.0,
+          "confidence": 0.922502
+        },
+        {
+          "word": " I",
+          "start": 115.0,
+          "end": 115.0,
+          "confidence": 0.633286
+        },
+        {
+          "word": "'ve",
+          "start": 115.0,
+          "end": 115.0,
+          "confidence": 0.99511
+        },
+        {
+          "word": " been",
+          "start": 115.0,
+          "end": 115.0,
+          "confidence": 0.998995
+        },
+        {
+          "word": " waiting",
+          "start": 115.0,
+          "end": 115.0,
+          "confidence": 0.998967
+        },
+        {
+          "word": ".",
+          "start": 115.01,
+          "end": 118.0,
+          "confidence": 0.95855
+        },
+        {
+          "word": "[_TT_1450]",
+          "start": 118.0,
+          "end": 118.0,
+          "confidence": 0.910516
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 119.0,
+      "end": 121.58,
+      "text": "(gentle music)",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 119.0,
+          "end": 119.0,
+          "confidence": 0.768613
+        },
+        {
+          "word": " (",
+          "start": 119.03,
+          "end": 119.19,
+          "confidence": 0.123069
+        },
+        {
+          "word": "gent",
+          "start": 119.19,
+          "end": 119.99,
+          "confidence": 0.0454147
+        },
+        {
+          "word": "le",
+          "start": 119.99,
+          "end": 120.38,
+          "confidence": 0.999851
+        },
+        {
+          "word": " music",
+          "start": 120.38,
+          "end": 121.36,
+          "confidence": 0.669275
+        },
+        {
+          "word": ")",
+          "start": 121.36,
+          "end": 121.58,
+          "confidence": 0.930814
+        },
+        {
+          "word": "[_TT_129]",
+          "start": 121.58,
+          "end": 121.58,
+          "confidence": 0.635236
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 119.25,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/keeper/ep05/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 11.429
+      }
+    ],
+    "elapsed_s": 11.429
+  },
+  "source": {
+    "episode": 5,
+    "path": "/Users/pengman/Movies/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret-0005.mp4",
+    "size": 44760890,
+    "mtime_ns": 1793876078048440541,
+    "duration": 119.25,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "requested_device": "cpu",
+  "backend": "cpu",
+  "cpu_fallback": false,
+  "attempts": [
+    {
+      "device": "cpu",
+      "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/outcast/ep11/whisper_cpu.log",
+      "status": "ok",
+      "backend": "cpu",
+      "elapsed_s": 13.217
+    }
+  ],
+  "elapsed_s": 13.217
+}

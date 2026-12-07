@@ -1,0 +1,26 @@
+0000.00-0002.60 Who wants to team up with us? We still need a damage dealer.
+0003.60-0005.20 Who would team up with them?
+0005.20-0006.80 Corrupted pre-skills could hurt us.
+0006.80-0007.80 Exactly.
+0008.20-0012.00 Anyone who teams up with a heret had better watch out.
+0012.00-0014.20 Or the shadows might corrupt them too.
+0016.40-0017.60 I'll join your team.
+0017.60-0019.40 Seren, are you serious?
+0019.40-0021.60 We need someone on the front line to take the hits.
+0021.60-0023.00 You're dependable in a fight.
+0023.00-0026.60 Besides, I want to see whether Kalen's mutated skill is actually useful.
+0029.00-0030.00 Fine.
+0034.60-0035.60 Just wait.
+0035.60-0038.00 They're about to make fools of themselves.
+0038.00-0042.00 No fighting within your team, and no harming fellow students.
+0042.00-0047.00 Break either rule, and your awakening eligibility will be revoked immediately.
+0057.60-0059.60 Karen, use holy light and heal me.
+0059.60-0061.20 I can't hold off the poison much longer.
+0061.20-0062.20 Got it.
+0064.60-0066.60 It hurts even worse.
+0066.60-0068.60 My skill mutated.
+0068.60-0069.60 It can't heal anymore.
+0069.60-0072.60 Hurt your teammates, then I can't stay with you.
+0072.60-0073.60 Knew it.
+0073.60-0075.60 He's nothing but trouble.
+0075.60-0076.60 What a useless priest.

@@ -1,0 +1,37 @@
+{
+  "completed_at_utc": "2026-11-05T12:05:25.146388+00:00",
+  "version": "0.1.0",
+  "local_install_path": "/Users/pengman/.codex/skills/male-drama-review",
+  "official_format_validation": "passed final canonical check",
+  "explicit_path_execution": "completed in fresh evaluation contexts",
+  "current_executor_catalog_exposes_skill": false,
+  "automatic_ui_trigger_verified": false,
+  "cloud_installation": false,
+  "initial_boundary_results": {
+    "satisfactory": 8,
+    "partial_with_unsupported_detail": 1
+  },
+  "narrow_fix": [
+    "SKILL.md",
+    "references/evidence.md"
+  ],
+  "fresh_postfix_cases": {
+    "count": 2,
+    "observed_granularity_and_uncertainty_checks": "satisfactory"
+  },
+  "full_initial_suite_rerun_after_fix": false,
+  "description_routing_cases": 9,
+  "description_routing_matches_expected_scope": true,
+  "H1": {
+    "scope": "same-drama continuation ep2-3",
+    "seconds": 216.81,
+    "whole_drama_independent_blind_test": false,
+    "package_used": "initial frozen package"
+  },
+  "remaining_unopened_video_files": 21,
+  "market_or_quality_accuracy_claimed": false,
+  "BL_modified": false,
+  "archive_target": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/00-Skill试用版/male-drama-review-v0.1",
+  "archive_copy_status": "completed and byte-verified; navigation additions applied after before-hash checks",
+  "archive_completed_at_utc": "2026-11-05T12:06:12.402377+00:00"
+}

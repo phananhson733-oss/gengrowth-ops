@@ -1,0 +1,23 @@
+{
+  "updated_at_utc": "2026-11-05T11:59:30.300815+00:00",
+  "change": "preserve fact granularity after C9 unsupported slap detail",
+  "changed_files": [
+    "SKILL.md",
+    "references/evidence.md"
+  ],
+  "public_version": "0.1.0",
+  "not_changed": "taste criteria, source cases, BL skill",
+  "files_after_fix": {
+    "SKILL.md": "fc9234133178d831e18d2432808adc06d254fecf48fc9d00f65c2cfd82883183",
+    "references/local-sources.md": "f9db1ab625fb735947d95ec3b2755ea8d12d2fbc1a406066bdcccc6429efd055",
+    "references/evidence.md": "05d702bad4fd8389e8397c4407b5aa86287c77e36ad1b2c749576a9062f80752",
+    "references/source-ledger.json": "5fab6bbba4d0e93eaa0890541bee574d7a1e3d9d5345e3391ba9829f3ff4ea0f",
+    "references/case-mechanisms.md": "4e81fd0324a0a974af5215795d614dd96a25c3c8222b852d33866ca6522e8700",
+    "references/source-index.json": "c650a328d22a5d0f46c074e91c2f59d318268e87584900d09a0da7b6ebc25f2b",
+    "references/evaluation.md": "373b9efe3cb90570ea806ccd831b79713b018a26dd0c4da8376bc3dd81d44cbe",
+    "agents/openai.yaml": "6ad0c2d15d9542cd3b195321e927f6ebf3a4cb0e4ec6a7abd1a85e6c7ab14ad0",
+    "scripts/scan_sources.py": "aeb32eb7bfab6199a8f5cad5907356eac07ef4f1b722a1d4a5a204067ed128c8"
+  },
+  "format_validator": "Skill is valid!",
+  "recheck_pending": true
+}

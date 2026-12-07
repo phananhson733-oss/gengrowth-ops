@@ -1,0 +1,39 @@
+{
+  "source": {
+    "episode": 6,
+    "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0006.mp4",
+    "size": 34442453,
+    "mtime_ns": 1793875200305606958,
+    "duration": 90.375,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ]
+  },
+  "sample_times_seconds": [
+    0.0,
+    12.625,
+    25.291666666666668,
+    37.916666666666664,
+    50.583333333333336,
+    63.25,
+    75.875,
+    88.54166666666667
+  ],
+  "image": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/four_seas/ep06/visual-sheet.jpg",
+  "purpose": "eight representative frames; not continuous viewing"
+}

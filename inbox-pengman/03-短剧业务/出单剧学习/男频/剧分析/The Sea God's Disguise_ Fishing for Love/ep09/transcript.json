@@ -1,0 +1,1298 @@
+{
+  "text": "why I didn't mean to you're the one who went after Sebastian Sebastian are you all right I'm fine I'm fine Magnus apologize to Mr. Haverford now you want me to apologize he did that to you and you're still protecting him I said apologize now I refuse I'm sorry Adriana seeing you again I lost myself for a moment let's sit talk this through it no need I think you need to cool off first damn it three years and this is all I get to keep my first birthday in this family here this is yours now happy birthday thank I'm exhausted gonna go to bed the things I once treasured now none of it really matters anymore morning Magnus what are you up to here Jack this is yours now no I can't take this none of it matters anymore I should just let it go besides I'll be leaving soon you're leaving where",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 9.88,
+      "text": "why I didn't mean to you're the one who went after Sebastian",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.44774
+        },
+        {
+          "word": " why",
+          "start": 0.07,
+          "end": 2.0,
+          "confidence": 0.0298087
+        },
+        {
+          "word": " I",
+          "start": 2.0,
+          "end": 2.31,
+          "confidence": 0.227117
+        },
+        {
+          "word": " didn",
+          "start": 2.31,
+          "end": 3.61,
+          "confidence": 0.926145
+        },
+        {
+          "word": "'t",
+          "start": 3.61,
+          "end": 4.25,
+          "confidence": 0.999653
+        },
+        {
+          "word": " mean",
+          "start": 4.25,
+          "end": 5.54,
+          "confidence": 0.99752
+        },
+        {
+          "word": " to",
+          "start": 5.54,
+          "end": 6.13,
+          "confidence": 0.965786
+        },
+        {
+          "word": " you",
+          "start": 6.2,
+          "end": 6.53,
+          "confidence": 0.849821
+        },
+        {
+          "word": "'re",
+          "start": 6.59,
+          "end": 6.86,
+          "confidence": 0.933878
+        },
+        {
+          "word": " the",
+          "start": 6.86,
+          "end": 7.18,
+          "confidence": 0.99169
+        },
+        {
+          "word": " one",
+          "start": 7.18,
+          "end": 7.44,
+          "confidence": 0.99275
+        },
+        {
+          "word": " who",
+          "start": 7.53,
+          "end": 7.85,
+          "confidence": 0.992252
+        },
+        {
+          "word": " went",
+          "start": 7.85,
+          "end": 8.29,
+          "confidence": 0.985385
+        },
+        {
+          "word": " after",
+          "start": 8.29,
+          "end": 8.84,
+          "confidence": 0.98998
+        },
+        {
+          "word": " Sebastian",
+          "start": 8.84,
+          "end": 9.88,
+          "confidence": 0.983159
+        },
+        {
+          "word": "[_TT_494]",
+          "start": 9.88,
+          "end": 9.88,
+          "confidence": 0.00763095
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 12.68,
+      "end": 21.44,
+      "text": "Sebastian are you all right I'm fine I'm fine",
+      "words": [
+        {
+          "word": " Sebastian",
+          "start": 12.68,
+          "end": 12.68,
+          "confidence": 0.981727
+        },
+        {
+          "word": " are",
+          "start": 12.75,
+          "end": 13.6,
+          "confidence": 0.927895
+        },
+        {
+          "word": " you",
+          "start": 13.6,
+          "end": 14.53,
+          "confidence": 0.999222
+        },
+        {
+          "word": " all",
+          "start": 14.53,
+          "end": 15.38,
+          "confidence": 0.675513
+        },
+        {
+          "word": " right",
+          "start": 15.43,
+          "end": 17.04,
+          "confidence": 0.999176
+        },
+        {
+          "word": " I",
+          "start": 17.04,
+          "end": 17.16,
+          "confidence": 0.58755
+        },
+        {
+          "word": "'m",
+          "start": 17.16,
+          "end": 17.38,
+          "confidence": 0.998915
+        },
+        {
+          "word": " fine",
+          "start": 17.39,
+          "end": 17.87,
+          "confidence": 0.997002
+        },
+        {
+          "word": " I",
+          "start": 17.93,
+          "end": 18.39,
+          "confidence": 0.66043
+        },
+        {
+          "word": "'m",
+          "start": 18.39,
+          "end": 19.4,
+          "confidence": 0.995501
+        },
+        {
+          "word": " fine",
+          "start": 19.4,
+          "end": 21.43,
+          "confidence": 0.992451
+        },
+        {
+          "word": "[_TT_1072]",
+          "start": 21.44,
+          "end": 21.44,
+          "confidence": 0.00314606
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 22.52,
+      "end": 29.96,
+      "text": "Magnus apologize to Mr. Haverford now you want me to apologize he did",
+      "words": [
+        {
+          "word": " Magnus",
+          "start": 22.59,
+          "end": 24.31,
+          "confidence": 0.461754
+        },
+        {
+          "word": " apologize",
+          "start": 24.32,
+          "end": 24.94,
+          "confidence": 0.796945
+        },
+        {
+          "word": " to",
+          "start": 25.02,
+          "end": 25.19,
+          "confidence": 0.988355
+        },
+        {
+          "word": " Mr",
+          "start": 25.19,
+          "end": 25.34,
+          "confidence": 0.621105
+        },
+        {
+          "word": ".",
+          "start": 25.34,
+          "end": 25.58,
+          "confidence": 0.863111
+        },
+        {
+          "word": " H",
+          "start": 25.58,
+          "end": 25.66,
+          "confidence": 0.598854
+        },
+        {
+          "word": "aver",
+          "start": 25.66,
+          "end": 25.97,
+          "confidence": 0.983108
+        },
+        {
+          "word": "ford",
+          "start": 25.97,
+          "end": 26.32,
+          "confidence": 0.533592
+        },
+        {
+          "word": " now",
+          "start": 26.32,
+          "end": 26.8,
+          "confidence": 0.952688
+        },
+        {
+          "word": " you",
+          "start": 26.8,
+          "end": 27.1,
+          "confidence": 0.911478
+        },
+        {
+          "word": " want",
+          "start": 27.1,
+          "end": 27.5,
+          "confidence": 0.988157
+        },
+        {
+          "word": " me",
+          "start": 27.5,
+          "end": 27.68,
+          "confidence": 0.990578
+        },
+        {
+          "word": " to",
+          "start": 27.77,
+          "end": 27.9,
+          "confidence": 0.997544
+        },
+        {
+          "word": " apologize",
+          "start": 27.9,
+          "end": 28.77,
+          "confidence": 0.983794
+        },
+        {
+          "word": " he",
+          "start": 28.86,
+          "end": 29.8,
+          "confidence": 0.87627
+        },
+        {
+          "word": " did",
+          "start": 29.8,
+          "end": 29.96,
+          "confidence": 0.9439
+        },
+        {
+          "word": "[_TT_1498]",
+          "start": 29.96,
+          "end": 29.96,
+          "confidence": 0.312499
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 29.96,
+      "end": 44.6,
+      "text": "that to you and you're still protecting him I said apologize now I refuse I'm sorry",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 29.96,
+          "end": 29.96,
+          "confidence": 0.999992
+        },
+        {
+          "word": " that",
+          "start": 30.03,
+          "end": 30.37,
+          "confidence": 0.924817
+        },
+        {
+          "word": " to",
+          "start": 30.37,
+          "end": 30.57,
+          "confidence": 0.998392
+        },
+        {
+          "word": " you",
+          "start": 30.57,
+          "end": 30.88,
+          "confidence": 0.999828
+        },
+        {
+          "word": " and",
+          "start": 30.88,
+          "end": 31.19,
+          "confidence": 0.996118
+        },
+        {
+          "word": " you",
+          "start": 31.19,
+          "end": 31.46,
+          "confidence": 0.996248
+        },
+        {
+          "word": "'re",
+          "start": 31.51,
+          "end": 31.81,
+          "confidence": 0.998658
+        },
+        {
+          "word": " still",
+          "start": 31.81,
+          "end": 32.27,
+          "confidence": 0.9996
+        },
+        {
+          "word": " protecting",
+          "start": 32.32,
+          "end": 33.37,
+          "confidence": 0.999272
+        },
+        {
+          "word": " him",
+          "start": 33.37,
+          "end": 33.72,
+          "confidence": 0.994873
+        },
+        {
+          "word": " I",
+          "start": 33.72,
+          "end": 33.88,
+          "confidence": 0.773646
+        },
+        {
+          "word": " said",
+          "start": 33.88,
+          "end": 34.28,
+          "confidence": 0.920175
+        },
+        {
+          "word": " apologize",
+          "start": 34.28,
+          "end": 35.18,
+          "confidence": 0.963298
+        },
+        {
+          "word": " now",
+          "start": 35.21,
+          "end": 37.88,
+          "confidence": 0.965573
+        },
+        {
+          "word": " I",
+          "start": 38.0,
+          "end": 38.4,
+          "confidence": 0.828802
+        },
+        {
+          "word": " refuse",
+          "start": 38.4,
+          "end": 41.08,
+          "confidence": 0.986239
+        },
+        {
+          "word": " I",
+          "start": 41.08,
+          "end": 41.28,
+          "confidence": 0.489951
+        },
+        {
+          "word": "'m",
+          "start": 41.28,
+          "end": 44.24,
+          "confidence": 0.973482
+        },
+        {
+          "word": " sorry",
+          "start": 44.24,
+          "end": 44.6,
+          "confidence": 0.57901
+        },
+        {
+          "word": "[_TT_732]",
+          "start": 44.6,
+          "end": 44.6,
+          "confidence": 0.162759
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 44.6,
+      "end": 52.04,
+      "text": "Adriana seeing you again I lost myself for a moment let's sit talk this through",
+      "words": [
+        {
+          "word": " Ad",
+          "start": 44.67,
+          "end": 44.79,
+          "confidence": 0.985114
+        },
+        {
+          "word": "ri",
+          "start": 44.79,
+          "end": 44.98,
+          "confidence": 0.988721
+        },
+        {
+          "word": "ana",
+          "start": 44.98,
+          "end": 45.26,
+          "confidence": 0.962237
+        },
+        {
+          "word": " seeing",
+          "start": 45.26,
+          "end": 45.83,
+          "confidence": 0.975498
+        },
+        {
+          "word": " you",
+          "start": 45.83,
+          "end": 46.1,
+          "confidence": 0.99955
+        },
+        {
+          "word": " again",
+          "start": 46.15,
+          "end": 46.6,
+          "confidence": 0.999155
+        },
+        {
+          "word": " I",
+          "start": 46.6,
+          "end": 46.68,
+          "confidence": 0.990826
+        },
+        {
+          "word": " lost",
+          "start": 46.68,
+          "end": 47.04,
+          "confidence": 0.996713
+        },
+        {
+          "word": " myself",
+          "start": 47.06,
+          "end": 47.64,
+          "confidence": 0.999243
+        },
+        {
+          "word": " for",
+          "start": 47.64,
+          "end": 47.93,
+          "confidence": 0.999117
+        },
+        {
+          "word": " a",
+          "start": 47.93,
+          "end": 48.08,
+          "confidence": 0.996934
+        },
+        {
+          "word": " moment",
+          "start": 48.08,
+          "end": 49.2,
+          "confidence": 0.979867
+        },
+        {
+          "word": " let",
+          "start": 49.2,
+          "end": 49.72,
+          "confidence": 0.667648
+        },
+        {
+          "word": "'s",
+          "start": 49.85,
+          "end": 50.06,
+          "confidence": 0.987215
+        },
+        {
+          "word": " sit",
+          "start": 50.06,
+          "end": 50.6,
+          "confidence": 0.990065
+        },
+        {
+          "word": " talk",
+          "start": 50.6,
+          "end": 51.18,
+          "confidence": 0.970362
+        },
+        {
+          "word": " this",
+          "start": 51.29,
+          "end": 51.76,
+          "confidence": 0.990161
+        },
+        {
+          "word": " through",
+          "start": 51.76,
+          "end": 52.04,
+          "confidence": 0.92076
+        },
+        {
+          "word": "[_TT_1104]",
+          "start": 52.04,
+          "end": 52.04,
+          "confidence": 0.299141
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 52.04,
+      "end": 60.8,
+      "text": "it no need I think you need to cool off first",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 52.04,
+          "end": 52.04,
+          "confidence": 0.999982
+        },
+        {
+          "word": " it",
+          "start": 52.11,
+          "end": 52.47,
+          "confidence": 0.777358
+        },
+        {
+          "word": " no",
+          "start": 52.47,
+          "end": 52.88,
+          "confidence": 0.933519
+        },
+        {
+          "word": " need",
+          "start": 52.9,
+          "end": 53.69,
+          "confidence": 0.994767
+        },
+        {
+          "word": " I",
+          "start": 53.77,
+          "end": 53.97,
+          "confidence": 0.990116
+        },
+        {
+          "word": " think",
+          "start": 53.97,
+          "end": 54.98,
+          "confidence": 0.999758
+        },
+        {
+          "word": " you",
+          "start": 55.03,
+          "end": 55.67,
+          "confidence": 0.999314
+        },
+        {
+          "word": " need",
+          "start": 55.68,
+          "end": 56.54,
+          "confidence": 0.999518
+        },
+        {
+          "word": " to",
+          "start": 56.54,
+          "end": 56.97,
+          "confidence": 0.999567
+        },
+        {
+          "word": " cool",
+          "start": 57.12,
+          "end": 57.83,
+          "confidence": 0.988881
+        },
+        {
+          "word": " off",
+          "start": 57.83,
+          "end": 58.51,
+          "confidence": 0.996227
+        },
+        {
+          "word": " first",
+          "start": 58.52,
+          "end": 60.79,
+          "confidence": 0.959919
+        },
+        {
+          "word": "[_TT_438]",
+          "start": 60.8,
+          "end": 60.8,
+          "confidence": 0.174612
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 68.88,
+      "end": 72.08,
+      "text": "damn it",
+      "words": [
+        {
+          "word": " damn",
+          "start": 68.88,
+          "end": 68.88,
+          "confidence": 0.579422
+        },
+        {
+          "word": " it",
+          "start": 68.95,
+          "end": 71.96,
+          "confidence": 0.970104
+        },
+        {
+          "word": "[_TT_1002]",
+          "start": 72.08,
+          "end": 72.08,
+          "confidence": 0.196729
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 79.04,
+      "end": 88.12,
+      "text": "three years and this is all I get to keep my first birthday in this family",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 79.04,
+          "end": 79.04,
+          "confidence": 0.99997
+        },
+        {
+          "word": " three",
+          "start": 79.11,
+          "end": 79.8,
+          "confidence": 0.957773
+        },
+        {
+          "word": " years",
+          "start": 79.8,
+          "end": 80.54,
+          "confidence": 0.999573
+        },
+        {
+          "word": " and",
+          "start": 80.59,
+          "end": 81.02,
+          "confidence": 0.990849
+        },
+        {
+          "word": " this",
+          "start": 81.02,
+          "end": 81.61,
+          "confidence": 0.999828
+        },
+        {
+          "word": " is",
+          "start": 81.63,
+          "end": 81.93,
+          "confidence": 0.999687
+        },
+        {
+          "word": " all",
+          "start": 81.93,
+          "end": 82.38,
+          "confidence": 0.999657
+        },
+        {
+          "word": " I",
+          "start": 82.39,
+          "end": 82.54,
+          "confidence": 0.99376
+        },
+        {
+          "word": " get",
+          "start": 82.54,
+          "end": 83.0,
+          "confidence": 0.998647
+        },
+        {
+          "word": " to",
+          "start": 83.0,
+          "end": 83.3,
+          "confidence": 0.999718
+        },
+        {
+          "word": " keep",
+          "start": 83.3,
+          "end": 83.91,
+          "confidence": 0.998732
+        },
+        {
+          "word": " my",
+          "start": 83.91,
+          "end": 84.2,
+          "confidence": 0.980426
+        },
+        {
+          "word": " first",
+          "start": 84.29,
+          "end": 84.97,
+          "confidence": 0.997655
+        },
+        {
+          "word": " birthday",
+          "start": 84.97,
+          "end": 86.19,
+          "confidence": 0.992386
+        },
+        {
+          "word": " in",
+          "start": 86.19,
+          "end": 86.48,
+          "confidence": 0.977033
+        },
+        {
+          "word": " this",
+          "start": 86.49,
+          "end": 87.09,
+          "confidence": 0.996046
+        },
+        {
+          "word": " family",
+          "start": 87.09,
+          "end": 88.12,
+          "confidence": 0.993875
+        },
+        {
+          "word": "[_TT_454]",
+          "start": 88.12,
+          "end": 88.12,
+          "confidence": 0.0401167
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 97.44,
+      "end": 106.96,
+      "text": "here this is yours now happy birthday thank I'm exhausted gonna go to bed the",
+      "words": [
+        {
+          "word": " here",
+          "start": 97.44,
+          "end": 97.44,
+          "confidence": 0.948625
+        },
+        {
+          "word": " this",
+          "start": 97.44,
+          "end": 97.44,
+          "confidence": 0.977791
+        },
+        {
+          "word": " is",
+          "start": 97.44,
+          "end": 97.44,
+          "confidence": 0.999548
+        },
+        {
+          "word": " yours",
+          "start": 97.44,
+          "end": 97.44,
+          "confidence": 0.998304
+        },
+        {
+          "word": " now",
+          "start": 97.44,
+          "end": 97.44,
+          "confidence": 0.997727
+        },
+        {
+          "word": " happy",
+          "start": 97.51,
+          "end": 98.47,
+          "confidence": 0.929425
+        },
+        {
+          "word": " birthday",
+          "start": 98.47,
+          "end": 102.05,
+          "confidence": 0.996025
+        },
+        {
+          "word": " thank",
+          "start": 102.52,
+          "end": 103.12,
+          "confidence": 0.651839
+        },
+        {
+          "word": " I",
+          "start": 103.12,
+          "end": 103.18,
+          "confidence": 0.586756
+        },
+        {
+          "word": "'m",
+          "start": 103.18,
+          "end": 103.24,
+          "confidence": 0.996358
+        },
+        {
+          "word": " exhausted",
+          "start": 103.28,
+          "end": 103.92,
+          "confidence": 0.999056
+        },
+        {
+          "word": " gonna",
+          "start": 104.03,
+          "end": 104.83,
+          "confidence": 0.818128
+        },
+        {
+          "word": " go",
+          "start": 104.83,
+          "end": 105.19,
+          "confidence": 0.99617
+        },
+        {
+          "word": " to",
+          "start": 105.19,
+          "end": 105.55,
+          "confidence": 0.996679
+        },
+        {
+          "word": " bed",
+          "start": 105.55,
+          "end": 106.12,
+          "confidence": 0.998261
+        },
+        {
+          "word": " the",
+          "start": 106.12,
+          "end": 106.96,
+          "confidence": 0.595486
+        },
+        {
+          "word": "[_TT_1396]",
+          "start": 106.96,
+          "end": 106.96,
+          "confidence": 0.281802
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 106.96,
+      "end": 114.0,
+      "text": "things I once treasured now none of it really matters anymore morning Magnus",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 106.96,
+          "end": 106.96,
+          "confidence": 0.999989
+        },
+        {
+          "word": " things",
+          "start": 107.03,
+          "end": 107.58,
+          "confidence": 0.991074
+        },
+        {
+          "word": " I",
+          "start": 107.58,
+          "end": 107.68,
+          "confidence": 0.989106
+        },
+        {
+          "word": " once",
+          "start": 107.68,
+          "end": 108.09,
+          "confidence": 0.964212
+        },
+        {
+          "word": " tre",
+          "start": 108.09,
+          "end": 108.4,
+          "confidence": 0.986511
+        },
+        {
+          "word": "asured",
+          "start": 108.4,
+          "end": 109.01,
+          "confidence": 0.998923
+        },
+        {
+          "word": " now",
+          "start": 109.01,
+          "end": 109.3,
+          "confidence": 0.81858
+        },
+        {
+          "word": " none",
+          "start": 109.32,
+          "end": 109.73,
+          "confidence": 0.995091
+        },
+        {
+          "word": " of",
+          "start": 109.73,
+          "end": 109.93,
+          "confidence": 0.999603
+        },
+        {
+          "word": " it",
+          "start": 109.93,
+          "end": 110.13,
+          "confidence": 0.999617
+        },
+        {
+          "word": " really",
+          "start": 110.14,
+          "end": 110.76,
+          "confidence": 0.998357
+        },
+        {
+          "word": " matters",
+          "start": 110.76,
+          "end": 111.48,
+          "confidence": 0.997624
+        },
+        {
+          "word": " anymore",
+          "start": 111.48,
+          "end": 112.28,
+          "confidence": 0.971108
+        },
+        {
+          "word": " morning",
+          "start": 112.28,
+          "end": 113.09,
+          "confidence": 0.748218
+        },
+        {
+          "word": " Magnus",
+          "start": 113.2,
+          "end": 114.0,
+          "confidence": 0.991853
+        },
+        {
+          "word": "[_TT_352]",
+          "start": 114.0,
+          "end": 114.0,
+          "confidence": 0.233024
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 114.0,
+      "end": 128.72,
+      "text": "what are you up to here Jack this is yours now no I can't take this none of it",
+      "words": [
+        {
+          "word": " what",
+          "start": 114.07,
+          "end": 114.82,
+          "confidence": 0.993468
+        },
+        {
+          "word": " are",
+          "start": 114.82,
+          "end": 115.43,
+          "confidence": 0.972127
+        },
+        {
+          "word": " you",
+          "start": 115.43,
+          "end": 116.03,
+          "confidence": 0.999359
+        },
+        {
+          "word": " up",
+          "start": 116.03,
+          "end": 116.42,
+          "confidence": 0.999508
+        },
+        {
+          "word": " to",
+          "start": 116.44,
+          "end": 116.88,
+          "confidence": 0.975779
+        },
+        {
+          "word": " here",
+          "start": 116.88,
+          "end": 117.79,
+          "confidence": 0.631396
+        },
+        {
+          "word": " Jack",
+          "start": 117.79,
+          "end": 118.7,
+          "confidence": 0.946937
+        },
+        {
+          "word": " this",
+          "start": 118.91,
+          "end": 119.61,
+          "confidence": 0.942629
+        },
+        {
+          "word": " is",
+          "start": 119.61,
+          "end": 120.05,
+          "confidence": 0.997731
+        },
+        {
+          "word": " yours",
+          "start": 120.05,
+          "end": 121.2,
+          "confidence": 0.997809
+        },
+        {
+          "word": " now",
+          "start": 121.2,
+          "end": 121.92,
+          "confidence": 0.982795
+        },
+        {
+          "word": " no",
+          "start": 121.92,
+          "end": 122.52,
+          "confidence": 0.909271
+        },
+        {
+          "word": " I",
+          "start": 122.52,
+          "end": 122.8,
+          "confidence": 0.96957
+        },
+        {
+          "word": " can",
+          "start": 122.8,
+          "end": 123.28,
+          "confidence": 0.978049
+        },
+        {
+          "word": "'t",
+          "start": 123.28,
+          "end": 123.6,
+          "confidence": 0.998142
+        },
+        {
+          "word": " take",
+          "start": 123.6,
+          "end": 124.8,
+          "confidence": 0.97909
+        },
+        {
+          "word": " this",
+          "start": 124.8,
+          "end": 126.0,
+          "confidence": 0.991265
+        },
+        {
+          "word": " none",
+          "start": 126.0,
+          "end": 128.52,
+          "confidence": 0.653949
+        },
+        {
+          "word": " of",
+          "start": 128.52,
+          "end": 128.59,
+          "confidence": 0.963157
+        },
+        {
+          "word": " it",
+          "start": 128.63,
+          "end": 128.72,
+          "confidence": 0.849894
+        },
+        {
+          "word": "[_TT_1088]",
+          "start": 128.72,
+          "end": 128.72,
+          "confidence": 0.503089
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 128.72,
+      "end": 136.36,
+      "text": "matters anymore I should just let it go besides I'll be leaving soon you're",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 128.72,
+          "end": 128.72,
+          "confidence": 0.999989
+        },
+        {
+          "word": " matters",
+          "start": 128.79,
+          "end": 129.59,
+          "confidence": 0.99242
+        },
+        {
+          "word": " anymore",
+          "start": 129.6,
+          "end": 130.47,
+          "confidence": 0.971956
+        },
+        {
+          "word": " I",
+          "start": 130.51,
+          "end": 130.6,
+          "confidence": 0.519522
+        },
+        {
+          "word": " should",
+          "start": 130.6,
+          "end": 131.35,
+          "confidence": 0.945566
+        },
+        {
+          "word": " just",
+          "start": 131.35,
+          "end": 131.84,
+          "confidence": 0.998791
+        },
+        {
+          "word": " let",
+          "start": 131.84,
+          "end": 132.22,
+          "confidence": 0.99971
+        },
+        {
+          "word": " it",
+          "start": 132.22,
+          "end": 132.47,
+          "confidence": 0.998875
+        },
+        {
+          "word": " go",
+          "start": 132.47,
+          "end": 132.72,
+          "confidence": 0.999348
+        },
+        {
+          "word": " besides",
+          "start": 132.72,
+          "end": 133.6,
+          "confidence": 0.97408
+        },
+        {
+          "word": " I",
+          "start": 133.6,
+          "end": 133.72,
+          "confidence": 0.991643
+        },
+        {
+          "word": "'ll",
+          "start": 133.79,
+          "end": 134.06,
+          "confidence": 0.997274
+        },
+        {
+          "word": " be",
+          "start": 134.09,
+          "end": 134.34,
+          "confidence": 0.99911
+        },
+        {
+          "word": " leaving",
+          "start": 134.34,
+          "end": 135.2,
+          "confidence": 0.995091
+        },
+        {
+          "word": " soon",
+          "start": 135.31,
+          "end": 135.8,
+          "confidence": 0.967032
+        },
+        {
+          "word": " you",
+          "start": 135.8,
+          "end": 136.08,
+          "confidence": 0.944934
+        },
+        {
+          "word": "'re",
+          "start": 136.08,
+          "end": 136.33,
+          "confidence": 0.970173
+        },
+        {
+          "word": "[_TT_382]",
+          "start": 136.36,
+          "end": 136.36,
+          "confidence": 0.406465
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 136.36,
+      "end": 139.96,
+      "text": "leaving where",
+      "words": [
+        {
+          "word": " leaving",
+          "start": 136.43,
+          "end": 137.28,
+          "confidence": 0.997683
+        },
+        {
+          "word": " where",
+          "start": 137.28,
+          "end": 139.95,
+          "confidence": 0.917705
+        },
+        {
+          "word": "[_TT_562]",
+          "start": 139.96,
+          "end": 139.96,
+          "confidence": 0.232875
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 139.733,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "auto",
+    "backend": "cpu",
+    "cpu_fallback": true,
+    "attempts": [
+      {
+        "device": "gpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep09/whisper_gpu.log",
+        "status": "failed",
+        "error": "CalledProcessError: Command '['/opt/homebrew/bin/whisper-cli', '-t', '8', '-m', '/Users/pengman/.codex/models/whisper/ggml-base.en.bin', '-f', '/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep09/audio_16k_mono.wav', '-l', 'en', '-oj', '-ojf', '-of', '/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep09/whisper_raw']' died with <Signals.SIGSEGV: 11>.",
+        "elapsed_s": 0.14
+      },
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep09/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 7.921
+      }
+    ],
+    "elapsed_s": 8.061
+  },
+  "source": {
+    "path": "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0009.mp4",
+    "size": 54438134,
+    "mtime_ns": 1793859992818196124
+  }
+}

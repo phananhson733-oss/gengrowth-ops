@@ -1,0 +1,282 @@
+{
+  "version": "0.1.0",
+  "as_of": "2026-11-05",
+  "library_root": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频",
+  "episode_file_count": 107,
+  "market_labels": "content judgments and user-supplied low-discussion labels; no causal quality ground truth",
+  "cases": [
+    {
+      "title": "The Sea God's Disguise_ Fishing for Love",
+      "used_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report_directory": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/The Sea God's Disguise_ Fishing for Love",
+      "reports": [
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love_现有集剧情事件详解.md",
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love_现有集剧情学习与选剧参考.md"
+      ],
+      "research_use": "核心片段，海神履约／断约；无完整他人追悔",
+      "continuous_viewing": false,
+      "manual_every_line_listening": false,
+      "whole_series_completeness": "unknown"
+    },
+    {
+      "title": "Surf God's Revenge",
+      "used_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "report_directory": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Surf God's Revenge",
+      "reports": [
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Surf God's Revenge/Surf God's Revenge_现有集剧情事件详解.md",
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Surf God's Revenge/Surf God's Revenge_现有集剧情学习与选剧参考.md"
+      ],
+      "research_use": "专业本领与相近套路对照；止于口头离婚",
+      "continuous_viewing": false,
+      "manual_every_line_listening": false,
+      "whole_series_completeness": "unknown"
+    },
+    {
+      "title": "Rejecting My Five Female Mates",
+      "used_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "report_directory": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Rejecting My Five Female Mates",
+      "reports": [
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Rejecting My Five Female Mates/Rejecting My Five Female Mates_现有集剧情事件详解.md",
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Rejecting My Five Female Mates/Rejecting My Five Female Mates_现有集剧情学习与选剧参考.md"
+      ],
+      "research_use": "多伴侣拒绝与中段重复；非自动后宫成立",
+      "continuous_viewing": false,
+      "manual_every_line_listening": false,
+      "whole_series_completeness": "unknown"
+    },
+    {
+      "title": "Their Brother the Dragon Sacrifice",
+      "used_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "report_directory": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Their Brother the Dragon Sacrifice",
+      "reports": [
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Their Brother the Dragon Sacrifice/Their Brother the Dragon Sacrifice_现有集剧情事件详解.md",
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Their Brother the Dragon Sacrifice/Their Brother the Dragon Sacrifice_现有集剧情学习与选剧参考.md"
+      ],
+      "research_use": "家庭祭献悲情；缺第9集",
+      "continuous_viewing": false,
+      "manual_every_line_listening": false,
+      "whole_series_completeness": "unknown"
+    },
+    {
+      "title": "The Outcast Returns_ Supreme Wolf God",
+      "used_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "report_directory": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/The Outcast Returns_ Supreme Wolf God",
+      "reports": [
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/The Outcast Returns_ Supreme Wolf God/The Outcast Returns_ Supreme Wolf God_现有集剧情事件详解.md",
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/The Outcast Returns_ Supreme Wolf God/The Outcast Returns_ Supreme Wolf God_现有集剧情学习与选剧参考.md"
+      ],
+      "research_use": "证据／身份与事实平反分离",
+      "continuous_viewing": false,
+      "manual_every_line_listening": false,
+      "whole_series_completeness": "unknown"
+    },
+    {
+      "title": "Reborn With Regret, Now My Daughter Takes All",
+      "used_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "report_directory": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Reborn With Regret, Now My Daughter Takes All",
+      "reports": [
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Reborn With Regret, Now My Daughter Takes All/Reborn With Regret, Now My Daughter Takes All_现有20段剧情事件详解.md",
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Reborn With Regret, Now My Daughter Takes All/Reborn With Regret, Now My Daughter Takes All_现有20段剧情学习与选剧参考.md"
+      ],
+      "research_use": "父亲悔过与局部补偿；来自daughter mobo",
+      "continuous_viewing": false,
+      "manual_every_line_listening": false,
+      "whole_series_completeness": "unknown"
+    },
+    {
+      "title": "My Brother Thought He Won",
+      "used_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "report_directory": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/My Brother Thought He Won",
+      "reports": [
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/My Brother Thought He Won/My Brother Thought He Won_现有集剧情事件详解.md",
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/My Brother Thought He Won/My Brother Thought He Won_现有集剧情学习与选剧参考.md"
+      ],
+      "research_use": "用户低讨论候选；有正反片段",
+      "continuous_viewing": false,
+      "manual_every_line_listening": false,
+      "whole_series_completeness": "unknown"
+    },
+    {
+      "title": "Weak in Sight Keeper in Secret",
+      "used_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "report_directory": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Weak in Sight Keeper in Secret",
+      "reports": [
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret_现有集剧情事件详解.md",
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret_现有集剧情学习与选剧参考.md"
+      ],
+      "research_use": "用户低讨论候选；怪物守护／身份试炼",
+      "continuous_viewing": false,
+      "manual_every_line_listening": false,
+      "whole_series_completeness": "unknown"
+    },
+    {
+      "title": "King of the Four Seas_ Legend Reborn",
+      "used_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "report_directory": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/King of the Four Seas_ Legend Reborn",
+      "reports": [
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn_现有集剧情事件详解.md",
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn_现有集剧情学习与选剧参考.md"
+      ],
+      "research_use": "用户低讨论候选；救母／救灾",
+      "continuous_viewing": false,
+      "manual_every_line_listening": false,
+      "whole_series_completeness": "unknown"
+    },
+    {
+      "title": "The Cursed Holy Priest",
+      "used_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "report_directory": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/The Cursed Holy Priest",
+      "reports": [
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/The Cursed Holy Priest/The Cursed Holy Priest_现有集剧情事件详解.md",
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/The Cursed Holy Priest/The Cursed Holy Priest_现有集剧情学习与选剧参考.md"
+      ],
+      "research_use": "用户低讨论候选；职业规则与战斗",
+      "continuous_viewing": false,
+      "manual_every_line_listening": false,
+      "whole_series_completeness": "unknown"
+    },
+    {
+      "title": "Roaming the World Untamed",
+      "used_episode_numbers": [
+        1
+      ],
+      "report_directory": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Roaming the World Untamed",
+      "reports": [
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/Roaming the World Untamed/Roaming the World Untamed_首集剧情检查与选剧边界.md"
+      ],
+      "research_use": "首集类型边界，后续未参与本版规则",
+      "continuous_viewing": false,
+      "manual_every_line_listening": false,
+      "whole_series_completeness": "unknown"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "used_episode_numbers": [
+        1
+      ],
+      "report_directory": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/The Unbreakables_ Super Son Returns",
+      "reports": [
+        "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频/剧分析/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns_首集剧情检查与选剧边界.md"
+      ],
+      "research_use": "首集非受辱回报反例；后续营销走向已知",
+      "continuous_viewing": false,
+      "manual_every_line_listening": false,
+      "whole_series_completeness": "unknown"
+    }
+  ]
+}

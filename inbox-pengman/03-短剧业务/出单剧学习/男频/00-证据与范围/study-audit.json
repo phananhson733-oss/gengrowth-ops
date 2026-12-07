@@ -1,0 +1,262 @@
+{
+  "checked_at_utc": "2026-11-05T08:38:04.030713+00:00",
+  "studies": [
+    {
+      "slug": "surf",
+      "episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "current_available_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "source_stats_unchanged": true,
+      "transcript_count": 14,
+      "all_transcripts_nonempty": true,
+      "reviewed_overview_count": 5,
+      "representative_frames_reviewed": 84,
+      "duration_seconds": 1514.089692
+    },
+    {
+      "slug": "rejecting",
+      "episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "current_available_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "source_stats_unchanged": true,
+      "transcript_count": 13,
+      "all_transcripts_nonempty": true,
+      "reviewed_overview_count": 5,
+      "representative_frames_reviewed": 78,
+      "duration_seconds": 1842.7893290000002
+    },
+    {
+      "slug": "brother",
+      "episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "current_available_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "source_stats_unchanged": true,
+      "transcript_count": 9,
+      "all_transcripts_nonempty": true,
+      "reviewed_overview_count": 3,
+      "representative_frames_reviewed": 54,
+      "duration_seconds": 860.458345
+    },
+    {
+      "slug": "outcast",
+      "episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "current_available_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_stats_unchanged": true,
+      "transcript_count": 11,
+      "all_transcripts_nonempty": true,
+      "reviewed_overview_count": 4,
+      "representative_frames_reviewed": 66,
+      "duration_seconds": 1852.4809989999999
+    },
+    {
+      "slug": "roaming",
+      "episode_numbers": [
+        1
+      ],
+      "current_available_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "source_stats_unchanged": true,
+      "transcript_count": 1,
+      "all_transcripts_nonempty": true,
+      "reviewed_overview_count": 1,
+      "representative_frames_reviewed": 6,
+      "duration_seconds": 237.140998
+    },
+    {
+      "slug": "unbreakables",
+      "episode_numbers": [
+        1
+      ],
+      "current_available_episode_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "source_stats_unchanged": true,
+      "transcript_count": 1,
+      "all_transcripts_nonempty": true,
+      "reviewed_overview_count": 1,
+      "representative_frames_reviewed": 6,
+      "duration_seconds": 196.500998
+    }
+  ],
+  "sea_god": {
+    "episodes": 10,
+    "duration_seconds": 1628.393,
+    "source_stats_unchanged": true,
+    "frames_reviewed": 331
+  },
+  "totals": {
+    "episodes_submitted_to_asr_and_read": 59,
+    "seconds": 8131.8533609999995,
+    "five_main_drama_episodes": 57,
+    "five_main_seconds": 7698.211364999999,
+    "representative_frames_reviewed": 625
+  },
+  "reports": {
+    "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/analysis.md": {
+      "bytes": 6047,
+      "sha256": "0b333e28cf9801b57ccbeac3f7da5592d3102e7e7b3541063e8af17ab64b1b8d"
+    },
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/surf/analysis.md": {
+      "bytes": 6823,
+      "sha256": "f66a3a5dd2c5fb146011d5c360f5b256208781a45bf8947ae5d584ab5e35c3b0"
+    },
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/rejecting/analysis.md": {
+      "bytes": 6916,
+      "sha256": "1cdf6963f14796e87254ee3100913e32497a7051e35990cb115a04bf3d63e69d"
+    },
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/brother/analysis.md": {
+      "bytes": 6289,
+      "sha256": "e41cdb7d075c86e15126e181640e5976e32199067524c975dd7f5d82a9ca3e99"
+    },
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/outcast/analysis.md": {
+      "bytes": 7252,
+      "sha256": "cf5f0124b2fd5a25c3fb95bf334e6eb7c462ddcc5a39f2f6dd95e2d64ab5a1e9"
+    },
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/holdout-notes.md": {
+      "bytes": 2598,
+      "sha256": "5d7869b0e71aa1eb87a9dac1298dccfe09a7815260d0da5d462f9d0737529c83"
+    },
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/selection-method.md": {
+      "bytes": 7826,
+      "sha256": "604628f358f43a4fc41bb45db4cc432953ca7b4a9d091ffc0c77465e7c131436"
+    },
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/business-comparison.md": {
+      "bytes": 3761,
+      "sha256": "ac6e47dbd957787e757323c935e0ba9d01e906d968ebf33a9018af600ed1259d"
+    }
+  },
+  "limits": [
+    "Not continuous frame-by-frame playback",
+    "No manual verbatim listening of every line",
+    "ASR can hallucinate or misrecognize words",
+    "New six-frame-per-episode overview is sparse; focused samples supplement selected events",
+    "Brother episode 9 missing",
+    "No complete regret arc verified",
+    "No fresh online business metrics pulled",
+    "No original video or existing Skill changed",
+    "Attempt to lower process priority not permitted; no retry; used two ASR threads and bounded extraction instead"
+  ]
+}

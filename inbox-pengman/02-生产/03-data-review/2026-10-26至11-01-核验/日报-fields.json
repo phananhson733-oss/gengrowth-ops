@@ -1,0 +1,122 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "description": "彭满=个人+团队计提比例×(高璇+李建卓+张凯风)同日值；其他人=个人",
+        "expression": "[剧名数]+IF([运营人员]=\"彭满\",[运营日报汇总].FILTER(AND(TEXT(CurrentValue.[日期],\"YYYY-MM-DD\")=TEXT([日期],\"YYYY-MM-DD\"),CurrentValue.[计入彭满比例]\u003e0)).[剧名数].SUM()*[运营日报汇总].FILTER(AND(TEXT(CurrentValue.[日期],\"YYYY-MM-DD\")=TEXT([日期],\"YYYY-MM-DD\"),CurrentValue.[计入彭满比例]\u003e0)).[计入彭满比例].MAX(),0)",
+        "id": "fldwM5buJq",
+        "name": "考核剧名数",
+        "type": "formula"
+      },
+      {
+        "default_value": null,
+        "id": "fldw9QoCYc",
+        "name": "日期",
+        "style": {
+          "format": "yyyy/MM/dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "expression": "[发布记录].FILTER(AND(CurrentValue.[运营人员]=[运营人员],CurrentValue.[发布日]=TEXT([日期],\"YYYY-MM-DD\"))).[剧].UNIQUE().COUNTA()",
+        "id": "fld1McGBdk",
+        "name": "剧名数",
+        "type": "formula"
+      },
+      {
+        "expression": "[CPS账号数据明细 手动版].FILTER(AND(CurrentValue.[负责人]=[运营人员],TEXT(CurrentValue.[日期],\"YYYY-MM-DD\")=TEXT([日期],\"YYYY-MM-DD\"))).[订单金额(USD)].SUM()",
+        "id": "fldDRxugxn",
+        "name": "订单金额",
+        "type": "formula"
+      },
+      {
+        "description": "彭满=个人+团队计提比例×(高璇+李建卓+张凯风)同日值；其他人=个人",
+        "expression": "ROUND([实际收益]+IF([运营人员]=\"彭满\",[运营日报汇总].FILTER(AND(TEXT(CurrentValue.[日期],\"YYYY-MM-DD\")=TEXT([日期],\"YYYY-MM-DD\"),CurrentValue.[计入彭满比例]\u003e0)).[实际收益].SUM()*[运营日报汇总].FILTER(AND(TEXT(CurrentValue.[日期],\"YYYY-MM-DD\")=TEXT([日期],\"YYYY-MM-DD\"),CurrentValue.[计入彭满比例]\u003e0)).[计入彭满比例].MAX(),0),2)",
+        "id": "fldO7fqWXb",
+        "name": "考核实际收益",
+        "type": "formula"
+      },
+      {
+        "description": "彭满=个人+团队计提比例×(高璇+李建卓+张凯风)同日值；其他人=个人",
+        "expression": "ROUND([帖子数]+IF([运营人员]=\"彭满\",[运营日报汇总].FILTER(AND(TEXT(CurrentValue.[日期],\"YYYY-MM-DD\")=TEXT([日期],\"YYYY-MM-DD\"),CurrentValue.[计入彭满比例]\u003e0)).[帖子数].SUM()*[运营日报汇总].FILTER(AND(TEXT(CurrentValue.[日期],\"YYYY-MM-DD\")=TEXT([日期],\"YYYY-MM-DD\"),CurrentValue.[计入彭满比例]\u003e0)).[计入彭满比例].MAX(),0),2)",
+        "id": "fldXAF05sc",
+        "name": "考核帖子数",
+        "type": "formula"
+      },
+      {
+        "expression": "[CPS账号数据明细 手动版].FILTER(AND(CurrentValue.[负责人]=[运营人员],TEXT(CurrentValue.[日期],\"YYYY-MM-DD\")=TEXT([日期],\"YYYY-MM-DD\"))).[分成收益].SUM()+[CPS账号数据明细 手动版].FILTER(AND(CurrentValue.[负责人]=[运营人员],TEXT(CurrentValue.[日期],\"YYYY-MM-DD\")=TEXT([日期],\"YYYY-MM-DD\"))).[广告收益].SUM()",
+        "id": "fldX8NBMVG",
+        "name": "实际收益",
+        "type": "formula"
+      },
+      {
+        "expression": "DATE(YEAR(MAX([发布记录].[实际发布时间].MAX(),[CPS账号数据明细 手动版].[日期].MAX())),MONTH(MAX([发布记录].[实际发布时间].MAX(),[CPS账号数据明细 手动版].[日期].MAX())),DAY(MAX([发布记录].[实际发布时间].MAX(),[CPS账号数据明细 手动版].[日期].MAX())))",
+        "id": "flduequW65",
+        "name": "数据最新日",
+        "type": "formula"
+      },
+      {
+        "expression": "[发布记录].FILTER(AND(CurrentValue.[运营人员]=[运营人员],CurrentValue.[发布日]=TEXT([日期],\"YYYY-MM-DD\"))).[播放量].SUM()",
+        "id": "fldbCbBsVE",
+        "name": "播放量",
+        "type": "formula"
+      },
+      {
+        "expression": "IF(AND(DAYS([数据最新日],[日期])\u003e=0,DAYS([数据最新日],[日期])\u003c=6),\"是\",\"否\")",
+        "id": "flde0DHCJv",
+        "name": "近7天",
+        "type": "formula"
+      },
+      {
+        "expression": "[发布记录].FILTER(AND(CurrentValue.[运营人员]=[运营人员],CurrentValue.[发布日]=TEXT([日期],\"YYYY-MM-DD\"))).[发布ID].COUNTA()",
+        "id": "fldUuAH3ra",
+        "name": "帖子数",
+        "type": "formula"
+      },
+      {
+        "expression": "TEXT([日期],\"YYYY-MM-DD\")\u0026\" · \"\u0026[运营人员]",
+        "id": "fldhdQmyEZ",
+        "name": "记录",
+        "type": "formula"
+      },
+      {
+        "description": "该运营业绩计入彭满考核业绩的比例：高璇/李建卓/张凯风=30%（2026-10-11 由 25% 调整），其他人=0。成员或比例变化只改这里。",
+        "expression": "IF(OR([运营人员]=\"高璇\",[运营人员]=\"李建卓\",[运营人员]=\"张凯风\"),0.3,0)",
+        "id": "fld2yPownb",
+        "name": "计入彭满比例",
+        "type": "formula"
+      },
+      {
+        "default_value": null,
+        "id": "fldb04wdXY",
+        "multiple": false,
+        "name": "运营人员",
+        "type": "user"
+      },
+      {
+        "description": "彭满=个人+团队计提比例×(高璇+李建卓+张凯风)同日值；其他人=个人",
+        "expression": "ROUND([播放量]+IF([运营人员]=\"彭满\",[运营日报汇总].FILTER(AND(TEXT(CurrentValue.[日期],\"YYYY-MM-DD\")=TEXT([日期],\"YYYY-MM-DD\"),CurrentValue.[计入彭满比例]\u003e0)).[播放量].SUM()*[运营日报汇总].FILTER(AND(TEXT(CurrentValue.[日期],\"YYYY-MM-DD\")=TEXT([日期],\"YYYY-MM-DD\"),CurrentValue.[计入彭满比例]\u003e0)).[计入彭满比例].MAX(),0),0)",
+        "id": "fldXiVw3Ra",
+        "name": "考核播放量",
+        "type": "formula"
+      },
+      {
+        "expression": "[发布记录].FILTER(AND(CurrentValue.[运营人员]=[运营人员],CurrentValue.[实际发布时间]\u003e=[数据最新日]-6,CurrentValue.[实际发布时间]\u003c[数据最新日]+1)).[剧].UNIQUE().COUNTA()",
+        "id": "fldYA8vqXq",
+        "name": "近7天剧名数",
+        "type": "formula"
+      }
+    ],
+    "total": 16
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.97",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.97, run: lark-cli update"
+    }
+  }
+}

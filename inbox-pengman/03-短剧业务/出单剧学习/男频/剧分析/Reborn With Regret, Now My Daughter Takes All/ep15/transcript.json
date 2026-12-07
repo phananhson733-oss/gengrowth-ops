@@ -1,0 +1,4232 @@
+{
+  "text": "How could Selena call Mr. Wall an old fool? Honestly, if it weren't for Mr. Wall adopting her, how could she have lived a wealthy life all these years? Yes, she's so ungrateful. How could she insult Mr. Wall? This is outrageous. What are you laughing at? What are you laughing at, you old fool? Did you all hear what she just said? I've raised her for over 10 years, giving her a life of luxury and everything she wanted. I even lost my own dignity to spoil her. I don't expect gratitude, but you should at least show me respect. Since I'm so worthless in your eyes, why should I leave my assets to you? Indeed. How ungrateful. How could Selena say such awful things? I didn't. I didn't. It's not like that. Don't be scared, Selena. Grandma's here. She only said those awful things because you pushed her. She's got a quick temper. Would she be so upset if you hadn't provoked her? Exactly. She's just a child. No need to take her angry words seriously. It's true, Selena's still a child. She just lost her temper in the heat of the moment. Oh, really? Dad, I only said a couple of harsh words. Why are you treating me like this? Exactly. Why say such cruel things? You might hurt her heart. Selena's always been a good kid. You're provoking her like this just to not make her your heiress. You've gone too far today. Fine. I'll show you all what Selena really is. Selena, anything to say for yourself? Aye. Mom, you gave her a million to buy a gift. She spent 20 bucks and took the rest. $999,980 into her own pocket. She's already taking money that doesn't belong to her at her age. Is this what you call a virtuous child? You tracked me? You targeted me? Correct. Because I knew you'd do such things. That's why I collected proof. You... Ryan, I gave Selena the money. What she buys is her choice. The rest is her allowance. Why are you mad at this? The watch is cheap. But it's the thought that counts. Don't be ungrateful. Grandma. Look. Just look what you've done to her. Mom, seriously, you're still protecting her at a time like this? Selena's my precious girl. I won't let anyone hurt her.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.72,
+      "text": "How could Selena call Mr. Wall an old fool?",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.963085
+        },
+        {
+          "word": " How",
+          "start": 0.0,
+          "end": 0.2,
+          "confidence": 0.81241
+        },
+        {
+          "word": " could",
+          "start": 0.2,
+          "end": 0.54,
+          "confidence": 0.993134
+        },
+        {
+          "word": " Sel",
+          "start": 0.54,
+          "end": 0.74,
+          "confidence": 0.839312
+        },
+        {
+          "word": "ena",
+          "start": 0.74,
+          "end": 0.94,
+          "confidence": 0.859559
+        },
+        {
+          "word": " call",
+          "start": 0.94,
+          "end": 1.14,
+          "confidence": 0.979892
+        },
+        {
+          "word": " Mr",
+          "start": 1.25,
+          "end": 1.34,
+          "confidence": 0.979494
+        },
+        {
+          "word": ".",
+          "start": 1.34,
+          "end": 1.54,
+          "confidence": 0.985181
+        },
+        {
+          "word": " Wall",
+          "start": 1.54,
+          "end": 1.81,
+          "confidence": 0.843942
+        },
+        {
+          "word": " an",
+          "start": 1.81,
+          "end": 1.94,
+          "confidence": 0.946499
+        },
+        {
+          "word": " old",
+          "start": 1.94,
+          "end": 2.14,
+          "confidence": 0.937646
+        },
+        {
+          "word": " fool",
+          "start": 2.14,
+          "end": 2.41,
+          "confidence": 0.994206
+        },
+        {
+          "word": "?",
+          "start": 2.41,
+          "end": 2.52,
+          "confidence": 0.945283
+        },
+        {
+          "word": "[_TT_136]",
+          "start": 2.72,
+          "end": 2.72,
+          "confidence": 0.0658237
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 2.72,
+      "end": 5.12,
+      "text": "Honestly, if it weren't for Mr. Wall adopting her,",
+      "words": [
+        {
+          "word": " Honestly",
+          "start": 2.72,
+          "end": 3.06,
+          "confidence": 0.990958
+        },
+        {
+          "word": ",",
+          "start": 3.2,
+          "end": 3.25,
+          "confidence": 0.910542
+        },
+        {
+          "word": " if",
+          "start": 3.25,
+          "end": 3.35,
+          "confidence": 0.986384
+        },
+        {
+          "word": " it",
+          "start": 3.35,
+          "end": 3.45,
+          "confidence": 0.998635
+        },
+        {
+          "word": " weren",
+          "start": 3.45,
+          "end": 3.72,
+          "confidence": 0.994803
+        },
+        {
+          "word": "'t",
+          "start": 3.72,
+          "end": 3.82,
+          "confidence": 0.998828
+        },
+        {
+          "word": " for",
+          "start": 3.82,
+          "end": 3.98,
+          "confidence": 0.990522
+        },
+        {
+          "word": " Mr",
+          "start": 3.98,
+          "end": 4.08,
+          "confidence": 0.995084
+        },
+        {
+          "word": ".",
+          "start": 4.08,
+          "end": 4.24,
+          "confidence": 0.996934
+        },
+        {
+          "word": " Wall",
+          "start": 4.24,
+          "end": 4.43,
+          "confidence": 0.995118
+        },
+        {
+          "word": " adopting",
+          "start": 4.45,
+          "end": 4.88,
+          "confidence": 0.992831
+        },
+        {
+          "word": " her",
+          "start": 4.88,
+          "end": 5.12,
+          "confidence": 0.997923
+        },
+        {
+          "word": ",",
+          "start": 5.12,
+          "end": 5.12,
+          "confidence": 0.884668
+        },
+        {
+          "word": "[_TT_256]",
+          "start": 5.12,
+          "end": 5.12,
+          "confidence": 0.0670342
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.12,
+      "end": 7.52,
+      "text": "how could she have lived a wealthy life all these years?",
+      "words": [
+        {
+          "word": " how",
+          "start": 5.12,
+          "end": 5.15,
+          "confidence": 0.970184
+        },
+        {
+          "word": " could",
+          "start": 5.26,
+          "end": 5.46,
+          "confidence": 0.997309
+        },
+        {
+          "word": " she",
+          "start": 5.6,
+          "end": 5.63,
+          "confidence": 0.997683
+        },
+        {
+          "word": " have",
+          "start": 5.63,
+          "end": 5.82,
+          "confidence": 0.982975
+        },
+        {
+          "word": " lived",
+          "start": 5.82,
+          "end": 6.05,
+          "confidence": 0.998799
+        },
+        {
+          "word": " a",
+          "start": 6.05,
+          "end": 6.09,
+          "confidence": 0.99839
+        },
+        {
+          "word": " wealthy",
+          "start": 6.09,
+          "end": 6.42,
+          "confidence": 0.994689
+        },
+        {
+          "word": " life",
+          "start": 6.42,
+          "end": 6.64,
+          "confidence": 0.998308
+        },
+        {
+          "word": " all",
+          "start": 6.64,
+          "end": 6.8,
+          "confidence": 0.956769
+        },
+        {
+          "word": " these",
+          "start": 6.8,
+          "end": 7.06,
+          "confidence": 0.998397
+        },
+        {
+          "word": " years",
+          "start": 7.07,
+          "end": 7.34,
+          "confidence": 0.9976
+        },
+        {
+          "word": "?",
+          "start": 7.34,
+          "end": 7.52,
+          "confidence": 0.981472
+        },
+        {
+          "word": "[_TT_376]",
+          "start": 7.52,
+          "end": 7.52,
+          "confidence": 0.149146
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7.52,
+      "end": 9.2,
+      "text": "Yes, she's so ungrateful.",
+      "words": [
+        {
+          "word": " Yes",
+          "start": 7.52,
+          "end": 7.72,
+          "confidence": 0.982785
+        },
+        {
+          "word": ",",
+          "start": 7.72,
+          "end": 7.84,
+          "confidence": 0.692237
+        },
+        {
+          "word": " she",
+          "start": 8.0,
+          "end": 8.05,
+          "confidence": 0.995361
+        },
+        {
+          "word": "'s",
+          "start": 8.05,
+          "end": 8.18,
+          "confidence": 0.975333
+        },
+        {
+          "word": " so",
+          "start": 8.18,
+          "end": 8.3,
+          "confidence": 0.999575
+        },
+        {
+          "word": " un",
+          "start": 8.35,
+          "end": 8.44,
+          "confidence": 0.99753
+        },
+        {
+          "word": "gr",
+          "start": 8.44,
+          "end": 8.57,
+          "confidence": 0.973212
+        },
+        {
+          "word": "ateful",
+          "start": 8.57,
+          "end": 8.97,
+          "confidence": 0.998353
+        },
+        {
+          "word": ".",
+          "start": 8.97,
+          "end": 9.2,
+          "confidence": 0.747163
+        },
+        {
+          "word": "[_TT_460]",
+          "start": 9.2,
+          "end": 9.2,
+          "confidence": 0.18079
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 9.2,
+      "end": 10.8,
+      "text": "How could she insult Mr. Wall?",
+      "words": [
+        {
+          "word": " How",
+          "start": 9.2,
+          "end": 9.36,
+          "confidence": 0.998481
+        },
+        {
+          "word": " could",
+          "start": 9.36,
+          "end": 9.54,
+          "confidence": 0.987104
+        },
+        {
+          "word": " she",
+          "start": 9.68,
+          "end": 9.79,
+          "confidence": 0.998662
+        },
+        {
+          "word": " insult",
+          "start": 9.79,
+          "end": 10.12,
+          "confidence": 0.998302
+        },
+        {
+          "word": " Mr",
+          "start": 10.12,
+          "end": 10.23,
+          "confidence": 0.998574
+        },
+        {
+          "word": ".",
+          "start": 10.23,
+          "end": 10.33,
+          "confidence": 0.999253
+        },
+        {
+          "word": " Wall",
+          "start": 10.45,
+          "end": 10.61,
+          "confidence": 0.99666
+        },
+        {
+          "word": "?",
+          "start": 10.61,
+          "end": 10.8,
+          "confidence": 0.956515
+        },
+        {
+          "word": "[_TT_540]",
+          "start": 10.8,
+          "end": 10.8,
+          "confidence": 0.123595
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 10.8,
+      "end": 11.92,
+      "text": "This is outrageous.",
+      "words": [
+        {
+          "word": " This",
+          "start": 10.8,
+          "end": 11.03,
+          "confidence": 0.99608
+        },
+        {
+          "word": " is",
+          "start": 11.03,
+          "end": 11.12,
+          "confidence": 0.999167
+        },
+        {
+          "word": " outrageous",
+          "start": 11.28,
+          "end": 11.72,
+          "confidence": 0.999733
+        },
+        {
+          "word": ".",
+          "start": 11.72,
+          "end": 11.92,
+          "confidence": 0.75653
+        },
+        {
+          "word": "[_TT_596]",
+          "start": 11.92,
+          "end": 11.92,
+          "confidence": 0.0688245
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 12.72,
+      "end": 14.16,
+      "text": "What are you laughing at?",
+      "words": [
+        {
+          "word": " What",
+          "start": 12.72,
+          "end": 12.72,
+          "confidence": 0.975662
+        },
+        {
+          "word": " are",
+          "start": 12.72,
+          "end": 12.72,
+          "confidence": 0.992867
+        },
+        {
+          "word": " you",
+          "start": 12.72,
+          "end": 12.88,
+          "confidence": 0.998487
+        },
+        {
+          "word": " laughing",
+          "start": 12.88,
+          "end": 13.65,
+          "confidence": 0.992751
+        },
+        {
+          "word": " at",
+          "start": 13.65,
+          "end": 13.84,
+          "confidence": 0.999214
+        },
+        {
+          "word": "?",
+          "start": 13.84,
+          "end": 14.16,
+          "confidence": 0.964759
+        },
+        {
+          "word": "[_TT_708]",
+          "start": 14.16,
+          "end": 14.16,
+          "confidence": 0.319918
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 14.16,
+      "end": 16.48,
+      "text": "What are you laughing at, you old fool?",
+      "words": [
+        {
+          "word": " What",
+          "start": 14.16,
+          "end": 14.42,
+          "confidence": 0.997815
+        },
+        {
+          "word": " are",
+          "start": 14.42,
+          "end": 14.48,
+          "confidence": 0.997303
+        },
+        {
+          "word": " you",
+          "start": 14.64,
+          "end": 14.8,
+          "confidence": 0.996652
+        },
+        {
+          "word": " laughing",
+          "start": 14.8,
+          "end": 15.29,
+          "confidence": 0.991753
+        },
+        {
+          "word": " at",
+          "start": 15.41,
+          "end": 15.45,
+          "confidence": 0.99898
+        },
+        {
+          "word": ",",
+          "start": 15.45,
+          "end": 15.58,
+          "confidence": 0.869052
+        },
+        {
+          "word": " you",
+          "start": 15.58,
+          "end": 15.77,
+          "confidence": 0.9801
+        },
+        {
+          "word": " old",
+          "start": 15.77,
+          "end": 15.96,
+          "confidence": 0.996913
+        },
+        {
+          "word": " fool",
+          "start": 15.96,
+          "end": 16.14,
+          "confidence": 0.998249
+        },
+        {
+          "word": "?",
+          "start": 16.29,
+          "end": 16.48,
+          "confidence": 0.947204
+        },
+        {
+          "word": "[_TT_824]",
+          "start": 16.48,
+          "end": 16.48,
+          "confidence": 0.196677
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 16.48,
+      "end": 18.48,
+      "text": "Did you all hear what she just said?",
+      "words": [
+        {
+          "word": " Did",
+          "start": 16.48,
+          "end": 16.67,
+          "confidence": 0.995953
+        },
+        {
+          "word": " you",
+          "start": 16.67,
+          "end": 16.82,
+          "confidence": 0.999062
+        },
+        {
+          "word": " all",
+          "start": 16.96,
+          "end": 17.05,
+          "confidence": 0.998171
+        },
+        {
+          "word": " hear",
+          "start": 17.05,
+          "end": 17.26,
+          "confidence": 0.998694
+        },
+        {
+          "word": " what",
+          "start": 17.31,
+          "end": 17.55,
+          "confidence": 0.99839
+        },
+        {
+          "word": " she",
+          "start": 17.55,
+          "end": 17.74,
+          "confidence": 0.998997
+        },
+        {
+          "word": " just",
+          "start": 17.74,
+          "end": 17.99,
+          "confidence": 0.994869
+        },
+        {
+          "word": " said",
+          "start": 17.99,
+          "end": 18.22,
+          "confidence": 0.9991
+        },
+        {
+          "word": "?",
+          "start": 18.24,
+          "end": 18.46,
+          "confidence": 0.992384
+        },
+        {
+          "word": "[_TT_924]",
+          "start": 18.48,
+          "end": 18.48,
+          "confidence": 0.817252
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 18.48,
+      "end": 20.4,
+      "text": "I've raised her for over 10 years,",
+      "words": [
+        {
+          "word": " I",
+          "start": 18.48,
+          "end": 18.52,
+          "confidence": 0.964418
+        },
+        {
+          "word": "'ve",
+          "start": 18.62,
+          "end": 18.72,
+          "confidence": 0.993072
+        },
+        {
+          "word": " raised",
+          "start": 18.72,
+          "end": 19.09,
+          "confidence": 0.993627
+        },
+        {
+          "word": " her",
+          "start": 19.09,
+          "end": 19.26,
+          "confidence": 0.997969
+        },
+        {
+          "word": " for",
+          "start": 19.31,
+          "end": 19.45,
+          "confidence": 0.998353
+        },
+        {
+          "word": " over",
+          "start": 19.45,
+          "end": 19.62,
+          "confidence": 0.998757
+        },
+        {
+          "word": " 10",
+          "start": 19.73,
+          "end": 20.06,
+          "confidence": 0.652436
+        },
+        {
+          "word": " years",
+          "start": 20.06,
+          "end": 20.4,
+          "confidence": 0.999739
+        },
+        {
+          "word": ",",
+          "start": 20.4,
+          "end": 20.4,
+          "confidence": 0.788465
+        },
+        {
+          "word": "[_TT_1020]",
+          "start": 20.4,
+          "end": 20.4,
+          "confidence": 0.690254
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 20.4,
+      "end": 23.04,
+      "text": "giving her a life of luxury and everything she wanted.",
+      "words": [
+        {
+          "word": " giving",
+          "start": 20.4,
+          "end": 20.74,
+          "confidence": 0.841118
+        },
+        {
+          "word": " her",
+          "start": 20.88,
+          "end": 20.95,
+          "confidence": 0.999943
+        },
+        {
+          "word": " a",
+          "start": 20.95,
+          "end": 21.01,
+          "confidence": 0.938509
+        },
+        {
+          "word": " life",
+          "start": 21.01,
+          "end": 21.25,
+          "confidence": 0.999445
+        },
+        {
+          "word": " of",
+          "start": 21.25,
+          "end": 21.37,
+          "confidence": 0.999205
+        },
+        {
+          "word": " luxury",
+          "start": 21.37,
+          "end": 21.76,
+          "confidence": 0.998765
+        },
+        {
+          "word": " and",
+          "start": 21.76,
+          "end": 21.91,
+          "confidence": 0.937398
+        },
+        {
+          "word": " everything",
+          "start": 21.91,
+          "end": 22.38,
+          "confidence": 0.998506
+        },
+        {
+          "word": " she",
+          "start": 22.46,
+          "end": 22.57,
+          "confidence": 0.994194
+        },
+        {
+          "word": " wanted",
+          "start": 22.57,
+          "end": 22.87,
+          "confidence": 0.999043
+        },
+        {
+          "word": ".",
+          "start": 22.87,
+          "end": 22.92,
+          "confidence": 0.962327
+        },
+        {
+          "word": "[_TT_1152]",
+          "start": 23.04,
+          "end": 23.04,
+          "confidence": 0.826326
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 23.04,
+      "end": 25.36,
+      "text": "I even lost my own dignity to spoil her.",
+      "words": [
+        {
+          "word": " I",
+          "start": 23.04,
+          "end": 23.08,
+          "confidence": 0.999051
+        },
+        {
+          "word": " even",
+          "start": 23.18,
+          "end": 23.36,
+          "confidence": 0.998662
+        },
+        {
+          "word": " lost",
+          "start": 23.52,
+          "end": 23.64,
+          "confidence": 0.999643
+        },
+        {
+          "word": " my",
+          "start": 23.64,
+          "end": 23.77,
+          "confidence": 0.999523
+        },
+        {
+          "word": " own",
+          "start": 23.77,
+          "end": 23.97,
+          "confidence": 0.999134
+        },
+        {
+          "word": " dignity",
+          "start": 23.97,
+          "end": 24.44,
+          "confidence": 0.999287
+        },
+        {
+          "word": " to",
+          "start": 24.44,
+          "end": 24.57,
+          "confidence": 0.998125
+        },
+        {
+          "word": " spoil",
+          "start": 24.57,
+          "end": 24.91,
+          "confidence": 0.996863
+        },
+        {
+          "word": " her",
+          "start": 24.91,
+          "end": 25.1,
+          "confidence": 0.999825
+        },
+        {
+          "word": ".",
+          "start": 25.17,
+          "end": 25.36,
+          "confidence": 0.957297
+        },
+        {
+          "word": "[_TT_1268]",
+          "start": 25.36,
+          "end": 25.36,
+          "confidence": 0.539931
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 27.04,
+      "end": 28.56,
+      "text": "I don't expect gratitude,",
+      "words": [
+        {
+          "word": " I",
+          "start": 27.04,
+          "end": 27.04,
+          "confidence": 0.486208
+        },
+        {
+          "word": " don",
+          "start": 27.04,
+          "end": 27.04,
+          "confidence": 0.999495
+        },
+        {
+          "word": "'t",
+          "start": 27.04,
+          "end": 27.04,
+          "confidence": 0.999775
+        },
+        {
+          "word": " expect",
+          "start": 27.04,
+          "end": 27.07,
+          "confidence": 0.998904
+        },
+        {
+          "word": " gratitude",
+          "start": 27.18,
+          "end": 28.56,
+          "confidence": 0.996091
+        },
+        {
+          "word": ",",
+          "start": 28.56,
+          "end": 28.56,
+          "confidence": 0.880867
+        },
+        {
+          "word": "[_TT_1428]",
+          "start": 28.56,
+          "end": 28.56,
+          "confidence": 0.670291
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 28.56,
+      "end": 30.4,
+      "text": "but you should at least show me respect.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 28.56,
+          "end": 28.56,
+          "confidence": 0.999998
+        },
+        {
+          "word": " but",
+          "start": 28.56,
+          "end": 28.73,
+          "confidence": 0.998193
+        },
+        {
+          "word": " you",
+          "start": 28.73,
+          "end": 28.9,
+          "confidence": 0.996945
+        },
+        {
+          "word": " should",
+          "start": 29.04,
+          "end": 29.24,
+          "confidence": 0.999146
+        },
+        {
+          "word": " at",
+          "start": 29.24,
+          "end": 29.34,
+          "confidence": 0.997914
+        },
+        {
+          "word": " least",
+          "start": 29.39,
+          "end": 29.63,
+          "confidence": 0.999234
+        },
+        {
+          "word": " show",
+          "start": 29.63,
+          "end": 29.86,
+          "confidence": 0.994856
+        },
+        {
+          "word": " me",
+          "start": 29.86,
+          "end": 29.97,
+          "confidence": 0.998915
+        },
+        {
+          "word": " respect",
+          "start": 29.97,
+          "end": 30.4,
+          "confidence": 0.999554
+        },
+        {
+          "word": ".",
+          "start": 30.4,
+          "end": 30.4,
+          "confidence": 0.856423
+        },
+        {
+          "word": "[_TT_92]",
+          "start": 30.4,
+          "end": 30.4,
+          "confidence": 0.665695
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 30.4,
+      "end": 32.32,
+      "text": "Since I'm so worthless in your eyes,",
+      "words": [
+        {
+          "word": " Since",
+          "start": 30.4,
+          "end": 30.72,
+          "confidence": 0.99839
+        },
+        {
+          "word": " I",
+          "start": 30.73,
+          "end": 30.74,
+          "confidence": 0.993093
+        },
+        {
+          "word": "'m",
+          "start": 30.88,
+          "end": 30.92,
+          "confidence": 0.983145
+        },
+        {
+          "word": " so",
+          "start": 30.92,
+          "end": 31.05,
+          "confidence": 0.998803
+        },
+        {
+          "word": " worthless",
+          "start": 31.05,
+          "end": 31.53,
+          "confidence": 0.998683
+        },
+        {
+          "word": " in",
+          "start": 31.65,
+          "end": 31.77,
+          "confidence": 0.997898
+        },
+        {
+          "word": " your",
+          "start": 31.77,
+          "end": 32.03,
+          "confidence": 0.998959
+        },
+        {
+          "word": " eyes",
+          "start": 32.03,
+          "end": 32.32,
+          "confidence": 0.999344
+        },
+        {
+          "word": ",",
+          "start": 32.32,
+          "end": 32.32,
+          "confidence": 0.978301
+        },
+        {
+          "word": "[_TT_188]",
+          "start": 32.32,
+          "end": 32.32,
+          "confidence": 0.69144
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 32.32,
+      "end": 34.48,
+      "text": "why should I leave my assets to you?",
+      "words": [
+        {
+          "word": " why",
+          "start": 32.32,
+          "end": 32.52,
+          "confidence": 0.991501
+        },
+        {
+          "word": " should",
+          "start": 32.52,
+          "end": 32.93,
+          "confidence": 0.999697
+        },
+        {
+          "word": " I",
+          "start": 32.93,
+          "end": 33.0,
+          "confidence": 0.993744
+        },
+        {
+          "word": " leave",
+          "start": 33.0,
+          "end": 33.34,
+          "confidence": 0.999376
+        },
+        {
+          "word": " my",
+          "start": 33.34,
+          "end": 33.45,
+          "confidence": 0.999091
+        },
+        {
+          "word": " assets",
+          "start": 33.57,
+          "end": 33.88,
+          "confidence": 0.997099
+        },
+        {
+          "word": " to",
+          "start": 33.88,
+          "end": 34.01,
+          "confidence": 0.999306
+        },
+        {
+          "word": " you",
+          "start": 34.01,
+          "end": 34.21,
+          "confidence": 0.999725
+        },
+        {
+          "word": "?",
+          "start": 34.21,
+          "end": 34.48,
+          "confidence": 0.995516
+        },
+        {
+          "word": "[_TT_296]",
+          "start": 34.48,
+          "end": 34.48,
+          "confidence": 0.437052
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 34.48,
+      "end": 35.44,
+      "text": "Indeed.",
+      "words": [
+        {
+          "word": " Indeed",
+          "start": 34.62,
+          "end": 35.12,
+          "confidence": 0.998013
+        },
+        {
+          "word": ".",
+          "start": 35.12,
+          "end": 35.44,
+          "confidence": 0.587399
+        },
+        {
+          "word": "[_TT_344]",
+          "start": 35.44,
+          "end": 35.44,
+          "confidence": 0.401002
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 35.44,
+      "end": 36.48,
+      "text": "How ungrateful.",
+      "words": [
+        {
+          "word": " How",
+          "start": 35.44,
+          "end": 35.63,
+          "confidence": 0.997253
+        },
+        {
+          "word": " un",
+          "start": 35.63,
+          "end": 35.76,
+          "confidence": 0.999119
+        },
+        {
+          "word": "gr",
+          "start": 35.76,
+          "end": 35.77,
+          "confidence": 0.994604
+        },
+        {
+          "word": "ateful",
+          "start": 35.92,
+          "end": 36.22,
+          "confidence": 0.999723
+        },
+        {
+          "word": ".",
+          "start": 36.27,
+          "end": 36.48,
+          "confidence": 0.838909
+        },
+        {
+          "word": "[_TT_396]",
+          "start": 36.48,
+          "end": 36.48,
+          "confidence": 0.803837
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 36.48,
+      "end": 38.32,
+      "text": "How could Selena say such awful things?",
+      "words": [
+        {
+          "word": " How",
+          "start": 36.48,
+          "end": 36.63,
+          "confidence": 0.99891
+        },
+        {
+          "word": " could",
+          "start": 36.63,
+          "end": 36.82,
+          "confidence": 0.994281
+        },
+        {
+          "word": " Sel",
+          "start": 36.96,
+          "end": 37.04,
+          "confidence": 0.995575
+        },
+        {
+          "word": "ena",
+          "start": 37.04,
+          "end": 37.19,
+          "confidence": 0.997986
+        },
+        {
+          "word": " say",
+          "start": 37.19,
+          "end": 37.33,
+          "confidence": 0.996229
+        },
+        {
+          "word": " such",
+          "start": 37.39,
+          "end": 37.55,
+          "confidence": 0.996215
+        },
+        {
+          "word": " awful",
+          "start": 37.55,
+          "end": 37.81,
+          "confidence": 0.998327
+        },
+        {
+          "word": " things",
+          "start": 37.81,
+          "end": 38.12,
+          "confidence": 0.999701
+        },
+        {
+          "word": "?",
+          "start": 38.12,
+          "end": 38.32,
+          "confidence": 0.989027
+        },
+        {
+          "word": "[_TT_488]",
+          "start": 38.32,
+          "end": 38.32,
+          "confidence": 0.853493
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 39.28,
+      "end": 40.24,
+      "text": "I didn't.",
+      "words": [
+        {
+          "word": " I",
+          "start": 39.28,
+          "end": 39.28,
+          "confidence": 0.995551
+        },
+        {
+          "word": " didn",
+          "start": 39.28,
+          "end": 39.28,
+          "confidence": 0.997573
+        },
+        {
+          "word": "'t",
+          "start": 39.28,
+          "end": 39.62,
+          "confidence": 0.999886
+        },
+        {
+          "word": ".",
+          "start": 39.76,
+          "end": 40.24,
+          "confidence": 0.549543
+        },
+        {
+          "word": "[_TT_584]",
+          "start": 40.24,
+          "end": 40.24,
+          "confidence": 0.357819
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 40.24,
+      "end": 41.04,
+      "text": "I didn't.",
+      "words": [
+        {
+          "word": " I",
+          "start": 40.24,
+          "end": 40.27,
+          "confidence": 0.998967
+        },
+        {
+          "word": " didn",
+          "start": 40.38,
+          "end": 40.58,
+          "confidence": 0.99894
+        },
+        {
+          "word": "'t",
+          "start": 40.72,
+          "end": 40.79,
+          "confidence": 0.999958
+        },
+        {
+          "word": ".",
+          "start": 40.79,
+          "end": 41.02,
+          "confidence": 0.85271
+        },
+        {
+          "word": "[_TT_624]",
+          "start": 41.04,
+          "end": 41.04,
+          "confidence": 0.473962
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 41.04,
+      "end": 41.92,
+      "text": "It's not like that.",
+      "words": [
+        {
+          "word": " It",
+          "start": 41.04,
+          "end": 41.07,
+          "confidence": 0.996725
+        },
+        {
+          "word": "'s",
+          "start": 41.18,
+          "end": 41.22,
+          "confidence": 0.999561
+        },
+        {
+          "word": " not",
+          "start": 41.22,
+          "end": 41.36,
+          "confidence": 0.99976
+        },
+        {
+          "word": " like",
+          "start": 41.36,
+          "end": 41.55,
+          "confidence": 0.999779
+        },
+        {
+          "word": " that",
+          "start": 41.55,
+          "end": 41.74,
+          "confidence": 0.999695
+        },
+        {
+          "word": ".",
+          "start": 41.74,
+          "end": 41.89,
+          "confidence": 0.8278
+        },
+        {
+          "word": "[_TT_668]",
+          "start": 41.92,
+          "end": 41.92,
+          "confidence": 0.725251
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 42.64,
+      "end": 44.24,
+      "text": "Don't be scared, Selena.",
+      "words": [
+        {
+          "word": " Don",
+          "start": 42.64,
+          "end": 42.64,
+          "confidence": 0.991011
+        },
+        {
+          "word": "'t",
+          "start": 42.64,
+          "end": 42.64,
+          "confidence": 0.999926
+        },
+        {
+          "word": " be",
+          "start": 42.64,
+          "end": 42.64,
+          "confidence": 0.999195
+        },
+        {
+          "word": " scared",
+          "start": 42.64,
+          "end": 43.17,
+          "confidence": 0.99862
+        },
+        {
+          "word": ",",
+          "start": 43.17,
+          "end": 43.36,
+          "confidence": 0.922917
+        },
+        {
+          "word": " Sel",
+          "start": 43.36,
+          "end": 43.65,
+          "confidence": 0.975893
+        },
+        {
+          "word": "ena",
+          "start": 43.65,
+          "end": 43.93,
+          "confidence": 0.997194
+        },
+        {
+          "word": ".",
+          "start": 43.93,
+          "end": 44.24,
+          "confidence": 0.902591
+        },
+        {
+          "word": "[_TT_784]",
+          "start": 44.24,
+          "end": 44.24,
+          "confidence": 0.938002
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 44.24,
+      "end": 45.12,
+      "text": "Grandma's here.",
+      "words": [
+        {
+          "word": " Grand",
+          "start": 44.24,
+          "end": 44.51,
+          "confidence": 0.93775
+        },
+        {
+          "word": "ma",
+          "start": 44.51,
+          "end": 44.56,
+          "confidence": 0.921628
+        },
+        {
+          "word": "'s",
+          "start": 44.71,
+          "end": 44.71,
+          "confidence": 0.891368
+        },
+        {
+          "word": " here",
+          "start": 44.72,
+          "end": 44.93,
+          "confidence": 0.999014
+        },
+        {
+          "word": ".",
+          "start": 44.93,
+          "end": 45.09,
+          "confidence": 0.990724
+        },
+        {
+          "word": "[_TT_828]",
+          "start": 45.12,
+          "end": 45.12,
+          "confidence": 0.366744
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 45.68,
+      "end": 48.64,
+      "text": "She only said those awful things because you pushed her.",
+      "words": [
+        {
+          "word": " She",
+          "start": 45.68,
+          "end": 45.68,
+          "confidence": 0.998626
+        },
+        {
+          "word": " only",
+          "start": 45.68,
+          "end": 45.69,
+          "confidence": 0.997837
+        },
+        {
+          "word": " said",
+          "start": 45.69,
+          "end": 46.02,
+          "confidence": 0.999022
+        },
+        {
+          "word": " those",
+          "start": 46.16,
+          "end": 46.43,
+          "confidence": 0.991431
+        },
+        {
+          "word": " awful",
+          "start": 46.43,
+          "end": 46.81,
+          "confidence": 0.99405
+        },
+        {
+          "word": " things",
+          "start": 46.93,
+          "end": 47.36,
+          "confidence": 0.999352
+        },
+        {
+          "word": " because",
+          "start": 47.36,
+          "end": 47.74,
+          "confidence": 0.823263
+        },
+        {
+          "word": " you",
+          "start": 47.81,
+          "end": 47.93,
+          "confidence": 0.989576
+        },
+        {
+          "word": " pushed",
+          "start": 47.93,
+          "end": 48.2,
+          "confidence": 0.990323
+        },
+        {
+          "word": " her",
+          "start": 48.27,
+          "end": 48.34,
+          "confidence": 0.998803
+        },
+        {
+          "word": ".",
+          "start": 48.55,
+          "end": 48.64,
+          "confidence": 0.969884
+        },
+        {
+          "word": "[_TT_1004]",
+          "start": 48.64,
+          "end": 48.64,
+          "confidence": 0.817752
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 48.64,
+      "end": 50.0,
+      "text": "She's got a quick temper.",
+      "words": [
+        {
+          "word": " She",
+          "start": 48.64,
+          "end": 48.81,
+          "confidence": 0.997645
+        },
+        {
+          "word": "'s",
+          "start": 48.81,
+          "end": 48.91,
+          "confidence": 0.998494
+        },
+        {
+          "word": " got",
+          "start": 48.93,
+          "end": 48.96,
+          "confidence": 0.995091
+        },
+        {
+          "word": " a",
+          "start": 49.12,
+          "end": 49.14,
+          "confidence": 0.999725
+        },
+        {
+          "word": " quick",
+          "start": 49.14,
+          "end": 49.42,
+          "confidence": 0.997923
+        },
+        {
+          "word": " temper",
+          "start": 49.47,
+          "end": 49.78,
+          "confidence": 0.991951
+        },
+        {
+          "word": ".",
+          "start": 49.89,
+          "end": 50.0,
+          "confidence": 0.988171
+        },
+        {
+          "word": "[_TT_1072]",
+          "start": 50.0,
+          "end": 50.0,
+          "confidence": 0.685919
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 50.64,
+      "end": 53.28,
+      "text": "Would she be so upset if you hadn't provoked her?",
+      "words": [
+        {
+          "word": " Would",
+          "start": 50.64,
+          "end": 50.64,
+          "confidence": 0.995575
+        },
+        {
+          "word": " she",
+          "start": 50.64,
+          "end": 50.64,
+          "confidence": 0.999056
+        },
+        {
+          "word": " be",
+          "start": 50.64,
+          "end": 50.67,
+          "confidence": 0.999436
+        },
+        {
+          "word": " so",
+          "start": 50.78,
+          "end": 50.91,
+          "confidence": 0.999333
+        },
+        {
+          "word": " upset",
+          "start": 50.93,
+          "end": 51.31,
+          "confidence": 0.999506
+        },
+        {
+          "word": " if",
+          "start": 51.31,
+          "end": 51.42,
+          "confidence": 0.975614
+        },
+        {
+          "word": " you",
+          "start": 51.47,
+          "end": 51.69,
+          "confidence": 0.997466
+        },
+        {
+          "word": " hadn",
+          "start": 51.69,
+          "end": 52.0,
+          "confidence": 0.996447
+        },
+        {
+          "word": "'t",
+          "start": 52.0,
+          "end": 52.15,
+          "confidence": 0.999962
+        },
+        {
+          "word": " provoked",
+          "start": 52.15,
+          "end": 52.62,
+          "confidence": 0.990255
+        },
+        {
+          "word": " her",
+          "start": 52.77,
+          "end": 53.0,
+          "confidence": 0.999495
+        },
+        {
+          "word": "?",
+          "start": 53.0,
+          "end": 53.16,
+          "confidence": 0.995082
+        },
+        {
+          "word": "[_TT_1236]",
+          "start": 53.28,
+          "end": 53.28,
+          "confidence": 0.783708
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 53.92,
+      "end": 54.88,
+      "text": "Exactly.",
+      "words": [
+        {
+          "word": " Exactly",
+          "start": 53.92,
+          "end": 54.4,
+          "confidence": 0.879952
+        },
+        {
+          "word": ".",
+          "start": 54.4,
+          "end": 54.88,
+          "confidence": 0.893152
+        },
+        {
+          "word": "[_TT_1316]",
+          "start": 54.88,
+          "end": 54.88,
+          "confidence": 0.352009
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 54.88,
+      "end": 56.08,
+      "text": "She's just a child.",
+      "words": [
+        {
+          "word": " She",
+          "start": 54.88,
+          "end": 55.08,
+          "confidence": 0.806357
+        },
+        {
+          "word": "'s",
+          "start": 55.08,
+          "end": 55.2,
+          "confidence": 0.997265
+        },
+        {
+          "word": " just",
+          "start": 55.36,
+          "end": 55.47,
+          "confidence": 0.999192
+        },
+        {
+          "word": " a",
+          "start": 55.47,
+          "end": 55.53,
+          "confidence": 0.99955
+        },
+        {
+          "word": " child",
+          "start": 55.53,
+          "end": 55.86,
+          "confidence": 0.999478
+        },
+        {
+          "word": ".",
+          "start": 55.86,
+          "end": 56.02,
+          "confidence": 0.797233
+        },
+        {
+          "word": "[_TT_1376]",
+          "start": 56.08,
+          "end": 56.08,
+          "confidence": 0.598244
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 56.08,
+      "end": 58.24,
+      "text": "No need to take her angry words seriously.",
+      "words": [
+        {
+          "word": " No",
+          "start": 56.08,
+          "end": 56.11,
+          "confidence": 0.648777
+        },
+        {
+          "word": " need",
+          "start": 56.22,
+          "end": 56.42,
+          "confidence": 0.999195
+        },
+        {
+          "word": " to",
+          "start": 56.53,
+          "end": 56.53,
+          "confidence": 0.999744
+        },
+        {
+          "word": " take",
+          "start": 56.56,
+          "end": 56.76,
+          "confidence": 0.998879
+        },
+        {
+          "word": " her",
+          "start": 56.76,
+          "end": 56.93,
+          "confidence": 0.998199
+        },
+        {
+          "word": " angry",
+          "start": 56.93,
+          "end": 57.22,
+          "confidence": 0.985368
+        },
+        {
+          "word": " words",
+          "start": 57.33,
+          "end": 57.51,
+          "confidence": 0.910535
+        },
+        {
+          "word": " seriously",
+          "start": 57.51,
+          "end": 58.02,
+          "confidence": 0.982692
+        },
+        {
+          "word": ".",
+          "start": 58.02,
+          "end": 58.24,
+          "confidence": 0.989134
+        },
+        {
+          "word": "[_TT_1484]",
+          "start": 58.24,
+          "end": 58.24,
+          "confidence": 0.37044
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 58.96,
+      "end": 61.44,
+      "text": "It's true, Selena's still a child.",
+      "words": [
+        {
+          "word": " It",
+          "start": 58.96,
+          "end": 58.96,
+          "confidence": 0.997647
+        },
+        {
+          "word": "'s",
+          "start": 58.96,
+          "end": 58.96,
+          "confidence": 0.999226
+        },
+        {
+          "word": " true",
+          "start": 58.96,
+          "end": 58.99,
+          "confidence": 0.99947
+        },
+        {
+          "word": ",",
+          "start": 59.1,
+          "end": 59.22,
+          "confidence": 0.378039
+        },
+        {
+          "word": " Sel",
+          "start": 59.22,
+          "end": 59.52,
+          "confidence": 0.890551
+        },
+        {
+          "word": "ena",
+          "start": 59.52,
+          "end": 59.81,
+          "confidence": 0.993733
+        },
+        {
+          "word": "'s",
+          "start": 59.81,
+          "end": 60.0,
+          "confidence": 0.590623
+        },
+        {
+          "word": " still",
+          "start": 60.0,
+          "end": 60.5,
+          "confidence": 0.999449
+        },
+        {
+          "word": " a",
+          "start": 60.5,
+          "end": 60.6,
+          "confidence": 0.999542
+        },
+        {
+          "word": " child",
+          "start": 60.6,
+          "end": 61.1,
+          "confidence": 0.999401
+        },
+        {
+          "word": ".",
+          "start": 61.1,
+          "end": 61.44,
+          "confidence": 0.91001
+        },
+        {
+          "word": "[_TT_144]",
+          "start": 61.44,
+          "end": 61.44,
+          "confidence": 0.789998
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 61.44,
+      "end": 63.84,
+      "text": "She just lost her temper in the heat of the moment.",
+      "words": [
+        {
+          "word": " She",
+          "start": 61.44,
+          "end": 61.6,
+          "confidence": 0.999115
+        },
+        {
+          "word": " just",
+          "start": 61.6,
+          "end": 61.78,
+          "confidence": 0.995737
+        },
+        {
+          "word": " lost",
+          "start": 61.92,
+          "end": 62.04,
+          "confidence": 0.999783
+        },
+        {
+          "word": " her",
+          "start": 62.04,
+          "end": 62.2,
+          "confidence": 0.995695
+        },
+        {
+          "word": " temper",
+          "start": 62.2,
+          "end": 62.53,
+          "confidence": 0.999481
+        },
+        {
+          "word": " in",
+          "start": 62.53,
+          "end": 62.58,
+          "confidence": 0.994795
+        },
+        {
+          "word": " the",
+          "start": 62.69,
+          "end": 62.8,
+          "confidence": 0.999224
+        },
+        {
+          "word": " heat",
+          "start": 62.8,
+          "end": 63.02,
+          "confidence": 0.996053
+        },
+        {
+          "word": " of",
+          "start": 63.02,
+          "end": 63.13,
+          "confidence": 0.998018
+        },
+        {
+          "word": " the",
+          "start": 63.13,
+          "end": 63.29,
+          "confidence": 0.998251
+        },
+        {
+          "word": " moment",
+          "start": 63.29,
+          "end": 63.62,
+          "confidence": 0.999937
+        },
+        {
+          "word": ".",
+          "start": 63.62,
+          "end": 63.84,
+          "confidence": 0.995495
+        },
+        {
+          "word": "[_TT_264]",
+          "start": 63.84,
+          "end": 63.84,
+          "confidence": 0.839571
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 63.84,
+      "end": 64.48,
+      "text": "Oh, really?",
+      "words": [
+        {
+          "word": " Oh",
+          "start": 63.84,
+          "end": 63.87,
+          "confidence": 0.996132
+        },
+        {
+          "word": ",",
+          "start": 63.98,
+          "end": 64.02,
+          "confidence": 0.504544
+        },
+        {
+          "word": " really",
+          "start": 64.02,
+          "end": 64.16,
+          "confidence": 0.998849
+        },
+        {
+          "word": "?",
+          "start": 64.32,
+          "end": 64.48,
+          "confidence": 0.98083
+        },
+        {
+          "word": "[_TT_296]",
+          "start": 64.48,
+          "end": 64.48,
+          "confidence": 0.70423
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 65.12,
+      "end": 67.68,
+      "text": "Dad, I only said a couple of harsh words.",
+      "words": [
+        {
+          "word": " Dad",
+          "start": 65.12,
+          "end": 65.12,
+          "confidence": 0.983722
+        },
+        {
+          "word": ",",
+          "start": 65.12,
+          "end": 65.12,
+          "confidence": 0.833922
+        },
+        {
+          "word": " I",
+          "start": 65.12,
+          "end": 65.12,
+          "confidence": 0.895126
+        },
+        {
+          "word": " only",
+          "start": 65.12,
+          "end": 65.34,
+          "confidence": 0.996974
+        },
+        {
+          "word": " said",
+          "start": 65.34,
+          "end": 65.69,
+          "confidence": 0.900121
+        },
+        {
+          "word": " a",
+          "start": 65.69,
+          "end": 65.77,
+          "confidence": 0.998784
+        },
+        {
+          "word": " couple",
+          "start": 65.77,
+          "end": 66.25,
+          "confidence": 0.999476
+        },
+        {
+          "word": " of",
+          "start": 66.37,
+          "end": 66.47,
+          "confidence": 0.996023
+        },
+        {
+          "word": " harsh",
+          "start": 66.47,
+          "end": 66.91,
+          "confidence": 0.998828
+        },
+        {
+          "word": " words",
+          "start": 66.91,
+          "end": 67.35,
+          "confidence": 0.99976
+        },
+        {
+          "word": ".",
+          "start": 67.35,
+          "end": 67.64,
+          "confidence": 0.829334
+        },
+        {
+          "word": "[_TT_456]",
+          "start": 67.68,
+          "end": 67.68,
+          "confidence": 0.618925
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 67.68,
+      "end": 69.36,
+      "text": "Why are you treating me like this?",
+      "words": [
+        {
+          "word": " Why",
+          "start": 67.68,
+          "end": 67.84,
+          "confidence": 0.997324
+        },
+        {
+          "word": " are",
+          "start": 67.84,
+          "end": 68.0,
+          "confidence": 0.998856
+        },
+        {
+          "word": " you",
+          "start": 68.0,
+          "end": 68.0,
+          "confidence": 0.999205
+        },
+        {
+          "word": " treating",
+          "start": 68.16,
+          "end": 68.6,
+          "confidence": 0.998053
+        },
+        {
+          "word": " me",
+          "start": 68.6,
+          "end": 68.71,
+          "confidence": 0.999661
+        },
+        {
+          "word": " like",
+          "start": 68.71,
+          "end": 68.81,
+          "confidence": 0.999519
+        },
+        {
+          "word": " this",
+          "start": 68.93,
+          "end": 69.15,
+          "confidence": 0.999308
+        },
+        {
+          "word": "?",
+          "start": 69.15,
+          "end": 69.36,
+          "confidence": 0.99361
+        },
+        {
+          "word": "[_TT_540]",
+          "start": 69.36,
+          "end": 69.36,
+          "confidence": 0.85624
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 69.36,
+      "end": 70.4,
+      "text": "Exactly.",
+      "words": [
+        {
+          "word": " Exactly",
+          "start": 69.5,
+          "end": 70.08,
+          "confidence": 0.996402
+        },
+        {
+          "word": ".",
+          "start": 70.08,
+          "end": 70.4,
+          "confidence": 0.780075
+        },
+        {
+          "word": "[_TT_592]",
+          "start": 70.4,
+          "end": 70.4,
+          "confidence": 0.787952
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 70.4,
+      "end": 72.32,
+      "text": "Why say such cruel things?",
+      "words": [
+        {
+          "word": " Why",
+          "start": 70.4,
+          "end": 70.64,
+          "confidence": 0.998666
+        },
+        {
+          "word": " say",
+          "start": 70.64,
+          "end": 70.72,
+          "confidence": 0.998757
+        },
+        {
+          "word": " such",
+          "start": 70.88,
+          "end": 71.18,
+          "confidence": 0.999397
+        },
+        {
+          "word": " cruel",
+          "start": 71.23,
+          "end": 71.54,
+          "confidence": 0.99485
+        },
+        {
+          "word": " things",
+          "start": 71.65,
+          "end": 72.06,
+          "confidence": 0.999428
+        },
+        {
+          "word": "?",
+          "start": 72.06,
+          "end": 72.32,
+          "confidence": 0.918186
+        },
+        {
+          "word": "[_TT_688]",
+          "start": 72.32,
+          "end": 72.32,
+          "confidence": 0.630192
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 72.32,
+      "end": 74.08,
+      "text": "You might hurt her heart.",
+      "words": [
+        {
+          "word": " You",
+          "start": 72.32,
+          "end": 72.54,
+          "confidence": 0.999125
+        },
+        {
+          "word": " might",
+          "start": 72.54,
+          "end": 72.92,
+          "confidence": 0.99946
+        },
+        {
+          "word": " hurt",
+          "start": 72.92,
+          "end": 73.17,
+          "confidence": 0.999539
+        },
+        {
+          "word": " her",
+          "start": 73.23,
+          "end": 73.44,
+          "confidence": 0.998026
+        },
+        {
+          "word": " heart",
+          "start": 73.44,
+          "end": 73.82,
+          "confidence": 0.994607
+        },
+        {
+          "word": ".",
+          "start": 73.82,
+          "end": 74.06,
+          "confidence": 0.930703
+        },
+        {
+          "word": "[_TT_776]",
+          "start": 74.08,
+          "end": 74.08,
+          "confidence": 0.884933
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "start": 74.08,
+      "end": 75.84,
+      "text": "Selena's always been a good kid.",
+      "words": [
+        {
+          "word": " Sel",
+          "start": 74.08,
+          "end": 74.26,
+          "confidence": 0.991331
+        },
+        {
+          "word": "ena",
+          "start": 74.26,
+          "end": 74.42,
+          "confidence": 0.997489
+        },
+        {
+          "word": "'s",
+          "start": 74.56,
+          "end": 74.56,
+          "confidence": 0.839192
+        },
+        {
+          "word": " always",
+          "start": 74.56,
+          "end": 74.92,
+          "confidence": 0.995887
+        },
+        {
+          "word": " been",
+          "start": 74.92,
+          "end": 75.16,
+          "confidence": 0.999834
+        },
+        {
+          "word": " a",
+          "start": 75.16,
+          "end": 75.21,
+          "confidence": 0.999373
+        },
+        {
+          "word": " good",
+          "start": 75.33,
+          "end": 75.46,
+          "confidence": 0.9987
+        },
+        {
+          "word": " kid",
+          "start": 75.46,
+          "end": 75.64,
+          "confidence": 0.999718
+        },
+        {
+          "word": ".",
+          "start": 75.64,
+          "end": 75.82,
+          "confidence": 0.953148
+        },
+        {
+          "word": "[_TT_864]",
+          "start": 75.84,
+          "end": 75.84,
+          "confidence": 0.742155
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 75.84,
+      "end": 78.64,
+      "text": "You're provoking her like this just to not make her your heiress.",
+      "words": [
+        {
+          "word": " You",
+          "start": 75.84,
+          "end": 75.99,
+          "confidence": 0.999043
+        },
+        {
+          "word": "'re",
+          "start": 75.99,
+          "end": 76.13,
+          "confidence": 0.998807
+        },
+        {
+          "word": " provoking",
+          "start": 76.13,
+          "end": 76.57,
+          "confidence": 0.982907
+        },
+        {
+          "word": " her",
+          "start": 76.57,
+          "end": 76.69,
+          "confidence": 0.999287
+        },
+        {
+          "word": " like",
+          "start": 76.75,
+          "end": 76.92,
+          "confidence": 0.993727
+        },
+        {
+          "word": " this",
+          "start": 76.92,
+          "end": 77.12,
+          "confidence": 0.995723
+        },
+        {
+          "word": " just",
+          "start": 77.12,
+          "end": 77.32,
+          "confidence": 0.589065
+        },
+        {
+          "word": " to",
+          "start": 77.32,
+          "end": 77.42,
+          "confidence": 0.973353
+        },
+        {
+          "word": " not",
+          "start": 77.42,
+          "end": 77.55,
+          "confidence": 0.99429
+        },
+        {
+          "word": " make",
+          "start": 77.57,
+          "end": 77.77,
+          "confidence": 0.993741
+        },
+        {
+          "word": " her",
+          "start": 77.77,
+          "end": 77.9,
+          "confidence": 0.996219
+        },
+        {
+          "word": " your",
+          "start": 77.97,
+          "end": 78.12,
+          "confidence": 0.962537
+        },
+        {
+          "word": " he",
+          "start": 78.12,
+          "end": 78.22,
+          "confidence": 0.466847
+        },
+        {
+          "word": "i",
+          "start": 78.22,
+          "end": 78.26,
+          "confidence": 0.712534
+        },
+        {
+          "word": "ress",
+          "start": 78.26,
+          "end": 78.36,
+          "confidence": 0.998872
+        },
+        {
+          "word": ".",
+          "start": 78.44,
+          "end": 78.48,
+          "confidence": 0.956264
+        },
+        {
+          "word": "[_TT_1004]",
+          "start": 78.64,
+          "end": 78.64,
+          "confidence": 0.933457
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 78.64,
+      "end": 79.84,
+      "text": "You've gone too far today.",
+      "words": [
+        {
+          "word": " You",
+          "start": 78.64,
+          "end": 78.79,
+          "confidence": 0.998294
+        },
+        {
+          "word": "'ve",
+          "start": 78.79,
+          "end": 78.93,
+          "confidence": 0.998757
+        },
+        {
+          "word": " gone",
+          "start": 78.93,
+          "end": 79.13,
+          "confidence": 0.999178
+        },
+        {
+          "word": " too",
+          "start": 79.13,
+          "end": 79.28,
+          "confidence": 0.992525
+        },
+        {
+          "word": " far",
+          "start": 79.28,
+          "end": 79.42,
+          "confidence": 0.999777
+        },
+        {
+          "word": " today",
+          "start": 79.47,
+          "end": 79.67,
+          "confidence": 0.998173
+        },
+        {
+          "word": ".",
+          "start": 79.67,
+          "end": 79.77,
+          "confidence": 0.986504
+        },
+        {
+          "word": "[_TT_1064]",
+          "start": 79.84,
+          "end": 79.84,
+          "confidence": 0.490495
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 80.64,
+      "end": 80.96,
+      "text": "Fine.",
+      "words": [
+        {
+          "word": " Fine",
+          "start": 80.64,
+          "end": 80.64,
+          "confidence": 0.996715
+        },
+        {
+          "word": ".",
+          "start": 80.64,
+          "end": 80.96,
+          "confidence": 0.856663
+        },
+        {
+          "word": "[_TT_1120]",
+          "start": 80.96,
+          "end": 80.96,
+          "confidence": 0.485444
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "start": 81.84,
+      "end": 84.48,
+      "text": "I'll show you all what Selena really is.",
+      "words": [
+        {
+          "word": " I",
+          "start": 81.84,
+          "end": 81.84,
+          "confidence": 0.995663
+        },
+        {
+          "word": "'ll",
+          "start": 81.84,
+          "end": 81.84,
+          "confidence": 0.9991
+        },
+        {
+          "word": " show",
+          "start": 81.84,
+          "end": 81.84,
+          "confidence": 0.998828
+        },
+        {
+          "word": " you",
+          "start": 81.84,
+          "end": 82.06,
+          "confidence": 0.998631
+        },
+        {
+          "word": " all",
+          "start": 82.06,
+          "end": 82.36,
+          "confidence": 0.998466
+        },
+        {
+          "word": " what",
+          "start": 82.36,
+          "end": 82.76,
+          "confidence": 0.998068
+        },
+        {
+          "word": " Sel",
+          "start": 82.76,
+          "end": 82.98,
+          "confidence": 0.996614
+        },
+        {
+          "word": "ena",
+          "start": 83.09,
+          "end": 83.36,
+          "confidence": 0.998138
+        },
+        {
+          "word": " really",
+          "start": 83.36,
+          "end": 83.82,
+          "confidence": 0.994835
+        },
+        {
+          "word": " is",
+          "start": 83.97,
+          "end": 84.16,
+          "confidence": 0.998272
+        },
+        {
+          "word": ".",
+          "start": 84.16,
+          "end": 84.36,
+          "confidence": 0.980378
+        },
+        {
+          "word": "[_TT_1296]",
+          "start": 84.48,
+          "end": 84.48,
+          "confidence": 0.518476
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "start": 86.16,
+      "end": 88.48,
+      "text": "Selena, anything to say for yourself?",
+      "words": [
+        {
+          "word": " Sel",
+          "start": 86.16,
+          "end": 86.16,
+          "confidence": 0.829993
+        },
+        {
+          "word": "ena",
+          "start": 86.16,
+          "end": 86.16,
+          "confidence": 0.998148
+        },
+        {
+          "word": ",",
+          "start": 86.16,
+          "end": 86.16,
+          "confidence": 0.894881
+        },
+        {
+          "word": " anything",
+          "start": 86.16,
+          "end": 86.19,
+          "confidence": 0.976895
+        },
+        {
+          "word": " to",
+          "start": 86.3,
+          "end": 86.5,
+          "confidence": 0.99971
+        },
+        {
+          "word": " say",
+          "start": 86.64,
+          "end": 86.85,
+          "confidence": 0.997111
+        },
+        {
+          "word": " for",
+          "start": 86.85,
+          "end": 87.19,
+          "confidence": 0.997293
+        },
+        {
+          "word": " yourself",
+          "start": 87.19,
+          "end": 88.1,
+          "confidence": 0.999224
+        },
+        {
+          "word": "?",
+          "start": 88.1,
+          "end": 88.48,
+          "confidence": 0.977713
+        },
+        {
+          "word": "[_TT_1496]",
+          "start": 88.48,
+          "end": 88.48,
+          "confidence": 0.483538
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "start": 88.48,
+      "end": 89.12,
+      "text": "Aye.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 88.48,
+          "end": 88.48,
+          "confidence": 0.999987
+        },
+        {
+          "word": " A",
+          "start": 88.48,
+          "end": 88.51,
+          "confidence": 0.366609
+        },
+        {
+          "word": "ye",
+          "start": 88.62,
+          "end": 88.79,
+          "confidence": 0.609472
+        },
+        {
+          "word": ".",
+          "start": 88.79,
+          "end": 89.12,
+          "confidence": 0.831601
+        },
+        {
+          "word": "[_TT_32]",
+          "start": 89.12,
+          "end": 89.12,
+          "confidence": 0.44945
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "start": 89.12,
+      "end": 91.44,
+      "text": "Mom, you gave her a million to buy a gift.",
+      "words": [
+        {
+          "word": " Mom",
+          "start": 89.12,
+          "end": 89.31,
+          "confidence": 0.980157
+        },
+        {
+          "word": ",",
+          "start": 89.31,
+          "end": 89.43,
+          "confidence": 0.821265
+        },
+        {
+          "word": " you",
+          "start": 89.43,
+          "end": 89.62,
+          "confidence": 0.985819
+        },
+        {
+          "word": " gave",
+          "start": 89.62,
+          "end": 89.87,
+          "confidence": 0.999308
+        },
+        {
+          "word": " her",
+          "start": 89.87,
+          "end": 90.06,
+          "confidence": 0.99956
+        },
+        {
+          "word": " a",
+          "start": 90.06,
+          "end": 90.12,
+          "confidence": 0.937834
+        },
+        {
+          "word": " million",
+          "start": 90.12,
+          "end": 90.57,
+          "confidence": 0.998517
+        },
+        {
+          "word": " to",
+          "start": 90.57,
+          "end": 90.69,
+          "confidence": 0.99782
+        },
+        {
+          "word": " buy",
+          "start": 90.69,
+          "end": 90.86,
+          "confidence": 0.999485
+        },
+        {
+          "word": " a",
+          "start": 90.88,
+          "end": 90.94,
+          "confidence": 0.996246
+        },
+        {
+          "word": " gift",
+          "start": 90.94,
+          "end": 91.18,
+          "confidence": 0.999558
+        },
+        {
+          "word": ".",
+          "start": 91.25,
+          "end": 91.44,
+          "confidence": 0.990501
+        },
+        {
+          "word": "[_TT_148]",
+          "start": 91.44,
+          "end": 91.44,
+          "confidence": 0.338793
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "start": 92.0,
+      "end": 94.8,
+      "text": "She spent 20 bucks and took the rest.",
+      "words": [
+        {
+          "word": " She",
+          "start": 92.0,
+          "end": 92.0,
+          "confidence": 0.998574
+        },
+        {
+          "word": " spent",
+          "start": 92.0,
+          "end": 92.3,
+          "confidence": 0.989721
+        },
+        {
+          "word": " 20",
+          "start": 92.3,
+          "end": 92.95,
+          "confidence": 0.761047
+        },
+        {
+          "word": " bucks",
+          "start": 92.95,
+          "end": 93.52,
+          "confidence": 0.99834
+        },
+        {
+          "word": " and",
+          "start": 93.52,
+          "end": 93.74,
+          "confidence": 0.907291
+        },
+        {
+          "word": " took",
+          "start": 93.74,
+          "end": 93.98,
+          "confidence": 0.999058
+        },
+        {
+          "word": " the",
+          "start": 94.13,
+          "end": 94.26,
+          "confidence": 0.998984
+        },
+        {
+          "word": " rest",
+          "start": 94.26,
+          "end": 94.52,
+          "confidence": 0.999045
+        },
+        {
+          "word": ".",
+          "start": 94.8,
+          "end": 94.8,
+          "confidence": 0.612526
+        },
+        {
+          "word": "[_TT_316]",
+          "start": 94.8,
+          "end": 94.8,
+          "confidence": 0.519554
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "start": 94.8,
+      "end": 98.96,
+      "text": "$999,980 into her own pocket.",
+      "words": [
+        {
+          "word": " $",
+          "start": 94.8,
+          "end": 94.83,
+          "confidence": 0.58563
+        },
+        {
+          "word": "999",
+          "start": 94.94,
+          "end": 95.83,
+          "confidence": 0.898278
+        },
+        {
+          "word": ",",
+          "start": 95.83,
+          "end": 95.93,
+          "confidence": 0.98483
+        },
+        {
+          "word": "980",
+          "start": 96.05,
+          "end": 96.96,
+          "confidence": 0.920898
+        },
+        {
+          "word": " into",
+          "start": 96.96,
+          "end": 97.32,
+          "confidence": 0.934345
+        },
+        {
+          "word": " her",
+          "start": 97.67,
+          "end": 97.68,
+          "confidence": 0.980187
+        },
+        {
+          "word": " own",
+          "start": 97.68,
+          "end": 97.91,
+          "confidence": 0.976656
+        },
+        {
+          "word": " pocket",
+          "start": 98.03,
+          "end": 98.61,
+          "confidence": 0.995091
+        },
+        {
+          "word": ".",
+          "start": 98.75,
+          "end": 98.92,
+          "confidence": 0.982375
+        },
+        {
+          "word": "[_TT_524]",
+          "start": 98.96,
+          "end": 98.96,
+          "confidence": 0.632257
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "start": 99.68,
+      "end": 103.12,
+      "text": "She's already taking money that doesn't belong to her at her age.",
+      "words": [
+        {
+          "word": " She",
+          "start": 99.68,
+          "end": 99.68,
+          "confidence": 0.998898
+        },
+        {
+          "word": "'s",
+          "start": 99.68,
+          "end": 99.68,
+          "confidence": 0.996592
+        },
+        {
+          "word": " already",
+          "start": 99.68,
+          "end": 99.99,
+          "confidence": 0.998529
+        },
+        {
+          "word": " taking",
+          "start": 99.99,
+          "end": 100.46,
+          "confidence": 0.99772
+        },
+        {
+          "word": " money",
+          "start": 100.51,
+          "end": 100.96,
+          "confidence": 0.994964
+        },
+        {
+          "word": " that",
+          "start": 100.96,
+          "end": 101.1,
+          "confidence": 0.974135
+        },
+        {
+          "word": " doesn",
+          "start": 101.1,
+          "end": 101.28,
+          "confidence": 0.988399
+        },
+        {
+          "word": "'t",
+          "start": 101.28,
+          "end": 101.36,
+          "confidence": 0.999947
+        },
+        {
+          "word": " belong",
+          "start": 101.36,
+          "end": 101.74,
+          "confidence": 0.971117
+        },
+        {
+          "word": " to",
+          "start": 101.81,
+          "end": 101.93,
+          "confidence": 0.965512
+        },
+        {
+          "word": " her",
+          "start": 101.93,
+          "end": 102.18,
+          "confidence": 0.999148
+        },
+        {
+          "word": " at",
+          "start": 102.18,
+          "end": 102.21,
+          "confidence": 0.981952
+        },
+        {
+          "word": " her",
+          "start": 102.55,
+          "end": 102.6,
+          "confidence": 0.999207
+        },
+        {
+          "word": " age",
+          "start": 102.6,
+          "end": 102.79,
+          "confidence": 0.999405
+        },
+        {
+          "word": ".",
+          "start": 102.91,
+          "end": 103.12,
+          "confidence": 0.991779
+        },
+        {
+          "word": "[_TT_732]",
+          "start": 103.12,
+          "end": 103.12,
+          "confidence": 0.871387
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "start": 103.12,
+      "end": 105.2,
+      "text": "Is this what you call a virtuous child?",
+      "words": [
+        {
+          "word": " Is",
+          "start": 103.12,
+          "end": 103.15,
+          "confidence": 0.999251
+        },
+        {
+          "word": " this",
+          "start": 103.24,
+          "end": 103.46,
+          "confidence": 0.995968
+        },
+        {
+          "word": " what",
+          "start": 103.6,
+          "end": 103.72,
+          "confidence": 0.999169
+        },
+        {
+          "word": " you",
+          "start": 103.72,
+          "end": 103.9,
+          "confidence": 0.999153
+        },
+        {
+          "word": " call",
+          "start": 103.9,
+          "end": 104.14,
+          "confidence": 0.985287
+        },
+        {
+          "word": " a",
+          "start": 104.14,
+          "end": 104.2,
+          "confidence": 0.993906
+        },
+        {
+          "word": " virtuous",
+          "start": 104.2,
+          "end": 104.68,
+          "confidence": 0.971069
+        },
+        {
+          "word": " child",
+          "start": 104.68,
+          "end": 104.98,
+          "confidence": 0.998216
+        },
+        {
+          "word": "?",
+          "start": 104.98,
+          "end": 105.18,
+          "confidence": 0.995146
+        },
+        {
+          "word": "[_TT_836]",
+          "start": 105.2,
+          "end": 105.2,
+          "confidence": 0.86182
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "start": 106.16,
+      "end": 107.44,
+      "text": "You tracked me?",
+      "words": [
+        {
+          "word": " You",
+          "start": 106.16,
+          "end": 106.16,
+          "confidence": 0.986809
+        },
+        {
+          "word": " tracked",
+          "start": 106.16,
+          "end": 106.68,
+          "confidence": 0.923412
+        },
+        {
+          "word": " me",
+          "start": 106.68,
+          "end": 106.94,
+          "confidence": 0.999466
+        },
+        {
+          "word": "?",
+          "start": 106.99,
+          "end": 107.44,
+          "confidence": 0.671554
+        },
+        {
+          "word": "[_TT_948]",
+          "start": 107.44,
+          "end": 107.44,
+          "confidence": 0.696159
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "start": 107.44,
+      "end": 108.48,
+      "text": "You targeted me?",
+      "words": [
+        {
+          "word": " You",
+          "start": 107.44,
+          "end": 107.63,
+          "confidence": 0.998382
+        },
+        {
+          "word": " targeted",
+          "start": 107.63,
+          "end": 108.14,
+          "confidence": 0.996489
+        },
+        {
+          "word": " me",
+          "start": 108.14,
+          "end": 108.22,
+          "confidence": 0.999134
+        },
+        {
+          "word": "?",
+          "start": 108.27,
+          "end": 108.48,
+          "confidence": 0.897616
+        },
+        {
+          "word": "[_TT_1000]",
+          "start": 108.48,
+          "end": 108.48,
+          "confidence": 0.528986
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "start": 109.28,
+      "end": 110.0,
+      "text": "Correct.",
+      "words": [
+        {
+          "word": " Correct",
+          "start": 109.42,
+          "end": 110.0,
+          "confidence": 0.757072
+        },
+        {
+          "word": ".",
+          "start": 110.0,
+          "end": 110.0,
+          "confidence": 0.391087
+        },
+        {
+          "word": "[_TT_1076]",
+          "start": 110.0,
+          "end": 110.0,
+          "confidence": 0.769565
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "start": 110.0,
+      "end": 111.84,
+      "text": "Because I knew you'd do such things.",
+      "words": [
+        {
+          "word": " Because",
+          "start": 110.0,
+          "end": 110.34,
+          "confidence": 0.997149
+        },
+        {
+          "word": " I",
+          "start": 110.45,
+          "end": 110.45,
+          "confidence": 0.992835
+        },
+        {
+          "word": " knew",
+          "start": 110.48,
+          "end": 110.68,
+          "confidence": 0.997103
+        },
+        {
+          "word": " you",
+          "start": 110.68,
+          "end": 110.85,
+          "confidence": 0.99755
+        },
+        {
+          "word": "'d",
+          "start": 110.85,
+          "end": 110.96,
+          "confidence": 0.940146
+        },
+        {
+          "word": " do",
+          "start": 110.96,
+          "end": 111.07,
+          "confidence": 0.997855
+        },
+        {
+          "word": " such",
+          "start": 111.07,
+          "end": 111.3,
+          "confidence": 0.999018
+        },
+        {
+          "word": " things",
+          "start": 111.3,
+          "end": 111.64,
+          "confidence": 0.997331
+        },
+        {
+          "word": ".",
+          "start": 111.64,
+          "end": 111.84,
+          "confidence": 0.970673
+        },
+        {
+          "word": "[_TT_1168]",
+          "start": 111.84,
+          "end": 111.84,
+          "confidence": 0.554771
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "start": 111.84,
+      "end": 113.36,
+      "text": "That's why I collected proof.",
+      "words": [
+        {
+          "word": " That",
+          "start": 111.84,
+          "end": 112.06,
+          "confidence": 0.99855
+        },
+        {
+          "word": "'s",
+          "start": 112.06,
+          "end": 112.16,
+          "confidence": 0.998803
+        },
+        {
+          "word": " why",
+          "start": 112.32,
+          "end": 112.33,
+          "confidence": 0.999493
+        },
+        {
+          "word": " I",
+          "start": 112.33,
+          "end": 112.38,
+          "confidence": 0.995433
+        },
+        {
+          "word": " collected",
+          "start": 112.38,
+          "end": 112.88,
+          "confidence": 0.992634
+        },
+        {
+          "word": " proof",
+          "start": 112.88,
+          "end": 113.16,
+          "confidence": 0.998206
+        },
+        {
+          "word": ".",
+          "start": 113.16,
+          "end": 113.36,
+          "confidence": 0.988651
+        },
+        {
+          "word": "[_TT_1244]",
+          "start": 113.36,
+          "end": 113.36,
+          "confidence": 0.501714
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "start": 114.16,
+      "end": 114.4,
+      "text": "You...",
+      "words": [
+        {
+          "word": " You",
+          "start": 114.16,
+          "end": 114.16,
+          "confidence": 0.742482
+        },
+        {
+          "word": "...",
+          "start": 114.16,
+          "end": 114.4,
+          "confidence": 0.262667
+        },
+        {
+          "word": "[_TT_1296]",
+          "start": 114.4,
+          "end": 114.4,
+          "confidence": 0.311575
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "start": 115.12,
+      "end": 117.36,
+      "text": "Ryan, I gave Selena the money.",
+      "words": [
+        {
+          "word": " Ryan",
+          "start": 115.12,
+          "end": 115.41,
+          "confidence": 0.783907
+        },
+        {
+          "word": ",",
+          "start": 115.41,
+          "end": 115.9,
+          "confidence": 0.785168
+        },
+        {
+          "word": " I",
+          "start": 115.95,
+          "end": 115.97,
+          "confidence": 0.908772
+        },
+        {
+          "word": " gave",
+          "start": 116.03,
+          "end": 116.24,
+          "confidence": 0.999285
+        },
+        {
+          "word": " Sel",
+          "start": 116.24,
+          "end": 116.43,
+          "confidence": 0.996269
+        },
+        {
+          "word": "ena",
+          "start": 116.43,
+          "end": 116.62,
+          "confidence": 0.997946
+        },
+        {
+          "word": " the",
+          "start": 116.62,
+          "end": 116.81,
+          "confidence": 0.998144
+        },
+        {
+          "word": " money",
+          "start": 116.81,
+          "end": 117.1,
+          "confidence": 0.999361
+        },
+        {
+          "word": ".",
+          "start": 117.25,
+          "end": 117.36,
+          "confidence": 0.97532
+        },
+        {
+          "word": "[_TT_1444]",
+          "start": 117.36,
+          "end": 117.36,
+          "confidence": 0.541218
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "start": 118.0,
+      "end": 119.76,
+      "text": "What she buys is her choice.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 118.0,
+          "end": 118.0,
+          "confidence": 0.999989
+        },
+        {
+          "word": " What",
+          "start": 118.0,
+          "end": 118.27,
+          "confidence": 0.99662
+        },
+        {
+          "word": " she",
+          "start": 118.29,
+          "end": 118.49,
+          "confidence": 0.999405
+        },
+        {
+          "word": " buys",
+          "start": 118.49,
+          "end": 118.77,
+          "confidence": 0.998611
+        },
+        {
+          "word": " is",
+          "start": 118.77,
+          "end": 118.85,
+          "confidence": 0.994097
+        },
+        {
+          "word": " her",
+          "start": 118.91,
+          "end": 119.12,
+          "confidence": 0.999249
+        },
+        {
+          "word": " choice",
+          "start": 119.12,
+          "end": 119.54,
+          "confidence": 0.998628
+        },
+        {
+          "word": ".",
+          "start": 119.54,
+          "end": 119.74,
+          "confidence": 0.989976
+        },
+        {
+          "word": "[_TT_88]",
+          "start": 119.76,
+          "end": 119.76,
+          "confidence": 0.599454
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "start": 120.56,
+      "end": 122.48,
+      "text": "The rest is her allowance.",
+      "words": [
+        {
+          "word": " The",
+          "start": 120.56,
+          "end": 120.56,
+          "confidence": 0.999119
+        },
+        {
+          "word": " rest",
+          "start": 120.56,
+          "end": 120.56,
+          "confidence": 0.99861
+        },
+        {
+          "word": " is",
+          "start": 120.56,
+          "end": 120.76,
+          "confidence": 0.999352
+        },
+        {
+          "word": " her",
+          "start": 120.77,
+          "end": 121.11,
+          "confidence": 0.999199
+        },
+        {
+          "word": " allowance",
+          "start": 121.11,
+          "end": 122.12,
+          "confidence": 0.999907
+        },
+        {
+          "word": ".",
+          "start": 122.12,
+          "end": 122.48,
+          "confidence": 0.984695
+        },
+        {
+          "word": "[_TT_224]",
+          "start": 122.48,
+          "end": 122.48,
+          "confidence": 0.475255
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "start": 122.48,
+      "end": 123.68,
+      "text": "Why are you mad at this?",
+      "words": [
+        {
+          "word": " Why",
+          "start": 122.48,
+          "end": 122.65,
+          "confidence": 0.998679
+        },
+        {
+          "word": " are",
+          "start": 122.65,
+          "end": 122.82,
+          "confidence": 0.998738
+        },
+        {
+          "word": " you",
+          "start": 122.96,
+          "end": 122.99,
+          "confidence": 0.999687
+        },
+        {
+          "word": " mad",
+          "start": 122.99,
+          "end": 123.16,
+          "confidence": 0.999268
+        },
+        {
+          "word": " at",
+          "start": 123.16,
+          "end": 123.26,
+          "confidence": 0.999577
+        },
+        {
+          "word": " this",
+          "start": 123.31,
+          "end": 123.49,
+          "confidence": 0.998605
+        },
+        {
+          "word": "?",
+          "start": 123.49,
+          "end": 123.62,
+          "confidence": 0.990907
+        },
+        {
+          "word": "[_TT_284]",
+          "start": 123.68,
+          "end": 123.68,
+          "confidence": 0.848865
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "start": 124.72,
+      "end": 125.92,
+      "text": "The watch is cheap.",
+      "words": [
+        {
+          "word": " The",
+          "start": 124.72,
+          "end": 124.72,
+          "confidence": 0.998152
+        },
+        {
+          "word": " watch",
+          "start": 124.72,
+          "end": 124.75,
+          "confidence": 0.991802
+        },
+        {
+          "word": " is",
+          "start": 124.86,
+          "end": 125.06,
+          "confidence": 0.999291
+        },
+        {
+          "word": " cheap",
+          "start": 125.2,
+          "end": 125.86,
+          "confidence": 0.996774
+        },
+        {
+          "word": ".",
+          "start": 125.92,
+          "end": 125.92,
+          "confidence": 0.533319
+        },
+        {
+          "word": "[_TT_396]",
+          "start": 125.92,
+          "end": 125.92,
+          "confidence": 0.779423
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "start": 126.64,
+      "end": 128.4,
+      "text": "But it's the thought that counts.",
+      "words": [
+        {
+          "word": " But",
+          "start": 126.64,
+          "end": 126.64,
+          "confidence": 0.998849
+        },
+        {
+          "word": " it",
+          "start": 126.64,
+          "end": 126.64,
+          "confidence": 0.985199
+        },
+        {
+          "word": "'s",
+          "start": 126.64,
+          "end": 126.64,
+          "confidence": 0.997995
+        },
+        {
+          "word": " the",
+          "start": 126.64,
+          "end": 126.67,
+          "confidence": 0.998517
+        },
+        {
+          "word": " thought",
+          "start": 126.78,
+          "end": 127.29,
+          "confidence": 0.997328
+        },
+        {
+          "word": " that",
+          "start": 127.29,
+          "end": 127.62,
+          "confidence": 0.998618
+        },
+        {
+          "word": " counts",
+          "start": 127.62,
+          "end": 128.11,
+          "confidence": 0.99976
+        },
+        {
+          "word": ".",
+          "start": 128.11,
+          "end": 128.38,
+          "confidence": 0.981081
+        },
+        {
+          "word": "[_TT_520]",
+          "start": 128.4,
+          "end": 128.4,
+          "confidence": 0.75744
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "start": 129.04,
+      "end": 130.48,
+      "text": "Don't be ungrateful.",
+      "words": [
+        {
+          "word": " Don",
+          "start": 129.04,
+          "end": 129.04,
+          "confidence": 0.996812
+        },
+        {
+          "word": "'t",
+          "start": 129.04,
+          "end": 129.04,
+          "confidence": 0.999866
+        },
+        {
+          "word": " be",
+          "start": 129.04,
+          "end": 129.07,
+          "confidence": 0.999811
+        },
+        {
+          "word": " un",
+          "start": 129.18,
+          "end": 129.31,
+          "confidence": 0.997115
+        },
+        {
+          "word": "gr",
+          "start": 129.31,
+          "end": 129.36,
+          "confidence": 0.983789
+        },
+        {
+          "word": "ateful",
+          "start": 129.52,
+          "end": 130.13,
+          "confidence": 0.998382
+        },
+        {
+          "word": ".",
+          "start": 130.13,
+          "end": 130.48,
+          "confidence": 0.989408
+        },
+        {
+          "word": "[_TT_624]",
+          "start": 130.48,
+          "end": 130.48,
+          "confidence": 0.649435
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "start": 130.48,
+      "end": 131.6,
+      "text": "Grandma.",
+      "words": [
+        {
+          "word": " Grand",
+          "start": 130.62,
+          "end": 131.04,
+          "confidence": 0.878964
+        },
+        {
+          "word": "ma",
+          "start": 131.04,
+          "end": 131.26,
+          "confidence": 0.997203
+        },
+        {
+          "word": ".",
+          "start": 131.26,
+          "end": 131.6,
+          "confidence": 0.611575
+        },
+        {
+          "word": "[_TT_680]",
+          "start": 131.6,
+          "end": 131.6,
+          "confidence": 0.315283
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "start": 131.6,
+      "end": 131.84,
+      "text": "Look.",
+      "words": [
+        {
+          "word": " Look",
+          "start": 131.6,
+          "end": 131.63,
+          "confidence": 0.99648
+        },
+        {
+          "word": ".",
+          "start": 131.74,
+          "end": 131.84,
+          "confidence": 0.898937
+        },
+        {
+          "word": "[_TT_692]",
+          "start": 131.84,
+          "end": 131.84,
+          "confidence": 0.382651
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "start": 132.88,
+      "end": 135.36,
+      "text": "Just look what you've done to her.",
+      "words": [
+        {
+          "word": " Just",
+          "start": 132.88,
+          "end": 132.88,
+          "confidence": 0.998812
+        },
+        {
+          "word": " look",
+          "start": 132.88,
+          "end": 132.88,
+          "confidence": 0.988474
+        },
+        {
+          "word": " what",
+          "start": 132.88,
+          "end": 133.22,
+          "confidence": 0.993648
+        },
+        {
+          "word": " you",
+          "start": 133.36,
+          "end": 133.57,
+          "confidence": 0.999615
+        },
+        {
+          "word": "'ve",
+          "start": 133.57,
+          "end": 133.92,
+          "confidence": 0.996801
+        },
+        {
+          "word": " done",
+          "start": 133.92,
+          "end": 134.38,
+          "confidence": 0.999565
+        },
+        {
+          "word": " to",
+          "start": 134.38,
+          "end": 134.59,
+          "confidence": 0.999359
+        },
+        {
+          "word": " her",
+          "start": 134.61,
+          "end": 134.94,
+          "confidence": 0.999617
+        },
+        {
+          "word": ".",
+          "start": 135.01,
+          "end": 135.36,
+          "confidence": 0.823975
+        },
+        {
+          "word": "[_TT_868]",
+          "start": 135.36,
+          "end": 135.36,
+          "confidence": 0.730467
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "start": 135.36,
+      "end": 138.24,
+      "text": "Mom, seriously, you're still protecting her at a time like this?",
+      "words": [
+        {
+          "word": " Mom",
+          "start": 135.36,
+          "end": 135.56,
+          "confidence": 0.988723
+        },
+        {
+          "word": ",",
+          "start": 135.56,
+          "end": 135.69,
+          "confidence": 0.865788
+        },
+        {
+          "word": " seriously",
+          "start": 135.84,
+          "end": 136.32,
+          "confidence": 0.992985
+        },
+        {
+          "word": ",",
+          "start": 136.32,
+          "end": 136.48,
+          "confidence": 0.590817
+        },
+        {
+          "word": " you",
+          "start": 136.48,
+          "end": 136.5,
+          "confidence": 0.883009
+        },
+        {
+          "word": "'re",
+          "start": 136.61,
+          "end": 136.71,
+          "confidence": 0.994848
+        },
+        {
+          "word": " still",
+          "start": 136.71,
+          "end": 136.91,
+          "confidence": 0.99786
+        },
+        {
+          "word": " protecting",
+          "start": 136.91,
+          "end": 137.3,
+          "confidence": 0.991643
+        },
+        {
+          "word": " her",
+          "start": 137.3,
+          "end": 137.42,
+          "confidence": 0.995689
+        },
+        {
+          "word": " at",
+          "start": 137.49,
+          "end": 137.52,
+          "confidence": 0.975405
+        },
+        {
+          "word": " a",
+          "start": 137.52,
+          "end": 137.56,
+          "confidence": 0.993591
+        },
+        {
+          "word": " time",
+          "start": 137.56,
+          "end": 137.73,
+          "confidence": 0.995408
+        },
+        {
+          "word": " like",
+          "start": 137.73,
+          "end": 137.88,
+          "confidence": 0.996616
+        },
+        {
+          "word": " this",
+          "start": 137.91,
+          "end": 137.98,
+          "confidence": 0.997575
+        },
+        {
+          "word": "?",
+          "start": 138.23,
+          "end": 138.24,
+          "confidence": 0.974299
+        },
+        {
+          "word": "[_TT_1012]",
+          "start": 138.24,
+          "end": 138.24,
+          "confidence": 0.834717
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "start": 139.04,
+      "end": 140.96,
+      "text": "Selena's my precious girl.",
+      "words": [
+        {
+          "word": " Sel",
+          "start": 139.04,
+          "end": 139.04,
+          "confidence": 0.934034
+        },
+        {
+          "word": "ena",
+          "start": 139.04,
+          "end": 139.04,
+          "confidence": 0.994
+        },
+        {
+          "word": "'s",
+          "start": 139.04,
+          "end": 139.09,
+          "confidence": 0.892205
+        },
+        {
+          "word": " my",
+          "start": 139.18,
+          "end": 139.3,
+          "confidence": 0.990972
+        },
+        {
+          "word": " precious",
+          "start": 139.3,
+          "end": 140.17,
+          "confidence": 0.987202
+        },
+        {
+          "word": " girl",
+          "start": 140.17,
+          "end": 140.6,
+          "confidence": 0.997175
+        },
+        {
+          "word": ".",
+          "start": 140.6,
+          "end": 140.96,
+          "confidence": 0.929895
+        },
+        {
+          "word": "[_TT_1148]",
+          "start": 140.96,
+          "end": 140.96,
+          "confidence": 0.423378
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "start": 141.52,
+      "end": 143.44,
+      "text": "I won't let anyone hurt her.",
+      "words": [
+        {
+          "word": " I",
+          "start": 141.52,
+          "end": 141.52,
+          "confidence": 0.975699
+        },
+        {
+          "word": " won",
+          "start": 141.52,
+          "end": 141.52,
+          "confidence": 0.998323
+        },
+        {
+          "word": "'t",
+          "start": 141.52,
+          "end": 141.53,
+          "confidence": 0.999897
+        },
+        {
+          "word": " let",
+          "start": 141.53,
+          "end": 141.82,
+          "confidence": 0.999758
+        },
+        {
+          "word": " anyone",
+          "start": 141.82,
+          "end": 142.37,
+          "confidence": 0.986897
+        },
+        {
+          "word": " hurt",
+          "start": 142.43,
+          "end": 142.8,
+          "confidence": 0.997948
+        },
+        {
+          "word": " her",
+          "start": 142.8,
+          "end": 143.09,
+          "confidence": 0.999697
+        },
+        {
+          "word": ".",
+          "start": 143.09,
+          "end": 143.44,
+          "confidence": 0.994951
+        },
+        {
+          "word": "[_TT_1272]",
+          "start": 143.44,
+          "end": 143.44,
+          "confidence": 0.331773
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 143.64,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "auto",
+    "backend": "metal",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "gpu",
+        "log": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/015_138183322_15/whisper_gpu.log",
+        "status": "ok",
+        "backend": "metal",
+        "elapsed_s": 2.484
+      }
+    ],
+    "elapsed_s": 2.484
+  },
+  "cache_identity": {
+    "schema": 2,
+    "source": {
+      "path": "/Users/pengman/Movies/daughter mobo/138183322_15.mp4",
+      "size": 28639858,
+      "mtime_ns": 1793866288721173708,
+      "sample_sha256": "7bbacde46fea8c2fa5be69c9b0ebf954c0eb49035c0bdfb2b9862540b865a0d5"
+    },
+    "model": {
+      "path": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+      "size": 147964211,
+      "mtime_ns": 1787630086693319791,
+      "sample_sha256": "dca827a230813d340b9f0083d39f515f8401ccef1cf9a72b37e51868e5ca9e03"
+    },
+    "language": "en",
+    "device": "auto",
+    "threads": 8
+  },
+  "source": {
+    "episode": 15,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_15.mp4",
+    "size": 28639858,
+    "mtime_ns": 1793866288721173708,
+    "duration": 143.64,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  "reuse_provenance": {
+    "path": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/015_138183322_15/timeline_segments.json",
+    "sha256": "dadab7aaf9561f2cc3e8b3ed31ac73c9110deac3cde85c288ae68b03400d8b39",
+    "identity_verified": true,
+    "verification": "resolved path/stat plus beginning-middle-end 64KiB samples; not full-file cryptographic proof"
+  }
+}

@@ -1,0 +1,2061 @@
+{
+  "text": "[Intro Music] Eva, I just couldn't stand watching the women I love be forced to marry someone they don't- Kane! You nearly killed him! He only did it because he loves us! You cold-blooded monster! He struck first. Under Pac Law, attempting to murder the future alpha is a crime worthy of death. [Coughing] Through the Pac Law, you touched him. Now you'll answer to all five of us! [Intro Music] Stop! Have you all lost your minds? You just attacked the future alpha. Five against one. All for some rogue? [Coughing] I'm sorry father, but rogue or not, we only love Seth to hell with the mate bond. To me, there's only one mate, Seth. Exactly! You want us to marry Kane? Not happening! Anyone who tries to stop us from being with Seth today will regret it! You fools! How dare you? Another word, and I'll banish you all from this pack. You'll die as Rose! [Gasping] So be it. I still choose Seth. Me too! I choose Seth! Save it. I won't choose any of you as my mate. What? I, Caden Stormborn of the Black Fang pack, reject all five of you as my mates. [Gasping] Shit! He's actually rejecting us as his mates!",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 17.0,
+      "text": "[Intro Music]",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.779148
+        },
+        {
+          "word": " [",
+          "start": 0.05,
+          "end": 1.42,
+          "confidence": 0.205564
+        },
+        {
+          "word": "Int",
+          "start": 1.42,
+          "end": 5.66,
+          "confidence": 0.0352476
+        },
+        {
+          "word": "ro",
+          "start": 5.66,
+          "end": 8.48,
+          "confidence": 0.431541
+        },
+        {
+          "word": " Music",
+          "start": 8.48,
+          "end": 15.55,
+          "confidence": 0.234715
+        },
+        {
+          "word": "]",
+          "start": 15.55,
+          "end": 16.99,
+          "confidence": 0.926199
+        },
+        {
+          "word": "[_TT_850]",
+          "start": 17.0,
+          "end": 17.0,
+          "confidence": 0.0186353
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 17.0,
+      "end": 23.48,
+      "text": "Eva, I just couldn't stand watching the women I love be forced to marry someone they don't-",
+      "words": [
+        {
+          "word": " Eva",
+          "start": 17.05,
+          "end": 18.0,
+          "confidence": 0.604964
+        },
+        {
+          "word": ",",
+          "start": 18.0,
+          "end": 18.17,
+          "confidence": 0.283367
+        },
+        {
+          "word": " I",
+          "start": 18.18,
+          "end": 18.27,
+          "confidence": 0.899321
+        },
+        {
+          "word": " just",
+          "start": 18.27,
+          "end": 18.64,
+          "confidence": 0.987722
+        },
+        {
+          "word": " couldn",
+          "start": 18.64,
+          "end": 19.19,
+          "confidence": 0.819458
+        },
+        {
+          "word": "'t",
+          "start": 19.19,
+          "end": 19.37,
+          "confidence": 0.997107
+        },
+        {
+          "word": " stand",
+          "start": 19.37,
+          "end": 19.82,
+          "confidence": 0.990913
+        },
+        {
+          "word": " watching",
+          "start": 19.83,
+          "end": 20.57,
+          "confidence": 0.982709
+        },
+        {
+          "word": " the",
+          "start": 20.57,
+          "end": 20.84,
+          "confidence": 0.981736
+        },
+        {
+          "word": " women",
+          "start": 20.84,
+          "end": 21.3,
+          "confidence": 0.893629
+        },
+        {
+          "word": " I",
+          "start": 21.3,
+          "end": 21.39,
+          "confidence": 0.9815
+        },
+        {
+          "word": " love",
+          "start": 21.39,
+          "end": 21.8,
+          "confidence": 0.978863
+        },
+        {
+          "word": " be",
+          "start": 21.8,
+          "end": 21.92,
+          "confidence": 0.663206
+        },
+        {
+          "word": " forced",
+          "start": 21.92,
+          "end": 22.2,
+          "confidence": 0.837431
+        },
+        {
+          "word": " to",
+          "start": 22.21,
+          "end": 22.31,
+          "confidence": 0.989936
+        },
+        {
+          "word": " marry",
+          "start": 22.31,
+          "end": 22.55,
+          "confidence": 0.993238
+        },
+        {
+          "word": " someone",
+          "start": 22.55,
+          "end": 22.89,
+          "confidence": 0.984895
+        },
+        {
+          "word": " they",
+          "start": 22.89,
+          "end": 23.11,
+          "confidence": 0.980365
+        },
+        {
+          "word": " don",
+          "start": 23.11,
+          "end": 23.33,
+          "confidence": 0.920491
+        },
+        {
+          "word": "'t",
+          "start": 23.33,
+          "end": 23.48,
+          "confidence": 0.994822
+        },
+        {
+          "word": "-",
+          "start": 23.48,
+          "end": 23.48,
+          "confidence": 0.285882
+        },
+        {
+          "word": "[_TT_1174]",
+          "start": 23.48,
+          "end": 23.48,
+          "confidence": 0.0578341
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 23.48,
+      "end": 29.4,
+      "text": "Kane! You nearly killed him! He only did it because he loves us! You cold-blooded monster!",
+      "words": [
+        {
+          "word": " Kane",
+          "start": 23.52,
+          "end": 24.04,
+          "confidence": 0.355231
+        },
+        {
+          "word": "!",
+          "start": 24.08,
+          "end": 24.48,
+          "confidence": 0.631355
+        },
+        {
+          "word": " You",
+          "start": 24.48,
+          "end": 24.64,
+          "confidence": 0.729501
+        },
+        {
+          "word": " nearly",
+          "start": 24.64,
+          "end": 24.95,
+          "confidence": 0.995317
+        },
+        {
+          "word": " killed",
+          "start": 24.95,
+          "end": 25.26,
+          "confidence": 0.996527
+        },
+        {
+          "word": " him",
+          "start": 25.26,
+          "end": 25.42,
+          "confidence": 0.997826
+        },
+        {
+          "word": "!",
+          "start": 25.42,
+          "end": 25.6,
+          "confidence": 0.800558
+        },
+        {
+          "word": " He",
+          "start": 25.6,
+          "end": 25.72,
+          "confidence": 0.6763
+        },
+        {
+          "word": " only",
+          "start": 25.72,
+          "end": 25.97,
+          "confidence": 0.98122
+        },
+        {
+          "word": " did",
+          "start": 25.97,
+          "end": 26.16,
+          "confidence": 0.995262
+        },
+        {
+          "word": " it",
+          "start": 26.16,
+          "end": 26.28,
+          "confidence": 0.990488
+        },
+        {
+          "word": " because",
+          "start": 26.28,
+          "end": 26.72,
+          "confidence": 0.959831
+        },
+        {
+          "word": " he",
+          "start": 26.72,
+          "end": 26.84,
+          "confidence": 0.991021
+        },
+        {
+          "word": " loves",
+          "start": 26.84,
+          "end": 27.15,
+          "confidence": 0.971201
+        },
+        {
+          "word": " us",
+          "start": 27.15,
+          "end": 27.27,
+          "confidence": 0.999472
+        },
+        {
+          "word": "!",
+          "start": 27.27,
+          "end": 27.5,
+          "confidence": 0.837558
+        },
+        {
+          "word": " You",
+          "start": 27.5,
+          "end": 27.71,
+          "confidence": 0.689517
+        },
+        {
+          "word": " cold",
+          "start": 27.72,
+          "end": 28.02,
+          "confidence": 0.97939
+        },
+        {
+          "word": "-",
+          "start": 28.02,
+          "end": 28.09,
+          "confidence": 0.745535
+        },
+        {
+          "word": "blooded",
+          "start": 28.09,
+          "end": 28.62,
+          "confidence": 0.991304
+        },
+        {
+          "word": " monster",
+          "start": 28.62,
+          "end": 29.15,
+          "confidence": 0.990865
+        },
+        {
+          "word": "!",
+          "start": 29.15,
+          "end": 29.4,
+          "confidence": 0.950207
+        },
+        {
+          "word": "[_TT_1470]",
+          "start": 29.4,
+          "end": 29.4,
+          "confidence": 0.0840031
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 29.4,
+      "end": 37.4,
+      "text": "He struck first. Under Pac Law, attempting to murder the future alpha is a crime worthy of death.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 29.4,
+          "end": 29.4,
+          "confidence": 0.999994
+        },
+        {
+          "word": " He",
+          "start": 29.44,
+          "end": 29.57,
+          "confidence": 0.926335
+        },
+        {
+          "word": " struck",
+          "start": 29.57,
+          "end": 30.09,
+          "confidence": 0.980763
+        },
+        {
+          "word": " first",
+          "start": 30.09,
+          "end": 30.52,
+          "confidence": 0.987468
+        },
+        {
+          "word": ".",
+          "start": 30.52,
+          "end": 30.8,
+          "confidence": 0.510135
+        },
+        {
+          "word": " Under",
+          "start": 30.8,
+          "end": 31.17,
+          "confidence": 0.95462
+        },
+        {
+          "word": " Pac",
+          "start": 31.17,
+          "end": 31.39,
+          "confidence": 0.422217
+        },
+        {
+          "word": " Law",
+          "start": 31.39,
+          "end": 31.6,
+          "confidence": 0.264979
+        },
+        {
+          "word": ",",
+          "start": 31.61,
+          "end": 31.76,
+          "confidence": 0.641539
+        },
+        {
+          "word": " attempting",
+          "start": 31.76,
+          "end": 32.51,
+          "confidence": 0.989674
+        },
+        {
+          "word": " to",
+          "start": 32.51,
+          "end": 32.66,
+          "confidence": 0.99564
+        },
+        {
+          "word": " murder",
+          "start": 32.66,
+          "end": 33.11,
+          "confidence": 0.997884
+        },
+        {
+          "word": " the",
+          "start": 33.12,
+          "end": 33.33,
+          "confidence": 0.98824
+        },
+        {
+          "word": " future",
+          "start": 33.33,
+          "end": 33.78,
+          "confidence": 0.949946
+        },
+        {
+          "word": " alpha",
+          "start": 33.78,
+          "end": 34.2,
+          "confidence": 0.635278
+        },
+        {
+          "word": " is",
+          "start": 34.2,
+          "end": 34.36,
+          "confidence": 0.844594
+        },
+        {
+          "word": " a",
+          "start": 34.36,
+          "end": 34.43,
+          "confidence": 0.99601
+        },
+        {
+          "word": " crime",
+          "start": 34.44,
+          "end": 34.82,
+          "confidence": 0.99558
+        },
+        {
+          "word": " worthy",
+          "start": 34.83,
+          "end": 35.32,
+          "confidence": 0.988817
+        },
+        {
+          "word": " of",
+          "start": 35.32,
+          "end": 35.62,
+          "confidence": 0.954698
+        },
+        {
+          "word": " death",
+          "start": 35.62,
+          "end": 36.4,
+          "confidence": 0.989328
+        },
+        {
+          "word": ".",
+          "start": 36.4,
+          "end": 37.4,
+          "confidence": 0.866908
+        },
+        {
+          "word": "[_TT_400]",
+          "start": 37.4,
+          "end": 37.4,
+          "confidence": 0.0530936
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 37.4,
+      "end": 40.4,
+      "text": "[Coughing]",
+      "words": [
+        {
+          "word": " [",
+          "start": 37.44,
+          "end": 37.7,
+          "confidence": 0.975878
+        },
+        {
+          "word": "C",
+          "start": 37.7,
+          "end": 37.97,
+          "confidence": 0.299217
+        },
+        {
+          "word": "ough",
+          "start": 38.0,
+          "end": 39.17,
+          "confidence": 0.922046
+        },
+        {
+          "word": "ing",
+          "start": 39.17,
+          "end": 40.07,
+          "confidence": 0.831571
+        },
+        {
+          "word": "]",
+          "start": 40.07,
+          "end": 40.4,
+          "confidence": 0.904326
+        },
+        {
+          "word": "[_TT_550]",
+          "start": 40.4,
+          "end": 40.4,
+          "confidence": 0.48076
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 40.4,
+      "end": 46.4,
+      "text": "Through the Pac Law, you touched him. Now you'll answer to all five of us!",
+      "words": [
+        {
+          "word": " Through",
+          "start": 40.44,
+          "end": 41.01,
+          "confidence": 0.575492
+        },
+        {
+          "word": " the",
+          "start": 41.01,
+          "end": 41.27,
+          "confidence": 0.983173
+        },
+        {
+          "word": " Pac",
+          "start": 41.27,
+          "end": 41.53,
+          "confidence": 0.974517
+        },
+        {
+          "word": " Law",
+          "start": 41.53,
+          "end": 41.79,
+          "confidence": 0.949814
+        },
+        {
+          "word": ",",
+          "start": 41.79,
+          "end": 41.96,
+          "confidence": 0.5798
+        },
+        {
+          "word": " you",
+          "start": 41.96,
+          "end": 42.22,
+          "confidence": 0.983457
+        },
+        {
+          "word": " touched",
+          "start": 42.22,
+          "end": 42.83,
+          "confidence": 0.990546
+        },
+        {
+          "word": " him",
+          "start": 42.83,
+          "end": 43.09,
+          "confidence": 0.996605
+        },
+        {
+          "word": ".",
+          "start": 43.09,
+          "end": 43.4,
+          "confidence": 0.326395
+        },
+        {
+          "word": " Now",
+          "start": 43.4,
+          "end": 43.68,
+          "confidence": 0.922022
+        },
+        {
+          "word": " you",
+          "start": 43.69,
+          "end": 43.98,
+          "confidence": 0.774018
+        },
+        {
+          "word": "'ll",
+          "start": 43.98,
+          "end": 44.26,
+          "confidence": 0.675211
+        },
+        {
+          "word": " answer",
+          "start": 44.26,
+          "end": 44.84,
+          "confidence": 0.999035
+        },
+        {
+          "word": " to",
+          "start": 44.84,
+          "end": 45.03,
+          "confidence": 0.988574
+        },
+        {
+          "word": " all",
+          "start": 45.03,
+          "end": 45.32,
+          "confidence": 0.705279
+        },
+        {
+          "word": " five",
+          "start": 45.32,
+          "end": 45.7,
+          "confidence": 0.659728
+        },
+        {
+          "word": " of",
+          "start": 45.7,
+          "end": 45.89,
+          "confidence": 0.998972
+        },
+        {
+          "word": " us",
+          "start": 45.89,
+          "end": 46.08,
+          "confidence": 0.998868
+        },
+        {
+          "word": "!",
+          "start": 46.08,
+          "end": 46.4,
+          "confidence": 0.925203
+        },
+        {
+          "word": "[_TT_850]",
+          "start": 46.4,
+          "end": 46.4,
+          "confidence": 0.643625
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 46.4,
+      "end": 63.4,
+      "text": "[Intro Music]",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 46.4,
+          "end": 46.4,
+          "confidence": 0.999942
+        },
+        {
+          "word": " [",
+          "start": 46.45,
+          "end": 47.82,
+          "confidence": 0.946161
+        },
+        {
+          "word": "Int",
+          "start": 47.82,
+          "end": 52.06,
+          "confidence": 0.0474637
+        },
+        {
+          "word": "ro",
+          "start": 52.06,
+          "end": 54.88,
+          "confidence": 0.766811
+        },
+        {
+          "word": " Music",
+          "start": 54.88,
+          "end": 61.95,
+          "confidence": 0.913144
+        },
+        {
+          "word": "]",
+          "start": 61.95,
+          "end": 63.39,
+          "confidence": 0.986678
+        },
+        {
+          "word": "[_TT_850]",
+          "start": 63.4,
+          "end": 63.4,
+          "confidence": 0.811506
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 63.4,
+      "end": 72.4,
+      "text": "Stop! Have you all lost your minds? You just attacked the future alpha. Five against one. All for some rogue?",
+      "words": [
+        {
+          "word": " Stop",
+          "start": 63.44,
+          "end": 63.96,
+          "confidence": 0.899129
+        },
+        {
+          "word": "!",
+          "start": 64.0,
+          "end": 64.4,
+          "confidence": 0.918334
+        },
+        {
+          "word": " Have",
+          "start": 64.4,
+          "end": 64.7,
+          "confidence": 0.971964
+        },
+        {
+          "word": " you",
+          "start": 64.7,
+          "end": 64.93,
+          "confidence": 0.996879
+        },
+        {
+          "word": " all",
+          "start": 64.93,
+          "end": 65.16,
+          "confidence": 0.988457
+        },
+        {
+          "word": " lost",
+          "start": 65.16,
+          "end": 65.46,
+          "confidence": 0.996352
+        },
+        {
+          "word": " your",
+          "start": 65.46,
+          "end": 65.76,
+          "confidence": 0.995306
+        },
+        {
+          "word": " minds",
+          "start": 65.76,
+          "end": 66.14,
+          "confidence": 0.673436
+        },
+        {
+          "word": "?",
+          "start": 66.14,
+          "end": 66.4,
+          "confidence": 0.774381
+        },
+        {
+          "word": " You",
+          "start": 66.4,
+          "end": 66.58,
+          "confidence": 0.742564
+        },
+        {
+          "word": " just",
+          "start": 66.58,
+          "end": 66.83,
+          "confidence": 0.934623
+        },
+        {
+          "word": " attacked",
+          "start": 66.83,
+          "end": 67.32,
+          "confidence": 0.975984
+        },
+        {
+          "word": " the",
+          "start": 67.32,
+          "end": 67.5,
+          "confidence": 0.993758
+        },
+        {
+          "word": " future",
+          "start": 67.5,
+          "end": 67.87,
+          "confidence": 0.987892
+        },
+        {
+          "word": " alpha",
+          "start": 67.87,
+          "end": 68.18,
+          "confidence": 0.990703
+        },
+        {
+          "word": ".",
+          "start": 68.18,
+          "end": 68.4,
+          "confidence": 0.261699
+        },
+        {
+          "word": " Five",
+          "start": 68.4,
+          "end": 68.87,
+          "confidence": 0.514647
+        },
+        {
+          "word": " against",
+          "start": 68.87,
+          "end": 69.69,
+          "confidence": 0.991728
+        },
+        {
+          "word": " one",
+          "start": 69.69,
+          "end": 70.03,
+          "confidence": 0.984123
+        },
+        {
+          "word": ".",
+          "start": 70.04,
+          "end": 70.4,
+          "confidence": 0.520428
+        },
+        {
+          "word": " All",
+          "start": 70.4,
+          "end": 70.73,
+          "confidence": 0.7245
+        },
+        {
+          "word": " for",
+          "start": 70.73,
+          "end": 71.06,
+          "confidence": 0.98121
+        },
+        {
+          "word": " some",
+          "start": 71.06,
+          "end": 71.49,
+          "confidence": 0.993635
+        },
+        {
+          "word": " rogue",
+          "start": 71.5,
+          "end": 72.05,
+          "confidence": 0.695208
+        },
+        {
+          "word": "?",
+          "start": 72.05,
+          "end": 72.4,
+          "confidence": 0.616999
+        },
+        {
+          "word": "[_TT_1300]",
+          "start": 72.4,
+          "end": 72.4,
+          "confidence": 0.335191
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 72.4,
+      "end": 78.4,
+      "text": "[Coughing]",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 72.4,
+          "end": 72.4,
+          "confidence": 0.999996
+        },
+        {
+          "word": " [",
+          "start": 72.44,
+          "end": 72.99,
+          "confidence": 0.947711
+        },
+        {
+          "word": "C",
+          "start": 73.0,
+          "end": 73.59,
+          "confidence": 0.259642
+        },
+        {
+          "word": "ough",
+          "start": 73.59,
+          "end": 75.95,
+          "confidence": 0.992771
+        },
+        {
+          "word": "ing",
+          "start": 76.03,
+          "end": 77.77,
+          "confidence": 0.967744
+        },
+        {
+          "word": "]",
+          "start": 77.77,
+          "end": 78.4,
+          "confidence": 0.966851
+        },
+        {
+          "word": "[_TT_300]",
+          "start": 78.4,
+          "end": 78.4,
+          "confidence": 0.839876
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 78.4,
+      "end": 85.4,
+      "text": "I'm sorry father, but rogue or not, we only love Seth to hell with the mate bond.",
+      "words": [
+        {
+          "word": " I",
+          "start": 78.44,
+          "end": 78.49,
+          "confidence": 0.98708
+        },
+        {
+          "word": "'m",
+          "start": 78.49,
+          "end": 78.68,
+          "confidence": 0.993866
+        },
+        {
+          "word": " sorry",
+          "start": 78.68,
+          "end": 79.16,
+          "confidence": 0.995533
+        },
+        {
+          "word": " father",
+          "start": 79.16,
+          "end": 79.74,
+          "confidence": 0.720878
+        },
+        {
+          "word": ",",
+          "start": 79.74,
+          "end": 79.93,
+          "confidence": 0.684492
+        },
+        {
+          "word": " but",
+          "start": 79.93,
+          "end": 80.22,
+          "confidence": 0.986233
+        },
+        {
+          "word": " rogue",
+          "start": 80.22,
+          "end": 80.7,
+          "confidence": 0.763507
+        },
+        {
+          "word": " or",
+          "start": 80.7,
+          "end": 80.89,
+          "confidence": 0.866774
+        },
+        {
+          "word": " not",
+          "start": 80.89,
+          "end": 81.17,
+          "confidence": 0.994917
+        },
+        {
+          "word": ",",
+          "start": 81.18,
+          "end": 81.4,
+          "confidence": 0.570804
+        },
+        {
+          "word": " we",
+          "start": 81.4,
+          "end": 81.57,
+          "confidence": 0.975041
+        },
+        {
+          "word": " only",
+          "start": 81.57,
+          "end": 81.91,
+          "confidence": 0.995697
+        },
+        {
+          "word": " love",
+          "start": 81.92,
+          "end": 82.25,
+          "confidence": 0.903261
+        },
+        {
+          "word": " Seth",
+          "start": 82.25,
+          "end": 82.59,
+          "confidence": 0.98114
+        },
+        {
+          "word": " to",
+          "start": 82.6,
+          "end": 82.76,
+          "confidence": 0.492931
+        },
+        {
+          "word": " hell",
+          "start": 82.76,
+          "end": 83.1,
+          "confidence": 0.966116
+        },
+        {
+          "word": " with",
+          "start": 83.1,
+          "end": 83.43,
+          "confidence": 0.997267
+        },
+        {
+          "word": " the",
+          "start": 83.44,
+          "end": 83.69,
+          "confidence": 0.99159
+        },
+        {
+          "word": " mate",
+          "start": 83.69,
+          "end": 84.03,
+          "confidence": 0.858389
+        },
+        {
+          "word": " bond",
+          "start": 84.03,
+          "end": 84.4,
+          "confidence": 0.880311
+        },
+        {
+          "word": ".",
+          "start": 84.4,
+          "end": 85.4,
+          "confidence": 0.639412
+        },
+        {
+          "word": "[_TT_650]",
+          "start": 85.4,
+          "end": 85.4,
+          "confidence": 0.446874
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 85.4,
+      "end": 91.4,
+      "text": "To me, there's only one mate, Seth.",
+      "words": [
+        {
+          "word": " To",
+          "start": 85.44,
+          "end": 85.76,
+          "confidence": 0.940268
+        },
+        {
+          "word": " me",
+          "start": 85.76,
+          "end": 86.12,
+          "confidence": 0.999192
+        },
+        {
+          "word": ",",
+          "start": 86.12,
+          "end": 86.48,
+          "confidence": 0.639963
+        },
+        {
+          "word": " there",
+          "start": 86.48,
+          "end": 87.38,
+          "confidence": 0.983982
+        },
+        {
+          "word": "'s",
+          "start": 87.38,
+          "end": 87.74,
+          "confidence": 0.984226
+        },
+        {
+          "word": " only",
+          "start": 87.74,
+          "end": 88.46,
+          "confidence": 0.998121
+        },
+        {
+          "word": " one",
+          "start": 88.46,
+          "end": 89.0,
+          "confidence": 0.997562
+        },
+        {
+          "word": " mate",
+          "start": 89.03,
+          "end": 89.72,
+          "confidence": 0.993068
+        },
+        {
+          "word": ",",
+          "start": 89.72,
+          "end": 90.07,
+          "confidence": 0.702253
+        },
+        {
+          "word": " Seth",
+          "start": 90.07,
+          "end": 90.79,
+          "confidence": 0.995297
+        },
+        {
+          "word": ".",
+          "start": 90.8,
+          "end": 91.4,
+          "confidence": 0.959261
+        },
+        {
+          "word": "[_TT_950]",
+          "start": 91.4,
+          "end": 91.4,
+          "confidence": 0.513128
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 91.4,
+      "end": 98.4,
+      "text": "Exactly! You want us to marry Kane? Not happening! Anyone who tries to stop us from being with Seth today will regret it!",
+      "words": [
+        {
+          "word": " Exactly",
+          "start": 91.44,
+          "end": 91.97,
+          "confidence": 0.936309
+        },
+        {
+          "word": "!",
+          "start": 92.0,
+          "end": 92.22,
+          "confidence": 0.488745
+        },
+        {
+          "word": " You",
+          "start": 92.22,
+          "end": 92.47,
+          "confidence": 0.989581
+        },
+        {
+          "word": " want",
+          "start": 92.47,
+          "end": 92.8,
+          "confidence": 0.993959
+        },
+        {
+          "word": " us",
+          "start": 92.8,
+          "end": 92.96,
+          "confidence": 0.998563
+        },
+        {
+          "word": " to",
+          "start": 92.96,
+          "end": 93.12,
+          "confidence": 0.998664
+        },
+        {
+          "word": " marry",
+          "start": 93.12,
+          "end": 93.53,
+          "confidence": 0.998601
+        },
+        {
+          "word": " Kane",
+          "start": 93.53,
+          "end": 93.86,
+          "confidence": 0.978846
+        },
+        {
+          "word": "?",
+          "start": 93.86,
+          "end": 94.1,
+          "confidence": 0.8895
+        },
+        {
+          "word": " Not",
+          "start": 94.1,
+          "end": 94.35,
+          "confidence": 0.99081
+        },
+        {
+          "word": " happening",
+          "start": 94.35,
+          "end": 95.09,
+          "confidence": 0.994757
+        },
+        {
+          "word": "!",
+          "start": 95.09,
+          "end": 95.4,
+          "confidence": 0.676496
+        },
+        {
+          "word": " Anyone",
+          "start": 95.4,
+          "end": 95.67,
+          "confidence": 0.485945
+        },
+        {
+          "word": " who",
+          "start": 95.67,
+          "end": 95.8,
+          "confidence": 0.995178
+        },
+        {
+          "word": " tries",
+          "start": 95.8,
+          "end": 96.02,
+          "confidence": 0.996721
+        },
+        {
+          "word": " to",
+          "start": 96.02,
+          "end": 96.11,
+          "confidence": 0.997255
+        },
+        {
+          "word": " stop",
+          "start": 96.11,
+          "end": 96.29,
+          "confidence": 0.991488
+        },
+        {
+          "word": " us",
+          "start": 96.29,
+          "end": 96.4,
+          "confidence": 0.994541
+        },
+        {
+          "word": " from",
+          "start": 96.4,
+          "end": 96.63,
+          "confidence": 0.978819
+        },
+        {
+          "word": " being",
+          "start": 96.63,
+          "end": 96.92,
+          "confidence": 0.993743
+        },
+        {
+          "word": " with",
+          "start": 96.92,
+          "end": 97.15,
+          "confidence": 0.98066
+        },
+        {
+          "word": " Seth",
+          "start": 97.15,
+          "end": 97.4,
+          "confidence": 0.990384
+        },
+        {
+          "word": " today",
+          "start": 97.4,
+          "end": 97.65,
+          "confidence": 0.944885
+        },
+        {
+          "word": " will",
+          "start": 97.65,
+          "end": 97.85,
+          "confidence": 0.974204
+        },
+        {
+          "word": " regret",
+          "start": 97.85,
+          "end": 98.14,
+          "confidence": 0.982662
+        },
+        {
+          "word": " it",
+          "start": 98.14,
+          "end": 98.24,
+          "confidence": 0.998119
+        },
+        {
+          "word": "!",
+          "start": 98.24,
+          "end": 98.4,
+          "confidence": 0.697649
+        },
+        {
+          "word": "[_TT_1300]",
+          "start": 98.4,
+          "end": 98.4,
+          "confidence": 0.660524
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 98.4,
+      "end": 107.4,
+      "text": "You fools! How dare you? Another word, and I'll banish you all from this pack. You'll die as Rose!",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 98.4,
+          "end": 98.4,
+          "confidence": 0.999998
+        },
+        {
+          "word": " You",
+          "start": 98.44,
+          "end": 98.69,
+          "confidence": 0.975919
+        },
+        {
+          "word": " fools",
+          "start": 98.69,
+          "end": 99.18,
+          "confidence": 0.948009
+        },
+        {
+          "word": "!",
+          "start": 99.18,
+          "end": 99.47,
+          "confidence": 0.791399
+        },
+        {
+          "word": " How",
+          "start": 99.47,
+          "end": 99.76,
+          "confidence": 0.993887
+        },
+        {
+          "word": " dare",
+          "start": 99.76,
+          "end": 100.15,
+          "confidence": 0.999832
+        },
+        {
+          "word": " you",
+          "start": 100.15,
+          "end": 100.44,
+          "confidence": 0.998671
+        },
+        {
+          "word": "?",
+          "start": 100.44,
+          "end": 100.72,
+          "confidence": 0.39088
+        },
+        {
+          "word": " Another",
+          "start": 100.72,
+          "end": 101.39,
+          "confidence": 0.987496
+        },
+        {
+          "word": " word",
+          "start": 101.42,
+          "end": 101.8,
+          "confidence": 0.997156
+        },
+        {
+          "word": ",",
+          "start": 101.8,
+          "end": 101.99,
+          "confidence": 0.439544
+        },
+        {
+          "word": " and",
+          "start": 102.01,
+          "end": 102.28,
+          "confidence": 0.98923
+        },
+        {
+          "word": " I",
+          "start": 102.28,
+          "end": 102.37,
+          "confidence": 0.985276
+        },
+        {
+          "word": "'ll",
+          "start": 102.37,
+          "end": 102.66,
+          "confidence": 0.98769
+        },
+        {
+          "word": " ban",
+          "start": 102.66,
+          "end": 102.95,
+          "confidence": 0.991042
+        },
+        {
+          "word": "ish",
+          "start": 102.95,
+          "end": 103.24,
+          "confidence": 0.992581
+        },
+        {
+          "word": " you",
+          "start": 103.24,
+          "end": 103.53,
+          "confidence": 0.995342
+        },
+        {
+          "word": " all",
+          "start": 103.53,
+          "end": 103.82,
+          "confidence": 0.980049
+        },
+        {
+          "word": " from",
+          "start": 103.82,
+          "end": 104.21,
+          "confidence": 0.995634
+        },
+        {
+          "word": " this",
+          "start": 104.21,
+          "end": 104.6,
+          "confidence": 0.997103
+        },
+        {
+          "word": " pack",
+          "start": 104.6,
+          "end": 104.98,
+          "confidence": 0.574593
+        },
+        {
+          "word": ".",
+          "start": 104.99,
+          "end": 105.4,
+          "confidence": 0.47141
+        },
+        {
+          "word": " You",
+          "start": 105.4,
+          "end": 105.73,
+          "confidence": 0.972324
+        },
+        {
+          "word": "'ll",
+          "start": 105.73,
+          "end": 106.06,
+          "confidence": 0.988325
+        },
+        {
+          "word": " die",
+          "start": 106.06,
+          "end": 106.39,
+          "confidence": 0.997078
+        },
+        {
+          "word": " as",
+          "start": 106.39,
+          "end": 106.61,
+          "confidence": 0.99827
+        },
+        {
+          "word": " Rose",
+          "start": 106.61,
+          "end": 107.05,
+          "confidence": 0.448116
+        },
+        {
+          "word": "!",
+          "start": 107.05,
+          "end": 107.4,
+          "confidence": 0.861865
+        },
+        {
+          "word": "[_TT_450]",
+          "start": 107.4,
+          "end": 107.4,
+          "confidence": 0.368947
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 107.4,
+      "end": 110.4,
+      "text": "[Gasping]",
+      "words": [
+        {
+          "word": " [",
+          "start": 107.44,
+          "end": 107.73,
+          "confidence": 0.965504
+        },
+        {
+          "word": "G",
+          "start": 107.73,
+          "end": 108.06,
+          "confidence": 0.275956
+        },
+        {
+          "word": "asp",
+          "start": 108.06,
+          "end": 109.05,
+          "confidence": 0.965587
+        },
+        {
+          "word": "ing",
+          "start": 109.05,
+          "end": 109.97,
+          "confidence": 0.72208
+        },
+        {
+          "word": "]",
+          "start": 110.04,
+          "end": 110.4,
+          "confidence": 0.972663
+        },
+        {
+          "word": "[_TT_600]",
+          "start": 110.4,
+          "end": 110.4,
+          "confidence": 0.835841
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 110.4,
+      "end": 116.4,
+      "text": "So be it. I still choose Seth. Me too! I choose Seth!",
+      "words": [
+        {
+          "word": " So",
+          "start": 110.44,
+          "end": 110.61,
+          "confidence": 0.956385
+        },
+        {
+          "word": " be",
+          "start": 110.61,
+          "end": 110.82,
+          "confidence": 0.975154
+        },
+        {
+          "word": " it",
+          "start": 110.82,
+          "end": 111.03,
+          "confidence": 0.99822
+        },
+        {
+          "word": ".",
+          "start": 111.03,
+          "end": 111.35,
+          "confidence": 0.579785
+        },
+        {
+          "word": " I",
+          "start": 111.35,
+          "end": 111.45,
+          "confidence": 0.988095
+        },
+        {
+          "word": " still",
+          "start": 111.45,
+          "end": 111.97,
+          "confidence": 0.997075
+        },
+        {
+          "word": " choose",
+          "start": 111.98,
+          "end": 112.62,
+          "confidence": 0.92922
+        },
+        {
+          "word": " Seth",
+          "start": 112.62,
+          "end": 113.02,
+          "confidence": 0.985056
+        },
+        {
+          "word": ".",
+          "start": 113.04,
+          "end": 113.4,
+          "confidence": 0.945056
+        },
+        {
+          "word": " Me",
+          "start": 113.4,
+          "end": 113.65,
+          "confidence": 0.852948
+        },
+        {
+          "word": " too",
+          "start": 113.65,
+          "end": 114.02,
+          "confidence": 0.938156
+        },
+        {
+          "word": "!",
+          "start": 114.02,
+          "end": 114.4,
+          "confidence": 0.587901
+        },
+        {
+          "word": " I",
+          "start": 114.4,
+          "end": 114.54,
+          "confidence": 0.939017
+        },
+        {
+          "word": " choose",
+          "start": 114.54,
+          "end": 115.39,
+          "confidence": 0.993504
+        },
+        {
+          "word": " Seth",
+          "start": 115.39,
+          "end": 115.96,
+          "confidence": 0.979768
+        },
+        {
+          "word": "!",
+          "start": 115.96,
+          "end": 116.4,
+          "confidence": 0.923342
+        },
+        {
+          "word": "[_TT_900]",
+          "start": 116.4,
+          "end": 116.4,
+          "confidence": 0.602097
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 116.4,
+      "end": 122.4,
+      "text": "Save it. I won't choose any of you as my mate. What?",
+      "words": [
+        {
+          "word": " Save",
+          "start": 116.44,
+          "end": 116.79,
+          "confidence": 0.752446
+        },
+        {
+          "word": " it",
+          "start": 116.79,
+          "end": 116.97,
+          "confidence": 0.997699
+        },
+        {
+          "word": ".",
+          "start": 117.0,
+          "end": 117.28,
+          "confidence": 0.663779
+        },
+        {
+          "word": " I",
+          "start": 117.28,
+          "end": 117.38,
+          "confidence": 0.99482
+        },
+        {
+          "word": " won",
+          "start": 117.38,
+          "end": 117.68,
+          "confidence": 0.996155
+        },
+        {
+          "word": "'t",
+          "start": 117.68,
+          "end": 117.87,
+          "confidence": 0.999607
+        },
+        {
+          "word": " choose",
+          "start": 117.87,
+          "end": 118.46,
+          "confidence": 0.989931
+        },
+        {
+          "word": " any",
+          "start": 118.46,
+          "end": 118.76,
+          "confidence": 0.997324
+        },
+        {
+          "word": " of",
+          "start": 118.76,
+          "end": 118.96,
+          "confidence": 0.997042
+        },
+        {
+          "word": " you",
+          "start": 118.96,
+          "end": 119.26,
+          "confidence": 0.993013
+        },
+        {
+          "word": " as",
+          "start": 119.26,
+          "end": 119.46,
+          "confidence": 0.994264
+        },
+        {
+          "word": " my",
+          "start": 119.46,
+          "end": 119.66,
+          "confidence": 0.994035
+        },
+        {
+          "word": " mate",
+          "start": 119.66,
+          "end": 120.05,
+          "confidence": 0.957764
+        },
+        {
+          "word": ".",
+          "start": 120.05,
+          "end": 120.4,
+          "confidence": 0.98329
+        },
+        {
+          "word": " What",
+          "start": 120.4,
+          "end": 121.54,
+          "confidence": 0.669524
+        },
+        {
+          "word": "?",
+          "start": 121.54,
+          "end": 122.4,
+          "confidence": 0.692795
+        },
+        {
+          "word": "[_TT_1200]",
+          "start": 122.4,
+          "end": 122.4,
+          "confidence": 0.424918
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 122.4,
+      "end": 132.4,
+      "text": "I, Caden Stormborn of the Black Fang pack, reject all five of you as my mates.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 122.4,
+          "end": 122.4,
+          "confidence": 0.999998
+        },
+        {
+          "word": " I",
+          "start": 122.44,
+          "end": 122.56,
+          "confidence": 0.879867
+        },
+        {
+          "word": ",",
+          "start": 122.56,
+          "end": 122.88,
+          "confidence": 0.699128
+        },
+        {
+          "word": " Cad",
+          "start": 122.88,
+          "end": 123.36,
+          "confidence": 0.440074
+        },
+        {
+          "word": "en",
+          "start": 123.36,
+          "end": 123.68,
+          "confidence": 0.886133
+        },
+        {
+          "word": " Storm",
+          "start": 123.68,
+          "end": 124.49,
+          "confidence": 0.865817
+        },
+        {
+          "word": "born",
+          "start": 124.49,
+          "end": 125.12,
+          "confidence": 0.898822
+        },
+        {
+          "word": " of",
+          "start": 125.12,
+          "end": 125.45,
+          "confidence": 0.985357
+        },
+        {
+          "word": " the",
+          "start": 125.45,
+          "end": 125.93,
+          "confidence": 0.98302
+        },
+        {
+          "word": " Black",
+          "start": 126.03,
+          "end": 126.74,
+          "confidence": 0.954692
+        },
+        {
+          "word": " Fang",
+          "start": 126.74,
+          "end": 127.38,
+          "confidence": 0.705315
+        },
+        {
+          "word": " pack",
+          "start": 127.38,
+          "end": 128.02,
+          "confidence": 0.191542
+        },
+        {
+          "word": ",",
+          "start": 128.02,
+          "end": 128.4,
+          "confidence": 0.852328
+        },
+        {
+          "word": " reject",
+          "start": 128.4,
+          "end": 129.19,
+          "confidence": 0.921231
+        },
+        {
+          "word": " all",
+          "start": 129.19,
+          "end": 129.59,
+          "confidence": 0.996004
+        },
+        {
+          "word": " five",
+          "start": 129.59,
+          "end": 130.12,
+          "confidence": 0.972797
+        },
+        {
+          "word": " of",
+          "start": 130.12,
+          "end": 130.38,
+          "confidence": 0.998087
+        },
+        {
+          "word": " you",
+          "start": 130.38,
+          "end": 130.78,
+          "confidence": 0.998313
+        },
+        {
+          "word": " as",
+          "start": 130.78,
+          "end": 131.04,
+          "confidence": 0.944809
+        },
+        {
+          "word": " my",
+          "start": 131.04,
+          "end": 131.3,
+          "confidence": 0.996966
+        },
+        {
+          "word": " mates",
+          "start": 131.3,
+          "end": 131.96,
+          "confidence": 0.950723
+        },
+        {
+          "word": ".",
+          "start": 131.96,
+          "end": 132.4,
+          "confidence": 0.957773
+        },
+        {
+          "word": "[_TT_500]",
+          "start": 132.4,
+          "end": 132.4,
+          "confidence": 0.456525
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 132.4,
+      "end": 139.4,
+      "text": "[Gasping]",
+      "words": [
+        {
+          "word": " [",
+          "start": 132.45,
+          "end": 133.18,
+          "confidence": 0.96346
+        },
+        {
+          "word": "G",
+          "start": 133.18,
+          "end": 133.95,
+          "confidence": 0.319397
+        },
+        {
+          "word": "asp",
+          "start": 133.95,
+          "end": 136.28,
+          "confidence": 0.907258
+        },
+        {
+          "word": "ing",
+          "start": 136.28,
+          "end": 138.61,
+          "confidence": 0.992858
+        },
+        {
+          "word": "]",
+          "start": 138.61,
+          "end": 139.4,
+          "confidence": 0.966612
+        },
+        {
+          "word": "[_TT_850]",
+          "start": 139.4,
+          "end": 139.4,
+          "confidence": 0.603506
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 139.4,
+      "end": 144.4,
+      "text": "Shit! He's actually rejecting us as his mates!",
+      "words": [
+        {
+          "word": " Shit",
+          "start": 139.44,
+          "end": 139.86,
+          "confidence": 0.937455
+        },
+        {
+          "word": "!",
+          "start": 139.86,
+          "end": 140.2,
+          "confidence": 0.835316
+        },
+        {
+          "word": " He",
+          "start": 140.2,
+          "end": 140.43,
+          "confidence": 0.975893
+        },
+        {
+          "word": "'s",
+          "start": 140.43,
+          "end": 140.66,
+          "confidence": 0.995266
+        },
+        {
+          "word": " actually",
+          "start": 140.66,
+          "end": 141.57,
+          "confidence": 0.994171
+        },
+        {
+          "word": " rejecting",
+          "start": 141.57,
+          "end": 142.62,
+          "confidence": 0.993516
+        },
+        {
+          "word": " us",
+          "start": 142.62,
+          "end": 142.85,
+          "confidence": 0.927601
+        },
+        {
+          "word": " as",
+          "start": 142.85,
+          "end": 143.08,
+          "confidence": 0.981098
+        },
+        {
+          "word": " his",
+          "start": 143.08,
+          "end": 143.42,
+          "confidence": 0.987193
+        },
+        {
+          "word": " mates",
+          "start": 143.42,
+          "end": 144.0,
+          "confidence": 0.489692
+        },
+        {
+          "word": "!",
+          "start": 144.0,
+          "end": 144.4,
+          "confidence": 0.902095
+        },
+        {
+          "word": "[_TT_1100]",
+          "start": 144.4,
+          "end": 144.4,
+          "confidence": 0.28826
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 145.899,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/rejecting/ep13/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 15.858
+      }
+    ],
+    "elapsed_s": 15.858
+  },
+  "source": {
+    "episode": 13,
+    "path": "/Users/pengman/Movies/Rejecting My Five Female Mates/Rejecting My Five Female Mates-0013.mp4",
+    "duration": 145.899002,
+    "size": 56944540,
+    "mtime_ns": 1793861666589822666
+  }
+}

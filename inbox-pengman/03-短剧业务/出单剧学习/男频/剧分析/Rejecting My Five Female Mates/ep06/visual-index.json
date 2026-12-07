@@ -1,0 +1,19 @@
+{
+  "source": {
+    "episode": 6,
+    "path": "/Users/pengman/Movies/Rejecting My Five Female Mates/Rejecting My Five Female Mates-0006.mp4",
+    "duration": 142.635011,
+    "size": 55689905,
+    "mtime_ns": 1793861588451606749
+  },
+  "sample_times_seconds": [
+    0.0,
+    25.666666666666668,
+    54.166666666666664,
+    82.70833333333333,
+    111.25,
+    139.75
+  ],
+  "image": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/rejecting/ep06/visual-strip.jpg",
+  "purpose": "six representative frames; not continuous viewing"
+}

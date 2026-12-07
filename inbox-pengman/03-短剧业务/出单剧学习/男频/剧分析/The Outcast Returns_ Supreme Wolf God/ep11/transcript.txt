@@ -1,0 +1,16 @@
+0000.00-0004.24 "I think you've lost your mind. Then again I guess failures always need an excuse."
+0005.04-0009.60 "That's right. Dorian is the next Wolf God. He's an orange bloodline,
+0009.60-0011.84 the highest grade in all of Marenza right now."
+0011.84-0016.48 "Exactly. Dorian makes his family proud. But you? You're supposed to be our brother too,
+0016.48-0019.04 so how did you turn out so disappointing?"
+0019.04-0022.80 "Corwin, it's not that I don't care about you. It's just that Dorian has always been
+0022.80-0027.28 so considerate, sweet and easy to trust. We can't just turn our backs on him now."
+0028.00-0030.88 "Dorian will carry House Kellan's glory forward."
+0032.16-0039.44 "Right. Dorian gets the praise, the trust, the future. Everything. I'm your real son,
+0039.44-0043.60 but I'm clearly the outsider here. Huh, fine. I get it now."
+0045.60-0047.52 "The High Wolf Court procession has arrived."
+0053.68-0060.48 "Finally. From this moment on I'm the next Supreme Wolf God. House Kellan will rise because of me."
+0081.92-0087.44 "Elders, House Kellan welcomes you. I, Dorian Kellan, just tested as an orange rank.
+0087.44-0092.56 I suppose that makes me the next Wolf God, orange rank. Do you think that makes you the Wolf God?"
+0095.36-0098.96 "Eldo, there must be some mistake. Dorian tested orange rank.
+0112.64-0123.76 The High Wolf Court's Council pays homage to his Highness, the Wolf God."

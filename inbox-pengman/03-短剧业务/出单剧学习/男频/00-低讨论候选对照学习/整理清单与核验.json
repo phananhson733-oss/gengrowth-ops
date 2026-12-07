@@ -1,0 +1,930 @@
+{
+  "created_at_utc": "2026-11-05T11:27:40.406215+00:00",
+  "intended_destination": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频",
+  "source_file_count": 28,
+  "source_duration_seconds": 2970.819667,
+  "representative_frames_viewed": 224,
+  "focused_frames_viewed": 121,
+  "continuous_viewing": false,
+  "manual_every_line_listening": false,
+  "all_asr_cpu": true,
+  "market_label": "user-supplied low discussion, not independently quantified",
+  "original_stats_unchanged": true,
+  "files_before_this_manifest": [
+    {
+      "path": "00-低讨论候选对照学习/detail-index.json",
+      "size": 3459,
+      "sha256": "8d5bb4a1235ba2f47f6ba930936a222cc9351aad8708dcba2ea801953e73a2fd"
+    },
+    {
+      "path": "00-低讨论候选对照学习/evaluation-method-frozen.md",
+      "size": 7972,
+      "sha256": "fbe5212dd41db79b46b8933ec7d7cd8b07bfd4a6c9cd296fee97d44af6ce2c7a"
+    },
+    {
+      "path": "00-低讨论候选对照学习/intake.json",
+      "size": 20556,
+      "sha256": "af71e6a3289009117b2be4e036d958253830a40bad91fba6872fac77be7ae84f"
+    },
+    {
+      "path": "00-低讨论候选对照学习/preflight.json",
+      "size": 746,
+      "sha256": "0d0234ea284e9200656e538851aea031dff89e991487b4148dcee21e7a8f1baa"
+    },
+    {
+      "path": "00-低讨论候选对照学习/四部低讨论候选_内容对照与弱处案例_2026-11-05.md",
+      "size": 9452,
+      "sha256": "5b33955cffa0d747c952b7abab42c839e67a112642e69e00fb46703192ab46ed"
+    },
+    {
+      "path": "00-低讨论候选对照学习/来源覆盖与市场标签边界_2026-11-05.md",
+      "size": 2808,
+      "sha256": "df736f092e38257f09f102932713cd9e575ba69ce95974bf542770dc02f39649"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn_现有集剧情事件详解.md",
+      "size": 6114,
+      "sha256": "f8ca3b2523d4127d4be11f509bdef2c34815caeedb6d52f952f4b7edc81e553e"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn_现有集剧情学习与选剧参考.md",
+      "size": 6197,
+      "sha256": "f010cfab623e6f75f98906f02330c9fb9b8c77cf87fa45d8ccdda3f49ea2f0d8"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/all-transcripts.txt",
+      "size": 13884,
+      "sha256": "59d68915f69f81f26639a734a7681fd8533b4c2d5c15574b0cb18b5b2b3ab20b"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/cover-source.jpg",
+      "size": 120296,
+      "sha256": "3b80676f0a2cb47748a28aae7f420b9adf790ad688188796270cd5cd5f810f2d"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/detail-index.json",
+      "size": 784,
+      "sha256": "e43b8120bc3cf619c4a7b22d08863e83acd13130e1e3698de708b266a02a24f0"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep01/transcript.json",
+      "size": 30522,
+      "sha256": "836649afb4638611d2c70f7e912c058b4f69a39ca89a0cf383e81202cf2badc0"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep01/transcript.txt",
+      "size": 1054,
+      "sha256": "ef1eb54425f38d19d6147ea6ea7f1bfb4a0819160e876dbd96d259d613a3ec3f"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep01/transcription_execution.json",
+      "size": 341,
+      "sha256": "9b387d756bf1eef2a571db99843ad9cc2e12a9d914af89a7572ca34faa832ada"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep01/visual-index.json",
+      "size": 1010,
+      "sha256": "ebdb431e36894869a2fbadee62bd5ce0f6af771803983a7a8afaad5b0906c2f3"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep01/visual-sheet.jpg",
+      "size": 205343,
+      "sha256": "32f6d17848ac669148981d974319dd866ade1f6d925e3f400821bf78496bd126"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep02/transcript.json",
+      "size": 29314,
+      "sha256": "a4fcc247b646f958086a61f1610c7194360b47fc2f046f1e0edeef8af398eb7a"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep02/transcript.txt",
+      "size": 990,
+      "sha256": "7284d7d77ab0fc36fb93a3dc2077ebdf90e16db1c7128588d678f33cf2cece4a"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep02/transcription_execution.json",
+      "size": 341,
+      "sha256": "da017afe90cdddd3240c577c656b8efa45a5eda8a6895e71f509621bbfc35a8c"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep02/visual-index.json",
+      "size": 985,
+      "sha256": "5dbeefb9493107165f88ea6bfaad7b5c334ccd250bcdf7a4a8f76a900218a8ce"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep02/visual-sheet.jpg",
+      "size": 190000,
+      "sha256": "38382beb3f142fc52ab8e788e53e3996d01880ff8f247ced2a43db74b5b0b3a6"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep03/transcript.json",
+      "size": 62983,
+      "sha256": "cec7c5403b878712f994268dd8ac026e12fdc61a62f695d19e5a07a99a5ecb08"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep03/transcript.txt",
+      "size": 2078,
+      "sha256": "4b7a35ec236d29fa906d627e17c4bd815924f3e85650927bfb988e0806119463"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep03/transcription_execution.json",
+      "size": 343,
+      "sha256": "a0cb0329acfe4a7b7160727f3967bfa0d271ed6194ac9afd2947e3ebcfe29077"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep03/visual-index.json",
+      "size": 1015,
+      "sha256": "e647e9212c5d5a2ecdc77d0a7034426c42af64883def059395f9c82f846ccabe"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep03/visual-sheet.jpg",
+      "size": 223871,
+      "sha256": "9ffdd23b55479e2d041a107bdecbcf7356ce04bc00038c09615e5a87dc046e3b"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep04/transcript.json",
+      "size": 33494,
+      "sha256": "53f566d1b1596260ffa7cbb29d733dfbb60275e4e8c4b140559f26af6861d217"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep04/transcript.txt",
+      "size": 1166,
+      "sha256": "de7e2a9a49cb35a7f341489e4f7e75ae923a7c17e584e947a499646fc1a8a77a"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep04/transcription_execution.json",
+      "size": 341,
+      "sha256": "154ce9045926d277f917c9be0352ca2b6ed42a91860f06db63ef47dcb028dc09"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep04/visual-index.json",
+      "size": 993,
+      "sha256": "ab559e54caa4192fd44ab943d2ce24e1b07baaa06cd50aabca1bec0cbbd3209d"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep04/visual-sheet.jpg",
+      "size": 208495,
+      "sha256": "c6714e3795695b6f85c290294e0a8056609772f1a71972dc0f26474ecb8a3d54"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep05/transcript.json",
+      "size": 46342,
+      "sha256": "a8aa6f1ef904aa73e373c32fce6136fdd649993462d3ba723815199bf9e09107"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep05/transcript.txt",
+      "size": 1546,
+      "sha256": "a4a6e7082767023b2e4a3edd8acc6260a9b41a91b2b1e4120ebf0e29fdf0f40e"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep05/transcription_execution.json",
+      "size": 343,
+      "sha256": "777863de6e953610ed91b64d1af5bd0b59f51b8f5df4726b1f817d65ad741f3e"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep05/visual-index.json",
+      "size": 976,
+      "sha256": "a79faa4492335e04a97ea16274501d4329107e1680615f2267c1836ac5ebed1f"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep05/visual-sheet.jpg",
+      "size": 183402,
+      "sha256": "2263541c922795ae24c90840011b6c480630c768cd3ed4d3a6768599216cf007"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep06/transcript.json",
+      "size": 51953,
+      "sha256": "ce0814875c50121509a05fe65fc95a3585a89a238c3da90d0c219701231b146b"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep06/transcript.txt",
+      "size": 1722,
+      "sha256": "625e3165b5c001f7b5f8cd8004ce6882c2a0c69d2f98ceb0464391c9f6a35c67"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep06/transcription_execution.json",
+      "size": 343,
+      "sha256": "dc460dcff0e956ea2dc95c23800997f727aae0518a65180a7cf02d489a3c7817"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep06/visual-index.json",
+      "size": 976,
+      "sha256": "6a5fb07108a5eb3681103bffddebcd49efa4c33bfe601e3084bc4586ab3e35ae"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep06/visual-sheet.jpg",
+      "size": 188260,
+      "sha256": "3619a5c87f9aa4a7c9c2c33f2c475d10f87f8b5a9d7703952376ef1817a8d23d"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep07/transcript.json",
+      "size": 43216,
+      "sha256": "8f537609841499f97c722fe69f86872761cd15be46be1c869eb2a17d4c7a8816"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep07/transcript.txt",
+      "size": 1452,
+      "sha256": "d262cfa3e9fa50002708a0433202a822eb1b25b5e46ed29013bd15f2831b15aa"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep07/transcription_execution.json",
+      "size": 341,
+      "sha256": "009b3c4b10781f117ee05f2d6f76a2b22bd4670189537882a58b13b953aff30c"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep07/visual-index.json",
+      "size": 929,
+      "sha256": "491e1192c424905e9d6b9bab9a93d2d6a701a3b3fbcdb12605a1eb3af7a4a8ba"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep07/visual-sheet.jpg",
+      "size": 172250,
+      "sha256": "3e79ae33c518284da87684c2238189509f048a121044b76d96d09b4bca92815d"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep08/transcript.json",
+      "size": 41420,
+      "sha256": "d6a73894ba00a0b22dc7b89366af075f5df91252da37a19cc143e82287128489"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep08/transcript.txt",
+      "size": 1428,
+      "sha256": "d349ebe8376f394dc7e94fe5b9234ccd1f193fcd2018a9050be09b4149f1c751"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep08/transcription_execution.json",
+      "size": 343,
+      "sha256": "e98f14d99fd7fb327762333be1ee5ffd515f453a65b05ce49ea27cb9c080b528"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep08/visual-index.json",
+      "size": 972,
+      "sha256": "e85f936027ea9fe0107d56a8adaffa6cbde98eb98cda47b53e690cb717fd4f16"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep08/visual-sheet.jpg",
+      "size": 196250,
+      "sha256": "a7297da0c342e9a716621f99bd3b2b07c32b6d3605c1208826cfe6454d867919"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep09/detail-44-70-2.jpg",
+      "size": 529479,
+      "sha256": "8eabadb2b84376d3aa47d8e30a078f40abd92752c9ed6ed0d58835357290a48c"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep09/transcript.json",
+      "size": 39502,
+      "sha256": "f2b241dab90d339ba1150dac836a804a1933955d3ae1dca9c3bf724fe3c8312a"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep09/transcript.txt",
+      "size": 1274,
+      "sha256": "c27b6ad8c243f7ad61246cc319bf5f4d13df8c32122ace50848655b137547c98"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep09/transcription_execution.json",
+      "size": 343,
+      "sha256": "42edd37a98b53c24537c29b6354c987660b8e1fdf5c438f54582b9b92c33712a"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep09/visual-index.json",
+      "size": 991,
+      "sha256": "43e1d625ed4c7e9e67864534b4f9e9081d955c0696f00843a007bcf4e3a6771d"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep09/visual-sheet.jpg",
+      "size": 218300,
+      "sha256": "b0dca857e35392e743e5ee1998c97b7930ec4a5c37528def8e3230c36960b540"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep10/detail-18-57-3.jpg",
+      "size": 420451,
+      "sha256": "a11968b091dd0f3d47b76e3be6772f7afe342f95abbb7d8e46d501505b58513f"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep10/transcript.json",
+      "size": 24097,
+      "sha256": "57f18a7add9db72cfebb7dc671c175ad4d00b97fbe728c68117b99cd3f95fcca"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep10/transcript.txt",
+      "size": 772,
+      "sha256": "20cf8e18ed464c0ec1117e930b5585b50537448d4e059652fb08fa8ef9a0ca37"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep10/transcription_execution.json",
+      "size": 341,
+      "sha256": "8aaf04ff0af1c95e9b2f12c9a3033fc0700b3ba287bb7caabf3e7cffcb4f95a4"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep10/visual-index.json",
+      "size": 980,
+      "sha256": "bc9ab470c8e953fc49890ffb2368d47b3d0b04ed8930c6d09897cea20be117bb"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/ep10/visual-sheet.jpg",
+      "size": 189224,
+      "sha256": "84ebbb3cf9452cbc83c937d9e8a3f2e0daab70594dbe46b78a6730f3c5a40036"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/intake.json",
+      "size": 6852,
+      "sha256": "10496360e8a062675171de47cba522157d93c6229188e971c75f34ba9a1dec83"
+    },
+    {
+      "path": "剧分析/King of the Four Seas_ Legend Reborn/review-audit.json",
+      "size": 474,
+      "sha256": "1f4aba89a5a3cfd93f9b44b60ef632d6c5707c1ec3782f67f4ce35a20ffe59f8"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/My Brother Thought He Won_现有集剧情事件详解.md",
+      "size": 5326,
+      "sha256": "8a5a6726658d62572ce02c67b005aed56cbfc238bdb70bb1447a0483d5bb6085"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/My Brother Thought He Won_现有集剧情学习与选剧参考.md",
+      "size": 5989,
+      "sha256": "9d77cbd063f5ee90234b60ff6e9e23b5ea40e809fb11c8a30356b68895e8241f"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/all-transcripts.txt",
+      "size": 14043,
+      "sha256": "bcba58758bf399a61e1f93bccf88a7b42cfeb479c845d59dd72e03ca00edd2f9"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/cover-source.jpg",
+      "size": 119518,
+      "sha256": "0f4c461dcbb88771c7a4e0ac3eebe6afe98d4544c4f5e65c2bd3a557f839d505"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/detail-index.json",
+      "size": 787,
+      "sha256": "8709d127cdeeeb2745eadf57d8a15ae9d7b179b45ff83bc991a17fb90d127ad9"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep01/transcript.json",
+      "size": 79129,
+      "sha256": "8b2af9b6276574fac727e8aabfe4b3fa6f8444426585db8af4fd22f251e9c6f5"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep01/transcript.txt",
+      "size": 2414,
+      "sha256": "0715cf910e5c30d9d682eda5968f18de2e1e4c052bfc44a569899165972c9bb6"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep01/transcription_execution.json",
+      "size": 345,
+      "sha256": "498dbfe63077702c8d4088815b4a9c0387a6a648f25172c0235f685af6f9bf30"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep01/visual-index.json",
+      "size": 903,
+      "sha256": "3b8f2594e18a5df0dcfa951d3a3157b62548e79e17021b96c4ed0163baa99662"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep01/visual-sheet.jpg",
+      "size": 185869,
+      "sha256": "347e7bd3aaba926213f48e8f066a4cc483dfa0decc787e8c824c28ccd8a3b9c0"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep02/transcript.json",
+      "size": 45885,
+      "sha256": "398da397157ea95a7796b148c7a28ad0f95b65a220fc6b4abe58f8ab547e90bd"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep02/transcript.txt",
+      "size": 1472,
+      "sha256": "91134f7666bdff87400a901bcaf772c6f9048559e4bf0c5fdda3e81f2631fab1"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep02/transcription_execution.json",
+      "size": 345,
+      "sha256": "d0ac39bb705fc9aebff29c1d4cb6656d3c9de91714793c1c3073ed20d4576c79"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep02/visual-index.json",
+      "size": 954,
+      "sha256": "61153a1b095db3a8fa81acca87685caf4496ab0c6efc7085bf6745569d8c0b74"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep02/visual-sheet.jpg",
+      "size": 216818,
+      "sha256": "002071c4642ca3229eb236a5abddba6deb7ebe64f15a126e1c5f0dd85aff9519"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep03/transcript.json",
+      "size": 50697,
+      "sha256": "b16aac82f439e29c753385c77d84af112ee81f99df196237b57fa314f11f0eb6"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep03/transcript.txt",
+      "size": 1730,
+      "sha256": "662b72b6834b91ee3d254f5dce17344cf67005976b47169c875e133fd557d511"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep03/transcription_execution.json",
+      "size": 345,
+      "sha256": "735fca957f7f571f8a67d87dd528ffc1639fbc29a758f41dde5680edc0eaef2e"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep03/visual-index.json",
+      "size": 961,
+      "sha256": "5f25786d6baadcded9f5f0abfac3beeae89f0cc73705f6f3aabe8c90fab749d4"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep03/visual-sheet.jpg",
+      "size": 187575,
+      "sha256": "ee48fd6664e69d3535c8b258dc495aaec3aed7e56ac1d920cb18de140deb5885"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep04/transcript.json",
+      "size": 53507,
+      "sha256": "76e795b043ee9f62605c2af13461a928df8b618721cd12e0be34b679ac0eb0b4"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep04/transcript.txt",
+      "size": 1697,
+      "sha256": "c934517b1bc1df28cbc35f7e1d1f0b9f868586fb4f68ae916e8f61c79620f8e1"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep04/transcription_execution.json",
+      "size": 343,
+      "sha256": "63423b73108308ced3586f5de52a727d0c0cbfe1f88a345bdb6659f7400393ae"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep04/visual-index.json",
+      "size": 958,
+      "sha256": "a05967395f422bdfb6083c29809ed1122b00ba78f29a480abb79aa5b4a19b33d"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep04/visual-sheet.jpg",
+      "size": 230911,
+      "sha256": "e7b755b5c030e4be8ab9848fb09dc8e71a4b65305f507afab03c0da4e675ee09"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep05/transcript.json",
+      "size": 44319,
+      "sha256": "0b446ef89cbe219139544d0d4e210d85f6534c9e20cfc1d23bf8a7270405a512"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep05/transcript.txt",
+      "size": 1333,
+      "sha256": "54985107c15fb4adba10dbb3b16bfd14efb555e569a5f99b2b624dbb62b3e8e7"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep05/transcription_execution.json",
+      "size": 343,
+      "sha256": "707432d044327d4b3cdf5f4baf9f317e570f913974a7272ae83c3722a3fc17c5"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep05/visual-index.json",
+      "size": 969,
+      "sha256": "6a2f339f3490867cd08021633414d8927d928eeb8cad2e59698f7a83fa507d1e"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep05/visual-sheet.jpg",
+      "size": 209189,
+      "sha256": "95e6338117c81c5cb52c4dc7c2e85aeb8682ee3eb51a7cf92f5cfafdad1821dc"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep06/detail-78-120-3.jpg",
+      "size": 491022,
+      "sha256": "5e2562f7b679a242cc2f5579a3422d30eca49b27caf912de42dab67bc8f83086"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep06/transcript.json",
+      "size": 46591,
+      "sha256": "2e4290a51f8645c910eb40a51bcc68a7fb43a9a18699f0eeac8f2717397967fd"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep06/transcript.txt",
+      "size": 1616,
+      "sha256": "a92e8ed878dda27bf0c7a9b46dd44e3066b6d96da4f5e79429cd023f931b7edb"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep06/transcription_execution.json",
+      "size": 345,
+      "sha256": "0b09cb0c84501e3a937390fdbcfb60eef60fe3142ca58953e841248247549af9"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep06/visual-index.json",
+      "size": 973,
+      "sha256": "a073313fa9ef31a399951ef55c3b88a703b3430a6c07c068b945b823b3de5bf8"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep06/visual-sheet.jpg",
+      "size": 212421,
+      "sha256": "10b9c491013c7c4391c309688ab35a97658ab9a7f4468c2db1b616c7daa10c35"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep07/detail-34-78-4.jpg",
+      "size": 348941,
+      "sha256": "7b47c3644293e7a2bf6b617bca1762abeb597b1deec68315f7616466f0f8fdf5"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep07/transcript.json",
+      "size": 45114,
+      "sha256": "bbb09725b99cb181ec6bf7d3e62ed1ea04f503300da9f99ab6fcff96eb538545"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep07/transcript.txt",
+      "size": 1555,
+      "sha256": "afac725164c0c5c1634c66b8e1ebda293e86915b82e2610edf526f45fa284770"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep07/transcription_execution.json",
+      "size": 345,
+      "sha256": "8a67d2f26b856ea3ae0925108df9f8a099749f6f5a92e3e088b50668f8b22325"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep07/visual-index.json",
+      "size": 996,
+      "sha256": "a3ad3d4929fb33a6784cfaaabb5ecd055496f2b5ccc07523a4a8e9ae3be45510"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep07/visual-sheet.jpg",
+      "size": 181974,
+      "sha256": "e29f33ec7425e6f271664ba0bcf465cb8a6299102c418eca81f2a63c2294af20"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep08/transcript.json",
+      "size": 55609,
+      "sha256": "a613732452d86b06f942c59ce08e81bc40d7c7f1ab656ed1584140649c39f669"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep08/transcript.txt",
+      "size": 1899,
+      "sha256": "f553e8d47acfbb227d43cb6e283ae744b3e62675628ce0bc8ee047e871c6a566"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep08/transcription_execution.json",
+      "size": 345,
+      "sha256": "dd97575111e89d163cd3c35b6294dfb4364dc9aad248cef87991dba44117ff00"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep08/visual-index.json",
+      "size": 996,
+      "sha256": "3d2c12cb0a085c0a42f5ebea29cd6c66105b6f60ea3caf10e3cf4205a695a85d"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/ep08/visual-sheet.jpg",
+      "size": 181998,
+      "sha256": "1daa6f2e9252842c497eac252ab53ccab01f3d8445b2f0739d4b40779f87b12c"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/intake.json",
+      "size": 5352,
+      "sha256": "1b1df3da79aee477b3c39ff9c31bd47198c2c4ad0c7d522cfb5edfae344c4232"
+    },
+    {
+      "path": "剧分析/My Brother Thought He Won/review-audit.json",
+      "size": 455,
+      "sha256": "abbeed0a5291857966f641d220c037597d176a434546973444d78dc158437931"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/The Cursed Holy Priest_现有集剧情事件详解.md",
+      "size": 4252,
+      "sha256": "79a730ac28a97f82634aa1cde6af1ac5f8445892396bf2e006b9251a19a02643"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/The Cursed Holy Priest_现有集剧情学习与选剧参考.md",
+      "size": 6445,
+      "sha256": "7868a78dea0af93f858a51a86b82d2d813b9c8ee0a4ac8ef9b1124174ec591cd"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/all-transcripts.txt",
+      "size": 7268,
+      "sha256": "4a16da88613199db7622832f6a7cec897a35c45610ab7b668ad51f59e95856c8"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/cover-source.jpg",
+      "size": 107646,
+      "sha256": "e1c591b18f40706eb1e38b4d62d7a92d8fb3b7b35e634ec2ed70468849f47f80"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/detail-index.json",
+      "size": 795,
+      "sha256": "aa24b012ab5a7473a19ebd6f1f419ff63c28e7b6675c89d41b6b400795d97038"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep01/transcript.json",
+      "size": 57590,
+      "sha256": "ffdf6e241fee4a2ea35f1aa53d5a4121884cc2e1974c9b671505cff09c53849a"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep01/transcript.txt",
+      "size": 2100,
+      "sha256": "d9e68e92c9a31cd24b366ce8567a4ca40f2f812386c0409c0e9803e85fccc350"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep01/transcription_execution.json",
+      "size": 340,
+      "sha256": "97c1777c1dfdce513933c525d7bbc6a9928fe827c5a2d80feee1956ae3581508"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep01/visual-index.json",
+      "size": 961,
+      "sha256": "cd09196861ec20b15676eb456b793816e5f5397681c340a08d95c4d93f03e6c5"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep01/visual-sheet.jpg",
+      "size": 244332,
+      "sha256": "1c5cc9ef0c1aa86310b50cb907523d79e1b014e47a9f2e184534cc6239d233c2"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep02/transcript.json",
+      "size": 51254,
+      "sha256": "cdc49ee65255847d9d2449ece9b36d1d11f8033e8095b55f34aae6e64a12dd82"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep02/transcript.txt",
+      "size": 1737,
+      "sha256": "33ef0ff38a57c872d5027dfab995725fbf023e2b03f5b226477b5e9494f9ed3e"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep02/transcription_execution.json",
+      "size": 340,
+      "sha256": "bc1148f63e5951cc5283dec6fabc83f58e945616d18703449cb0c7cec49a0c7e"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep02/visual-index.json",
+      "size": 948,
+      "sha256": "935faacd834379f20dc58cc6442319b37c3e1ad8fcaf976c868cc9cf2acf1044"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep02/visual-sheet.jpg",
+      "size": 230133,
+      "sha256": "06345dbfce8d1b603a32cfb6e5fe1e5ddf420b65eee8d359b3ef0df3e849a376"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep03/detail-52-80-2.jpg",
+      "size": 442514,
+      "sha256": "bb8a7581c9184f58534086b916c95f02e79dfef3c90fec689ac6c48d6fa4cbf6"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep03/transcript.json",
+      "size": 36397,
+      "sha256": "5d83826288c6abc2d9795c77256018a9a85a66f1c916257a437c3d5af72e7264"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep03/transcript.txt",
+      "size": 1299,
+      "sha256": "6ac86bd99ca566963a1a0e2558a52ebdf76595593bd1c83bc8a99d8d1aaa3178"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep03/transcription_execution.json",
+      "size": 340,
+      "sha256": "b397ed9520531be8212f662aa07282e56e64c24bc6d281c7662879d878d0c2f9"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep03/visual-index.json",
+      "size": 959,
+      "sha256": "6a50dde98e45f4d49ca862ac2e90185bd17d02b400594670b63a3666c2b973d4"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep03/visual-sheet.jpg",
+      "size": 227566,
+      "sha256": "1f6353bd096e917d1a21582308af23fe666728d6cb72cb4a3af220abd43203ae"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep04/detail-26-54-2.jpg",
+      "size": 565948,
+      "sha256": "11382c98d46e69f61c07bfe9e01a332f6185ec80a9ff17372104bbf6d623a2bd"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep04/transcript.json",
+      "size": 34893,
+      "sha256": "500147644b20fa79210b8fa9612d18c57306a0beee40aaa8242e9c753f124004"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep04/transcript.txt",
+      "size": 1131,
+      "sha256": "a8ea5dc314fc0aad0a873296a05eadc9af8dcbff590998b8bb6beca6bb2bf248"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep04/transcription_execution.json",
+      "size": 340,
+      "sha256": "aea5940d8a93333b9655eeea8f37734bbfb943ac2d8d4d228a87a6f1b0aaa58f"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep04/visual-index.json",
+      "size": 983,
+      "sha256": "09ce688f7cef80a17f3032d9791fb1b778cd4279946e4440c197986c24115dfb"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep04/visual-sheet.jpg",
+      "size": 238300,
+      "sha256": "78e57790dc6dafa2c213b60417fcd8f3f51c6f225ecc03b082863646c07aeea4"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep05/transcript.json",
+      "size": 24455,
+      "sha256": "4007371e8ec6874bea61f95f36e6e7f2bf7c5e6ae6a7d1b8895fd53f99aeac99"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep05/transcript.txt",
+      "size": 799,
+      "sha256": "a0528bb8b99b2e79edba328c04fa8660f2b7da353d6762560a4efbc83fd14da8"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep05/transcription_execution.json",
+      "size": 340,
+      "sha256": "27200d3721e2199ee94e9e5ec0dff812f1efc00eec3218eefe97e75dec0eb064"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep05/visual-index.json",
+      "size": 947,
+      "sha256": "d1205c6b39b44e9f8f36aa3a613f34cb242cd8c24aa83ba2b5b76ee92ae95bab"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/ep05/visual-sheet.jpg",
+      "size": 242322,
+      "sha256": "4a086c399f4499c10b83b130d4c9aa3b0f82fce107a2cc1e85363e3f1f771e26"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/intake.json",
+      "size": 3365,
+      "sha256": "63fb3ed727b12dcd0f6debf82e9251df5f367c64ec1dc7ae514efd7ee967187a"
+    },
+    {
+      "path": "剧分析/The Cursed Holy Priest/review-audit.json",
+      "size": 424,
+      "sha256": "bdeb21ab94a9fbc85f57b49abf5077c5e08fb011ae95183ea79790e65faad617"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret_现有集剧情事件详解.md",
+      "size": 4395,
+      "sha256": "93d8a768de871ed3848e916569d49b846f333b15c73cf054359f01b11656e24d"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret_现有集剧情学习与选剧参考.md",
+      "size": 6002,
+      "sha256": "8c154f308712ebaf6e050a4881b221f18f21e5fc79277da59061d303842021fc"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/all-transcripts.txt",
+      "size": 6926,
+      "sha256": "2dffa6e22ea8af58e26b76ac918170810d4e45a42cd34a9890b21e0157a220f3"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/cover-source.jpg",
+      "size": 118763,
+      "sha256": "ac1016cd37b0c8c621b5448c74c562fcc41d9e6cd1730d3f043c21a55fa5a1ae"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/detail-index.json",
+      "size": 1102,
+      "sha256": "5f600e58f929dc54b85b9035eae0316af99f2cf69352fda68f721043337d4675"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep01/detail-190-235-4.jpg",
+      "size": 286295,
+      "sha256": "962d71c3da4ddceae5229d3124c7c29c47b3afb73cd36b5857ed3009921d794e"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep01/transcript.json",
+      "size": 61568,
+      "sha256": "5056e416ff574e36ffb0d6a5bced000309cb8b7f36eeedbba5d61e46e11309eb"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep01/transcript.txt",
+      "size": 2071,
+      "sha256": "cab609f8c50b3ea605411aa77e0d9634470caf0f61444c6beb8a4128c61289ae"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep01/transcription_execution.json",
+      "size": 340,
+      "sha256": "aa14ac80a1d34d7874fc8d8cb3ce9c7d8ab183318a9d1d62af046284715e62e7"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep01/visual-index.json",
+      "size": 965,
+      "sha256": "c85086b15ca256a73f7d9770f7496f160b9508e941af1b926a20fc88eedb90eb"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep01/visual-sheet.jpg",
+      "size": 182077,
+      "sha256": "46175cdec3d83b08c9e1cbf636a18c07ebfbfd9e90bf58443591cc08ba3b8182"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep02/detail-80-110-3.jpg",
+      "size": 377550,
+      "sha256": "46d45ee44cb0b2d510230c38a88a9f502ac7f275dfe405420b9b01ab8296c55a"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep02/transcript.json",
+      "size": 17129,
+      "sha256": "fac21a9e212b65979f8dc66bc17dd66bc685028f9545cd64396d42d111ef04bf"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep02/transcript.txt",
+      "size": 543,
+      "sha256": "19ff1223dacaa653b8fc1dfaa12d4492b42c645847c85aa2d9b42ff27b3bb8a2"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep02/transcription_execution.json",
+      "size": 338,
+      "sha256": "36008239aab2b7687f31c913ef13f92d935e34fe6b826d972c5f073bcbe24eb2"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep02/visual-index.json",
+      "size": 1000,
+      "sha256": "ff872acc90ba518588e84bdbb746d3e97d7568893d96663983e950c5c668faa9"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep02/visual-sheet.jpg",
+      "size": 204080,
+      "sha256": "17d0f540037b7889bd72e688aa3d5ad456532553914ce547c816dac53b734b2a"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep03/transcript.json",
+      "size": 58278,
+      "sha256": "a1d67d596ecb800fce9a633a7db262e06ba67f5866ff212cc4b7b206d1660d13"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep03/transcript.txt",
+      "size": 2145,
+      "sha256": "603f7c261656455725aa7b950ccca8b7d64aaa9ccdbf0ba933dcc2c90b53cea3"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep03/transcription_execution.json",
+      "size": 340,
+      "sha256": "28d53da46e93a7bd999aae58e00b3608554eeebe83b115850c173b8ea28660a8"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep03/visual-index.json",
+      "size": 967,
+      "sha256": "b682465fe5b5608efc6fb1534d10d87751ec2c978ef8e90b2e2401922d463ac5"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep03/visual-sheet.jpg",
+      "size": 201614,
+      "sha256": "a82ad4184fb8931ce717c39570b389554f299b56599d2c17a69ef3abfe5c52d3"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep04/transcript.json",
+      "size": 24580,
+      "sha256": "0aa9ba2b4962d4d495bac9cb612944904b1b4fe0c64f2d9d3958e8fb8c99c041"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep04/transcript.txt",
+      "size": 828,
+      "sha256": "ee713d4c6ffeed1214631b66668c0b6bd6db1053f605ac65d89f1e2cbc1a4a7d"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep04/transcription_execution.json",
+      "size": 340,
+      "sha256": "fb2b7d1da83787e3f785d74b849e9ac23d30f5fc2414ed4106174a0b001559f1"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep04/visual-index.json",
+      "size": 910,
+      "sha256": "521047af23b8246577c163643168f0944271af7521cc7b51a630dd52c9eaeebd"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep04/visual-sheet.jpg",
+      "size": 194555,
+      "sha256": "54f41ed70345d3e95de80a7b19f964dd506ac689a05f6aa58743c87d4256f836"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep05/detail-30-81-4.jpg",
+      "size": 415290,
+      "sha256": "f504ba673c3cdda79d19410f76afe1e17589ab9237cf6f70198d3bafb61e9c00"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep05/transcript.json",
+      "size": 34512,
+      "sha256": "258e84928e3d8163e8626616569ef023a2181a8b17dca526159807cbd5084664"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep05/transcript.txt",
+      "size": 1134,
+      "sha256": "41769c835761103e9174dcee3764807879a4fb1f54bdc5e19556f7b9ab1eacd1"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep05/transcription_execution.json",
+      "size": 340,
+      "sha256": "66fa54fa8e7d68716804af53ccfb0f3606d2f0515f59dbec39efc2b593e49a60"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep05/visual-index.json",
+      "size": 973,
+      "sha256": "5f0e4763c03a365312b49f90d9c5cf2e0af21ac7962071136e69d017bf42c5cf"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/ep05/visual-sheet.jpg",
+      "size": 197270,
+      "sha256": "5b118808f8d8d987e3e4ad1fc24566589c8757224a351b6a7e8b5df8875fc30d"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/intake.json",
+      "size": 3452,
+      "sha256": "cda97a3c3cacec08ed68160d55150635bad469a5dcbff423772c85ac55f5258b"
+    },
+    {
+      "path": "剧分析/Weak in Sight Keeper in Secret/review-audit.json",
+      "size": 439,
+      "sha256": "3fae98bb137d4458bb76057a6dcc56354f33c28c9bf9a2804034386e63f79ac4"
+    }
+  ]
+}

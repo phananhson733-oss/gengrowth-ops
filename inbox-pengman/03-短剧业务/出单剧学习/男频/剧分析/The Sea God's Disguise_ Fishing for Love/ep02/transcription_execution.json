@@ -1,0 +1,22 @@
+{
+  "requested_device": "auto",
+  "backend": "cpu",
+  "cpu_fallback": true,
+  "attempts": [
+    {
+      "device": "gpu",
+      "log": "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep02/whisper_gpu.log",
+      "status": "failed",
+      "error": "CalledProcessError: Command '['/opt/homebrew/bin/whisper-cli', '-t', '8', '-m', '/Users/pengman/.codex/models/whisper/ggml-base.en.bin', '-f', '/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep02/audio_16k_mono.wav', '-l', 'en', '-oj', '-ojf', '-of', '/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep02/whisper_raw']' died with <Signals.SIGSEGV: 11>.",
+      "elapsed_s": 0.119
+    },
+    {
+      "device": "cpu",
+      "log": "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep02/whisper_cpu.log",
+      "status": "ok",
+      "backend": "cpu",
+      "elapsed_s": 11.327
+    }
+  ],
+  "elapsed_s": 11.446
+}

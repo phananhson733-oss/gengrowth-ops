@@ -1,0 +1,2043 @@
+{
+  "text": "\"I think you've lost your mind. Then again I guess failures always need an excuse.\" \"That's right. Dorian is the next Wolf God. He's an orange bloodline, the highest grade in all of Marenza right now.\" \"Exactly. Dorian makes his family proud. But you? You're supposed to be our brother too, so how did you turn out so disappointing?\" \"Corwin, it's not that I don't care about you. It's just that Dorian has always been so considerate, sweet and easy to trust. We can't just turn our backs on him now.\" \"Dorian will carry House Kellan's glory forward.\" \"Right. Dorian gets the praise, the trust, the future. Everything. I'm your real son, but I'm clearly the outsider here. Huh, fine. I get it now.\" \"The High Wolf Court procession has arrived.\" \"Finally. From this moment on I'm the next Supreme Wolf God. House Kellan will rise because of me.\" \"Elders, House Kellan welcomes you. I, Dorian Kellan, just tested as an orange rank. I suppose that makes me the next Wolf God, orange rank. Do you think that makes you the Wolf God?\" \"Eldo, there must be some mistake. Dorian tested orange rank. The High Wolf Court's Council pays homage to his Highness, the Wolf God.\"",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.24,
+      "text": "\"I think you've lost your mind. Then again I guess failures always need an excuse.\"",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.908542
+        },
+        {
+          "word": " \"",
+          "start": 0.02,
+          "end": 0.07,
+          "confidence": 0.037281
+        },
+        {
+          "word": "I",
+          "start": 0.07,
+          "end": 0.14,
+          "confidence": 0.974642
+        },
+        {
+          "word": " think",
+          "start": 0.14,
+          "end": 0.49,
+          "confidence": 0.997976
+        },
+        {
+          "word": " you",
+          "start": 0.49,
+          "end": 0.7,
+          "confidence": 0.995854
+        },
+        {
+          "word": "'ve",
+          "start": 0.7,
+          "end": 0.91,
+          "confidence": 0.984209
+        },
+        {
+          "word": " lost",
+          "start": 0.91,
+          "end": 1.19,
+          "confidence": 0.998272
+        },
+        {
+          "word": " your",
+          "start": 1.19,
+          "end": 1.47,
+          "confidence": 0.997035
+        },
+        {
+          "word": " mind",
+          "start": 1.47,
+          "end": 1.75,
+          "confidence": 0.999689
+        },
+        {
+          "word": ".",
+          "start": 1.75,
+          "end": 2.0,
+          "confidence": 0.659378
+        },
+        {
+          "word": " Then",
+          "start": 2.0,
+          "end": 2.19,
+          "confidence": 0.62996
+        },
+        {
+          "word": " again",
+          "start": 2.19,
+          "end": 2.42,
+          "confidence": 0.977161
+        },
+        {
+          "word": " I",
+          "start": 2.42,
+          "end": 2.46,
+          "confidence": 0.551522
+        },
+        {
+          "word": " guess",
+          "start": 2.46,
+          "end": 2.68,
+          "confidence": 0.996153
+        },
+        {
+          "word": " failures",
+          "start": 2.68,
+          "end": 3.07,
+          "confidence": 0.400996
+        },
+        {
+          "word": " always",
+          "start": 3.07,
+          "end": 3.35,
+          "confidence": 0.979948
+        },
+        {
+          "word": " need",
+          "start": 3.35,
+          "end": 3.54,
+          "confidence": 0.99467
+        },
+        {
+          "word": " an",
+          "start": 3.54,
+          "end": 3.68,
+          "confidence": 0.994004
+        },
+        {
+          "word": " excuse",
+          "start": 3.68,
+          "end": 4.01,
+          "confidence": 0.983246
+        },
+        {
+          "word": ".\"",
+          "start": 4.01,
+          "end": 4.24,
+          "confidence": 0.838501
+        },
+        {
+          "word": "[_TT_212]",
+          "start": 4.24,
+          "end": 4.24,
+          "confidence": 0.0320069
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 5.04,
+      "end": 9.6,
+      "text": "\"That's right. Dorian is the next Wolf God. He's an orange bloodline,",
+      "words": [
+        {
+          "word": " \"",
+          "start": 5.04,
+          "end": 5.04,
+          "confidence": 0.67993
+        },
+        {
+          "word": "That",
+          "start": 5.04,
+          "end": 5.04,
+          "confidence": 0.994182
+        },
+        {
+          "word": "'s",
+          "start": 5.04,
+          "end": 5.04,
+          "confidence": 0.997858
+        },
+        {
+          "word": " right",
+          "start": 5.06,
+          "end": 5.47,
+          "confidence": 0.997659
+        },
+        {
+          "word": ".",
+          "start": 5.47,
+          "end": 5.77,
+          "confidence": 0.709892
+        },
+        {
+          "word": " Dor",
+          "start": 5.78,
+          "end": 6.09,
+          "confidence": 0.901216
+        },
+        {
+          "word": "ian",
+          "start": 6.09,
+          "end": 6.4,
+          "confidence": 0.940726
+        },
+        {
+          "word": " is",
+          "start": 6.4,
+          "end": 6.6,
+          "confidence": 0.946999
+        },
+        {
+          "word": " the",
+          "start": 6.6,
+          "end": 6.91,
+          "confidence": 0.996227
+        },
+        {
+          "word": " next",
+          "start": 6.92,
+          "end": 7.32,
+          "confidence": 0.980152
+        },
+        {
+          "word": " Wolf",
+          "start": 7.32,
+          "end": 7.72,
+          "confidence": 0.380283
+        },
+        {
+          "word": " God",
+          "start": 7.74,
+          "end": 8.04,
+          "confidence": 0.664642
+        },
+        {
+          "word": ".",
+          "start": 8.04,
+          "end": 8.4,
+          "confidence": 0.880973
+        },
+        {
+          "word": " He",
+          "start": 8.4,
+          "end": 8.47,
+          "confidence": 0.925865
+        },
+        {
+          "word": "'s",
+          "start": 8.51,
+          "end": 8.62,
+          "confidence": 0.98775
+        },
+        {
+          "word": " an",
+          "start": 8.62,
+          "end": 8.73,
+          "confidence": 0.984568
+        },
+        {
+          "word": " orange",
+          "start": 8.73,
+          "end": 9.07,
+          "confidence": 0.942442
+        },
+        {
+          "word": " blood",
+          "start": 9.07,
+          "end": 9.35,
+          "confidence": 0.972768
+        },
+        {
+          "word": "line",
+          "start": 9.35,
+          "end": 9.6,
+          "confidence": 0.81404
+        },
+        {
+          "word": ",",
+          "start": 9.6,
+          "end": 9.6,
+          "confidence": 0.509818
+        },
+        {
+          "word": "[_TT_480]",
+          "start": 9.6,
+          "end": 9.6,
+          "confidence": 0.227902
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 9.6,
+      "end": 11.84,
+      "text": "the highest grade in all of Marenza right now.\"",
+      "words": [
+        {
+          "word": " the",
+          "start": 9.62,
+          "end": 9.75,
+          "confidence": 0.995856
+        },
+        {
+          "word": " highest",
+          "start": 9.76,
+          "end": 10.14,
+          "confidence": 0.99686
+        },
+        {
+          "word": " grade",
+          "start": 10.14,
+          "end": 10.41,
+          "confidence": 0.848504
+        },
+        {
+          "word": " in",
+          "start": 10.41,
+          "end": 10.51,
+          "confidence": 0.99242
+        },
+        {
+          "word": " all",
+          "start": 10.51,
+          "end": 10.67,
+          "confidence": 0.99631
+        },
+        {
+          "word": " of",
+          "start": 10.67,
+          "end": 10.77,
+          "confidence": 0.998982
+        },
+        {
+          "word": " M",
+          "start": 10.77,
+          "end": 10.82,
+          "confidence": 0.120489
+        },
+        {
+          "word": "aren",
+          "start": 10.82,
+          "end": 11.0,
+          "confidence": 0.590377
+        },
+        {
+          "word": "za",
+          "start": 11.03,
+          "end": 11.13,
+          "confidence": 0.734546
+        },
+        {
+          "word": " right",
+          "start": 11.13,
+          "end": 11.4,
+          "confidence": 0.972628
+        },
+        {
+          "word": " now",
+          "start": 11.4,
+          "end": 11.56,
+          "confidence": 0.999676
+        },
+        {
+          "word": ".\"",
+          "start": 11.56,
+          "end": 11.84,
+          "confidence": 0.615611
+        },
+        {
+          "word": "[_TT_592]",
+          "start": 11.84,
+          "end": 11.84,
+          "confidence": 0.421478
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 11.84,
+      "end": 16.48,
+      "text": "\"Exactly. Dorian makes his family proud. But you? You're supposed to be our brother too,",
+      "words": [
+        {
+          "word": " \"",
+          "start": 11.86,
+          "end": 11.9,
+          "confidence": 0.972713
+        },
+        {
+          "word": "Exactly",
+          "start": 11.9,
+          "end": 12.34,
+          "confidence": 0.992379
+        },
+        {
+          "word": ".",
+          "start": 12.34,
+          "end": 12.53,
+          "confidence": 0.685851
+        },
+        {
+          "word": " Dor",
+          "start": 12.53,
+          "end": 12.72,
+          "confidence": 0.980225
+        },
+        {
+          "word": "ian",
+          "start": 12.72,
+          "end": 12.91,
+          "confidence": 0.99414
+        },
+        {
+          "word": " makes",
+          "start": 12.91,
+          "end": 13.22,
+          "confidence": 0.998428
+        },
+        {
+          "word": " his",
+          "start": 13.22,
+          "end": 13.41,
+          "confidence": 0.739754
+        },
+        {
+          "word": " family",
+          "start": 13.41,
+          "end": 13.79,
+          "confidence": 0.999291
+        },
+        {
+          "word": " proud",
+          "start": 13.79,
+          "end": 14.09,
+          "confidence": 0.99975
+        },
+        {
+          "word": ".",
+          "start": 14.1,
+          "end": 14.32,
+          "confidence": 0.581063
+        },
+        {
+          "word": " But",
+          "start": 14.32,
+          "end": 14.6,
+          "confidence": 0.960741
+        },
+        {
+          "word": " you",
+          "start": 14.61,
+          "end": 14.9,
+          "confidence": 0.979933
+        },
+        {
+          "word": "?",
+          "start": 14.9,
+          "end": 15.2,
+          "confidence": 0.6627
+        },
+        {
+          "word": " You",
+          "start": 15.2,
+          "end": 15.27,
+          "confidence": 0.825795
+        },
+        {
+          "word": "'re",
+          "start": 15.29,
+          "end": 15.4,
+          "confidence": 0.993908
+        },
+        {
+          "word": " supposed",
+          "start": 15.4,
+          "end": 15.67,
+          "confidence": 0.985391
+        },
+        {
+          "word": " to",
+          "start": 15.67,
+          "end": 15.74,
+          "confidence": 0.992046
+        },
+        {
+          "word": " be",
+          "start": 15.76,
+          "end": 15.84,
+          "confidence": 0.990325
+        },
+        {
+          "word": " our",
+          "start": 15.84,
+          "end": 16.0,
+          "confidence": 0.977789
+        },
+        {
+          "word": " brother",
+          "start": 16.0,
+          "end": 16.32,
+          "confidence": 0.907857
+        },
+        {
+          "word": " too",
+          "start": 16.32,
+          "end": 16.41,
+          "confidence": 0.766668
+        },
+        {
+          "word": ",",
+          "start": 16.41,
+          "end": 16.48,
+          "confidence": 0.593106
+        },
+        {
+          "word": "[_TT_824]",
+          "start": 16.48,
+          "end": 16.48,
+          "confidence": 0.264062
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 16.48,
+      "end": 19.04,
+      "text": "so how did you turn out so disappointing?\"",
+      "words": [
+        {
+          "word": " so",
+          "start": 16.5,
+          "end": 16.6,
+          "confidence": 0.995801
+        },
+        {
+          "word": " how",
+          "start": 16.61,
+          "end": 16.81,
+          "confidence": 0.995908
+        },
+        {
+          "word": " did",
+          "start": 16.81,
+          "end": 17.01,
+          "confidence": 0.993161
+        },
+        {
+          "word": " you",
+          "start": 17.01,
+          "end": 17.21,
+          "confidence": 0.998266
+        },
+        {
+          "word": " turn",
+          "start": 17.21,
+          "end": 17.48,
+          "confidence": 0.996345
+        },
+        {
+          "word": " out",
+          "start": 17.48,
+          "end": 17.68,
+          "confidence": 0.997428
+        },
+        {
+          "word": " so",
+          "start": 17.68,
+          "end": 17.81,
+          "confidence": 0.99549
+        },
+        {
+          "word": " disappointing",
+          "start": 17.81,
+          "end": 18.7,
+          "confidence": 0.507712
+        },
+        {
+          "word": "?\"",
+          "start": 18.7,
+          "end": 19.04,
+          "confidence": 0.639736
+        },
+        {
+          "word": "[_TT_952]",
+          "start": 19.04,
+          "end": 19.04,
+          "confidence": 0.382981
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 19.04,
+      "end": 22.8,
+      "text": "\"Corwin, it's not that I don't care about you. It's just that Dorian has always been",
+      "words": [
+        {
+          "word": " \"",
+          "start": 19.06,
+          "end": 19.09,
+          "confidence": 0.99485
+        },
+        {
+          "word": "Cor",
+          "start": 19.09,
+          "end": 19.25,
+          "confidence": 0.0311666
+        },
+        {
+          "word": "win",
+          "start": 19.25,
+          "end": 19.41,
+          "confidence": 0.838441
+        },
+        {
+          "word": ",",
+          "start": 19.41,
+          "end": 19.51,
+          "confidence": 0.771247
+        },
+        {
+          "word": " it",
+          "start": 19.52,
+          "end": 19.63,
+          "confidence": 0.992419
+        },
+        {
+          "word": "'s",
+          "start": 19.63,
+          "end": 19.74,
+          "confidence": 0.998913
+        },
+        {
+          "word": " not",
+          "start": 19.74,
+          "end": 19.89,
+          "confidence": 0.999571
+        },
+        {
+          "word": " that",
+          "start": 19.91,
+          "end": 20.12,
+          "confidence": 0.996603
+        },
+        {
+          "word": " I",
+          "start": 20.12,
+          "end": 20.17,
+          "confidence": 0.992964
+        },
+        {
+          "word": " don",
+          "start": 20.17,
+          "end": 20.33,
+          "confidence": 0.999173
+        },
+        {
+          "word": "'t",
+          "start": 20.33,
+          "end": 20.43,
+          "confidence": 0.999676
+        },
+        {
+          "word": " care",
+          "start": 20.43,
+          "end": 20.66,
+          "confidence": 0.99903
+        },
+        {
+          "word": " about",
+          "start": 20.66,
+          "end": 20.94,
+          "confidence": 0.998862
+        },
+        {
+          "word": " you",
+          "start": 20.94,
+          "end": 21.1,
+          "confidence": 0.99798
+        },
+        {
+          "word": ".",
+          "start": 21.1,
+          "end": 21.36,
+          "confidence": 0.838829
+        },
+        {
+          "word": " It",
+          "start": 21.36,
+          "end": 21.45,
+          "confidence": 0.802431
+        },
+        {
+          "word": "'s",
+          "start": 21.45,
+          "end": 21.54,
+          "confidence": 0.995112
+        },
+        {
+          "word": " just",
+          "start": 21.54,
+          "end": 21.72,
+          "confidence": 0.995294
+        },
+        {
+          "word": " that",
+          "start": 21.74,
+          "end": 21.92,
+          "confidence": 0.987389
+        },
+        {
+          "word": " Dor",
+          "start": 21.92,
+          "end": 22.06,
+          "confidence": 0.980941
+        },
+        {
+          "word": "ian",
+          "start": 22.06,
+          "end": 22.24,
+          "confidence": 0.998626
+        },
+        {
+          "word": " has",
+          "start": 22.24,
+          "end": 22.4,
+          "confidence": 0.963128
+        },
+        {
+          "word": " always",
+          "start": 22.4,
+          "end": 22.64,
+          "confidence": 0.954835
+        },
+        {
+          "word": " been",
+          "start": 22.64,
+          "end": 22.8,
+          "confidence": 0.949028
+        },
+        {
+          "word": "[_TT_1140]",
+          "start": 22.8,
+          "end": 22.8,
+          "confidence": 0.418447
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 22.8,
+      "end": 27.28,
+      "text": "so considerate, sweet and easy to trust. We can't just turn our backs on him now.\"",
+      "words": [
+        {
+          "word": " so",
+          "start": 22.82,
+          "end": 22.92,
+          "confidence": 0.9983
+        },
+        {
+          "word": " consider",
+          "start": 22.92,
+          "end": 23.41,
+          "confidence": 0.910783
+        },
+        {
+          "word": "ate",
+          "start": 23.41,
+          "end": 23.59,
+          "confidence": 0.974235
+        },
+        {
+          "word": ",",
+          "start": 23.59,
+          "end": 23.71,
+          "confidence": 0.903795
+        },
+        {
+          "word": " sweet",
+          "start": 23.71,
+          "end": 24.02,
+          "confidence": 0.995631
+        },
+        {
+          "word": " and",
+          "start": 24.02,
+          "end": 24.19,
+          "confidence": 0.661264
+        },
+        {
+          "word": " easy",
+          "start": 24.19,
+          "end": 24.44,
+          "confidence": 0.99971
+        },
+        {
+          "word": " to",
+          "start": 24.44,
+          "end": 24.56,
+          "confidence": 0.994871
+        },
+        {
+          "word": " trust",
+          "start": 24.56,
+          "end": 24.87,
+          "confidence": 0.999579
+        },
+        {
+          "word": ".",
+          "start": 24.87,
+          "end": 25.04,
+          "confidence": 0.906549
+        },
+        {
+          "word": " We",
+          "start": 25.05,
+          "end": 25.17,
+          "confidence": 0.985391
+        },
+        {
+          "word": " can",
+          "start": 25.17,
+          "end": 25.35,
+          "confidence": 0.997485
+        },
+        {
+          "word": "'t",
+          "start": 25.35,
+          "end": 25.47,
+          "confidence": 0.999607
+        },
+        {
+          "word": " just",
+          "start": 25.47,
+          "end": 25.71,
+          "confidence": 0.998001
+        },
+        {
+          "word": " turn",
+          "start": 25.71,
+          "end": 25.94,
+          "confidence": 0.998066
+        },
+        {
+          "word": " our",
+          "start": 25.95,
+          "end": 26.13,
+          "confidence": 0.993644
+        },
+        {
+          "word": " backs",
+          "start": 26.13,
+          "end": 26.43,
+          "confidence": 0.958566
+        },
+        {
+          "word": " on",
+          "start": 26.43,
+          "end": 26.56,
+          "confidence": 0.998466
+        },
+        {
+          "word": " him",
+          "start": 26.56,
+          "end": 26.72,
+          "confidence": 0.99865
+        },
+        {
+          "word": " now",
+          "start": 26.74,
+          "end": 26.92,
+          "confidence": 0.991161
+        },
+        {
+          "word": ".\"",
+          "start": 26.92,
+          "end": 27.28,
+          "confidence": 0.867727
+        },
+        {
+          "word": "[_TT_1364]",
+          "start": 27.28,
+          "end": 27.28,
+          "confidence": 0.662469
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 28.0,
+      "end": 30.88,
+      "text": "\"Dorian will carry House Kellan's glory forward.\"",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 28.0,
+          "end": 28.0,
+          "confidence": 0.999996
+        },
+        {
+          "word": " \"",
+          "start": 28.02,
+          "end": 28.06,
+          "confidence": 0.974557
+        },
+        {
+          "word": "D",
+          "start": 28.06,
+          "end": 28.12,
+          "confidence": 0.843917
+        },
+        {
+          "word": "orian",
+          "start": 28.12,
+          "end": 28.43,
+          "confidence": 0.906971
+        },
+        {
+          "word": " will",
+          "start": 28.43,
+          "end": 28.68,
+          "confidence": 0.97924
+        },
+        {
+          "word": " carry",
+          "start": 28.68,
+          "end": 29.0,
+          "confidence": 0.993026
+        },
+        {
+          "word": " House",
+          "start": 29.0,
+          "end": 29.31,
+          "confidence": 0.663949
+        },
+        {
+          "word": " Kell",
+          "start": 29.32,
+          "end": 29.57,
+          "confidence": 0.629969
+        },
+        {
+          "word": "an",
+          "start": 29.57,
+          "end": 29.69,
+          "confidence": 0.264798
+        },
+        {
+          "word": "'s",
+          "start": 29.69,
+          "end": 29.8,
+          "confidence": 0.992002
+        },
+        {
+          "word": " glory",
+          "start": 29.81,
+          "end": 30.13,
+          "confidence": 0.991601
+        },
+        {
+          "word": " forward",
+          "start": 30.13,
+          "end": 30.57,
+          "confidence": 0.996527
+        },
+        {
+          "word": ".\"",
+          "start": 30.57,
+          "end": 30.88,
+          "confidence": 0.870382
+        },
+        {
+          "word": "[_TT_144]",
+          "start": 30.88,
+          "end": 30.88,
+          "confidence": 0.436139
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 32.16,
+      "end": 39.44,
+      "text": "\"Right. Dorian gets the praise, the trust, the future. Everything. I'm your real son,",
+      "words": [
+        {
+          "word": " \"",
+          "start": 32.16,
+          "end": 32.16,
+          "confidence": 0.955323
+        },
+        {
+          "word": "Right",
+          "start": 32.16,
+          "end": 32.16,
+          "confidence": 0.993605
+        },
+        {
+          "word": ".",
+          "start": 32.16,
+          "end": 32.16,
+          "confidence": 0.783011
+        },
+        {
+          "word": " Dor",
+          "start": 32.18,
+          "end": 32.46,
+          "confidence": 0.988186
+        },
+        {
+          "word": "ian",
+          "start": 32.46,
+          "end": 32.85,
+          "confidence": 0.998738
+        },
+        {
+          "word": " gets",
+          "start": 32.85,
+          "end": 33.38,
+          "confidence": 0.991838
+        },
+        {
+          "word": " the",
+          "start": 33.38,
+          "end": 33.78,
+          "confidence": 0.993042
+        },
+        {
+          "word": " praise",
+          "start": 33.78,
+          "end": 34.58,
+          "confidence": 0.995668
+        },
+        {
+          "word": ",",
+          "start": 34.58,
+          "end": 34.88,
+          "confidence": 0.948902
+        },
+        {
+          "word": " the",
+          "start": 34.88,
+          "end": 35.12,
+          "confidence": 0.972834
+        },
+        {
+          "word": " trust",
+          "start": 35.12,
+          "end": 35.52,
+          "confidence": 0.994127
+        },
+        {
+          "word": ",",
+          "start": 35.52,
+          "end": 35.68,
+          "confidence": 0.973515
+        },
+        {
+          "word": " the",
+          "start": 35.68,
+          "end": 35.84,
+          "confidence": 0.925161
+        },
+        {
+          "word": " future",
+          "start": 35.84,
+          "end": 36.16,
+          "confidence": 0.991761
+        },
+        {
+          "word": ".",
+          "start": 36.16,
+          "end": 36.32,
+          "confidence": 0.4068
+        },
+        {
+          "word": " Everything",
+          "start": 36.32,
+          "end": 37.3,
+          "confidence": 0.861926
+        },
+        {
+          "word": ".",
+          "start": 37.3,
+          "end": 37.6,
+          "confidence": 0.874725
+        },
+        {
+          "word": " I",
+          "start": 37.6,
+          "end": 37.94,
+          "confidence": 0.52274
+        },
+        {
+          "word": "'m",
+          "start": 37.94,
+          "end": 38.64,
+          "confidence": 0.994023
+        },
+        {
+          "word": " your",
+          "start": 38.64,
+          "end": 38.79,
+          "confidence": 0.973617
+        },
+        {
+          "word": " real",
+          "start": 38.8,
+          "end": 39.12,
+          "confidence": 0.944768
+        },
+        {
+          "word": " son",
+          "start": 39.12,
+          "end": 39.44,
+          "confidence": 0.952122
+        },
+        {
+          "word": ",",
+          "start": 39.44,
+          "end": 39.44,
+          "confidence": 0.617215
+        },
+        {
+          "word": "[_TT_572]",
+          "start": 39.44,
+          "end": 39.44,
+          "confidence": 0.363607
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 39.44,
+      "end": 43.6,
+      "text": "but I'm clearly the outsider here. Huh, fine. I get it now.\"",
+      "words": [
+        {
+          "word": " but",
+          "start": 39.46,
+          "end": 39.68,
+          "confidence": 0.998479
+        },
+        {
+          "word": " I",
+          "start": 39.68,
+          "end": 39.75,
+          "confidence": 0.99096
+        },
+        {
+          "word": "'m",
+          "start": 39.76,
+          "end": 39.91,
+          "confidence": 0.985052
+        },
+        {
+          "word": " clearly",
+          "start": 39.91,
+          "end": 40.46,
+          "confidence": 0.998397
+        },
+        {
+          "word": " the",
+          "start": 40.46,
+          "end": 40.7,
+          "confidence": 0.996896
+        },
+        {
+          "word": " outsider",
+          "start": 40.7,
+          "end": 41.33,
+          "confidence": 0.988947
+        },
+        {
+          "word": " here",
+          "start": 41.33,
+          "end": 41.65,
+          "confidence": 0.995101
+        },
+        {
+          "word": ".",
+          "start": 41.65,
+          "end": 41.92,
+          "confidence": 0.925364
+        },
+        {
+          "word": " Huh",
+          "start": 41.92,
+          "end": 42.12,
+          "confidence": 0.317066
+        },
+        {
+          "word": ",",
+          "start": 42.12,
+          "end": 42.25,
+          "confidence": 0.53147
+        },
+        {
+          "word": " fine",
+          "start": 42.25,
+          "end": 42.51,
+          "confidence": 0.98023
+        },
+        {
+          "word": ".",
+          "start": 42.51,
+          "end": 42.71,
+          "confidence": 0.812653
+        },
+        {
+          "word": " I",
+          "start": 42.71,
+          "end": 42.77,
+          "confidence": 0.996812
+        },
+        {
+          "word": " get",
+          "start": 42.77,
+          "end": 42.97,
+          "confidence": 0.99774
+        },
+        {
+          "word": " it",
+          "start": 42.97,
+          "end": 43.1,
+          "confidence": 0.99926
+        },
+        {
+          "word": " now",
+          "start": 43.1,
+          "end": 43.3,
+          "confidence": 0.995932
+        },
+        {
+          "word": ".\"",
+          "start": 43.3,
+          "end": 43.6,
+          "confidence": 0.915957
+        },
+        {
+          "word": "[_TT_780]",
+          "start": 43.6,
+          "end": 43.6,
+          "confidence": 0.414474
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 45.6,
+      "end": 47.52,
+      "text": "\"The High Wolf Court procession has arrived.\"",
+      "words": [
+        {
+          "word": " \"",
+          "start": 45.6,
+          "end": 45.6,
+          "confidence": 0.923638
+        },
+        {
+          "word": "The",
+          "start": 45.6,
+          "end": 45.6,
+          "confidence": 0.993246
+        },
+        {
+          "word": " High",
+          "start": 45.6,
+          "end": 45.6,
+          "confidence": 0.462704
+        },
+        {
+          "word": " Wolf",
+          "start": 45.6,
+          "end": 45.6,
+          "confidence": 0.927859
+        },
+        {
+          "word": " Court",
+          "start": 45.6,
+          "end": 45.6,
+          "confidence": 0.52459
+        },
+        {
+          "word": " procession",
+          "start": 45.62,
+          "end": 46.15,
+          "confidence": 0.466152
+        },
+        {
+          "word": " has",
+          "start": 46.15,
+          "end": 46.43,
+          "confidence": 0.998352
+        },
+        {
+          "word": " arrived",
+          "start": 46.43,
+          "end": 47.09,
+          "confidence": 0.998711
+        },
+        {
+          "word": ".\"",
+          "start": 47.09,
+          "end": 47.52,
+          "confidence": 0.462589
+        },
+        {
+          "word": "[_TT_976]",
+          "start": 47.52,
+          "end": 47.52,
+          "confidence": 0.394204
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 53.68,
+      "end": 60.48,
+      "text": "\"Finally. From this moment on I'm the next Supreme Wolf God. House Kellan will rise because of me.\"",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 53.68,
+          "end": 53.68,
+          "confidence": 0.999996
+        },
+        {
+          "word": " \"",
+          "start": 53.7,
+          "end": 53.75,
+          "confidence": 0.497392
+        },
+        {
+          "word": "Finally",
+          "start": 53.75,
+          "end": 54.27,
+          "confidence": 0.975356
+        },
+        {
+          "word": ".",
+          "start": 54.27,
+          "end": 54.49,
+          "confidence": 0.796025
+        },
+        {
+          "word": " From",
+          "start": 54.49,
+          "end": 54.79,
+          "confidence": 0.991919
+        },
+        {
+          "word": " this",
+          "start": 54.79,
+          "end": 55.08,
+          "confidence": 0.999234
+        },
+        {
+          "word": " moment",
+          "start": 55.09,
+          "end": 55.54,
+          "confidence": 0.995285
+        },
+        {
+          "word": " on",
+          "start": 55.54,
+          "end": 55.69,
+          "confidence": 0.997173
+        },
+        {
+          "word": " I",
+          "start": 55.69,
+          "end": 55.76,
+          "confidence": 0.556753
+        },
+        {
+          "word": "'m",
+          "start": 55.76,
+          "end": 55.91,
+          "confidence": 0.983873
+        },
+        {
+          "word": " the",
+          "start": 55.91,
+          "end": 56.13,
+          "confidence": 0.986346
+        },
+        {
+          "word": " next",
+          "start": 56.13,
+          "end": 56.43,
+          "confidence": 0.987248
+        },
+        {
+          "word": " Supreme",
+          "start": 56.43,
+          "end": 56.95,
+          "confidence": 0.492933
+        },
+        {
+          "word": " Wolf",
+          "start": 56.95,
+          "end": 57.25,
+          "confidence": 0.958991
+        },
+        {
+          "word": " God",
+          "start": 57.25,
+          "end": 57.46,
+          "confidence": 0.964109
+        },
+        {
+          "word": ".",
+          "start": 57.47,
+          "end": 57.76,
+          "confidence": 0.8956
+        },
+        {
+          "word": " House",
+          "start": 57.76,
+          "end": 58.82,
+          "confidence": 0.901325
+        },
+        {
+          "word": " Kell",
+          "start": 58.82,
+          "end": 59.05,
+          "confidence": 0.343079
+        },
+        {
+          "word": "an",
+          "start": 59.07,
+          "end": 59.2,
+          "confidence": 0.988374
+        },
+        {
+          "word": " will",
+          "start": 59.2,
+          "end": 59.47,
+          "confidence": 0.980941
+        },
+        {
+          "word": " rise",
+          "start": 59.47,
+          "end": 59.75,
+          "confidence": 0.995207
+        },
+        {
+          "word": " because",
+          "start": 59.76,
+          "end": 60.09,
+          "confidence": 0.958153
+        },
+        {
+          "word": " of",
+          "start": 60.09,
+          "end": 60.18,
+          "confidence": 0.991353
+        },
+        {
+          "word": " me",
+          "start": 60.18,
+          "end": 60.27,
+          "confidence": 0.997063
+        },
+        {
+          "word": ".\"",
+          "start": 60.27,
+          "end": 60.48,
+          "confidence": 0.925179
+        },
+        {
+          "word": "[_TT_340]",
+          "start": 60.48,
+          "end": 60.48,
+          "confidence": 0.0235274
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 81.92,
+      "end": 87.44,
+      "text": "\"Elders, House Kellan welcomes you. I, Dorian Kellan, just tested as an orange rank.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 81.92,
+          "end": 81.92,
+          "confidence": 0.999996
+        },
+        {
+          "word": " \"",
+          "start": 81.94,
+          "end": 81.98,
+          "confidence": 0.929819
+        },
+        {
+          "word": "E",
+          "start": 81.98,
+          "end": 82.04,
+          "confidence": 0.737352
+        },
+        {
+          "word": "ld",
+          "start": 82.04,
+          "end": 82.16,
+          "confidence": 0.751308
+        },
+        {
+          "word": "ers",
+          "start": 82.16,
+          "end": 82.35,
+          "confidence": 0.970016
+        },
+        {
+          "word": ",",
+          "start": 82.35,
+          "end": 82.47,
+          "confidence": 0.541396
+        },
+        {
+          "word": " House",
+          "start": 82.47,
+          "end": 82.77,
+          "confidence": 0.933526
+        },
+        {
+          "word": " Kell",
+          "start": 82.79,
+          "end": 83.03,
+          "confidence": 0.994267
+        },
+        {
+          "word": "an",
+          "start": 83.03,
+          "end": 83.15,
+          "confidence": 0.997957
+        },
+        {
+          "word": " welcomes",
+          "start": 83.15,
+          "end": 83.64,
+          "confidence": 0.98404
+        },
+        {
+          "word": " you",
+          "start": 83.64,
+          "end": 83.84,
+          "confidence": 0.998066
+        },
+        {
+          "word": ".",
+          "start": 83.84,
+          "end": 84.08,
+          "confidence": 0.88875
+        },
+        {
+          "word": " I",
+          "start": 84.08,
+          "end": 84.16,
+          "confidence": 0.574148
+        },
+        {
+          "word": ",",
+          "start": 84.17,
+          "end": 84.34,
+          "confidence": 0.564981
+        },
+        {
+          "word": " Dor",
+          "start": 84.34,
+          "end": 84.6,
+          "confidence": 0.989857
+        },
+        {
+          "word": "ian",
+          "start": 84.6,
+          "end": 84.86,
+          "confidence": 0.997896
+        },
+        {
+          "word": " Kell",
+          "start": 84.86,
+          "end": 85.21,
+          "confidence": 0.881466
+        },
+        {
+          "word": "an",
+          "start": 85.21,
+          "end": 85.35,
+          "confidence": 0.993163
+        },
+        {
+          "word": ",",
+          "start": 85.37,
+          "end": 85.6,
+          "confidence": 0.810243
+        },
+        {
+          "word": " just",
+          "start": 85.6,
+          "end": 85.82,
+          "confidence": 0.949438
+        },
+        {
+          "word": " tested",
+          "start": 85.82,
+          "end": 86.16,
+          "confidence": 0.973849
+        },
+        {
+          "word": " as",
+          "start": 86.16,
+          "end": 86.28,
+          "confidence": 0.982139
+        },
+        {
+          "word": " an",
+          "start": 86.28,
+          "end": 86.4,
+          "confidence": 0.986888
+        },
+        {
+          "word": " orange",
+          "start": 86.4,
+          "end": 86.72,
+          "confidence": 0.914784
+        },
+        {
+          "word": " rank",
+          "start": 86.72,
+          "end": 87.13,
+          "confidence": 0.923332
+        },
+        {
+          "word": ".",
+          "start": 87.13,
+          "end": 87.44,
+          "confidence": 0.955206
+        },
+        {
+          "word": "[_TT_276]",
+          "start": 87.44,
+          "end": 87.44,
+          "confidence": 0.37752
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 87.44,
+      "end": 92.56,
+      "text": "I suppose that makes me the next Wolf God, orange rank. Do you think that makes you the Wolf God?\"",
+      "words": [
+        {
+          "word": " I",
+          "start": 87.46,
+          "end": 87.49,
+          "confidence": 0.997879
+        },
+        {
+          "word": " suppose",
+          "start": 87.49,
+          "end": 87.88,
+          "confidence": 0.994473
+        },
+        {
+          "word": " that",
+          "start": 87.88,
+          "end": 88.1,
+          "confidence": 0.996744
+        },
+        {
+          "word": " makes",
+          "start": 88.1,
+          "end": 88.38,
+          "confidence": 0.997809
+        },
+        {
+          "word": " me",
+          "start": 88.38,
+          "end": 88.49,
+          "confidence": 0.998178
+        },
+        {
+          "word": " the",
+          "start": 88.49,
+          "end": 88.65,
+          "confidence": 0.989933
+        },
+        {
+          "word": " next",
+          "start": 88.65,
+          "end": 88.88,
+          "confidence": 0.996759
+        },
+        {
+          "word": " Wolf",
+          "start": 88.88,
+          "end": 89.1,
+          "confidence": 0.959788
+        },
+        {
+          "word": " God",
+          "start": 89.1,
+          "end": 89.27,
+          "confidence": 0.987501
+        },
+        {
+          "word": ",",
+          "start": 89.27,
+          "end": 89.38,
+          "confidence": 0.380704
+        },
+        {
+          "word": " orange",
+          "start": 89.38,
+          "end": 89.71,
+          "confidence": 0.735298
+        },
+        {
+          "word": " rank",
+          "start": 89.71,
+          "end": 89.93,
+          "confidence": 0.941309
+        },
+        {
+          "word": ".",
+          "start": 89.93,
+          "end": 90.16,
+          "confidence": 0.754021
+        },
+        {
+          "word": " Do",
+          "start": 90.16,
+          "end": 90.32,
+          "confidence": 0.531384
+        },
+        {
+          "word": " you",
+          "start": 90.33,
+          "end": 90.58,
+          "confidence": 0.99518
+        },
+        {
+          "word": " think",
+          "start": 90.58,
+          "end": 91.0,
+          "confidence": 0.993252
+        },
+        {
+          "word": " that",
+          "start": 91.0,
+          "end": 91.34,
+          "confidence": 0.988902
+        },
+        {
+          "word": " makes",
+          "start": 91.36,
+          "end": 91.57,
+          "confidence": 0.977424
+        },
+        {
+          "word": " you",
+          "start": 91.57,
+          "end": 91.69,
+          "confidence": 0.990393
+        },
+        {
+          "word": " the",
+          "start": 91.7,
+          "end": 91.84,
+          "confidence": 0.983834
+        },
+        {
+          "word": " Wolf",
+          "start": 91.84,
+          "end": 92.1,
+          "confidence": 0.899845
+        },
+        {
+          "word": " God",
+          "start": 92.1,
+          "end": 92.29,
+          "confidence": 0.993311
+        },
+        {
+          "word": "?\"",
+          "start": 92.29,
+          "end": 92.56,
+          "confidence": 0.867874
+        },
+        {
+          "word": "[_TT_532]",
+          "start": 92.56,
+          "end": 92.56,
+          "confidence": 0.272223
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 95.36,
+      "end": 98.96,
+      "text": "\"Eldo, there must be some mistake. Dorian tested orange rank.",
+      "words": [
+        {
+          "word": " \"",
+          "start": 95.36,
+          "end": 95.36,
+          "confidence": 0.931408
+        },
+        {
+          "word": "E",
+          "start": 95.36,
+          "end": 95.36,
+          "confidence": 0.750259
+        },
+        {
+          "word": "ld",
+          "start": 95.36,
+          "end": 95.36,
+          "confidence": 0.917932
+        },
+        {
+          "word": "o",
+          "start": 95.36,
+          "end": 95.36,
+          "confidence": 0.420912
+        },
+        {
+          "word": ",",
+          "start": 95.36,
+          "end": 95.36,
+          "confidence": 0.679588
+        },
+        {
+          "word": " there",
+          "start": 95.36,
+          "end": 95.36,
+          "confidence": 0.887872
+        },
+        {
+          "word": " must",
+          "start": 95.36,
+          "end": 95.36,
+          "confidence": 0.999481
+        },
+        {
+          "word": " be",
+          "start": 95.36,
+          "end": 95.36,
+          "confidence": 0.999687
+        },
+        {
+          "word": " some",
+          "start": 95.36,
+          "end": 95.36,
+          "confidence": 0.999115
+        },
+        {
+          "word": " mistake",
+          "start": 95.38,
+          "end": 95.77,
+          "confidence": 0.985791
+        },
+        {
+          "word": ".",
+          "start": 95.77,
+          "end": 96.09,
+          "confidence": 0.872092
+        },
+        {
+          "word": " Dor",
+          "start": 96.1,
+          "end": 96.43,
+          "confidence": 0.995728
+        },
+        {
+          "word": "ian",
+          "start": 96.43,
+          "end": 96.75,
+          "confidence": 0.99959
+        },
+        {
+          "word": " tested",
+          "start": 96.76,
+          "end": 97.43,
+          "confidence": 0.978707
+        },
+        {
+          "word": " orange",
+          "start": 97.43,
+          "end": 98.09,
+          "confidence": 0.96358
+        },
+        {
+          "word": " rank",
+          "start": 98.1,
+          "end": 98.54,
+          "confidence": 0.964463
+        },
+        {
+          "word": ".",
+          "start": 98.54,
+          "end": 98.96,
+          "confidence": 0.387965
+        },
+        {
+          "word": "[_TT_852]",
+          "start": 98.96,
+          "end": 98.96,
+          "confidence": 0.0183461
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 112.64,
+      "end": 123.76,
+      "text": "The High Wolf Court's Council pays homage to his Highness, the Wolf God.\"",
+      "words": [
+        {
+          "word": " The",
+          "start": 112.64,
+          "end": 112.64,
+          "confidence": 0.38072
+        },
+        {
+          "word": " High",
+          "start": 112.64,
+          "end": 112.64,
+          "confidence": 0.974685
+        },
+        {
+          "word": " Wolf",
+          "start": 112.64,
+          "end": 112.64,
+          "confidence": 0.993943
+        },
+        {
+          "word": " Court",
+          "start": 112.64,
+          "end": 112.64,
+          "confidence": 0.469725
+        },
+        {
+          "word": "'s",
+          "start": 112.64,
+          "end": 112.64,
+          "confidence": 0.694101
+        },
+        {
+          "word": " Council",
+          "start": 112.64,
+          "end": 112.64,
+          "confidence": 0.365422
+        },
+        {
+          "word": " pays",
+          "start": 112.64,
+          "end": 112.64,
+          "confidence": 0.970836
+        },
+        {
+          "word": " homage",
+          "start": 112.64,
+          "end": 112.64,
+          "confidence": 0.999566
+        },
+        {
+          "word": " to",
+          "start": 112.66,
+          "end": 113.27,
+          "confidence": 0.986188
+        },
+        {
+          "word": " his",
+          "start": 113.27,
+          "end": 114.43,
+          "confidence": 0.903859
+        },
+        {
+          "word": " High",
+          "start": 114.43,
+          "end": 115.98,
+          "confidence": 0.513915
+        },
+        {
+          "word": "ness",
+          "start": 115.98,
+          "end": 117.51,
+          "confidence": 0.999162
+        },
+        {
+          "word": ",",
+          "start": 117.52,
+          "end": 118.29,
+          "confidence": 0.729801
+        },
+        {
+          "word": " the",
+          "start": 118.29,
+          "end": 119.45,
+          "confidence": 0.854651
+        },
+        {
+          "word": " Wolf",
+          "start": 119.45,
+          "end": 121.0,
+          "confidence": 0.979684
+        },
+        {
+          "word": " God",
+          "start": 121.0,
+          "end": 122.16,
+          "confidence": 0.993612
+        },
+        {
+          "word": ".\"",
+          "start": 122.16,
+          "end": 123.75,
+          "confidence": 0.71552
+        },
+        {
+          "word": "[_TT_592]",
+          "start": 123.76,
+          "end": 123.76,
+          "confidence": 0.0499093
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 136.768,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/outcast/ep11/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 13.217
+      }
+    ],
+    "elapsed_s": 13.217
+  },
+  "source": {
+    "episode": 11,
+    "path": "/Users/pengman/Movies/The Outcast Returns_ Supreme Wolf God/The Outcast Returns_ Supreme Wolf God-0011.mp4",
+    "duration": 136.768005,
+    "size": 54079794,
+    "mtime_ns": 1793863482320743041
+  }
+}

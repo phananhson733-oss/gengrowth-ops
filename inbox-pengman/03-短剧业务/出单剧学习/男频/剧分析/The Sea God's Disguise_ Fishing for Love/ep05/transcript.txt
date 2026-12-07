@@ -1,0 +1,16 @@
+0.00-5.78 I'm going to die here.
+5.78-22.16 You should have stayed in your abyss.
+22.16-29.32 Instead you came all this way just to die.
+29.32-44.32 Ahhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+44.32-66.32 Please wait! May I ask your name?
+66.32-73.32 Magnus. Call me Rosalind. I am the princess of the kingdom.
+73.32-80.32 From the princess of the kingdom of Casseria, you saved my life. If you'll have me, I would gladly marry you.
+80.32-94.32 I'm honored princess, but I'm already married.
+94.32-99.32 Princess, I failed to protect you. I await your punishment.
+99.32-102.32 You're forgiven. Right to my father at once.
+102.32-118.32 I want to know everything there is to know about Magnus, the hero who saved me. Find him and bring him to me yourself.
+118.32-139.32 Don't worry. Sebastian said he'll help us. My lady, Lord Sebastian has arrived.
+139.32-147.32 Adriana, I came as soon as I got your letter. Don't worry. Nothing will happen to your fleet as long as I'm there.
+147.32-160.32 Oh, thank you. I'm sorry for the trouble. I'll make sure you're well compensated when this is over.
+160.32-168.32 Adriana, after all these years, I still love you.
+168.32-179.32 This shop's honey cake is Adriana's favorite.

@@ -1,0 +1,39 @@
+{
+  "source": {
+    "episode": 5,
+    "path": "/Users/pengman/Movies/The Cursed Holy Priest/The Cursed Holy Priest-0005.mp4",
+    "size": 31624605,
+    "mtime_ns": 1793875114982271999,
+    "duration": 85.909002,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ]
+  },
+  "sample_times_seconds": [
+    0.0,
+    12.0,
+    24.041666666666668,
+    36.041666666666664,
+    48.083333333333336,
+    60.125,
+    72.125,
+    84.16666666666667
+  ],
+  "image": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/priest/ep05/visual-sheet.jpg",
+  "purpose": "eight representative frames; not continuous viewing"
+}

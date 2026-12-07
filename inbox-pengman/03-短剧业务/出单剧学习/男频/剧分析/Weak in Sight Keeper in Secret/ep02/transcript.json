@@ -1,0 +1,793 @@
+{
+  "text": "Elder. Rift cleave energy signature. It's already inside the city walls. What? Kaya. Get down there. Now. On it. Get back! Get back! A worm from this dirt sphere. Dares stand in my way. A-Class. Good. I needed something to test this blade on. Arrogant creature. It's over little insect. Time to feed. Arrogant creature. There's a high tier out there.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Elder. Rift cleave energy signature. It's already inside the city walls.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.717404
+        },
+        {
+          "word": " Elder",
+          "start": 0.23,
+          "end": 1.46,
+          "confidence": 0.717145
+        },
+        {
+          "word": ".",
+          "start": 1.46,
+          "end": 2.34,
+          "confidence": 0.134122
+        },
+        {
+          "word": " Rift",
+          "start": 2.34,
+          "end": 2.52,
+          "confidence": 0.661961
+        },
+        {
+          "word": " cle",
+          "start": 2.53,
+          "end": 2.67,
+          "confidence": 0.524526
+        },
+        {
+          "word": "ave",
+          "start": 2.67,
+          "end": 2.81,
+          "confidence": 0.644179
+        },
+        {
+          "word": " energy",
+          "start": 2.81,
+          "end": 3.09,
+          "confidence": 0.92075
+        },
+        {
+          "word": " signature",
+          "start": 3.09,
+          "end": 3.51,
+          "confidence": 0.946791
+        },
+        {
+          "word": ".",
+          "start": 3.52,
+          "end": 3.68,
+          "confidence": 0.595561
+        },
+        {
+          "word": " It",
+          "start": 3.68,
+          "end": 3.77,
+          "confidence": 0.883323
+        },
+        {
+          "word": "'s",
+          "start": 3.77,
+          "end": 3.86,
+          "confidence": 0.965534
+        },
+        {
+          "word": " already",
+          "start": 3.86,
+          "end": 4.17,
+          "confidence": 0.980567
+        },
+        {
+          "word": " inside",
+          "start": 4.17,
+          "end": 4.43,
+          "confidence": 0.994992
+        },
+        {
+          "word": " the",
+          "start": 4.44,
+          "end": 4.57,
+          "confidence": 0.983329
+        },
+        {
+          "word": " city",
+          "start": 4.57,
+          "end": 4.75,
+          "confidence": 0.907521
+        },
+        {
+          "word": " walls",
+          "start": 4.75,
+          "end": 5.0,
+          "confidence": 0.990487
+        },
+        {
+          "word": ".",
+          "start": 5.0,
+          "end": 5.0,
+          "confidence": 0.945172
+        },
+        {
+          "word": "[_TT_250]",
+          "start": 5.0,
+          "end": 5.0,
+          "confidence": 0.015939
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 5.0,
+      "end": 6.0,
+      "text": "What?",
+      "words": [
+        {
+          "word": " What",
+          "start": 5.14,
+          "end": 5.57,
+          "confidence": 0.928686
+        },
+        {
+          "word": "?",
+          "start": 5.58,
+          "end": 6.0,
+          "confidence": 0.951317
+        },
+        {
+          "word": "[_TT_300]",
+          "start": 6.0,
+          "end": 6.0,
+          "confidence": 0.308625
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Kaya. Get down there. Now.",
+      "words": [
+        {
+          "word": " K",
+          "start": 10.0,
+          "end": 10.0,
+          "confidence": 0.716923
+        },
+        {
+          "word": "aya",
+          "start": 10.0,
+          "end": 10.0,
+          "confidence": 0.728423
+        },
+        {
+          "word": ".",
+          "start": 10.18,
+          "end": 11.0,
+          "confidence": 0.489428
+        },
+        {
+          "word": " Get",
+          "start": 11.0,
+          "end": 11.2,
+          "confidence": 0.974068
+        },
+        {
+          "word": " down",
+          "start": 11.2,
+          "end": 11.46,
+          "confidence": 0.998767
+        },
+        {
+          "word": " there",
+          "start": 11.46,
+          "end": 11.79,
+          "confidence": 0.992761
+        },
+        {
+          "word": ".",
+          "start": 11.79,
+          "end": 12.0,
+          "confidence": 0.850463
+        },
+        {
+          "word": " Now",
+          "start": 12.0,
+          "end": 12.0,
+          "confidence": 0.897844
+        },
+        {
+          "word": ".",
+          "start": 12.0,
+          "end": 12.0,
+          "confidence": 0.936281
+        },
+        {
+          "word": "[_TT_600]",
+          "start": 12.0,
+          "end": 12.0,
+          "confidence": 0.39671
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 13.0,
+      "end": 14.0,
+      "text": "On it.",
+      "words": [
+        {
+          "word": " On",
+          "start": 13.0,
+          "end": 13.0,
+          "confidence": 0.950494
+        },
+        {
+          "word": " it",
+          "start": 13.07,
+          "end": 13.14,
+          "confidence": 0.978097
+        },
+        {
+          "word": ".",
+          "start": 13.18,
+          "end": 14.0,
+          "confidence": 0.939725
+        },
+        {
+          "word": "[_TT_700]",
+          "start": 14.0,
+          "end": 14.0,
+          "confidence": 0.866121
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 30.0,
+      "end": 37.0,
+      "text": "Get back!",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 30.0,
+          "end": 30.0,
+          "confidence": 0.133653
+        },
+        {
+          "word": " Get",
+          "start": 30.27,
+          "end": 32.1,
+          "confidence": 0.0801885
+        },
+        {
+          "word": " back",
+          "start": 32.1,
+          "end": 34.9,
+          "confidence": 0.78636
+        },
+        {
+          "word": "!",
+          "start": 34.9,
+          "end": 37.0,
+          "confidence": 0.613964
+        },
+        {
+          "word": "[_TT_350]",
+          "start": 37.0,
+          "end": 37.0,
+          "confidence": 0.247983
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 40.0,
+      "end": 42.0,
+      "text": "Get back!",
+      "words": [
+        {
+          "word": " Get",
+          "start": 40.0,
+          "end": 40.0,
+          "confidence": 0.506847
+        },
+        {
+          "word": " back",
+          "start": 40.14,
+          "end": 40.5,
+          "confidence": 0.990524
+        },
+        {
+          "word": "!",
+          "start": 40.51,
+          "end": 42.0,
+          "confidence": 0.906928
+        },
+        {
+          "word": "[_TT_600]",
+          "start": 42.0,
+          "end": 42.0,
+          "confidence": 0.474247
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 46.0,
+      "end": 52.0,
+      "text": "A worm from this dirt sphere. Dares stand in my way.",
+      "words": [
+        {
+          "word": " A",
+          "start": 46.0,
+          "end": 46.0,
+          "confidence": 0.975384
+        },
+        {
+          "word": " worm",
+          "start": 46.0,
+          "end": 46.0,
+          "confidence": 0.992351
+        },
+        {
+          "word": " from",
+          "start": 46.0,
+          "end": 46.0,
+          "confidence": 0.992784
+        },
+        {
+          "word": " this",
+          "start": 46.0,
+          "end": 46.0,
+          "confidence": 0.980871
+        },
+        {
+          "word": " dirt",
+          "start": 46.14,
+          "end": 46.55,
+          "confidence": 0.955424
+        },
+        {
+          "word": " sphere",
+          "start": 46.55,
+          "end": 48.16,
+          "confidence": 0.804295
+        },
+        {
+          "word": ".",
+          "start": 48.16,
+          "end": 49.0,
+          "confidence": 0.661257
+        },
+        {
+          "word": " D",
+          "start": 49.0,
+          "end": 49.15,
+          "confidence": 0.522901
+        },
+        {
+          "word": "ares",
+          "start": 49.15,
+          "end": 49.74,
+          "confidence": 0.953458
+        },
+        {
+          "word": " stand",
+          "start": 49.74,
+          "end": 50.48,
+          "confidence": 0.921266
+        },
+        {
+          "word": " in",
+          "start": 50.48,
+          "end": 50.78,
+          "confidence": 0.982928
+        },
+        {
+          "word": " my",
+          "start": 50.78,
+          "end": 51.08,
+          "confidence": 0.983811
+        },
+        {
+          "word": " way",
+          "start": 51.08,
+          "end": 51.53,
+          "confidence": 0.998784
+        },
+        {
+          "word": ".",
+          "start": 51.53,
+          "end": 52.0,
+          "confidence": 0.859421
+        },
+        {
+          "word": "[_TT_1100]",
+          "start": 52.0,
+          "end": 52.0,
+          "confidence": 0.43999
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 55.0,
+      "end": 59.0,
+      "text": "A-Class. Good. I needed something to test this blade on.",
+      "words": [
+        {
+          "word": " A",
+          "start": 55.0,
+          "end": 55.0,
+          "confidence": 0.74621
+        },
+        {
+          "word": "-",
+          "start": 55.0,
+          "end": 55.0,
+          "confidence": 0.525938
+        },
+        {
+          "word": "Class",
+          "start": 55.0,
+          "end": 55.0,
+          "confidence": 0.651141
+        },
+        {
+          "word": ".",
+          "start": 55.0,
+          "end": 55.0,
+          "confidence": 0.719274
+        },
+        {
+          "word": " Good",
+          "start": 55.22,
+          "end": 56.09,
+          "confidence": 0.984403
+        },
+        {
+          "word": ".",
+          "start": 56.09,
+          "end": 57.0,
+          "confidence": 0.894746
+        },
+        {
+          "word": " I",
+          "start": 57.0,
+          "end": 57.05,
+          "confidence": 0.882541
+        },
+        {
+          "word": " needed",
+          "start": 57.05,
+          "end": 57.38,
+          "confidence": 0.993966
+        },
+        {
+          "word": " something",
+          "start": 57.38,
+          "end": 57.87,
+          "confidence": 0.995875
+        },
+        {
+          "word": " to",
+          "start": 57.87,
+          "end": 57.98,
+          "confidence": 0.995581
+        },
+        {
+          "word": " test",
+          "start": 57.98,
+          "end": 58.19,
+          "confidence": 0.997647
+        },
+        {
+          "word": " this",
+          "start": 58.2,
+          "end": 58.42,
+          "confidence": 0.990252
+        },
+        {
+          "word": " blade",
+          "start": 58.42,
+          "end": 58.69,
+          "confidence": 0.985879
+        },
+        {
+          "word": " on",
+          "start": 58.69,
+          "end": 58.79,
+          "confidence": 0.988372
+        },
+        {
+          "word": ".",
+          "start": 58.8,
+          "end": 59.0,
+          "confidence": 0.983543
+        },
+        {
+          "word": "[_TT_1450]",
+          "start": 59.0,
+          "end": 59.0,
+          "confidence": 0.917034
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 61.0,
+      "end": 64.0,
+      "text": "Arrogant creature.",
+      "words": [
+        {
+          "word": " Ar",
+          "start": 61.0,
+          "end": 61.0,
+          "confidence": 0.511526
+        },
+        {
+          "word": "rog",
+          "start": 61.0,
+          "end": 61.0,
+          "confidence": 0.87725
+        },
+        {
+          "word": "ant",
+          "start": 61.07,
+          "end": 61.08,
+          "confidence": 0.992275
+        },
+        {
+          "word": " creature",
+          "start": 61.27,
+          "end": 63.18,
+          "confidence": 0.916508
+        },
+        {
+          "word": ".",
+          "start": 63.18,
+          "end": 64.0,
+          "confidence": 0.867659
+        },
+        {
+          "word": "[_TT_200]",
+          "start": 64.0,
+          "end": 64.0,
+          "confidence": 0.470069
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 78.0,
+      "end": 82.0,
+      "text": "It's over little insect. Time to feed.",
+      "words": [
+        {
+          "word": " It",
+          "start": 78.0,
+          "end": 78.0,
+          "confidence": 0.914271
+        },
+        {
+          "word": "'s",
+          "start": 78.0,
+          "end": 78.0,
+          "confidence": 0.994144
+        },
+        {
+          "word": " over",
+          "start": 78.0,
+          "end": 78.0,
+          "confidence": 0.969743
+        },
+        {
+          "word": " little",
+          "start": 78.0,
+          "end": 78.0,
+          "confidence": 0.773684
+        },
+        {
+          "word": " insect",
+          "start": 78.0,
+          "end": 78.0,
+          "confidence": 0.992848
+        },
+        {
+          "word": ".",
+          "start": 78.0,
+          "end": 78.0,
+          "confidence": 0.901781
+        },
+        {
+          "word": " Time",
+          "start": 78.0,
+          "end": 78.0,
+          "confidence": 0.932471
+        },
+        {
+          "word": " to",
+          "start": 78.14,
+          "end": 78.46,
+          "confidence": 0.998616
+        },
+        {
+          "word": " feed",
+          "start": 78.46,
+          "end": 80.45,
+          "confidence": 0.997204
+        },
+        {
+          "word": ".",
+          "start": 80.46,
+          "end": 82.0,
+          "confidence": 0.967957
+        },
+        {
+          "word": "[_TT_1100]",
+          "start": 82.0,
+          "end": 82.0,
+          "confidence": 0.763597
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 90.0,
+      "end": 95.0,
+      "text": "Arrogant creature.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 90.0,
+          "end": 90.0,
+          "confidence": 0.499675
+        },
+        {
+          "word": " Ar",
+          "start": 90.14,
+          "end": 90.52,
+          "confidence": 0.178941
+        },
+        {
+          "word": "rog",
+          "start": 90.52,
+          "end": 91.3,
+          "confidence": 0.979017
+        },
+        {
+          "word": "ant",
+          "start": 91.3,
+          "end": 92.08,
+          "confidence": 0.984698
+        },
+        {
+          "word": " creature",
+          "start": 92.08,
+          "end": 94.18,
+          "confidence": 0.641829
+        },
+        {
+          "word": ".",
+          "start": 94.18,
+          "end": 95.0,
+          "confidence": 0.865935
+        },
+        {
+          "word": "[_TT_250]",
+          "start": 95.0,
+          "end": 95.0,
+          "confidence": 0.113052
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 113.0,
+      "end": 116.0,
+      "text": "There's a high tier out there.",
+      "words": [
+        {
+          "word": " There",
+          "start": 113.0,
+          "end": 113.0,
+          "confidence": 0.980454
+        },
+        {
+          "word": "'s",
+          "start": 113.0,
+          "end": 113.0,
+          "confidence": 0.952497
+        },
+        {
+          "word": " a",
+          "start": 113.0,
+          "end": 113.0,
+          "confidence": 0.996516
+        },
+        {
+          "word": " high",
+          "start": 113.0,
+          "end": 113.0,
+          "confidence": 0.732636
+        },
+        {
+          "word": " tier",
+          "start": 113.0,
+          "end": 113.0,
+          "confidence": 0.676461
+        },
+        {
+          "word": " out",
+          "start": 113.0,
+          "end": 113.0,
+          "confidence": 0.993347
+        },
+        {
+          "word": " there",
+          "start": 113.14,
+          "end": 113.64,
+          "confidence": 0.997409
+        },
+        {
+          "word": ".",
+          "start": 113.64,
+          "end": 116.0,
+          "confidence": 0.979071
+        },
+        {
+          "word": "[_TT_1300]",
+          "start": 116.0,
+          "end": 116.0,
+          "confidence": 0.50069
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 116.501,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/keeper/ep02/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 7.179
+      }
+    ],
+    "elapsed_s": 7.179
+  },
+  "source": {
+    "episode": 2,
+    "path": "/Users/pengman/Movies/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret-0002.mp4",
+    "size": 45139905,
+    "mtime_ns": 1793876045501266166,
+    "duration": 116.500998,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ]
+  }
+}

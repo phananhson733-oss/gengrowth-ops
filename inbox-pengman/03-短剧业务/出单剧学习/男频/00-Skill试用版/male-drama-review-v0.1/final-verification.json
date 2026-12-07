@@ -1,0 +1,158 @@
+{
+  "checked_at_utc": "2026-11-05T12:03:21.964343+00:00",
+  "canonical_matches_postfix_freeze": true,
+  "staged_matches_canonical": true,
+  "skill_files": 9,
+  "BL_full_tree_unchanged": true,
+  "BL_files_checked": 35,
+  "source_notes_scan": {
+    "new": 0,
+    "changed": 0,
+    "missing": 0,
+    "unchanged": 22
+  },
+  "video_metadata_only_checks": [
+    {
+      "title": "Roaming the World Untamed",
+      "episode": 2,
+      "size_mtime_unchanged": true,
+      "status": "used once as case-level continuation evaluation after rule freeze"
+    },
+    {
+      "title": "Roaming the World Untamed",
+      "episode": 3,
+      "size_mtime_unchanged": true,
+      "status": "used once as case-level continuation evaluation after rule freeze"
+    },
+    {
+      "title": "Roaming the World Untamed",
+      "episode": 4,
+      "size_mtime_unchanged": true,
+      "status": "reserved; no content opened"
+    },
+    {
+      "title": "Roaming the World Untamed",
+      "episode": 5,
+      "size_mtime_unchanged": true,
+      "status": "reserved; no content opened"
+    },
+    {
+      "title": "Roaming the World Untamed",
+      "episode": 6,
+      "size_mtime_unchanged": true,
+      "status": "reserved; no content opened"
+    },
+    {
+      "title": "Roaming the World Untamed",
+      "episode": 7,
+      "size_mtime_unchanged": true,
+      "status": "reserved; no content opened"
+    },
+    {
+      "title": "Roaming the World Untamed",
+      "episode": 8,
+      "size_mtime_unchanged": true,
+      "status": "reserved; no content opened"
+    },
+    {
+      "title": "Roaming the World Untamed",
+      "episode": 9,
+      "size_mtime_unchanged": true,
+      "status": "reserved; no content opened"
+    },
+    {
+      "title": "Roaming the World Untamed",
+      "episode": 10,
+      "size_mtime_unchanged": true,
+      "status": "reserved; no content opened"
+    },
+    {
+      "title": "Roaming the World Untamed",
+      "episode": 11,
+      "size_mtime_unchanged": true,
+      "status": "reserved; no content opened"
+    },
+    {
+      "title": "Roaming the World Untamed",
+      "episode": 12,
+      "size_mtime_unchanged": true,
+      "status": "reserved; no content opened"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "episode": 2,
+      "size_mtime_unchanged": true,
+      "status": "reserved video; marketing already spoiled some later plot"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "episode": 3,
+      "size_mtime_unchanged": true,
+      "status": "reserved video; marketing already spoiled some later plot"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "episode": 4,
+      "size_mtime_unchanged": true,
+      "status": "reserved video; marketing already spoiled some later plot"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "episode": 5,
+      "size_mtime_unchanged": true,
+      "status": "reserved video; marketing already spoiled some later plot"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "episode": 6,
+      "size_mtime_unchanged": true,
+      "status": "reserved video; marketing already spoiled some later plot"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "episode": 7,
+      "size_mtime_unchanged": true,
+      "status": "reserved video; marketing already spoiled some later plot"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "episode": 8,
+      "size_mtime_unchanged": true,
+      "status": "reserved video; marketing already spoiled some later plot"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "episode": 9,
+      "size_mtime_unchanged": true,
+      "status": "reserved video; marketing already spoiled some later plot"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "episode": 10,
+      "size_mtime_unchanged": true,
+      "status": "reserved video; marketing already spoiled some later plot"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "episode": 11,
+      "size_mtime_unchanged": true,
+      "status": "reserved video; marketing already spoiled some later plot"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "episode": 12,
+      "size_mtime_unchanged": true,
+      "status": "reserved video; marketing already spoiled some later plot"
+    },
+    {
+      "title": "The Unbreakables_ Super Son Returns",
+      "episode": 13,
+      "size_mtime_unchanged": true,
+      "status": "reserved video; marketing already spoiled some later plot"
+    }
+  ],
+  "video_content_read_for_integrity_check": false,
+  "reserved_remaining_files": 21,
+  "granularity_recheck_complete": true,
+  "all_metadata_unchanged": true
+}

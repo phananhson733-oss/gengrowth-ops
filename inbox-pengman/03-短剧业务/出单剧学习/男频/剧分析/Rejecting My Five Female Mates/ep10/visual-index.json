@@ -1,0 +1,19 @@
+{
+  "source": {
+    "episode": 10,
+    "path": "/Users/pengman/Movies/Rejecting My Five Female Mates/Rejecting My Five Female Mates-0010.mp4",
+    "duration": 155.008005,
+    "size": 60096672,
+    "mtime_ns": 1793861652524829833
+  },
+  "sample_times_seconds": [
+    0.0,
+    27.875,
+    58.875,
+    89.875,
+    120.875,
+    151.875
+  ],
+  "image": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/rejecting/ep10/visual-strip.jpg",
+  "purpose": "six representative frames; not continuous viewing"
+}

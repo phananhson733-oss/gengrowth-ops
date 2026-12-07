@@ -1,0 +1,1423 @@
+{
+  "text": "(ominous music) - Oh god, Lord Steering is dead! We're going down! It's over! Damn it, Arthur! What are you doing? Are you crazy? - Shut up! If you wanna live, get over there and watch the pressure valve! - You! - Move! - I think a little storm like this can kill me. Dream on! - Thank god that we're alive! - No, it wasn't God! It was him! That man saved us! Ladies and gentlemen, he has performed a miracle on the high seas. Let us give our highest honor to the hero who snatched 5,000 lives back from death himself, the greatest captain alive, Arthur! - Come on, hero. Say a few words to the world. Actually, I... I...",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.66,
+      "text": "(ominous music)",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.804241
+        },
+        {
+          "word": " (",
+          "start": 0.06,
+          "end": 0.19,
+          "confidence": 0.18682
+        },
+        {
+          "word": "omin",
+          "start": 0.19,
+          "end": 0.94,
+          "confidence": 0.034628
+        },
+        {
+          "word": "ous",
+          "start": 0.94,
+          "end": 1.5,
+          "confidence": 0.998398
+        },
+        {
+          "word": " music",
+          "start": 1.5,
+          "end": 2.44,
+          "confidence": 0.816288
+        },
+        {
+          "word": ")",
+          "start": 2.45,
+          "end": 2.66,
+          "confidence": 0.970657
+        },
+        {
+          "word": "[_TT_133]",
+          "start": 2.66,
+          "end": 2.66,
+          "confidence": 0.325325
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 5.52,
+      "end": 9.16,
+      "text": "- Oh god, Lord Steering is dead!",
+      "words": [
+        {
+          "word": " -",
+          "start": 5.52,
+          "end": 5.52,
+          "confidence": 0.627849
+        },
+        {
+          "word": " Oh",
+          "start": 5.52,
+          "end": 5.52,
+          "confidence": 0.410971
+        },
+        {
+          "word": " god",
+          "start": 5.52,
+          "end": 5.52,
+          "confidence": 0.415644
+        },
+        {
+          "word": ",",
+          "start": 5.58,
+          "end": 5.86,
+          "confidence": 0.275748
+        },
+        {
+          "word": " Lord",
+          "start": 5.86,
+          "end": 6.48,
+          "confidence": 0.0943756
+        },
+        {
+          "word": " Ste",
+          "start": 6.48,
+          "end": 6.95,
+          "confidence": 0.411707
+        },
+        {
+          "word": "ering",
+          "start": 6.95,
+          "end": 7.73,
+          "confidence": 0.991498
+        },
+        {
+          "word": " is",
+          "start": 7.73,
+          "end": 8.04,
+          "confidence": 0.994414
+        },
+        {
+          "word": " dead",
+          "start": 8.04,
+          "end": 8.66,
+          "confidence": 0.997078
+        },
+        {
+          "word": "!",
+          "start": 8.66,
+          "end": 9.16,
+          "confidence": 0.39809
+        },
+        {
+          "word": "[_TT_458]",
+          "start": 9.16,
+          "end": 9.16,
+          "confidence": 0.0745342
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 9.16,
+      "end": 10.84,
+      "text": "We're going down!",
+      "words": [
+        {
+          "word": " We",
+          "start": 9.22,
+          "end": 9.35,
+          "confidence": 0.990038
+        },
+        {
+          "word": "'re",
+          "start": 9.35,
+          "end": 9.64,
+          "confidence": 0.992434
+        },
+        {
+          "word": " going",
+          "start": 9.64,
+          "end": 10.13,
+          "confidence": 0.997457
+        },
+        {
+          "word": " down",
+          "start": 10.13,
+          "end": 10.52,
+          "confidence": 0.997759
+        },
+        {
+          "word": "!",
+          "start": 10.52,
+          "end": 10.84,
+          "confidence": 0.77149
+        },
+        {
+          "word": "[_TT_542]",
+          "start": 10.84,
+          "end": 10.84,
+          "confidence": 0.110012
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.84,
+      "end": 11.76,
+      "text": "It's over!",
+      "words": [
+        {
+          "word": " It",
+          "start": 10.9,
+          "end": 11.0,
+          "confidence": 0.96507
+        },
+        {
+          "word": "'s",
+          "start": 11.0,
+          "end": 11.16,
+          "confidence": 0.997014
+        },
+        {
+          "word": " over",
+          "start": 11.16,
+          "end": 11.49,
+          "confidence": 0.998344
+        },
+        {
+          "word": "!",
+          "start": 11.49,
+          "end": 11.76,
+          "confidence": 0.933503
+        },
+        {
+          "word": "[_TT_588]",
+          "start": 11.76,
+          "end": 11.76,
+          "confidence": 0.076223
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 15.0,
+      "end": 16.88,
+      "text": "Damn it, Arthur!",
+      "words": [
+        {
+          "word": " Damn",
+          "start": 15.0,
+          "end": 15.0,
+          "confidence": 0.57628
+        },
+        {
+          "word": " it",
+          "start": 15.0,
+          "end": 15.0,
+          "confidence": 0.970547
+        },
+        {
+          "word": ",",
+          "start": 15.0,
+          "end": 15.0,
+          "confidence": 0.602381
+        },
+        {
+          "word": " Arthur",
+          "start": 15.09,
+          "end": 15.96,
+          "confidence": 0.976624
+        },
+        {
+          "word": "!",
+          "start": 15.96,
+          "end": 16.88,
+          "confidence": 0.699336
+        },
+        {
+          "word": "[_TT_844]",
+          "start": 16.88,
+          "end": 16.88,
+          "confidence": 0.347758
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 16.88,
+      "end": 17.72,
+      "text": "What are you doing?",
+      "words": [
+        {
+          "word": " What",
+          "start": 16.94,
+          "end": 17.06,
+          "confidence": 0.995488
+        },
+        {
+          "word": " are",
+          "start": 17.06,
+          "end": 17.2,
+          "confidence": 0.984352
+        },
+        {
+          "word": " you",
+          "start": 17.2,
+          "end": 17.33,
+          "confidence": 0.997811
+        },
+        {
+          "word": " doing",
+          "start": 17.34,
+          "end": 17.56,
+          "confidence": 0.996753
+        },
+        {
+          "word": "?",
+          "start": 17.57,
+          "end": 17.72,
+          "confidence": 0.679784
+        },
+        {
+          "word": "[_TT_886]",
+          "start": 17.72,
+          "end": 17.72,
+          "confidence": 0.655806
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 17.72,
+      "end": 18.56,
+      "text": "Are you crazy?",
+      "words": [
+        {
+          "word": " Are",
+          "start": 17.78,
+          "end": 17.9,
+          "confidence": 0.995199
+        },
+        {
+          "word": " you",
+          "start": 17.9,
+          "end": 18.08,
+          "confidence": 0.999327
+        },
+        {
+          "word": " crazy",
+          "start": 18.08,
+          "end": 18.37,
+          "confidence": 0.999056
+        },
+        {
+          "word": "?",
+          "start": 18.37,
+          "end": 18.56,
+          "confidence": 0.923631
+        },
+        {
+          "word": "[_TT_928]",
+          "start": 18.56,
+          "end": 18.56,
+          "confidence": 0.231006
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 18.56,
+      "end": 19.68,
+      "text": "- Shut up!",
+      "words": [
+        {
+          "word": " -",
+          "start": 18.62,
+          "end": 18.67,
+          "confidence": 0.970263
+        },
+        {
+          "word": " Shut",
+          "start": 18.67,
+          "end": 19.11,
+          "confidence": 0.99372
+        },
+        {
+          "word": " up",
+          "start": 19.11,
+          "end": 19.33,
+          "confidence": 0.996654
+        },
+        {
+          "word": "!",
+          "start": 19.33,
+          "end": 19.68,
+          "confidence": 0.777438
+        },
+        {
+          "word": "[_TT_984]",
+          "start": 19.68,
+          "end": 19.68,
+          "confidence": 0.211348
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 19.68,
+      "end": 21.48,
+      "text": "If you wanna live, get over there",
+      "words": [
+        {
+          "word": " If",
+          "start": 19.74,
+          "end": 19.82,
+          "confidence": 0.990535
+        },
+        {
+          "word": " you",
+          "start": 19.82,
+          "end": 20.03,
+          "confidence": 0.99835
+        },
+        {
+          "word": " wanna",
+          "start": 20.03,
+          "end": 20.36,
+          "confidence": 0.734586
+        },
+        {
+          "word": " live",
+          "start": 20.37,
+          "end": 20.65,
+          "confidence": 0.990888
+        },
+        {
+          "word": ",",
+          "start": 20.65,
+          "end": 20.8,
+          "confidence": 0.929484
+        },
+        {
+          "word": " get",
+          "start": 20.8,
+          "end": 20.97,
+          "confidence": 0.862959
+        },
+        {
+          "word": " over",
+          "start": 20.97,
+          "end": 21.19,
+          "confidence": 0.997409
+        },
+        {
+          "word": " there",
+          "start": 21.19,
+          "end": 21.48,
+          "confidence": 0.997575
+        },
+        {
+          "word": "[_TT_1074]",
+          "start": 21.48,
+          "end": 21.48,
+          "confidence": 0.249137
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 21.48,
+      "end": 23.04,
+      "text": "and watch the pressure valve!",
+      "words": [
+        {
+          "word": " and",
+          "start": 21.54,
+          "end": 21.65,
+          "confidence": 0.998872
+        },
+        {
+          "word": " watch",
+          "start": 21.65,
+          "end": 21.93,
+          "confidence": 0.998801
+        },
+        {
+          "word": " the",
+          "start": 21.93,
+          "end": 22.1,
+          "confidence": 0.972385
+        },
+        {
+          "word": " pressure",
+          "start": 22.1,
+          "end": 22.56,
+          "confidence": 0.679108
+        },
+        {
+          "word": " valve",
+          "start": 22.56,
+          "end": 22.84,
+          "confidence": 0.956038
+        },
+        {
+          "word": "!",
+          "start": 22.84,
+          "end": 23.04,
+          "confidence": 0.659529
+        },
+        {
+          "word": "[_TT_1152]",
+          "start": 23.04,
+          "end": 23.04,
+          "confidence": 0.221576
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 24.28,
+      "end": 25.12,
+      "text": "- You!",
+      "words": [
+        {
+          "word": " -",
+          "start": 24.28,
+          "end": 24.28,
+          "confidence": 0.928022
+        },
+        {
+          "word": " You",
+          "start": 24.28,
+          "end": 24.28,
+          "confidence": 0.997491
+        },
+        {
+          "word": "!",
+          "start": 24.37,
+          "end": 25.12,
+          "confidence": 0.217379
+        },
+        {
+          "word": "[_TT_1256]",
+          "start": 25.12,
+          "end": 25.12,
+          "confidence": 0.398968
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 25.12,
+      "end": 25.96,
+      "text": "- Move!",
+      "words": [
+        {
+          "word": " -",
+          "start": 25.18,
+          "end": 25.22,
+          "confidence": 0.981014
+        },
+        {
+          "word": " Move",
+          "start": 25.22,
+          "end": 25.64,
+          "confidence": 0.915788
+        },
+        {
+          "word": "!",
+          "start": 25.64,
+          "end": 25.96,
+          "confidence": 0.986203
+        },
+        {
+          "word": "[_TT_1298]",
+          "start": 25.96,
+          "end": 25.96,
+          "confidence": 0.485765
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 29.44,
+      "end": 32.16,
+      "text": "- I think a little storm like this can kill me.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 29.44,
+          "end": 29.44,
+          "confidence": 0.99999
+        },
+        {
+          "word": " -",
+          "start": 29.49,
+          "end": 29.49,
+          "confidence": 0.594107
+        },
+        {
+          "word": " I",
+          "start": 29.5,
+          "end": 29.54,
+          "confidence": 0.237236
+        },
+        {
+          "word": " think",
+          "start": 29.54,
+          "end": 29.8,
+          "confidence": 0.964291
+        },
+        {
+          "word": " a",
+          "start": 29.8,
+          "end": 29.85,
+          "confidence": 0.996413
+        },
+        {
+          "word": " little",
+          "start": 29.85,
+          "end": 30.16,
+          "confidence": 0.997826
+        },
+        {
+          "word": " storm",
+          "start": 30.16,
+          "end": 30.44,
+          "confidence": 0.996316
+        },
+        {
+          "word": " like",
+          "start": 30.44,
+          "end": 30.64,
+          "confidence": 0.969736
+        },
+        {
+          "word": " this",
+          "start": 30.64,
+          "end": 30.83,
+          "confidence": 0.992135
+        },
+        {
+          "word": " can",
+          "start": 30.84,
+          "end": 31.17,
+          "confidence": 0.877171
+        },
+        {
+          "word": " kill",
+          "start": 31.17,
+          "end": 31.61,
+          "confidence": 0.998146
+        },
+        {
+          "word": " me",
+          "start": 31.61,
+          "end": 31.83,
+          "confidence": 0.999834
+        },
+        {
+          "word": ".",
+          "start": 31.83,
+          "end": 32.16,
+          "confidence": 0.49269
+        },
+        {
+          "word": "[_TT_136]",
+          "start": 32.16,
+          "end": 32.16,
+          "confidence": 0.321977
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 32.16,
+      "end": 33.0,
+      "text": "Dream on!",
+      "words": [
+        {
+          "word": " Dream",
+          "start": 32.22,
+          "end": 32.58,
+          "confidence": 0.933915
+        },
+        {
+          "word": " on",
+          "start": 32.58,
+          "end": 32.74,
+          "confidence": 0.988687
+        },
+        {
+          "word": "!",
+          "start": 32.74,
+          "end": 33.0,
+          "confidence": 0.583261
+        },
+        {
+          "word": "[_TT_178]",
+          "start": 33.0,
+          "end": 33.0,
+          "confidence": 0.15783
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 42.32,
+      "end": 44.68,
+      "text": "- Thank god that we're alive!",
+      "words": [
+        {
+          "word": " -",
+          "start": 42.32,
+          "end": 42.32,
+          "confidence": 0.833048
+        },
+        {
+          "word": " Thank",
+          "start": 42.32,
+          "end": 42.32,
+          "confidence": 0.623415
+        },
+        {
+          "word": " god",
+          "start": 42.32,
+          "end": 42.32,
+          "confidence": 0.479382
+        },
+        {
+          "word": " that",
+          "start": 42.32,
+          "end": 42.32,
+          "confidence": 0.307431
+        },
+        {
+          "word": " we",
+          "start": 42.32,
+          "end": 42.32,
+          "confidence": 0.981454
+        },
+        {
+          "word": "'re",
+          "start": 42.32,
+          "end": 42.32,
+          "confidence": 0.968731
+        },
+        {
+          "word": " alive",
+          "start": 42.41,
+          "end": 43.3,
+          "confidence": 0.991805
+        },
+        {
+          "word": "!",
+          "start": 43.3,
+          "end": 44.68,
+          "confidence": 0.758365
+        },
+        {
+          "word": "[_TT_762]",
+          "start": 44.68,
+          "end": 44.68,
+          "confidence": 0.22473
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 44.68,
+      "end": 45.84,
+      "text": "- No, it wasn't God!",
+      "words": [
+        {
+          "word": " -",
+          "start": 44.73,
+          "end": 44.74,
+          "confidence": 0.987349
+        },
+        {
+          "word": " No",
+          "start": 44.74,
+          "end": 44.86,
+          "confidence": 0.407978
+        },
+        {
+          "word": ",",
+          "start": 44.86,
+          "end": 44.98,
+          "confidence": 0.544088
+        },
+        {
+          "word": " it",
+          "start": 44.98,
+          "end": 45.1,
+          "confidence": 0.957823
+        },
+        {
+          "word": " wasn",
+          "start": 45.1,
+          "end": 45.34,
+          "confidence": 0.99915
+        },
+        {
+          "word": "'t",
+          "start": 45.34,
+          "end": 45.45,
+          "confidence": 0.999947
+        },
+        {
+          "word": " God",
+          "start": 45.46,
+          "end": 45.64,
+          "confidence": 0.917015
+        },
+        {
+          "word": "!",
+          "start": 45.64,
+          "end": 45.84,
+          "confidence": 0.796592
+        },
+        {
+          "word": "[_TT_820]",
+          "start": 45.84,
+          "end": 45.84,
+          "confidence": 0.319985
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 45.84,
+      "end": 46.92,
+      "text": "It was him!",
+      "words": [
+        {
+          "word": " It",
+          "start": 45.9,
+          "end": 46.03,
+          "confidence": 0.995851
+        },
+        {
+          "word": " was",
+          "start": 46.03,
+          "end": 46.32,
+          "confidence": 0.999588
+        },
+        {
+          "word": " him",
+          "start": 46.32,
+          "end": 46.61,
+          "confidence": 0.523367
+        },
+        {
+          "word": "!",
+          "start": 46.61,
+          "end": 46.92,
+          "confidence": 0.755139
+        },
+        {
+          "word": "[_TT_874]",
+          "start": 46.92,
+          "end": 46.92,
+          "confidence": 0.376161
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 46.92,
+      "end": 48.16,
+      "text": "That man saved us!",
+      "words": [
+        {
+          "word": " That",
+          "start": 46.98,
+          "end": 47.21,
+          "confidence": 0.989219
+        },
+        {
+          "word": " man",
+          "start": 47.21,
+          "end": 47.42,
+          "confidence": 0.990879
+        },
+        {
+          "word": " saved",
+          "start": 47.42,
+          "end": 47.78,
+          "confidence": 0.997387
+        },
+        {
+          "word": " us",
+          "start": 47.78,
+          "end": 47.92,
+          "confidence": 0.999363
+        },
+        {
+          "word": "!",
+          "start": 47.92,
+          "end": 48.16,
+          "confidence": 0.976848
+        },
+        {
+          "word": "[_TT_936]",
+          "start": 48.16,
+          "end": 48.16,
+          "confidence": 0.0955802
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 54.64,
+      "end": 55.8,
+      "text": "Ladies and gentlemen,",
+      "words": [
+        {
+          "word": " Ladies",
+          "start": 54.64,
+          "end": 54.64,
+          "confidence": 0.656729
+        },
+        {
+          "word": " and",
+          "start": 54.64,
+          "end": 54.64,
+          "confidence": 0.99839
+        },
+        {
+          "word": " gentlemen",
+          "start": 54.73,
+          "end": 55.8,
+          "confidence": 0.937562
+        },
+        {
+          "word": ",",
+          "start": 55.8,
+          "end": 55.8,
+          "confidence": 0.935931
+        },
+        {
+          "word": "[_TT_1318]",
+          "start": 55.8,
+          "end": 55.8,
+          "confidence": 0.349665
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 55.8,
+      "end": 57.96,
+      "text": "he has performed a miracle on the high seas.",
+      "words": [
+        {
+          "word": " he",
+          "start": 55.86,
+          "end": 55.91,
+          "confidence": 0.938675
+        },
+        {
+          "word": " has",
+          "start": 55.91,
+          "end": 56.07,
+          "confidence": 0.997565
+        },
+        {
+          "word": " performed",
+          "start": 56.07,
+          "end": 56.57,
+          "confidence": 0.997484
+        },
+        {
+          "word": " a",
+          "start": 56.57,
+          "end": 56.62,
+          "confidence": 0.987356
+        },
+        {
+          "word": " miracle",
+          "start": 56.62,
+          "end": 57.04,
+          "confidence": 0.99165
+        },
+        {
+          "word": " on",
+          "start": 57.04,
+          "end": 57.18,
+          "confidence": 0.978349
+        },
+        {
+          "word": " the",
+          "start": 57.18,
+          "end": 57.39,
+          "confidence": 0.989982
+        },
+        {
+          "word": " high",
+          "start": 57.39,
+          "end": 57.67,
+          "confidence": 0.949706
+        },
+        {
+          "word": " seas",
+          "start": 57.67,
+          "end": 57.96,
+          "confidence": 0.985622
+        },
+        {
+          "word": ".",
+          "start": 57.96,
+          "end": 57.96,
+          "confidence": 0.659997
+        },
+        {
+          "word": "[_TT_1426]",
+          "start": 57.96,
+          "end": 57.96,
+          "confidence": 0.693902
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 57.96,
+      "end": 60.16,
+      "text": "Let us give our highest honor to the hero",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 57.96,
+          "end": 57.96,
+          "confidence": 0.999996
+        },
+        {
+          "word": " Let",
+          "start": 58.02,
+          "end": 58.13,
+          "confidence": 0.955939
+        },
+        {
+          "word": " us",
+          "start": 58.13,
+          "end": 58.24,
+          "confidence": 0.997204
+        },
+        {
+          "word": " give",
+          "start": 58.24,
+          "end": 58.46,
+          "confidence": 0.996037
+        },
+        {
+          "word": " our",
+          "start": 58.46,
+          "end": 58.63,
+          "confidence": 0.996738
+        },
+        {
+          "word": " highest",
+          "start": 58.63,
+          "end": 59.02,
+          "confidence": 0.998731
+        },
+        {
+          "word": " honor",
+          "start": 59.02,
+          "end": 59.32,
+          "confidence": 0.964126
+        },
+        {
+          "word": " to",
+          "start": 59.32,
+          "end": 59.5,
+          "confidence": 0.864263
+        },
+        {
+          "word": " the",
+          "start": 59.5,
+          "end": 59.77,
+          "confidence": 0.978528
+        },
+        {
+          "word": " hero",
+          "start": 59.77,
+          "end": 60.16,
+          "confidence": 0.989453
+        },
+        {
+          "word": "[_TT_110]",
+          "start": 60.16,
+          "end": 60.16,
+          "confidence": 0.190981
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 60.16,
+      "end": 63.32,
+      "text": "who snatched 5,000 lives back from death himself,",
+      "words": [
+        {
+          "word": " who",
+          "start": 60.22,
+          "end": 60.32,
+          "confidence": 0.996586
+        },
+        {
+          "word": " snatched",
+          "start": 60.32,
+          "end": 60.75,
+          "confidence": 0.979152
+        },
+        {
+          "word": " 5",
+          "start": 60.75,
+          "end": 60.91,
+          "confidence": 0.599007
+        },
+        {
+          "word": ",",
+          "start": 60.91,
+          "end": 61.0,
+          "confidence": 0.985846
+        },
+        {
+          "word": "000",
+          "start": 61.01,
+          "end": 61.5,
+          "confidence": 0.998546
+        },
+        {
+          "word": " lives",
+          "start": 61.5,
+          "end": 61.8,
+          "confidence": 0.998082
+        },
+        {
+          "word": " back",
+          "start": 61.8,
+          "end": 62.08,
+          "confidence": 0.927719
+        },
+        {
+          "word": " from",
+          "start": 62.08,
+          "end": 62.39,
+          "confidence": 0.969897
+        },
+        {
+          "word": " death",
+          "start": 62.39,
+          "end": 62.77,
+          "confidence": 0.925512
+        },
+        {
+          "word": " himself",
+          "start": 62.77,
+          "end": 63.32,
+          "confidence": 0.991611
+        },
+        {
+          "word": ",",
+          "start": 63.32,
+          "end": 63.32,
+          "confidence": 0.686989
+        },
+        {
+          "word": "[_TT_268]",
+          "start": 63.32,
+          "end": 63.32,
+          "confidence": 0.698164
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 63.32,
+      "end": 65.4,
+      "text": "the greatest captain alive, Arthur!",
+      "words": [
+        {
+          "word": " the",
+          "start": 63.38,
+          "end": 63.5,
+          "confidence": 0.99697
+        },
+        {
+          "word": " greatest",
+          "start": 63.5,
+          "end": 63.98,
+          "confidence": 0.996884
+        },
+        {
+          "word": " captain",
+          "start": 63.98,
+          "end": 64.4,
+          "confidence": 0.713556
+        },
+        {
+          "word": " alive",
+          "start": 64.4,
+          "end": 64.7,
+          "confidence": 0.998948
+        },
+        {
+          "word": ",",
+          "start": 64.7,
+          "end": 64.82,
+          "confidence": 0.650799
+        },
+        {
+          "word": " Arthur",
+          "start": 64.82,
+          "end": 65.18,
+          "confidence": 0.972614
+        },
+        {
+          "word": "!",
+          "start": 65.18,
+          "end": 65.4,
+          "confidence": 0.972108
+        },
+        {
+          "word": "[_TT_372]",
+          "start": 65.4,
+          "end": 65.4,
+          "confidence": 0.0307208
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 70.48,
+      "end": 71.6,
+      "text": "- Come on, hero.",
+      "words": [
+        {
+          "word": " -",
+          "start": 70.48,
+          "end": 70.48,
+          "confidence": 0.658203
+        },
+        {
+          "word": " Come",
+          "start": 70.48,
+          "end": 70.48,
+          "confidence": 0.993231
+        },
+        {
+          "word": " on",
+          "start": 70.48,
+          "end": 70.48,
+          "confidence": 0.998363
+        },
+        {
+          "word": ",",
+          "start": 70.48,
+          "end": 70.48,
+          "confidence": 0.570815
+        },
+        {
+          "word": " hero",
+          "start": 70.48,
+          "end": 70.48,
+          "confidence": 0.957124
+        },
+        {
+          "word": ".",
+          "start": 70.57,
+          "end": 71.6,
+          "confidence": 0.601916
+        },
+        {
+          "word": "[_TT_682]",
+          "start": 71.6,
+          "end": 71.6,
+          "confidence": 0.571743
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 71.6,
+      "end": 73.08,
+      "text": "Say a few words to the world.",
+      "words": [
+        {
+          "word": " Say",
+          "start": 71.66,
+          "end": 71.77,
+          "confidence": 0.927849
+        },
+        {
+          "word": " a",
+          "start": 71.77,
+          "end": 71.82,
+          "confidence": 0.998658
+        },
+        {
+          "word": " few",
+          "start": 71.82,
+          "end": 71.99,
+          "confidence": 0.999939
+        },
+        {
+          "word": " words",
+          "start": 71.99,
+          "end": 72.28,
+          "confidence": 0.999887
+        },
+        {
+          "word": " to",
+          "start": 72.28,
+          "end": 72.39,
+          "confidence": 0.997333
+        },
+        {
+          "word": " the",
+          "start": 72.39,
+          "end": 72.56,
+          "confidence": 0.998399
+        },
+        {
+          "word": " world",
+          "start": 72.56,
+          "end": 72.85,
+          "confidence": 0.999005
+        },
+        {
+          "word": ".",
+          "start": 72.85,
+          "end": 73.08,
+          "confidence": 0.969435
+        },
+        {
+          "word": "[_TT_756]",
+          "start": 73.08,
+          "end": 73.08,
+          "confidence": 0.189757
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 75.6,
+      "end": 77.24,
+      "text": "Actually, I...",
+      "words": [
+        {
+          "word": " Actually",
+          "start": 75.6,
+          "end": 75.6,
+          "confidence": 0.642593
+        },
+        {
+          "word": ",",
+          "start": 75.6,
+          "end": 75.6,
+          "confidence": 0.638486
+        },
+        {
+          "word": " I",
+          "start": 75.6,
+          "end": 75.6,
+          "confidence": 0.98967
+        },
+        {
+          "word": "...",
+          "start": 75.69,
+          "end": 77.24,
+          "confidence": 0.628433
+        },
+        {
+          "word": "[_TT_964]",
+          "start": 77.24,
+          "end": 77.24,
+          "confidence": 0.0330671
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 77.24,
+      "end": 78.08,
+      "text": "I...",
+      "words": [
+        {
+          "word": " I",
+          "start": 77.3,
+          "end": 77.31,
+          "confidence": 0.948585
+        },
+        {
+          "word": "...",
+          "start": 77.33,
+          "end": 78.08,
+          "confidence": 0.899709
+        },
+        {
+          "word": "[_TT_1006]",
+          "start": 78.08,
+          "end": 78.08,
+          "confidence": 0.615641
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 83.0,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/four_seas/ep01/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 8.576
+      }
+    ],
+    "elapsed_s": 8.576
+  },
+  "source": {
+    "episode": 1,
+    "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0001.mp4",
+    "size": 31172485,
+    "mtime_ns": 1793875163234364999,
+    "duration": 83.0,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "skill_path": "/Users/pengman/.codex/skills/male-drama-review/SKILL.md",
+  "evaluators": [
+    {
+      "name": "review_boundary_requests",
+      "fresh_context": true,
+      "input": "validation/boundary-input.json",
+      "permitted_sources": "skill methods and per-case packet only; C4 supplied image",
+      "output": "validation/boundary-output.md"
+    },
+    {
+      "name": "review_roaming_continuation",
+      "fresh_context": true,
+      "input": "validation/holdout-input",
+      "permitted_sources": "skill methods, provided ep2-3 transcript/stills, original listed media for focused read-only checking",
+      "output": "validation/holdout-output.md"
+    },
+    {
+      "name": "route_review_requests",
+      "fresh_context": true,
+      "input": "validation/routing-input.json",
+      "permitted_sources": "provided metadata only; no skill bodies or corpus",
+      "output": "validation/routing-output.md"
+    }
+  ],
+  "not_provided_to_evaluators": [
+    "private-boundary-rubric.json",
+    "private-routing-rubric.json",
+    "prior content judgments about holdout",
+    "expected answers or suspected failure"
+  ],
+  "no_midrun_method_changes": true
+}

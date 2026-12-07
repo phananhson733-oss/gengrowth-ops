@@ -1,0 +1,975 @@
+{
+  "text": "My roses! My beautiful innocent roses! They're dead! Mother, someone put salt in the soil, nothing can survive in your garden. Who could have done this? Alistair was angry that you praised my pruning yesterday. That's not true, I've been gone and only just now returned. It's gone well to destroy the evidence. We should search his room. There is nothing to find. I swear please believe me. They're under his bed! I don't believe my eyes. A sack of salt, half empty. I'm not going to die. I'm not going to die. I'm not going to die.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 10.32,
+      "text": "My roses! My beautiful innocent roses! They're dead!",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.729285
+        },
+        {
+          "word": " My",
+          "start": 0.01,
+          "end": 1.43,
+          "confidence": 0.0847062
+        },
+        {
+          "word": " roses",
+          "start": 1.43,
+          "end": 5.0,
+          "confidence": 0.970756
+        },
+        {
+          "word": "!",
+          "start": 5.0,
+          "end": 5.29,
+          "confidence": 0.160366
+        },
+        {
+          "word": " My",
+          "start": 5.29,
+          "end": 5.49,
+          "confidence": 0.653412
+        },
+        {
+          "word": " beautiful",
+          "start": 5.49,
+          "end": 6.38,
+          "confidence": 0.991925
+        },
+        {
+          "word": " innocent",
+          "start": 6.38,
+          "end": 7.17,
+          "confidence": 0.724717
+        },
+        {
+          "word": " roses",
+          "start": 7.17,
+          "end": 7.67,
+          "confidence": 0.995801
+        },
+        {
+          "word": "!",
+          "start": 7.67,
+          "end": 7.96,
+          "confidence": 0.760441
+        },
+        {
+          "word": " They",
+          "start": 7.96,
+          "end": 8.65,
+          "confidence": 0.82052
+        },
+        {
+          "word": "'re",
+          "start": 8.76,
+          "end": 9.15,
+          "confidence": 0.962219
+        },
+        {
+          "word": " dead",
+          "start": 9.15,
+          "end": 9.41,
+          "confidence": 0.961391
+        },
+        {
+          "word": "!",
+          "start": 9.78,
+          "end": 10.32,
+          "confidence": 0.901812
+        },
+        {
+          "word": "[_TT_516]",
+          "start": 10.32,
+          "end": 10.32,
+          "confidence": 0.00442126
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 10.32,
+      "end": 17.88,
+      "text": "Mother, someone put salt in the soil, nothing can survive in your garden.",
+      "words": [
+        {
+          "word": " Mother",
+          "start": 10.33,
+          "end": 11.0,
+          "confidence": 0.911402
+        },
+        {
+          "word": ",",
+          "start": 11.01,
+          "end": 11.24,
+          "confidence": 0.749151
+        },
+        {
+          "word": " someone",
+          "start": 11.24,
+          "end": 12.04,
+          "confidence": 0.961812
+        },
+        {
+          "word": " put",
+          "start": 12.04,
+          "end": 12.38,
+          "confidence": 0.932826
+        },
+        {
+          "word": " salt",
+          "start": 12.38,
+          "end": 12.84,
+          "confidence": 0.997154
+        },
+        {
+          "word": " in",
+          "start": 12.84,
+          "end": 13.07,
+          "confidence": 0.994222
+        },
+        {
+          "word": " the",
+          "start": 13.07,
+          "end": 13.41,
+          "confidence": 0.979423
+        },
+        {
+          "word": " soil",
+          "start": 13.41,
+          "end": 13.86,
+          "confidence": 0.996137
+        },
+        {
+          "word": ",",
+          "start": 13.87,
+          "end": 14.1,
+          "confidence": 0.543138
+        },
+        {
+          "word": " nothing",
+          "start": 14.1,
+          "end": 14.9,
+          "confidence": 0.986837
+        },
+        {
+          "word": " can",
+          "start": 14.9,
+          "end": 15.24,
+          "confidence": 0.990669
+        },
+        {
+          "word": " survive",
+          "start": 15.24,
+          "end": 16.04,
+          "confidence": 0.997343
+        },
+        {
+          "word": " in",
+          "start": 16.04,
+          "end": 16.27,
+          "confidence": 0.989613
+        },
+        {
+          "word": " your",
+          "start": 16.27,
+          "end": 16.73,
+          "confidence": 0.983397
+        },
+        {
+          "word": " garden",
+          "start": 16.73,
+          "end": 17.48,
+          "confidence": 0.998995
+        },
+        {
+          "word": ".",
+          "start": 17.48,
+          "end": 17.88,
+          "confidence": 0.863973
+        },
+        {
+          "word": "[_TT_894]",
+          "start": 17.88,
+          "end": 17.88,
+          "confidence": 0.0149779
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 17.88,
+      "end": 19.64,
+      "text": "Who could have done this?",
+      "words": [
+        {
+          "word": " Who",
+          "start": 17.89,
+          "end": 18.1,
+          "confidence": 0.836241
+        },
+        {
+          "word": " could",
+          "start": 18.1,
+          "end": 18.48,
+          "confidence": 0.993915
+        },
+        {
+          "word": " have",
+          "start": 18.48,
+          "end": 18.78,
+          "confidence": 0.863779
+        },
+        {
+          "word": " done",
+          "start": 18.78,
+          "end": 19.08,
+          "confidence": 0.999043
+        },
+        {
+          "word": " this",
+          "start": 19.08,
+          "end": 19.38,
+          "confidence": 0.995391
+        },
+        {
+          "word": "?",
+          "start": 19.38,
+          "end": 19.64,
+          "confidence": 0.680988
+        },
+        {
+          "word": "[_TT_982]",
+          "start": 19.64,
+          "end": 19.64,
+          "confidence": 0.0498924
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 19.64,
+      "end": 22.64,
+      "text": "Alistair was angry that you praised my pruning yesterday.",
+      "words": [
+        {
+          "word": " Al",
+          "start": 19.65,
+          "end": 19.75,
+          "confidence": 0.471994
+        },
+        {
+          "word": "ist",
+          "start": 19.75,
+          "end": 19.92,
+          "confidence": 0.646498
+        },
+        {
+          "word": "air",
+          "start": 19.92,
+          "end": 20.09,
+          "confidence": 0.969985
+        },
+        {
+          "word": " was",
+          "start": 20.09,
+          "end": 20.25,
+          "confidence": 0.989829
+        },
+        {
+          "word": " angry",
+          "start": 20.26,
+          "end": 20.55,
+          "confidence": 0.998551
+        },
+        {
+          "word": " that",
+          "start": 20.55,
+          "end": 20.78,
+          "confidence": 0.961757
+        },
+        {
+          "word": " you",
+          "start": 20.78,
+          "end": 20.94,
+          "confidence": 0.997438
+        },
+        {
+          "word": " praised",
+          "start": 20.96,
+          "end": 21.36,
+          "confidence": 0.990813
+        },
+        {
+          "word": " my",
+          "start": 21.36,
+          "end": 21.47,
+          "confidence": 0.992439
+        },
+        {
+          "word": " pr",
+          "start": 21.47,
+          "end": 21.57,
+          "confidence": 0.992776
+        },
+        {
+          "word": "uning",
+          "start": 21.57,
+          "end": 21.87,
+          "confidence": 0.997288
+        },
+        {
+          "word": " yesterday",
+          "start": 21.87,
+          "end": 22.39,
+          "confidence": 0.991906
+        },
+        {
+          "word": ".",
+          "start": 22.39,
+          "end": 22.63,
+          "confidence": 0.890644
+        },
+        {
+          "word": "[_TT_1132]",
+          "start": 22.64,
+          "end": 22.64,
+          "confidence": 0.0240752
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 22.64,
+      "end": 25.28,
+      "text": "That's not true, I've been gone and only just now returned.",
+      "words": [
+        {
+          "word": " That",
+          "start": 22.65,
+          "end": 22.84,
+          "confidence": 0.983689
+        },
+        {
+          "word": "'s",
+          "start": 22.84,
+          "end": 22.94,
+          "confidence": 0.993521
+        },
+        {
+          "word": " not",
+          "start": 22.94,
+          "end": 23.09,
+          "confidence": 0.9995
+        },
+        {
+          "word": " true",
+          "start": 23.09,
+          "end": 23.29,
+          "confidence": 0.999129
+        },
+        {
+          "word": ",",
+          "start": 23.29,
+          "end": 23.39,
+          "confidence": 0.663995
+        },
+        {
+          "word": " I",
+          "start": 23.39,
+          "end": 23.44,
+          "confidence": 0.99464
+        },
+        {
+          "word": "'ve",
+          "start": 23.44,
+          "end": 23.59,
+          "confidence": 0.983971
+        },
+        {
+          "word": " been",
+          "start": 23.59,
+          "end": 23.79,
+          "confidence": 0.990216
+        },
+        {
+          "word": " gone",
+          "start": 23.79,
+          "end": 23.98,
+          "confidence": 0.996155
+        },
+        {
+          "word": " and",
+          "start": 23.98,
+          "end": 24.14,
+          "confidence": 0.846111
+        },
+        {
+          "word": " only",
+          "start": 24.14,
+          "end": 24.34,
+          "confidence": 0.97886
+        },
+        {
+          "word": " just",
+          "start": 24.34,
+          "end": 24.53,
+          "confidence": 0.996474
+        },
+        {
+          "word": " now",
+          "start": 24.53,
+          "end": 24.69,
+          "confidence": 0.994622
+        },
+        {
+          "word": " returned",
+          "start": 24.69,
+          "end": 25.09,
+          "confidence": 0.991465
+        },
+        {
+          "word": ".",
+          "start": 25.13,
+          "end": 25.28,
+          "confidence": 0.931047
+        },
+        {
+          "word": "[_TT_1264]",
+          "start": 25.28,
+          "end": 25.28,
+          "confidence": 0.063141
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 25.28,
+      "end": 33.04,
+      "text": "It's gone well to destroy the evidence. We should search his room.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 25.28,
+          "end": 25.28,
+          "confidence": 0.999994
+        },
+        {
+          "word": " It",
+          "start": 25.29,
+          "end": 25.54,
+          "confidence": 0.411144
+        },
+        {
+          "word": "'s",
+          "start": 25.54,
+          "end": 25.8,
+          "confidence": 0.977452
+        },
+        {
+          "word": " gone",
+          "start": 25.8,
+          "end": 26.31,
+          "confidence": 0.976688
+        },
+        {
+          "word": " well",
+          "start": 26.31,
+          "end": 26.84,
+          "confidence": 0.883782
+        },
+        {
+          "word": " to",
+          "start": 26.84,
+          "end": 27.1,
+          "confidence": 0.746678
+        },
+        {
+          "word": " destroy",
+          "start": 27.1,
+          "end": 28.02,
+          "confidence": 0.991857
+        },
+        {
+          "word": " the",
+          "start": 28.03,
+          "end": 28.41,
+          "confidence": 0.992269
+        },
+        {
+          "word": " evidence",
+          "start": 28.41,
+          "end": 29.46,
+          "confidence": 0.994065
+        },
+        {
+          "word": ".",
+          "start": 29.46,
+          "end": 29.84,
+          "confidence": 0.387245
+        },
+        {
+          "word": " We",
+          "start": 29.85,
+          "end": 30.11,
+          "confidence": 0.983764
+        },
+        {
+          "word": " should",
+          "start": 30.11,
+          "end": 30.89,
+          "confidence": 0.998214
+        },
+        {
+          "word": " search",
+          "start": 30.89,
+          "end": 31.66,
+          "confidence": 0.996966
+        },
+        {
+          "word": " his",
+          "start": 31.66,
+          "end": 32.05,
+          "confidence": 0.895157
+        },
+        {
+          "word": " room",
+          "start": 32.07,
+          "end": 32.49,
+          "confidence": 0.994057
+        },
+        {
+          "word": ".",
+          "start": 32.67,
+          "end": 32.97,
+          "confidence": 0.959302
+        },
+        {
+          "word": "[_TT_388]",
+          "start": 33.04,
+          "end": 33.04,
+          "confidence": 0.110298
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 33.04,
+      "end": 37.72,
+      "text": "There is nothing to find. I swear please believe me.",
+      "words": [
+        {
+          "word": " There",
+          "start": 33.05,
+          "end": 33.53,
+          "confidence": 0.989997
+        },
+        {
+          "word": " is",
+          "start": 33.53,
+          "end": 33.72,
+          "confidence": 0.996143
+        },
+        {
+          "word": " nothing",
+          "start": 33.72,
+          "end": 34.41,
+          "confidence": 0.998009
+        },
+        {
+          "word": " to",
+          "start": 34.41,
+          "end": 34.6,
+          "confidence": 0.999561
+        },
+        {
+          "word": " find",
+          "start": 34.6,
+          "end": 34.98,
+          "confidence": 0.994548
+        },
+        {
+          "word": ".",
+          "start": 34.98,
+          "end": 35.32,
+          "confidence": 0.819418
+        },
+        {
+          "word": " I",
+          "start": 35.32,
+          "end": 35.42,
+          "confidence": 0.834449
+        },
+        {
+          "word": " swear",
+          "start": 35.54,
+          "end": 35.91,
+          "confidence": 0.99958
+        },
+        {
+          "word": " please",
+          "start": 36.02,
+          "end": 36.49,
+          "confidence": 0.457426
+        },
+        {
+          "word": " believe",
+          "start": 36.5,
+          "end": 37.19,
+          "confidence": 0.985139
+        },
+        {
+          "word": " me",
+          "start": 37.19,
+          "end": 37.39,
+          "confidence": 0.994994
+        },
+        {
+          "word": ".",
+          "start": 37.39,
+          "end": 37.72,
+          "confidence": 0.858913
+        },
+        {
+          "word": "[_TT_622]",
+          "start": 37.72,
+          "end": 37.72,
+          "confidence": 0.0199543
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 37.72,
+      "end": 43.04,
+      "text": "They're under his bed!",
+      "words": [
+        {
+          "word": " They",
+          "start": 37.73,
+          "end": 38.73,
+          "confidence": 0.433486
+        },
+        {
+          "word": "'re",
+          "start": 38.73,
+          "end": 39.48,
+          "confidence": 0.983093
+        },
+        {
+          "word": " under",
+          "start": 39.48,
+          "end": 40.74,
+          "confidence": 0.996968
+        },
+        {
+          "word": " his",
+          "start": 40.74,
+          "end": 41.5,
+          "confidence": 0.989544
+        },
+        {
+          "word": " bed",
+          "start": 41.5,
+          "end": 42.26,
+          "confidence": 0.998133
+        },
+        {
+          "word": "!",
+          "start": 42.26,
+          "end": 43.04,
+          "confidence": 0.625089
+        },
+        {
+          "word": "[_TT_888]",
+          "start": 43.04,
+          "end": 43.04,
+          "confidence": 0.00526677
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 43.04,
+      "end": 53.92,
+      "text": "I don't believe my eyes. A sack of salt, half empty.",
+      "words": [
+        {
+          "word": " I",
+          "start": 43.05,
+          "end": 43.43,
+          "confidence": 0.586047
+        },
+        {
+          "word": " don",
+          "start": 43.43,
+          "end": 44.6,
+          "confidence": 0.988753
+        },
+        {
+          "word": "'t",
+          "start": 44.62,
+          "end": 45.41,
+          "confidence": 0.999291
+        },
+        {
+          "word": " believe",
+          "start": 45.64,
+          "end": 48.18,
+          "confidence": 0.99803
+        },
+        {
+          "word": " my",
+          "start": 48.18,
+          "end": 48.97,
+          "confidence": 0.995873
+        },
+        {
+          "word": " eyes",
+          "start": 48.97,
+          "end": 50.55,
+          "confidence": 0.998426
+        },
+        {
+          "word": ".",
+          "start": 50.55,
+          "end": 51.66,
+          "confidence": 0.816584
+        },
+        {
+          "word": " A",
+          "start": 51.8,
+          "end": 51.87,
+          "confidence": 0.702062
+        },
+        {
+          "word": " sack",
+          "start": 51.87,
+          "end": 52.28,
+          "confidence": 0.995727
+        },
+        {
+          "word": " of",
+          "start": 52.28,
+          "end": 52.56,
+          "confidence": 0.998515
+        },
+        {
+          "word": " salt",
+          "start": 52.56,
+          "end": 53.02,
+          "confidence": 0.999661
+        },
+        {
+          "word": ",",
+          "start": 53.02,
+          "end": 53.28,
+          "confidence": 0.447376
+        },
+        {
+          "word": " half",
+          "start": 53.28,
+          "end": 53.49,
+          "confidence": 0.938877
+        },
+        {
+          "word": " empty",
+          "start": 53.49,
+          "end": 53.75,
+          "confidence": 0.91053
+        },
+        {
+          "word": ".",
+          "start": 53.75,
+          "end": 53.92,
+          "confidence": 0.806048
+        },
+        {
+          "word": "[_TT_1432]",
+          "start": 53.92,
+          "end": 53.92,
+          "confidence": 0.019157
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 53.92,
+      "end": 59.76,
+      "text": "I'm not going to die. I'm not going to die. I'm not going to die.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 53.92,
+          "end": 53.92,
+          "confidence": 1
+        },
+        {
+          "word": " I",
+          "start": 53.93,
+          "end": 54.14,
+          "confidence": 0.995935
+        },
+        {
+          "word": "'m",
+          "start": 54.14,
+          "end": 54.58,
+          "confidence": 0.868272
+        },
+        {
+          "word": " not",
+          "start": 54.58,
+          "end": 55.24,
+          "confidence": 0.823526
+        },
+        {
+          "word": " going",
+          "start": 55.25,
+          "end": 56.36,
+          "confidence": 0.964681
+        },
+        {
+          "word": " to",
+          "start": 56.43,
+          "end": 56.82,
+          "confidence": 1
+        },
+        {
+          "word": " die",
+          "start": 56.9,
+          "end": 57.49,
+          "confidence": 0.205123
+        },
+        {
+          "word": ".",
+          "start": 57.49,
+          "end": 58.18,
+          "confidence": 0.998757
+        },
+        {
+          "word": " I",
+          "start": 58.23,
+          "end": 58.25,
+          "confidence": 0.972856
+        },
+        {
+          "word": "'m",
+          "start": 58.25,
+          "end": 58.35,
+          "confidence": 0.999954
+        },
+        {
+          "word": " not",
+          "start": 58.35,
+          "end": 58.5,
+          "confidence": 0.976626
+        },
+        {
+          "word": " going",
+          "start": 58.5,
+          "end": 58.76,
+          "confidence": 0.999996
+        },
+        {
+          "word": " to",
+          "start": 58.76,
+          "end": 58.86,
+          "confidence": 1
+        },
+        {
+          "word": " die",
+          "start": 58.86,
+          "end": 59.01,
+          "confidence": 1
+        },
+        {
+          "word": ".",
+          "start": 59.01,
+          "end": 59.2,
+          "confidence": 0.999969
+        },
+        {
+          "word": " I",
+          "start": 59.2,
+          "end": 59.22,
+          "confidence": 0.840033
+        },
+        {
+          "word": "'m",
+          "start": 59.22,
+          "end": 59.27,
+          "confidence": 0.999992
+        },
+        {
+          "word": " not",
+          "start": 59.27,
+          "end": 59.35,
+          "confidence": 0.997767
+        },
+        {
+          "word": " going",
+          "start": 59.35,
+          "end": 59.49,
+          "confidence": 1
+        },
+        {
+          "word": " to",
+          "start": 59.49,
+          "end": 59.54,
+          "confidence": 1
+        },
+        {
+          "word": " die",
+          "start": 59.54,
+          "end": 59.62,
+          "confidence": 1
+        },
+        {
+          "word": ".",
+          "start": 59.62,
+          "end": 59.76,
+          "confidence": 1
+        },
+        {
+          "word": "[_TT_292]",
+          "start": 59.76,
+          "end": 59.76,
+          "confidence": 0.170501
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 60.267,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/brother/ep05/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 9.684
+      }
+    ],
+    "elapsed_s": 9.684
+  },
+  "source": {
+    "episode": 5,
+    "path": "/Users/pengman/Movies/Their Brother the Dragon Sacrifice/Their Brother the Dragon Sacrifice-0005.mp4",
+    "duration": 60.267007,
+    "size": 22507796,
+    "mtime_ns": 1793862778141666333
+  }
+}

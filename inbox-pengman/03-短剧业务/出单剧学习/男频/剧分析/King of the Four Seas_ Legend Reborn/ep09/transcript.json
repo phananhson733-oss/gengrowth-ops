@@ -1,0 +1,1807 @@
+{
+  "text": "[MUSIC] Damn it, why are we only seeing it now? Helmsman, Hod to Port, full power, get us clipped. Captain, we can't, we're doing 22 clops. The ship has too much momentum. Too late sir, we're too close. A normal turn won't clear that refield. We'll break apart like rotten planks against an iceberg. God, I take one damn five minute trip to the toilet and I come back to find the whole ship headed for hell. First mate, open the ship wide broadcast, tell every deck to brace for impact. Let them say their last prayers, it's over. Yes, sir. [MUSIC] >> To hell with praise, get your heads up. Captain's emergency order, engine room, shuts down every engine on the port side, now. [MUSIC] Helmsman, forget Hod to Port, Hod to Starley, take it all the way. First mate, release the anchor locks, drop every anchor. Force the drift down and kill our speed. Stop this damn steel monster. [MUSIC]",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": "[MUSIC]",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.742485
+        },
+        {
+          "word": " [",
+          "start": 0.0,
+          "end": 0.57,
+          "confidence": 0.243094
+        },
+        {
+          "word": "M",
+          "start": 0.57,
+          "end": 1.14,
+          "confidence": 0.447409
+        },
+        {
+          "word": "US",
+          "start": 1.14,
+          "end": 2.28,
+          "confidence": 0.9912
+        },
+        {
+          "word": "IC",
+          "start": 2.28,
+          "end": 3.42,
+          "confidence": 0.999398
+        },
+        {
+          "word": "]",
+          "start": 3.42,
+          "end": 4.0,
+          "confidence": 0.70882
+        },
+        {
+          "word": "[_TT_200]",
+          "start": 4.0,
+          "end": 4.0,
+          "confidence": 0.0898423
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4.0,
+      "end": 6.28,
+      "text": "Damn it, why are we only seeing it now?",
+      "words": [
+        {
+          "word": " Damn",
+          "start": 4.0,
+          "end": 4.26,
+          "confidence": 0.673337
+        },
+        {
+          "word": " it",
+          "start": 4.26,
+          "end": 4.39,
+          "confidence": 0.924616
+        },
+        {
+          "word": ",",
+          "start": 4.39,
+          "end": 4.51,
+          "confidence": 0.480138
+        },
+        {
+          "word": " why",
+          "start": 4.52,
+          "end": 4.67,
+          "confidence": 0.963009
+        },
+        {
+          "word": " are",
+          "start": 4.72,
+          "end": 4.92,
+          "confidence": 0.994488
+        },
+        {
+          "word": " we",
+          "start": 4.92,
+          "end": 5.05,
+          "confidence": 0.99501
+        },
+        {
+          "word": " only",
+          "start": 5.05,
+          "end": 5.31,
+          "confidence": 0.987965
+        },
+        {
+          "word": " seeing",
+          "start": 5.31,
+          "end": 5.71,
+          "confidence": 0.988908
+        },
+        {
+          "word": " it",
+          "start": 5.71,
+          "end": 5.84,
+          "confidence": 0.994839
+        },
+        {
+          "word": " now",
+          "start": 5.84,
+          "end": 6.04,
+          "confidence": 0.989383
+        },
+        {
+          "word": "?",
+          "start": 6.04,
+          "end": 6.28,
+          "confidence": 0.927366
+        },
+        {
+          "word": "[_TT_314]",
+          "start": 6.28,
+          "end": 6.28,
+          "confidence": 0.0560026
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.28,
+      "end": 9.08,
+      "text": "Helmsman, Hod to Port, full power, get us clipped.",
+      "words": [
+        {
+          "word": " Hel",
+          "start": 6.28,
+          "end": 6.46,
+          "confidence": 0.810134
+        },
+        {
+          "word": "ms",
+          "start": 6.46,
+          "end": 6.57,
+          "confidence": 0.988526
+        },
+        {
+          "word": "man",
+          "start": 6.57,
+          "end": 6.74,
+          "confidence": 0.916916
+        },
+        {
+          "word": ",",
+          "start": 6.74,
+          "end": 6.85,
+          "confidence": 0.579531
+        },
+        {
+          "word": " H",
+          "start": 6.85,
+          "end": 6.91,
+          "confidence": 0.226074
+        },
+        {
+          "word": "od",
+          "start": 6.93,
+          "end": 7.01,
+          "confidence": 0.086026
+        },
+        {
+          "word": " to",
+          "start": 7.03,
+          "end": 7.14,
+          "confidence": 0.393549
+        },
+        {
+          "word": " Port",
+          "start": 7.14,
+          "end": 7.37,
+          "confidence": 0.747445
+        },
+        {
+          "word": ",",
+          "start": 7.37,
+          "end": 7.54,
+          "confidence": 0.70892
+        },
+        {
+          "word": " full",
+          "start": 7.54,
+          "end": 7.77,
+          "confidence": 0.895309
+        },
+        {
+          "word": " power",
+          "start": 7.77,
+          "end": 8.06,
+          "confidence": 0.967992
+        },
+        {
+          "word": ",",
+          "start": 8.06,
+          "end": 8.17,
+          "confidence": 0.718513
+        },
+        {
+          "word": " get",
+          "start": 8.17,
+          "end": 8.34,
+          "confidence": 0.984126
+        },
+        {
+          "word": " us",
+          "start": 8.34,
+          "end": 8.45,
+          "confidence": 0.983937
+        },
+        {
+          "word": " clipped",
+          "start": 8.45,
+          "end": 8.86,
+          "confidence": 0.409038
+        },
+        {
+          "word": ".",
+          "start": 8.86,
+          "end": 9.08,
+          "confidence": 0.52433
+        },
+        {
+          "word": "[_TT_454]",
+          "start": 9.08,
+          "end": 9.08,
+          "confidence": 0.133679
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 9.08,
+      "end": 12.08,
+      "text": "Captain, we can't, we're doing 22 clops.",
+      "words": [
+        {
+          "word": " Captain",
+          "start": 9.08,
+          "end": 9.71,
+          "confidence": 0.920966
+        },
+        {
+          "word": ",",
+          "start": 9.71,
+          "end": 9.89,
+          "confidence": 0.951384
+        },
+        {
+          "word": " we",
+          "start": 9.89,
+          "end": 10.07,
+          "confidence": 0.996873
+        },
+        {
+          "word": " can",
+          "start": 10.07,
+          "end": 10.34,
+          "confidence": 0.989857
+        },
+        {
+          "word": "'t",
+          "start": 10.34,
+          "end": 10.52,
+          "confidence": 0.997778
+        },
+        {
+          "word": ",",
+          "start": 10.52,
+          "end": 10.72,
+          "confidence": 0.460087
+        },
+        {
+          "word": " we",
+          "start": 10.72,
+          "end": 10.83,
+          "confidence": 0.966433
+        },
+        {
+          "word": "'re",
+          "start": 10.83,
+          "end": 10.99,
+          "confidence": 0.994241
+        },
+        {
+          "word": " doing",
+          "start": 10.99,
+          "end": 11.27,
+          "confidence": 0.997004
+        },
+        {
+          "word": " 22",
+          "start": 11.27,
+          "end": 11.61,
+          "confidence": 0.962017
+        },
+        {
+          "word": " cl",
+          "start": 11.61,
+          "end": 11.72,
+          "confidence": 0.573974
+        },
+        {
+          "word": "ops",
+          "start": 11.72,
+          "end": 11.88,
+          "confidence": 0.882937
+        },
+        {
+          "word": ".",
+          "start": 11.88,
+          "end": 12.08,
+          "confidence": 0.68921
+        },
+        {
+          "word": "[_TT_604]",
+          "start": 12.08,
+          "end": 12.08,
+          "confidence": 0.195567
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 12.08,
+      "end": 13.68,
+      "text": "The ship has too much momentum.",
+      "words": [
+        {
+          "word": " The",
+          "start": 12.08,
+          "end": 12.25,
+          "confidence": 0.836209
+        },
+        {
+          "word": " ship",
+          "start": 12.25,
+          "end": 12.47,
+          "confidence": 0.994063
+        },
+        {
+          "word": " has",
+          "start": 12.47,
+          "end": 12.64,
+          "confidence": 0.998327
+        },
+        {
+          "word": " too",
+          "start": 12.64,
+          "end": 12.8,
+          "confidence": 0.987863
+        },
+        {
+          "word": " much",
+          "start": 12.81,
+          "end": 13.02,
+          "confidence": 0.999247
+        },
+        {
+          "word": " momentum",
+          "start": 13.03,
+          "end": 13.48,
+          "confidence": 0.999763
+        },
+        {
+          "word": ".",
+          "start": 13.48,
+          "end": 13.68,
+          "confidence": 0.731969
+        },
+        {
+          "word": "[_TT_684]",
+          "start": 13.68,
+          "end": 13.68,
+          "confidence": 0.212032
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 13.68,
+      "end": 16.0,
+      "text": "Too late sir, we're too close.",
+      "words": [
+        {
+          "word": " Too",
+          "start": 13.68,
+          "end": 13.92,
+          "confidence": 0.452038
+        },
+        {
+          "word": " late",
+          "start": 13.92,
+          "end": 14.25,
+          "confidence": 0.988892
+        },
+        {
+          "word": " sir",
+          "start": 14.25,
+          "end": 14.49,
+          "confidence": 0.58413
+        },
+        {
+          "word": ",",
+          "start": 14.49,
+          "end": 14.62,
+          "confidence": 0.860587
+        },
+        {
+          "word": " we",
+          "start": 14.65,
+          "end": 14.81,
+          "confidence": 0.989944
+        },
+        {
+          "word": "'re",
+          "start": 14.81,
+          "end": 15.05,
+          "confidence": 0.997356
+        },
+        {
+          "word": " too",
+          "start": 15.05,
+          "end": 15.29,
+          "confidence": 0.995834
+        },
+        {
+          "word": " close",
+          "start": 15.29,
+          "end": 15.7,
+          "confidence": 0.998412
+        },
+        {
+          "word": ".",
+          "start": 15.7,
+          "end": 16.0,
+          "confidence": 0.784809
+        },
+        {
+          "word": "[_TT_800]",
+          "start": 16.0,
+          "end": 16.0,
+          "confidence": 0.171507
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 16.0,
+      "end": 18.32,
+      "text": "A normal turn won't clear that refield.",
+      "words": [
+        {
+          "word": " A",
+          "start": 16.0,
+          "end": 16.07,
+          "confidence": 0.960684
+        },
+        {
+          "word": " normal",
+          "start": 16.07,
+          "end": 16.5,
+          "confidence": 0.997148
+        },
+        {
+          "word": " turn",
+          "start": 16.51,
+          "end": 16.79,
+          "confidence": 0.997562
+        },
+        {
+          "word": " won",
+          "start": 16.79,
+          "end": 17.0,
+          "confidence": 0.784726
+        },
+        {
+          "word": "'t",
+          "start": 17.0,
+          "end": 17.14,
+          "confidence": 0.999512
+        },
+        {
+          "word": " clear",
+          "start": 17.14,
+          "end": 17.49,
+          "confidence": 0.994947
+        },
+        {
+          "word": " that",
+          "start": 17.5,
+          "end": 17.78,
+          "confidence": 0.994057
+        },
+        {
+          "word": " ref",
+          "start": 17.79,
+          "end": 18.0,
+          "confidence": 0.26773
+        },
+        {
+          "word": "ield",
+          "start": 18.0,
+          "end": 18.32,
+          "confidence": 0.794472
+        },
+        {
+          "word": ".",
+          "start": 18.32,
+          "end": 18.32,
+          "confidence": 0.639251
+        },
+        {
+          "word": "[_TT_916]",
+          "start": 18.32,
+          "end": 18.32,
+          "confidence": 0.18027
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 18.32,
+      "end": 20.84,
+      "text": "We'll break apart like rotten planks against an iceberg.",
+      "words": [
+        {
+          "word": " We",
+          "start": 18.32,
+          "end": 18.42,
+          "confidence": 0.963756
+        },
+        {
+          "word": "'ll",
+          "start": 18.42,
+          "end": 18.57,
+          "confidence": 0.995298
+        },
+        {
+          "word": " break",
+          "start": 18.57,
+          "end": 18.82,
+          "confidence": 0.99342
+        },
+        {
+          "word": " apart",
+          "start": 18.83,
+          "end": 19.05,
+          "confidence": 0.992237
+        },
+        {
+          "word": " like",
+          "start": 19.07,
+          "end": 19.26,
+          "confidence": 0.986568
+        },
+        {
+          "word": " rotten",
+          "start": 19.27,
+          "end": 19.57,
+          "confidence": 0.857603
+        },
+        {
+          "word": " plan",
+          "start": 19.57,
+          "end": 19.76,
+          "confidence": 0.897333
+        },
+        {
+          "word": "ks",
+          "start": 19.76,
+          "end": 19.87,
+          "confidence": 0.996896
+        },
+        {
+          "word": " against",
+          "start": 19.87,
+          "end": 20.22,
+          "confidence": 0.984842
+        },
+        {
+          "word": " an",
+          "start": 20.22,
+          "end": 20.32,
+          "confidence": 0.753559
+        },
+        {
+          "word": " iceberg",
+          "start": 20.32,
+          "end": 20.67,
+          "confidence": 0.973166
+        },
+        {
+          "word": ".",
+          "start": 20.67,
+          "end": 20.84,
+          "confidence": 0.98785
+        },
+        {
+          "word": "[_TT_1042]",
+          "start": 20.84,
+          "end": 20.84,
+          "confidence": 0.0846235
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 22.82,
+      "end": 26.4,
+      "text": "God, I take one damn five minute trip to the toilet and",
+      "words": [
+        {
+          "word": " God",
+          "start": 22.82,
+          "end": 21.32,
+          "confidence": 0.470284
+        },
+        {
+          "word": ",",
+          "start": 22.82,
+          "end": 21.64,
+          "confidence": 0.708453
+        },
+        {
+          "word": " I",
+          "start": 22.82,
+          "end": 21.8,
+          "confidence": 0.981616
+        },
+        {
+          "word": " take",
+          "start": 22.82,
+          "end": 22.44,
+          "confidence": 0.984703
+        },
+        {
+          "word": " one",
+          "start": 22.82,
+          "end": 22.92,
+          "confidence": 0.967471
+        },
+        {
+          "word": " damn",
+          "start": 22.92,
+          "end": 23.55,
+          "confidence": 0.987151
+        },
+        {
+          "word": " five",
+          "start": 23.57,
+          "end": 24.2,
+          "confidence": 0.89604
+        },
+        {
+          "word": " minute",
+          "start": 24.2,
+          "end": 25.16,
+          "confidence": 0.920693
+        },
+        {
+          "word": " trip",
+          "start": 25.16,
+          "end": 25.84,
+          "confidence": 0.991847
+        },
+        {
+          "word": " to",
+          "start": 25.84,
+          "end": 25.92,
+          "confidence": 0.982111
+        },
+        {
+          "word": " the",
+          "start": 25.92,
+          "end": 26.06,
+          "confidence": 0.958932
+        },
+        {
+          "word": " toilet",
+          "start": 26.06,
+          "end": 26.36,
+          "confidence": 0.997657
+        },
+        {
+          "word": " and",
+          "start": 26.36,
+          "end": 26.4,
+          "confidence": 0.582978
+        },
+        {
+          "word": "[_TT_1320]",
+          "start": 26.4,
+          "end": 26.4,
+          "confidence": 0.0617695
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 26.4,
+      "end": 28.52,
+      "text": "I come back to find the whole ship headed for hell.",
+      "words": [
+        {
+          "word": " I",
+          "start": 26.4,
+          "end": 26.44,
+          "confidence": 0.902703
+        },
+        {
+          "word": " come",
+          "start": 26.44,
+          "end": 26.63,
+          "confidence": 0.993187
+        },
+        {
+          "word": " back",
+          "start": 26.63,
+          "end": 26.82,
+          "confidence": 0.998418
+        },
+        {
+          "word": " to",
+          "start": 26.82,
+          "end": 26.89,
+          "confidence": 0.997516
+        },
+        {
+          "word": " find",
+          "start": 26.91,
+          "end": 27.07,
+          "confidence": 0.999018
+        },
+        {
+          "word": " the",
+          "start": 27.09,
+          "end": 27.23,
+          "confidence": 0.973504
+        },
+        {
+          "word": " whole",
+          "start": 27.24,
+          "end": 27.48,
+          "confidence": 0.996531
+        },
+        {
+          "word": " ship",
+          "start": 27.48,
+          "end": 27.67,
+          "confidence": 0.997603
+        },
+        {
+          "word": " headed",
+          "start": 27.67,
+          "end": 27.96,
+          "confidence": 0.938885
+        },
+        {
+          "word": " for",
+          "start": 27.96,
+          "end": 28.16,
+          "confidence": 0.999157
+        },
+        {
+          "word": " hell",
+          "start": 28.16,
+          "end": 28.36,
+          "confidence": 0.678261
+        },
+        {
+          "word": ".",
+          "start": 28.36,
+          "end": 28.52,
+          "confidence": 0.986775
+        },
+        {
+          "word": "[_TT_1426]",
+          "start": 28.52,
+          "end": 28.52,
+          "confidence": 0.145814
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 29.8,
+      "end": 33.04,
+      "text": "First mate, open the ship wide broadcast,",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 29.8,
+          "end": 29.8,
+          "confidence": 0.999996
+        },
+        {
+          "word": " First",
+          "start": 29.8,
+          "end": 30.26,
+          "confidence": 0.949692
+        },
+        {
+          "word": " mate",
+          "start": 30.26,
+          "end": 30.62,
+          "confidence": 0.968445
+        },
+        {
+          "word": ",",
+          "start": 30.63,
+          "end": 30.81,
+          "confidence": 0.843573
+        },
+        {
+          "word": " open",
+          "start": 30.81,
+          "end": 31.18,
+          "confidence": 0.969034
+        },
+        {
+          "word": " the",
+          "start": 31.18,
+          "end": 31.45,
+          "confidence": 0.980705
+        },
+        {
+          "word": " ship",
+          "start": 31.45,
+          "end": 31.82,
+          "confidence": 0.980252
+        },
+        {
+          "word": " wide",
+          "start": 31.82,
+          "end": 32.19,
+          "confidence": 0.671822
+        },
+        {
+          "word": " broadcast",
+          "start": 32.19,
+          "end": 33.04,
+          "confidence": 0.940787
+        },
+        {
+          "word": ",",
+          "start": 33.04,
+          "end": 33.04,
+          "confidence": 0.319057
+        },
+        {
+          "word": "[_TT_162]",
+          "start": 33.04,
+          "end": 33.04,
+          "confidence": 0.10144
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 33.04,
+      "end": 35.14,
+      "text": "tell every deck to brace for impact.",
+      "words": [
+        {
+          "word": " tell",
+          "start": 33.04,
+          "end": 33.3,
+          "confidence": 0.904616
+        },
+        {
+          "word": " every",
+          "start": 33.3,
+          "end": 33.62,
+          "confidence": 0.993456
+        },
+        {
+          "word": " deck",
+          "start": 33.62,
+          "end": 33.87,
+          "confidence": 0.982537
+        },
+        {
+          "word": " to",
+          "start": 33.88,
+          "end": 33.98,
+          "confidence": 0.975751
+        },
+        {
+          "word": " brace",
+          "start": 34.01,
+          "end": 34.33,
+          "confidence": 0.95886
+        },
+        {
+          "word": " for",
+          "start": 34.33,
+          "end": 34.52,
+          "confidence": 0.997693
+        },
+        {
+          "word": " impact",
+          "start": 34.52,
+          "end": 34.91,
+          "confidence": 0.979138
+        },
+        {
+          "word": ".",
+          "start": 34.91,
+          "end": 35.14,
+          "confidence": 0.886429
+        },
+        {
+          "word": "[_TT_267]",
+          "start": 35.14,
+          "end": 35.14,
+          "confidence": 0.135028
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 35.14,
+      "end": 38.14,
+      "text": "Let them say their last prayers, it's over.",
+      "words": [
+        {
+          "word": " Let",
+          "start": 35.14,
+          "end": 35.37,
+          "confidence": 0.993798
+        },
+        {
+          "word": " them",
+          "start": 35.37,
+          "end": 35.66,
+          "confidence": 0.700655
+        },
+        {
+          "word": " say",
+          "start": 35.67,
+          "end": 35.89,
+          "confidence": 0.930683
+        },
+        {
+          "word": " their",
+          "start": 35.91,
+          "end": 36.28,
+          "confidence": 0.973602
+        },
+        {
+          "word": " last",
+          "start": 36.28,
+          "end": 36.58,
+          "confidence": 0.999447
+        },
+        {
+          "word": " prayers",
+          "start": 36.58,
+          "end": 37.11,
+          "confidence": 0.997027
+        },
+        {
+          "word": ",",
+          "start": 37.11,
+          "end": 37.26,
+          "confidence": 0.721373
+        },
+        {
+          "word": " it",
+          "start": 37.26,
+          "end": 37.41,
+          "confidence": 0.922798
+        },
+        {
+          "word": "'s",
+          "start": 37.41,
+          "end": 37.56,
+          "confidence": 0.998826
+        },
+        {
+          "word": " over",
+          "start": 37.56,
+          "end": 37.86,
+          "confidence": 0.999601
+        },
+        {
+          "word": ".",
+          "start": 37.86,
+          "end": 38.14,
+          "confidence": 0.898294
+        },
+        {
+          "word": "[_TT_417]",
+          "start": 38.14,
+          "end": 38.14,
+          "confidence": 0.114858
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 39.32,
+      "end": 40.64,
+      "text": "Yes, sir.",
+      "words": [
+        {
+          "word": " Yes",
+          "start": 39.32,
+          "end": 38.82,
+          "confidence": 0.915513
+        },
+        {
+          "word": ",",
+          "start": 39.32,
+          "end": 39.27,
+          "confidence": 0.618726
+        },
+        {
+          "word": " sir",
+          "start": 39.32,
+          "end": 39.95,
+          "confidence": 0.97322
+        },
+        {
+          "word": ".",
+          "start": 39.95,
+          "end": 40.64,
+          "confidence": 0.955431
+        },
+        {
+          "word": "[_TT_542]",
+          "start": 40.64,
+          "end": 40.64,
+          "confidence": 0.08409
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 40.64,
+      "end": 46.44,
+      "text": "[MUSIC]",
+      "words": [
+        {
+          "word": " [",
+          "start": 40.64,
+          "end": 41.46,
+          "confidence": 0.976157
+        },
+        {
+          "word": "M",
+          "start": 41.46,
+          "end": 42.29,
+          "confidence": 0.773315
+        },
+        {
+          "word": "US",
+          "start": 42.29,
+          "end": 43.94,
+          "confidence": 0.99968
+        },
+        {
+          "word": "IC",
+          "start": 43.94,
+          "end": 45.59,
+          "confidence": 0.999812
+        },
+        {
+          "word": "]",
+          "start": 45.59,
+          "end": 46.43,
+          "confidence": 0.998538
+        },
+        {
+          "word": "[_TT_832]",
+          "start": 46.44,
+          "end": 46.44,
+          "confidence": 0.052534
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 46.44,
+      "end": 49.32,
+      "text": ">> To hell with praise, get your heads up.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 46.44,
+          "end": 46.58,
+          "confidence": 0.683153
+        },
+        {
+          "word": " To",
+          "start": 46.58,
+          "end": 46.72,
+          "confidence": 0.817809
+        },
+        {
+          "word": " hell",
+          "start": 46.72,
+          "end": 47.0,
+          "confidence": 0.613201
+        },
+        {
+          "word": " with",
+          "start": 47.0,
+          "end": 47.27,
+          "confidence": 0.997025
+        },
+        {
+          "word": " praise",
+          "start": 47.27,
+          "end": 47.69,
+          "confidence": 0.961471
+        },
+        {
+          "word": ",",
+          "start": 47.69,
+          "end": 47.84,
+          "confidence": 0.824857
+        },
+        {
+          "word": " get",
+          "start": 47.84,
+          "end": 48.1,
+          "confidence": 0.908198
+        },
+        {
+          "word": " your",
+          "start": 48.1,
+          "end": 48.44,
+          "confidence": 0.993343
+        },
+        {
+          "word": " heads",
+          "start": 48.44,
+          "end": 48.87,
+          "confidence": 0.568555
+        },
+        {
+          "word": " up",
+          "start": 48.87,
+          "end": 49.04,
+          "confidence": 0.968873
+        },
+        {
+          "word": ".",
+          "start": 49.04,
+          "end": 49.32,
+          "confidence": 0.620268
+        },
+        {
+          "word": "[_TT_976]",
+          "start": 49.32,
+          "end": 49.32,
+          "confidence": 0.214199
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 49.32,
+      "end": 51.68,
+      "text": "Captain's emergency order, engine room,",
+      "words": [
+        {
+          "word": " Captain",
+          "start": 49.32,
+          "end": 49.77,
+          "confidence": 0.836022
+        },
+        {
+          "word": "'s",
+          "start": 49.77,
+          "end": 49.9,
+          "confidence": 0.92774
+        },
+        {
+          "word": " emergency",
+          "start": 49.9,
+          "end": 50.48,
+          "confidence": 0.954358
+        },
+        {
+          "word": " order",
+          "start": 50.48,
+          "end": 50.81,
+          "confidence": 0.996862
+        },
+        {
+          "word": ",",
+          "start": 50.81,
+          "end": 50.96,
+          "confidence": 0.575766
+        },
+        {
+          "word": " engine",
+          "start": 50.96,
+          "end": 51.32,
+          "confidence": 0.969006
+        },
+        {
+          "word": " room",
+          "start": 51.32,
+          "end": 51.56,
+          "confidence": 0.679342
+        },
+        {
+          "word": ",",
+          "start": 51.56,
+          "end": 51.68,
+          "confidence": 0.409596
+        },
+        {
+          "word": "[_TT_1094]",
+          "start": 51.68,
+          "end": 51.68,
+          "confidence": 0.0525042
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 51.68,
+      "end": 54.44,
+      "text": "shuts down every engine on the port side, now.",
+      "words": [
+        {
+          "word": " shuts",
+          "start": 51.68,
+          "end": 52.01,
+          "confidence": 0.489791
+        },
+        {
+          "word": " down",
+          "start": 52.01,
+          "end": 52.27,
+          "confidence": 0.992525
+        },
+        {
+          "word": " every",
+          "start": 52.27,
+          "end": 52.6,
+          "confidence": 0.989091
+        },
+        {
+          "word": " engine",
+          "start": 52.6,
+          "end": 53.0,
+          "confidence": 0.998277
+        },
+        {
+          "word": " on",
+          "start": 53.0,
+          "end": 53.13,
+          "confidence": 0.993809
+        },
+        {
+          "word": " the",
+          "start": 53.13,
+          "end": 53.33,
+          "confidence": 0.9983
+        },
+        {
+          "word": " port",
+          "start": 53.33,
+          "end": 53.59,
+          "confidence": 0.968621
+        },
+        {
+          "word": " side",
+          "start": 53.59,
+          "end": 53.85,
+          "confidence": 0.946443
+        },
+        {
+          "word": ",",
+          "start": 53.85,
+          "end": 54.04,
+          "confidence": 0.454916
+        },
+        {
+          "word": " now",
+          "start": 54.04,
+          "end": 54.24,
+          "confidence": 0.953675
+        },
+        {
+          "word": ".",
+          "start": 54.24,
+          "end": 54.44,
+          "confidence": 0.701563
+        },
+        {
+          "word": "[_TT_1232]",
+          "start": 54.44,
+          "end": 54.44,
+          "confidence": 0.0939001
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 54.44,
+      "end": 56.32,
+      "text": "[MUSIC]",
+      "words": [
+        {
+          "word": " [",
+          "start": 54.44,
+          "end": 54.71,
+          "confidence": 0.81807
+        },
+        {
+          "word": "M",
+          "start": 54.71,
+          "end": 54.96,
+          "confidence": 0.945602
+        },
+        {
+          "word": "US",
+          "start": 54.97,
+          "end": 55.5,
+          "confidence": 0.999862
+        },
+        {
+          "word": "IC",
+          "start": 55.5,
+          "end": 56.03,
+          "confidence": 0.999869
+        },
+        {
+          "word": "]",
+          "start": 56.03,
+          "end": 56.32,
+          "confidence": 0.999613
+        },
+        {
+          "word": "[_TT_1326]",
+          "start": 56.32,
+          "end": 56.32,
+          "confidence": 0.112718
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 56.32,
+      "end": 61.02,
+      "text": "Helmsman, forget Hod to Port, Hod to Starley, take it all the way.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 56.32,
+          "end": 56.32,
+          "confidence": 0.999994
+        },
+        {
+          "word": " Hel",
+          "start": 56.32,
+          "end": 56.58,
+          "confidence": 0.643929
+        },
+        {
+          "word": "ms",
+          "start": 56.58,
+          "end": 56.75,
+          "confidence": 0.994248
+        },
+        {
+          "word": "man",
+          "start": 56.75,
+          "end": 56.99,
+          "confidence": 0.993889
+        },
+        {
+          "word": ",",
+          "start": 57.01,
+          "end": 57.18,
+          "confidence": 0.907568
+        },
+        {
+          "word": " forget",
+          "start": 57.18,
+          "end": 57.7,
+          "confidence": 0.886125
+        },
+        {
+          "word": " H",
+          "start": 57.7,
+          "end": 57.78,
+          "confidence": 0.964315
+        },
+        {
+          "word": "od",
+          "start": 57.78,
+          "end": 57.95,
+          "confidence": 0.859986
+        },
+        {
+          "word": " to",
+          "start": 57.95,
+          "end": 58.12,
+          "confidence": 0.98963
+        },
+        {
+          "word": " Port",
+          "start": 58.12,
+          "end": 58.47,
+          "confidence": 0.968468
+        },
+        {
+          "word": ",",
+          "start": 58.47,
+          "end": 58.64,
+          "confidence": 0.983462
+        },
+        {
+          "word": " H",
+          "start": 58.64,
+          "end": 58.72,
+          "confidence": 0.974964
+        },
+        {
+          "word": "od",
+          "start": 58.72,
+          "end": 58.89,
+          "confidence": 0.906613
+        },
+        {
+          "word": " to",
+          "start": 58.89,
+          "end": 59.06,
+          "confidence": 0.984626
+        },
+        {
+          "word": " Star",
+          "start": 59.06,
+          "end": 59.41,
+          "confidence": 0.306058
+        },
+        {
+          "word": "ley",
+          "start": 59.41,
+          "end": 59.67,
+          "confidence": 0.218284
+        },
+        {
+          "word": ",",
+          "start": 59.67,
+          "end": 59.92,
+          "confidence": 0.93323
+        },
+        {
+          "word": " take",
+          "start": 59.92,
+          "end": 60.2,
+          "confidence": 0.920785
+        },
+        {
+          "word": " it",
+          "start": 60.2,
+          "end": 60.34,
+          "confidence": 0.993276
+        },
+        {
+          "word": " all",
+          "start": 60.34,
+          "end": 60.56,
+          "confidence": 0.988007
+        },
+        {
+          "word": " the",
+          "start": 60.56,
+          "end": 60.7,
+          "confidence": 0.540461
+        },
+        {
+          "word": " way",
+          "start": 60.71,
+          "end": 60.85,
+          "confidence": 0.997712
+        },
+        {
+          "word": ".",
+          "start": 60.85,
+          "end": 61.02,
+          "confidence": 0.906077
+        },
+        {
+          "word": "[_TT_235]",
+          "start": 61.02,
+          "end": 61.02,
+          "confidence": 0.0495948
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 61.02,
+      "end": 64.68,
+      "text": "First mate, release the anchor locks, drop every anchor.",
+      "words": [
+        {
+          "word": " First",
+          "start": 61.02,
+          "end": 61.35,
+          "confidence": 0.988864
+        },
+        {
+          "word": " mate",
+          "start": 61.35,
+          "end": 61.61,
+          "confidence": 0.983517
+        },
+        {
+          "word": ",",
+          "start": 61.61,
+          "end": 61.69,
+          "confidence": 0.971256
+        },
+        {
+          "word": " release",
+          "start": 61.74,
+          "end": 62.2,
+          "confidence": 0.980251
+        },
+        {
+          "word": " the",
+          "start": 62.2,
+          "end": 62.39,
+          "confidence": 0.994994
+        },
+        {
+          "word": " anchor",
+          "start": 62.39,
+          "end": 62.78,
+          "confidence": 0.975988
+        },
+        {
+          "word": " locks",
+          "start": 62.78,
+          "end": 63.11,
+          "confidence": 0.973211
+        },
+        {
+          "word": ",",
+          "start": 63.11,
+          "end": 63.28,
+          "confidence": 0.940953
+        },
+        {
+          "word": " drop",
+          "start": 63.28,
+          "end": 63.59,
+          "confidence": 0.58979
+        },
+        {
+          "word": " every",
+          "start": 63.59,
+          "end": 63.97,
+          "confidence": 0.991391
+        },
+        {
+          "word": " anchor",
+          "start": 63.97,
+          "end": 64.43,
+          "confidence": 0.999295
+        },
+        {
+          "word": ".",
+          "start": 64.43,
+          "end": 64.68,
+          "confidence": 0.23443
+        },
+        {
+          "word": "[_TT_418]",
+          "start": 64.68,
+          "end": 64.68,
+          "confidence": 0.125365
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 64.68,
+      "end": 66.72,
+      "text": "Force the drift down and kill our speed.",
+      "words": [
+        {
+          "word": " Force",
+          "start": 64.68,
+          "end": 64.97,
+          "confidence": 0.916753
+        },
+        {
+          "word": " the",
+          "start": 64.97,
+          "end": 65.14,
+          "confidence": 0.995084
+        },
+        {
+          "word": " drift",
+          "start": 65.14,
+          "end": 65.41,
+          "confidence": 0.445088
+        },
+        {
+          "word": " down",
+          "start": 65.43,
+          "end": 65.65,
+          "confidence": 0.876867
+        },
+        {
+          "word": " and",
+          "start": 65.66,
+          "end": 65.83,
+          "confidence": 0.971673
+        },
+        {
+          "word": " kill",
+          "start": 65.83,
+          "end": 66.06,
+          "confidence": 0.982866
+        },
+        {
+          "word": " our",
+          "start": 66.06,
+          "end": 66.23,
+          "confidence": 0.989865
+        },
+        {
+          "word": " speed",
+          "start": 66.23,
+          "end": 66.52,
+          "confidence": 0.980841
+        },
+        {
+          "word": ".",
+          "start": 66.52,
+          "end": 66.72,
+          "confidence": 0.528081
+        },
+        {
+          "word": "[_TT_520]",
+          "start": 66.72,
+          "end": 66.72,
+          "confidence": 0.311124
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 66.72,
+      "end": 68.52,
+      "text": "Stop this damn steel monster.",
+      "words": [
+        {
+          "word": " Stop",
+          "start": 66.72,
+          "end": 66.98,
+          "confidence": 0.984777
+        },
+        {
+          "word": " this",
+          "start": 66.98,
+          "end": 67.23,
+          "confidence": 0.988312
+        },
+        {
+          "word": " damn",
+          "start": 67.24,
+          "end": 67.5,
+          "confidence": 0.948096
+        },
+        {
+          "word": " steel",
+          "start": 67.5,
+          "end": 67.83,
+          "confidence": 0.985275
+        },
+        {
+          "word": " monster",
+          "start": 67.83,
+          "end": 68.29,
+          "confidence": 0.995761
+        },
+        {
+          "word": ".",
+          "start": 68.29,
+          "end": 68.52,
+          "confidence": 0.968941
+        },
+        {
+          "word": "[_TT_610]",
+          "start": 68.52,
+          "end": 68.52,
+          "confidence": 0.119785
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 68.52,
+      "end": 70.52,
+      "text": "[MUSIC]",
+      "words": [
+        {
+          "word": " [",
+          "start": 68.52,
+          "end": 68.8,
+          "confidence": 0.991766
+        },
+        {
+          "word": "M",
+          "start": 68.8,
+          "end": 69.08,
+          "confidence": 0.896617
+        },
+        {
+          "word": "US",
+          "start": 69.08,
+          "end": 69.65,
+          "confidence": 0.999756
+        },
+        {
+          "word": "IC",
+          "start": 69.65,
+          "end": 70.22,
+          "confidence": 0.999941
+        },
+        {
+          "word": "]",
+          "start": 70.22,
+          "end": 70.52,
+          "confidence": 0.999714
+        },
+        {
+          "word": "[_TT_710]",
+          "start": 70.52,
+          "end": 70.52,
+          "confidence": 0.121352
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 70.708,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/four_seas/ep09/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 13.481
+      }
+    ],
+    "elapsed_s": 13.481
+  },
+  "source": {
+    "episode": 9,
+    "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0009.mp4",
+    "size": 26241692,
+    "mtime_ns": 1793875217526971916,
+    "duration": 70.708333,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ]
+  }
+}

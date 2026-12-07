@@ -1,0 +1,54 @@
+0000.00-0006.00 Dorian, after tonight, every wolf in the kingdom will know your name.
+0006.00-0010.00 The armor I had made for you will be delivered to your room later tonight.
+0010.00-0012.00 It's Violet God, wear it to your coronation.
+0012.00-0015.00 I want every noble wolf to see you in it.
+0015.00-0019.00 Sisters, you're all so good to me.
+0019.00-0022.00 I promise I'll return this kindness one day.
+0024.00-0028.00 My son, you're finally about to rise above everyone.
+0028.00-0032.00 You may be adopted, but in my heart, you are my true son.
+0039.00-0041.00 So you finally decided to show up.
+0041.00-0044.00 Stay out of the way and watch your brother get crowned tonight.
+0044.00-0045.00 You're both our sons.
+0045.00-0048.00 So how did one of you turn out so well in the other like this?
+0048.00-0051.00 Well, Corvin, your brother's about to become the wolf god.
+0051.00-0054.00 Aren't you even going to congratulate him?
+0054.00-0056.00 He won't be the next wolf god.
+0059.00-0061.00 Shut up.
+0061.00-0063.00 If he's not the next wolf god, then who is?
+0063.00-0064.00 You?
+0064.00-0065.00 Please.
+0065.00-0067.00 You're just jealous.
+0067.00-0069.00 You could learn a thing or two from Dorian.
+0069.00-0071.00 At least he's got some class.
+0071.00-0073.00 Class?
+0073.00-0077.00 Sabrina is still lying unconscious in her bed and you're all throwing a celebration?
+0077.00-0079.00 Did everyone forget her?
+0079.00-0081.00 How dare you bring her up?
+0081.00-0083.00 You're the one who hurt her.
+0083.00-0084.00 If not for you.
+0084.00-0085.00 For the last time.
+0085.00-0087.00 I didn't do it.
+0087.00-0090.00 I went there to save her.
+0090.00-0091.00 Enough.
+0091.00-0095.00 You're still making excuses after everything?
+0095.00-0097.00 You've really disappointed me.
+0097.00-0100.00 I was so excited for my brother to come home.
+0100.00-0102.00 I even gave you a piece of wolf marrow.
+0102.00-0104.00 You ungrateful bastard.
+0104.00-0107.00 Wolf marrow.
+0107.00-0109.00 What wolf marrow?
+0109.00-0114.00 Three days after you returned, I immediately sent the steward to deliver you a homecoming gift.
+0118.00-0120.00 It was a piece of wolf marrow.
+0120.00-0125.00 A rare wind attribute one, worth three thousand gold.
+0125.00-0128.00 I never received any wolf marrow.
+0128.00-0130.00 Unbelievable.
+0130.00-0134.00 You take something that valuable and now you're pretending you never got it.
+0134.00-0137.00 I had our steward lock deliver it myself.
+0137.00-0138.00 Look!
+0140.00-0141.00 My lady.
+0141.00-0142.00 Tell everyone.
+0142.00-0145.00 You gave him the wolf marrow, didn't you?
+0145.00-0148.00 He's denying it right now.
+0148.00-0150.00 My lady.
+0150.00-0154.00 I never gave the wolf marrow to Master Corwin.
+0154.00-0159.00 Lady Victoria ordered me to give it to Master Dorian.

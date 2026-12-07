@@ -1,0 +1,909 @@
+{
+  "text": "Oh my god. Thank you for saving my life, God of the island. Where's my surfboard? Looking for this, God of the island? Where's my big boy? Give me my board back, SeaHag. Okay. My board. How did you do that? You may be immortal, but your board isn't. I've been saving my magic for years for that one trick. I'll never be as powerful as you, God of the island. But even you can't break my spell, unless you do something for me.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 19.16,
+      "text": "Oh my god.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.80581
+        },
+        {
+          "word": " Oh",
+          "start": 0.11,
+          "end": 2.0,
+          "confidence": 0.173031
+        },
+        {
+          "word": " my",
+          "start": 2.0,
+          "end": 2.92,
+          "confidence": 0.819908
+        },
+        {
+          "word": " god",
+          "start": 2.92,
+          "end": 4.32,
+          "confidence": 0.58204
+        },
+        {
+          "word": ".",
+          "start": 4.32,
+          "end": 18.67,
+          "confidence": 0.545237
+        },
+        {
+          "word": "[_TT_958]",
+          "start": 19.16,
+          "end": 19.16,
+          "confidence": 0.00837239
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 19.16,
+      "end": 28.0,
+      "text": "Thank you for saving my life, God of the island.",
+      "words": [
+        {
+          "word": " Thank",
+          "start": 19.22,
+          "end": 20.21,
+          "confidence": 0.454333
+        },
+        {
+          "word": " you",
+          "start": 20.21,
+          "end": 20.84,
+          "confidence": 0.990603
+        },
+        {
+          "word": " for",
+          "start": 20.84,
+          "end": 21.47,
+          "confidence": 0.995038
+        },
+        {
+          "word": " saving",
+          "start": 21.47,
+          "end": 22.73,
+          "confidence": 0.99768
+        },
+        {
+          "word": " my",
+          "start": 22.73,
+          "end": 23.15,
+          "confidence": 0.995923
+        },
+        {
+          "word": " life",
+          "start": 23.15,
+          "end": 23.99,
+          "confidence": 0.996284
+        },
+        {
+          "word": ",",
+          "start": 23.99,
+          "end": 24.4,
+          "confidence": 0.568746
+        },
+        {
+          "word": " God",
+          "start": 24.4,
+          "end": 25.03,
+          "confidence": 0.794398
+        },
+        {
+          "word": " of",
+          "start": 25.03,
+          "end": 25.45,
+          "confidence": 0.994122
+        },
+        {
+          "word": " the",
+          "start": 25.45,
+          "end": 26.08,
+          "confidence": 0.989466
+        },
+        {
+          "word": " island",
+          "start": 26.08,
+          "end": 27.34,
+          "confidence": 0.55801
+        },
+        {
+          "word": ".",
+          "start": 27.34,
+          "end": 28.0,
+          "confidence": 0.80762
+        },
+        {
+          "word": "[_TT_1400]",
+          "start": 28.0,
+          "end": 28.0,
+          "confidence": 0.0045597
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 28.0,
+      "end": 47.1,
+      "text": "Where's my surfboard?",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 28.0,
+          "end": 28.0,
+          "confidence": 0.999992
+        },
+        {
+          "word": " Where",
+          "start": 28.08,
+          "end": 32.55,
+          "confidence": 0.693163
+        },
+        {
+          "word": "'s",
+          "start": 32.55,
+          "end": 34.36,
+          "confidence": 0.778994
+        },
+        {
+          "word": " my",
+          "start": 34.36,
+          "end": 36.18,
+          "confidence": 0.990344
+        },
+        {
+          "word": " surf",
+          "start": 36.18,
+          "end": 39.82,
+          "confidence": 0.782272
+        },
+        {
+          "word": "board",
+          "start": 39.82,
+          "end": 44.35,
+          "confidence": 0.429596
+        },
+        {
+          "word": "?",
+          "start": 44.35,
+          "end": 47.1,
+          "confidence": 0.918019
+        },
+        {
+          "word": "[_TT_955]",
+          "start": 47.1,
+          "end": 47.1,
+          "confidence": 0.00692688
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 47.1,
+      "end": 53.16,
+      "text": "Looking for this, God of the island?",
+      "words": [
+        {
+          "word": " Looking",
+          "start": 47.18,
+          "end": 48.37,
+          "confidence": 0.362865
+        },
+        {
+          "word": " for",
+          "start": 48.38,
+          "end": 48.93,
+          "confidence": 0.97856
+        },
+        {
+          "word": " this",
+          "start": 48.93,
+          "end": 49.66,
+          "confidence": 0.877028
+        },
+        {
+          "word": ",",
+          "start": 49.66,
+          "end": 50.02,
+          "confidence": 0.605637
+        },
+        {
+          "word": " God",
+          "start": 50.02,
+          "end": 50.57,
+          "confidence": 0.97079
+        },
+        {
+          "word": " of",
+          "start": 50.57,
+          "end": 50.93,
+          "confidence": 0.9979
+        },
+        {
+          "word": " the",
+          "start": 50.93,
+          "end": 51.48,
+          "confidence": 0.995778
+        },
+        {
+          "word": " island",
+          "start": 51.48,
+          "end": 52.58,
+          "confidence": 0.914213
+        },
+        {
+          "word": "?",
+          "start": 52.58,
+          "end": 53.16,
+          "confidence": 0.701294
+        },
+        {
+          "word": "[_TT_1258]",
+          "start": 53.16,
+          "end": 53.16,
+          "confidence": 0.00302217
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 53.16,
+      "end": 62.68,
+      "text": "Where's my big boy?",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 53.16,
+          "end": 53.16,
+          "confidence": 0.999994
+        },
+        {
+          "word": " Where",
+          "start": 53.27,
+          "end": 55.8,
+          "confidence": 0.0984383
+        },
+        {
+          "word": "'s",
+          "start": 55.8,
+          "end": 56.85,
+          "confidence": 0.605825
+        },
+        {
+          "word": " my",
+          "start": 56.85,
+          "end": 57.91,
+          "confidence": 0.753546
+        },
+        {
+          "word": " big",
+          "start": 57.91,
+          "end": 59.49,
+          "confidence": 0.785746
+        },
+        {
+          "word": " boy",
+          "start": 59.49,
+          "end": 61.07,
+          "confidence": 0.969533
+        },
+        {
+          "word": "?",
+          "start": 61.07,
+          "end": 62.67,
+          "confidence": 0.974472
+        },
+        {
+          "word": "[_TT_476]",
+          "start": 62.68,
+          "end": 62.68,
+          "confidence": 0.116805
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 62.68,
+      "end": 65.2,
+      "text": "Give me my board back, SeaHag.",
+      "words": [
+        {
+          "word": " Give",
+          "start": 62.74,
+          "end": 63.04,
+          "confidence": 0.9629
+        },
+        {
+          "word": " me",
+          "start": 63.04,
+          "end": 63.21,
+          "confidence": 0.995554
+        },
+        {
+          "word": " my",
+          "start": 63.22,
+          "end": 63.4,
+          "confidence": 0.996373
+        },
+        {
+          "word": " board",
+          "start": 63.4,
+          "end": 63.84,
+          "confidence": 0.936182
+        },
+        {
+          "word": " back",
+          "start": 63.84,
+          "end": 64.2,
+          "confidence": 0.949251
+        },
+        {
+          "word": ",",
+          "start": 64.2,
+          "end": 64.37,
+          "confidence": 0.74391
+        },
+        {
+          "word": " Sea",
+          "start": 64.37,
+          "end": 64.64,
+          "confidence": 0.396514
+        },
+        {
+          "word": "H",
+          "start": 64.64,
+          "end": 64.72,
+          "confidence": 0.220168
+        },
+        {
+          "word": "ag",
+          "start": 64.72,
+          "end": 64.89,
+          "confidence": 0.938809
+        },
+        {
+          "word": ".",
+          "start": 64.89,
+          "end": 65.18,
+          "confidence": 0.912759
+        },
+        {
+          "word": "[_TT_602]",
+          "start": 65.2,
+          "end": 65.2,
+          "confidence": 0.00357079
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 65.2,
+      "end": 80.92,
+      "text": "Okay.",
+      "words": [
+        {
+          "word": " Okay",
+          "start": 65.26,
+          "end": 74.19,
+          "confidence": 0.76515
+        },
+        {
+          "word": ".",
+          "start": 74.19,
+          "end": 80.92,
+          "confidence": 0.901201
+        },
+        {
+          "word": "[_TT_1388]",
+          "start": 80.92,
+          "end": 80.92,
+          "confidence": 0.0946514
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 80.92,
+      "end": 82.64,
+      "text": "My board.",
+      "words": [
+        {
+          "word": " My",
+          "start": 80.98,
+          "end": 81.26,
+          "confidence": 0.449884
+        },
+        {
+          "word": " board",
+          "start": 81.26,
+          "end": 82.12,
+          "confidence": 0.99018
+        },
+        {
+          "word": ".",
+          "start": 82.12,
+          "end": 82.64,
+          "confidence": 0.555711
+        },
+        {
+          "word": "[_TT_1474]",
+          "start": 82.64,
+          "end": 82.64,
+          "confidence": 0.281806
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 82.64,
+      "end": 83.68,
+      "text": "How did you do that?",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 82.64,
+          "end": 82.64,
+          "confidence": 0.999989
+        },
+        {
+          "word": " How",
+          "start": 82.7,
+          "end": 82.81,
+          "confidence": 0.892864
+        },
+        {
+          "word": " did",
+          "start": 82.81,
+          "end": 82.98,
+          "confidence": 0.982995
+        },
+        {
+          "word": " you",
+          "start": 82.98,
+          "end": 83.15,
+          "confidence": 0.997931
+        },
+        {
+          "word": " do",
+          "start": 83.15,
+          "end": 83.26,
+          "confidence": 0.992951
+        },
+        {
+          "word": " that",
+          "start": 83.26,
+          "end": 83.49,
+          "confidence": 0.998576
+        },
+        {
+          "word": "?",
+          "start": 83.49,
+          "end": 83.68,
+          "confidence": 0.996635
+        },
+        {
+          "word": "[_TT_52]",
+          "start": 83.68,
+          "end": 83.68,
+          "confidence": 0.0309032
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 83.68,
+      "end": 86.6,
+      "text": "You may be immortal, but your board isn't.",
+      "words": [
+        {
+          "word": " You",
+          "start": 83.74,
+          "end": 83.86,
+          "confidence": 0.987148
+        },
+        {
+          "word": " may",
+          "start": 83.86,
+          "end": 84.04,
+          "confidence": 0.99423
+        },
+        {
+          "word": " be",
+          "start": 84.04,
+          "end": 84.16,
+          "confidence": 0.998816
+        },
+        {
+          "word": " immortal",
+          "start": 84.16,
+          "end": 84.65,
+          "confidence": 0.985673
+        },
+        {
+          "word": ",",
+          "start": 84.65,
+          "end": 84.8,
+          "confidence": 0.721033
+        },
+        {
+          "word": " but",
+          "start": 84.8,
+          "end": 85.07,
+          "confidence": 0.983483
+        },
+        {
+          "word": " your",
+          "start": 85.07,
+          "end": 85.43,
+          "confidence": 0.981128
+        },
+        {
+          "word": " board",
+          "start": 85.43,
+          "end": 85.88,
+          "confidence": 0.997052
+        },
+        {
+          "word": " isn",
+          "start": 85.88,
+          "end": 86.15,
+          "confidence": 0.995222
+        },
+        {
+          "word": "'t",
+          "start": 86.15,
+          "end": 86.32,
+          "confidence": 0.999508
+        },
+        {
+          "word": ".",
+          "start": 86.32,
+          "end": 86.6,
+          "confidence": 0.970251
+        },
+        {
+          "word": "[_TT_198]",
+          "start": 86.6,
+          "end": 86.6,
+          "confidence": 0.0418008
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 86.6,
+      "end": 90.12,
+      "text": "I've been saving my magic for years for that one trick.",
+      "words": [
+        {
+          "word": " I",
+          "start": 86.62,
+          "end": 86.67,
+          "confidence": 0.999173
+        },
+        {
+          "word": "'ve",
+          "start": 86.67,
+          "end": 86.89,
+          "confidence": 0.989021
+        },
+        {
+          "word": " been",
+          "start": 86.89,
+          "end": 87.18,
+          "confidence": 0.999169
+        },
+        {
+          "word": " saving",
+          "start": 87.18,
+          "end": 87.62,
+          "confidence": 0.999005
+        },
+        {
+          "word": " my",
+          "start": 87.62,
+          "end": 87.77,
+          "confidence": 0.993815
+        },
+        {
+          "word": " magic",
+          "start": 87.77,
+          "end": 88.14,
+          "confidence": 0.994452
+        },
+        {
+          "word": " for",
+          "start": 88.14,
+          "end": 88.36,
+          "confidence": 0.994465
+        },
+        {
+          "word": " years",
+          "start": 88.36,
+          "end": 88.73,
+          "confidence": 0.997198
+        },
+        {
+          "word": " for",
+          "start": 88.73,
+          "end": 88.95,
+          "confidence": 0.951624
+        },
+        {
+          "word": " that",
+          "start": 88.95,
+          "end": 89.24,
+          "confidence": 0.995495
+        },
+        {
+          "word": " one",
+          "start": 89.24,
+          "end": 89.46,
+          "confidence": 0.98405
+        },
+        {
+          "word": " trick",
+          "start": 89.46,
+          "end": 89.83,
+          "confidence": 0.994758
+        },
+        {
+          "word": ".",
+          "start": 89.83,
+          "end": 90.11,
+          "confidence": 0.978049
+        },
+        {
+          "word": "[_TT_374]",
+          "start": 90.12,
+          "end": 90.12,
+          "confidence": 0.0810056
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 90.12,
+      "end": 93.28,
+      "text": "I'll never be as powerful as you, God of the island.",
+      "words": [
+        {
+          "word": " I",
+          "start": 90.14,
+          "end": 90.19,
+          "confidence": 0.997706
+        },
+        {
+          "word": "'ll",
+          "start": 90.19,
+          "end": 90.4,
+          "confidence": 0.995623
+        },
+        {
+          "word": " never",
+          "start": 90.4,
+          "end": 90.75,
+          "confidence": 0.999056
+        },
+        {
+          "word": " be",
+          "start": 90.75,
+          "end": 90.89,
+          "confidence": 0.999489
+        },
+        {
+          "word": " as",
+          "start": 90.89,
+          "end": 91.03,
+          "confidence": 0.998759
+        },
+        {
+          "word": " powerful",
+          "start": 91.03,
+          "end": 91.59,
+          "confidence": 0.999253
+        },
+        {
+          "word": " as",
+          "start": 91.59,
+          "end": 91.73,
+          "confidence": 0.998551
+        },
+        {
+          "word": " you",
+          "start": 91.73,
+          "end": 91.94,
+          "confidence": 0.991111
+        },
+        {
+          "word": ",",
+          "start": 91.94,
+          "end": 92.08,
+          "confidence": 0.974431
+        },
+        {
+          "word": " God",
+          "start": 92.08,
+          "end": 92.29,
+          "confidence": 0.991387
+        },
+        {
+          "word": " of",
+          "start": 92.29,
+          "end": 92.43,
+          "confidence": 0.998812
+        },
+        {
+          "word": " the",
+          "start": 92.43,
+          "end": 92.62,
+          "confidence": 0.998466
+        },
+        {
+          "word": " island",
+          "start": 92.64,
+          "end": 93.06,
+          "confidence": 0.943509
+        },
+        {
+          "word": ".",
+          "start": 93.06,
+          "end": 93.28,
+          "confidence": 0.818952
+        },
+        {
+          "word": "[_TT_532]",
+          "start": 93.28,
+          "end": 93.28,
+          "confidence": 0.0214626
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 93.28,
+      "end": 98.4,
+      "text": "But even you can't break my spell, unless you do something for me.",
+      "words": [
+        {
+          "word": " But",
+          "start": 93.34,
+          "end": 93.65,
+          "confidence": 0.99069
+        },
+        {
+          "word": " even",
+          "start": 93.65,
+          "end": 94.14,
+          "confidence": 0.986259
+        },
+        {
+          "word": " you",
+          "start": 94.14,
+          "end": 94.51,
+          "confidence": 0.988827
+        },
+        {
+          "word": " can",
+          "start": 94.51,
+          "end": 94.88,
+          "confidence": 0.990129
+        },
+        {
+          "word": "'t",
+          "start": 94.88,
+          "end": 95.12,
+          "confidence": 0.999064
+        },
+        {
+          "word": " break",
+          "start": 95.12,
+          "end": 95.74,
+          "confidence": 0.997335
+        },
+        {
+          "word": " my",
+          "start": 95.74,
+          "end": 95.98,
+          "confidence": 0.998344
+        },
+        {
+          "word": " spell",
+          "start": 95.98,
+          "end": 96.64,
+          "confidence": 0.999563
+        },
+        {
+          "word": ",",
+          "start": 96.64,
+          "end": 96.68,
+          "confidence": 0.322979
+        },
+        {
+          "word": " unless",
+          "start": 96.68,
+          "end": 97.04,
+          "confidence": 0.956759
+        },
+        {
+          "word": " you",
+          "start": 97.04,
+          "end": 97.22,
+          "confidence": 0.998727
+        },
+        {
+          "word": " do",
+          "start": 97.22,
+          "end": 97.34,
+          "confidence": 0.997094
+        },
+        {
+          "word": " something",
+          "start": 97.34,
+          "end": 97.89,
+          "confidence": 0.994839
+        },
+        {
+          "word": " for",
+          "start": 97.89,
+          "end": 98.07,
+          "confidence": 0.982647
+        },
+        {
+          "word": " me",
+          "start": 98.07,
+          "end": 98.19,
+          "confidence": 0.999281
+        },
+        {
+          "word": ".",
+          "start": 98.19,
+          "end": 98.4,
+          "confidence": 0.987264
+        },
+        {
+          "word": "[_TT_788]",
+          "start": 98.4,
+          "end": 98.4,
+          "confidence": 0.0097708
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 103.979,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/surf/ep01/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 7.079
+      }
+    ],
+    "elapsed_s": 7.079
+  },
+  "source": {
+    "episode": 1,
+    "path": "/Users/pengman/Movies/Surf God's Revenge/Surf God's Revenge-0001.mp4",
+    "duration": 103.979002,
+    "size": 38622039,
+    "mtime_ns": 1793862591553500208
+  }
+}

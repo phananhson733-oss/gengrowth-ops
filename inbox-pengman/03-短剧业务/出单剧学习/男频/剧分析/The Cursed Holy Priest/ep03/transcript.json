@@ -1,0 +1,1673 @@
+{
+  "text": "Who wants to team up with us? We still need a damage dealer. Who would team up with them? Corrupted pre-skills could hurt us. Exactly. Anyone who teams up with a heret had better watch out. Or the shadows might corrupt them too. I'll join your team. Seren, are you serious? We need someone on the front line to take the hits. You're dependable in a fight. Besides, I want to see whether Kalen's mutated skill is actually useful. Fine. Just wait. They're about to make fools of themselves. No fighting within your team, and no harming fellow students. Break either rule, and your awakening eligibility will be revoked immediately. Karen, use holy light and heal me. I can't hold off the poison much longer. Got it. It hurts even worse. My skill mutated. It can't heal anymore. Hurt your teammates, then I can't stay with you. Knew it. He's nothing but trouble. What a useless priest.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.6,
+      "text": "Who wants to team up with us? We still need a damage dealer.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.875095
+        },
+        {
+          "word": " Who",
+          "start": 0.16,
+          "end": 0.16,
+          "confidence": 0.845903
+        },
+        {
+          "word": " wants",
+          "start": 0.25,
+          "end": 0.43,
+          "confidence": 0.974414
+        },
+        {
+          "word": " to",
+          "start": 0.43,
+          "end": 0.53,
+          "confidence": 0.984602
+        },
+        {
+          "word": " team",
+          "start": 0.53,
+          "end": 0.74,
+          "confidence": 0.987157
+        },
+        {
+          "word": " up",
+          "start": 0.74,
+          "end": 0.84,
+          "confidence": 0.995433
+        },
+        {
+          "word": " with",
+          "start": 0.84,
+          "end": 1.05,
+          "confidence": 0.998363
+        },
+        {
+          "word": " us",
+          "start": 1.05,
+          "end": 1.15,
+          "confidence": 0.995898
+        },
+        {
+          "word": "?",
+          "start": 1.15,
+          "end": 1.16,
+          "confidence": 0.848045
+        },
+        {
+          "word": " We",
+          "start": 1.42,
+          "end": 1.46,
+          "confidence": 0.750292
+        },
+        {
+          "word": " still",
+          "start": 1.46,
+          "end": 1.7,
+          "confidence": 0.995507
+        },
+        {
+          "word": " need",
+          "start": 1.7,
+          "end": 1.88,
+          "confidence": 0.999376
+        },
+        {
+          "word": " a",
+          "start": 1.93,
+          "end": 1.95,
+          "confidence": 0.996717
+        },
+        {
+          "word": " damage",
+          "start": 1.95,
+          "end": 2.17,
+          "confidence": 0.982976
+        },
+        {
+          "word": " dealer",
+          "start": 2.29,
+          "end": 2.55,
+          "confidence": 0.994776
+        },
+        {
+          "word": ".",
+          "start": 2.55,
+          "end": 2.56,
+          "confidence": 0.326839
+        },
+        {
+          "word": "[_TT_130]",
+          "start": 2.6,
+          "end": 2.6,
+          "confidence": 0.0370756
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 3.6,
+      "end": 5.2,
+      "text": "Who would team up with them?",
+      "words": [
+        {
+          "word": " Who",
+          "start": 3.6,
+          "end": 3.6,
+          "confidence": 0.969268
+        },
+        {
+          "word": " would",
+          "start": 3.6,
+          "end": 3.6,
+          "confidence": 0.998072
+        },
+        {
+          "word": " team",
+          "start": 3.83,
+          "end": 3.83,
+          "confidence": 0.987912
+        },
+        {
+          "word": " up",
+          "start": 3.85,
+          "end": 4.03,
+          "confidence": 0.996614
+        },
+        {
+          "word": " with",
+          "start": 4.03,
+          "end": 4.44,
+          "confidence": 0.999235
+        },
+        {
+          "word": " them",
+          "start": 4.44,
+          "end": 4.76,
+          "confidence": 0.997073
+        },
+        {
+          "word": "?",
+          "start": 5.02,
+          "end": 5.2,
+          "confidence": 0.924322
+        },
+        {
+          "word": "[_TT_260]",
+          "start": 5.2,
+          "end": 5.2,
+          "confidence": 0.0887006
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.2,
+      "end": 6.8,
+      "text": "Corrupted pre-skills could hurt us.",
+      "words": [
+        {
+          "word": " Cor",
+          "start": 5.36,
+          "end": 5.36,
+          "confidence": 0.501705
+        },
+        {
+          "word": "rupted",
+          "start": 5.45,
+          "end": 5.64,
+          "confidence": 0.994605
+        },
+        {
+          "word": " pre",
+          "start": 5.73,
+          "end": 5.77,
+          "confidence": 0.394582
+        },
+        {
+          "word": "-",
+          "start": 5.85,
+          "end": 5.88,
+          "confidence": 0.548791
+        },
+        {
+          "word": "sk",
+          "start": 5.88,
+          "end": 5.98,
+          "confidence": 0.85238
+        },
+        {
+          "word": "ills",
+          "start": 5.98,
+          "end": 6.19,
+          "confidence": 0.960692
+        },
+        {
+          "word": " could",
+          "start": 6.19,
+          "end": 6.36,
+          "confidence": 0.993574
+        },
+        {
+          "word": " hurt",
+          "start": 6.45,
+          "end": 6.66,
+          "confidence": 0.997857
+        },
+        {
+          "word": " us",
+          "start": 6.66,
+          "end": 6.8,
+          "confidence": 0.998856
+        },
+        {
+          "word": ".",
+          "start": 6.8,
+          "end": 6.8,
+          "confidence": 0.750252
+        },
+        {
+          "word": "[_TT_340]",
+          "start": 6.8,
+          "end": 6.8,
+          "confidence": 0.239057
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.8,
+      "end": 7.8,
+      "text": "Exactly.",
+      "words": [
+        {
+          "word": " Exactly",
+          "start": 7.05,
+          "end": 7.5,
+          "confidence": 0.983802
+        },
+        {
+          "word": ".",
+          "start": 7.5,
+          "end": 7.79,
+          "confidence": 0.699846
+        },
+        {
+          "word": "[_TT_390]",
+          "start": 7.8,
+          "end": 7.8,
+          "confidence": 0.28732
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 8.2,
+      "end": 12.0,
+      "text": "Anyone who teams up with a heret had better watch out.",
+      "words": [
+        {
+          "word": " Anyone",
+          "start": 8.42,
+          "end": 8.42,
+          "confidence": 0.988438
+        },
+        {
+          "word": " who",
+          "start": 8.45,
+          "end": 8.73,
+          "confidence": 0.996679
+        },
+        {
+          "word": " teams",
+          "start": 8.73,
+          "end": 9.24,
+          "confidence": 0.893012
+        },
+        {
+          "word": " up",
+          "start": 9.24,
+          "end": 9.36,
+          "confidence": 0.995152
+        },
+        {
+          "word": " with",
+          "start": 9.62,
+          "end": 9.85,
+          "confidence": 0.998262
+        },
+        {
+          "word": " a",
+          "start": 9.85,
+          "end": 9.95,
+          "confidence": 0.991679
+        },
+        {
+          "word": " here",
+          "start": 9.95,
+          "end": 10.36,
+          "confidence": 0.0632715
+        },
+        {
+          "word": "t",
+          "start": 10.36,
+          "end": 10.38,
+          "confidence": 0.84209
+        },
+        {
+          "word": " had",
+          "start": 10.49,
+          "end": 10.75,
+          "confidence": 0.585782
+        },
+        {
+          "word": " better",
+          "start": 10.75,
+          "end": 11.26,
+          "confidence": 0.997982
+        },
+        {
+          "word": " watch",
+          "start": 11.27,
+          "end": 11.72,
+          "confidence": 0.994117
+        },
+        {
+          "word": " out",
+          "start": 11.76,
+          "end": 11.76,
+          "confidence": 0.895407
+        },
+        {
+          "word": ".",
+          "start": 12.0,
+          "end": 12.0,
+          "confidence": 0.47767
+        },
+        {
+          "word": "[_TT_600]",
+          "start": 12.0,
+          "end": 12.0,
+          "confidence": 0.186152
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 12.0,
+      "end": 14.2,
+      "text": "Or the shadows might corrupt them too.",
+      "words": [
+        {
+          "word": " Or",
+          "start": 12.1,
+          "end": 12.12,
+          "confidence": 0.980597
+        },
+        {
+          "word": " the",
+          "start": 12.25,
+          "end": 12.31,
+          "confidence": 0.970289
+        },
+        {
+          "word": " shadows",
+          "start": 12.31,
+          "end": 12.76,
+          "confidence": 0.965388
+        },
+        {
+          "word": " might",
+          "start": 12.76,
+          "end": 13.08,
+          "confidence": 0.996099
+        },
+        {
+          "word": " corrupt",
+          "start": 13.08,
+          "end": 13.5,
+          "confidence": 0.996014
+        },
+        {
+          "word": " them",
+          "start": 13.59,
+          "end": 13.78,
+          "confidence": 0.999028
+        },
+        {
+          "word": " too",
+          "start": 13.79,
+          "end": 13.97,
+          "confidence": 0.803863
+        },
+        {
+          "word": ".",
+          "start": 13.97,
+          "end": 14.17,
+          "confidence": 0.953697
+        },
+        {
+          "word": "[_TT_710]",
+          "start": 14.2,
+          "end": 14.2,
+          "confidence": 0.473172
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 16.4,
+      "end": 17.6,
+      "text": "I'll join your team.",
+      "words": [
+        {
+          "word": " I",
+          "start": 16.4,
+          "end": 16.4,
+          "confidence": 0.959499
+        },
+        {
+          "word": "'ll",
+          "start": 16.4,
+          "end": 16.4,
+          "confidence": 0.996508
+        },
+        {
+          "word": " join",
+          "start": 16.4,
+          "end": 16.4,
+          "confidence": 0.998129
+        },
+        {
+          "word": " your",
+          "start": 16.4,
+          "end": 16.4,
+          "confidence": 0.994321
+        },
+        {
+          "word": " team",
+          "start": 16.65,
+          "end": 16.97,
+          "confidence": 0.999096
+        },
+        {
+          "word": ".",
+          "start": 17.05,
+          "end": 17.56,
+          "confidence": 0.984256
+        },
+        {
+          "word": "[_TT_880]",
+          "start": 17.6,
+          "end": 17.6,
+          "confidence": 0.332982
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 17.6,
+      "end": 19.4,
+      "text": "Seren, are you serious?",
+      "words": [
+        {
+          "word": " S",
+          "start": 17.67,
+          "end": 17.67,
+          "confidence": 0.351439
+        },
+        {
+          "word": "eren",
+          "start": 17.85,
+          "end": 17.98,
+          "confidence": 0.375235
+        },
+        {
+          "word": ",",
+          "start": 17.98,
+          "end": 18.13,
+          "confidence": 0.769796
+        },
+        {
+          "word": " are",
+          "start": 18.13,
+          "end": 18.36,
+          "confidence": 0.996105
+        },
+        {
+          "word": " you",
+          "start": 18.36,
+          "end": 18.59,
+          "confidence": 0.999317
+        },
+        {
+          "word": " serious",
+          "start": 18.59,
+          "end": 19.1,
+          "confidence": 0.999777
+        },
+        {
+          "word": "?",
+          "start": 19.19,
+          "end": 19.4,
+          "confidence": 0.975885
+        },
+        {
+          "word": "[_TT_970]",
+          "start": 19.4,
+          "end": 19.4,
+          "confidence": 0.759979
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 19.4,
+      "end": 21.6,
+      "text": "We need someone on the front line to take the hits.",
+      "words": [
+        {
+          "word": " We",
+          "start": 19.5,
+          "end": 19.5,
+          "confidence": 0.99556
+        },
+        {
+          "word": " need",
+          "start": 19.65,
+          "end": 19.7,
+          "confidence": 0.9991
+        },
+        {
+          "word": " someone",
+          "start": 19.7,
+          "end": 19.97,
+          "confidence": 0.997961
+        },
+        {
+          "word": " on",
+          "start": 20.06,
+          "end": 20.15,
+          "confidence": 0.994256
+        },
+        {
+          "word": " the",
+          "start": 20.15,
+          "end": 20.25,
+          "confidence": 0.998441
+        },
+        {
+          "word": " front",
+          "start": 20.34,
+          "end": 20.55,
+          "confidence": 0.762628
+        },
+        {
+          "word": " line",
+          "start": 20.55,
+          "end": 20.56,
+          "confidence": 0.959792
+        },
+        {
+          "word": " to",
+          "start": 20.82,
+          "end": 20.85,
+          "confidence": 0.995611
+        },
+        {
+          "word": " take",
+          "start": 20.85,
+          "end": 21.05,
+          "confidence": 0.999047
+        },
+        {
+          "word": " the",
+          "start": 21.05,
+          "end": 21.2,
+          "confidence": 0.997761
+        },
+        {
+          "word": " hits",
+          "start": 21.2,
+          "end": 21.4,
+          "confidence": 0.984235
+        },
+        {
+          "word": ".",
+          "start": 21.4,
+          "end": 21.57,
+          "confidence": 0.961271
+        },
+        {
+          "word": "[_TT_1080]",
+          "start": 21.6,
+          "end": 21.6,
+          "confidence": 0.566639
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 21.6,
+      "end": 23.0,
+      "text": "You're dependable in a fight.",
+      "words": [
+        {
+          "word": " You",
+          "start": 21.75,
+          "end": 21.75,
+          "confidence": 0.996719
+        },
+        {
+          "word": "'re",
+          "start": 21.85,
+          "end": 21.9,
+          "confidence": 0.987905
+        },
+        {
+          "word": " depend",
+          "start": 21.9,
+          "end": 22.17,
+          "confidence": 0.995097
+        },
+        {
+          "word": "able",
+          "start": 22.25,
+          "end": 22.41,
+          "confidence": 0.998624
+        },
+        {
+          "word": " in",
+          "start": 22.41,
+          "end": 22.45,
+          "confidence": 0.998346
+        },
+        {
+          "word": " a",
+          "start": 22.54,
+          "end": 22.56,
+          "confidence": 0.998849
+        },
+        {
+          "word": " fight",
+          "start": 22.56,
+          "end": 22.76,
+          "confidence": 0.999497
+        },
+        {
+          "word": ".",
+          "start": 23.0,
+          "end": 23.0,
+          "confidence": 0.991639
+        },
+        {
+          "word": "[_TT_1150]",
+          "start": 23.0,
+          "end": 23.0,
+          "confidence": 0.485872
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 23.0,
+      "end": 26.6,
+      "text": "Besides, I want to see whether Kalen's mutated skill is actually useful.",
+      "words": [
+        {
+          "word": " Besides",
+          "start": 23.25,
+          "end": 23.36,
+          "confidence": 0.991204
+        },
+        {
+          "word": ",",
+          "start": 23.36,
+          "end": 23.43,
+          "confidence": 0.885971
+        },
+        {
+          "word": " I",
+          "start": 23.51,
+          "end": 23.51,
+          "confidence": 0.996485
+        },
+        {
+          "word": " want",
+          "start": 23.53,
+          "end": 23.72,
+          "confidence": 0.998772
+        },
+        {
+          "word": " to",
+          "start": 23.72,
+          "end": 23.82,
+          "confidence": 0.998555
+        },
+        {
+          "word": " see",
+          "start": 23.82,
+          "end": 23.99,
+          "confidence": 0.999317
+        },
+        {
+          "word": " whether",
+          "start": 23.99,
+          "end": 24.16,
+          "confidence": 0.961931
+        },
+        {
+          "word": " Kal",
+          "start": 24.42,
+          "end": 24.5,
+          "confidence": 0.383274
+        },
+        {
+          "word": "en",
+          "start": 24.59,
+          "end": 24.63,
+          "confidence": 0.414673
+        },
+        {
+          "word": "'s",
+          "start": 24.63,
+          "end": 24.73,
+          "confidence": 0.999035
+        },
+        {
+          "word": " mutated",
+          "start": 24.73,
+          "end": 25.1,
+          "confidence": 0.966231
+        },
+        {
+          "word": " skill",
+          "start": 25.1,
+          "end": 25.4,
+          "confidence": 0.975701
+        },
+        {
+          "word": " is",
+          "start": 25.4,
+          "end": 25.52,
+          "confidence": 0.94592
+        },
+        {
+          "word": " actually",
+          "start": 25.52,
+          "end": 26.0,
+          "confidence": 0.994052
+        },
+        {
+          "word": " useful",
+          "start": 26.0,
+          "end": 26.39,
+          "confidence": 0.998405
+        },
+        {
+          "word": ".",
+          "start": 26.39,
+          "end": 26.6,
+          "confidence": 0.990297
+        },
+        {
+          "word": "[_TT_1330]",
+          "start": 26.6,
+          "end": 26.6,
+          "confidence": 0.588436
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 29.0,
+      "end": 30.0,
+      "text": "Fine.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 29.0,
+          "end": 29.0,
+          "confidence": 0.999994
+        },
+        {
+          "word": " Fine",
+          "start": 29.25,
+          "end": 29.57,
+          "confidence": 0.990733
+        },
+        {
+          "word": ".",
+          "start": 29.57,
+          "end": 29.99,
+          "confidence": 0.955998
+        },
+        {
+          "word": "[_TT_50]",
+          "start": 30.0,
+          "end": 30.0,
+          "confidence": 0.485076
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 34.6,
+      "end": 35.6,
+      "text": "Just wait.",
+      "words": [
+        {
+          "word": " Just",
+          "start": 34.6,
+          "end": 34.6,
+          "confidence": 0.993633
+        },
+        {
+          "word": " wait",
+          "start": 34.6,
+          "end": 34.6,
+          "confidence": 0.995752
+        },
+        {
+          "word": ".",
+          "start": 34.85,
+          "end": 35.6,
+          "confidence": 0.832941
+        },
+        {
+          "word": "[_TT_330]",
+          "start": 35.6,
+          "end": 35.6,
+          "confidence": 0.192303
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 35.6,
+      "end": 38.0,
+      "text": "They're about to make fools of themselves.",
+      "words": [
+        {
+          "word": " They",
+          "start": 35.85,
+          "end": 35.85,
+          "confidence": 0.994507
+        },
+        {
+          "word": "'re",
+          "start": 35.85,
+          "end": 36.03,
+          "confidence": 0.964247
+        },
+        {
+          "word": " about",
+          "start": 36.03,
+          "end": 36.34,
+          "confidence": 0.998597
+        },
+        {
+          "word": " to",
+          "start": 36.34,
+          "end": 36.45,
+          "confidence": 0.997916
+        },
+        {
+          "word": " make",
+          "start": 36.54,
+          "end": 36.71,
+          "confidence": 0.998279
+        },
+        {
+          "word": " fools",
+          "start": 36.71,
+          "end": 36.76,
+          "confidence": 0.994371
+        },
+        {
+          "word": " of",
+          "start": 37.02,
+          "end": 37.1,
+          "confidence": 0.994376
+        },
+        {
+          "word": " themselves",
+          "start": 37.19,
+          "end": 37.77,
+          "confidence": 0.998936
+        },
+        {
+          "word": ".",
+          "start": 37.77,
+          "end": 38.0,
+          "confidence": 0.981132
+        },
+        {
+          "word": "[_TT_450]",
+          "start": 38.0,
+          "end": 38.0,
+          "confidence": 0.324815
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 38.0,
+      "end": 42.0,
+      "text": "No fighting within your team, and no harming fellow students.",
+      "words": [
+        {
+          "word": " No",
+          "start": 38.15,
+          "end": 38.15,
+          "confidence": 0.991386
+        },
+        {
+          "word": " fighting",
+          "start": 38.25,
+          "end": 38.74,
+          "confidence": 0.997862
+        },
+        {
+          "word": " within",
+          "start": 38.74,
+          "end": 39.16,
+          "confidence": 0.992661
+        },
+        {
+          "word": " your",
+          "start": 39.42,
+          "end": 39.48,
+          "confidence": 0.997744
+        },
+        {
+          "word": " team",
+          "start": 39.48,
+          "end": 39.8,
+          "confidence": 0.998868
+        },
+        {
+          "word": ",",
+          "start": 39.8,
+          "end": 39.95,
+          "confidence": 0.403224
+        },
+        {
+          "word": " and",
+          "start": 39.95,
+          "end": 40.17,
+          "confidence": 0.759009
+        },
+        {
+          "word": " no",
+          "start": 40.18,
+          "end": 40.33,
+          "confidence": 0.99728
+        },
+        {
+          "word": " harming",
+          "start": 40.33,
+          "end": 40.83,
+          "confidence": 0.989631
+        },
+        {
+          "word": " fellow",
+          "start": 40.87,
+          "end": 41.34,
+          "confidence": 0.995545
+        },
+        {
+          "word": " students",
+          "start": 41.83,
+          "end": 42.0,
+          "confidence": 0.989689
+        },
+        {
+          "word": ".",
+          "start": 42.0,
+          "end": 42.0,
+          "confidence": 0.870235
+        },
+        {
+          "word": "[_TT_650]",
+          "start": 42.0,
+          "end": 42.0,
+          "confidence": 0.56552
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 42.0,
+      "end": 47.0,
+      "text": "Break either rule, and your awakening eligibility will be revoked immediately.",
+      "words": [
+        {
+          "word": " Break",
+          "start": 42.25,
+          "end": 42.44,
+          "confidence": 0.972804
+        },
+        {
+          "word": " either",
+          "start": 42.53,
+          "end": 43.0,
+          "confidence": 0.998325
+        },
+        {
+          "word": " rule",
+          "start": 43.0,
+          "end": 43.16,
+          "confidence": 0.992973
+        },
+        {
+          "word": ",",
+          "start": 43.42,
+          "end": 43.5,
+          "confidence": 0.636109
+        },
+        {
+          "word": " and",
+          "start": 43.59,
+          "end": 43.67,
+          "confidence": 0.965348
+        },
+        {
+          "word": " your",
+          "start": 43.67,
+          "end": 43.88,
+          "confidence": 0.992413
+        },
+        {
+          "word": " awakening",
+          "start": 43.93,
+          "end": 44.38,
+          "confidence": 0.961901
+        },
+        {
+          "word": " eligibility",
+          "start": 44.38,
+          "end": 45.0,
+          "confidence": 0.991934
+        },
+        {
+          "word": " will",
+          "start": 45.0,
+          "end": 45.28,
+          "confidence": 0.932225
+        },
+        {
+          "word": " be",
+          "start": 45.29,
+          "end": 45.43,
+          "confidence": 0.996662
+        },
+        {
+          "word": " revoked",
+          "start": 45.83,
+          "end": 45.94,
+          "confidence": 0.996753
+        },
+        {
+          "word": " immediately",
+          "start": 45.94,
+          "end": 46.71,
+          "confidence": 0.991518
+        },
+        {
+          "word": ".",
+          "start": 46.82,
+          "end": 47.0,
+          "confidence": 0.984348
+        },
+        {
+          "word": "[_TT_900]",
+          "start": 47.0,
+          "end": 47.0,
+          "confidence": 0.559139
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 57.6,
+      "end": 59.6,
+      "text": "Karen, use holy light and heal me.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 57.6,
+          "end": 57.6,
+          "confidence": 0.999998
+        },
+        {
+          "word": " Karen",
+          "start": 57.85,
+          "end": 57.92,
+          "confidence": 0.735445
+        },
+        {
+          "word": ",",
+          "start": 57.92,
+          "end": 58.03,
+          "confidence": 0.926364
+        },
+        {
+          "word": " use",
+          "start": 58.13,
+          "end": 58.17,
+          "confidence": 0.943601
+        },
+        {
+          "word": " holy",
+          "start": 58.25,
+          "end": 58.45,
+          "confidence": 0.539979
+        },
+        {
+          "word": " light",
+          "start": 58.54,
+          "end": 58.76,
+          "confidence": 0.979396
+        },
+        {
+          "word": " and",
+          "start": 58.99,
+          "end": 58.99,
+          "confidence": 0.936488
+        },
+        {
+          "word": " heal",
+          "start": 59.02,
+          "end": 59.24,
+          "confidence": 0.996449
+        },
+        {
+          "word": " me",
+          "start": 59.24,
+          "end": 59.36,
+          "confidence": 0.998883
+        },
+        {
+          "word": ".",
+          "start": 59.36,
+          "end": 59.6,
+          "confidence": 0.884264
+        },
+        {
+          "word": "[_TT_100]",
+          "start": 59.6,
+          "end": 59.6,
+          "confidence": 0.269275
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 59.6,
+      "end": 61.2,
+      "text": "I can't hold off the poison much longer.",
+      "words": [
+        {
+          "word": " I",
+          "start": 59.64,
+          "end": 59.64,
+          "confidence": 0.997198
+        },
+        {
+          "word": " can",
+          "start": 59.77,
+          "end": 59.77,
+          "confidence": 0.996468
+        },
+        {
+          "word": "'t",
+          "start": 59.85,
+          "end": 59.86,
+          "confidence": 0.999317
+        },
+        {
+          "word": " hold",
+          "start": 59.86,
+          "end": 60.04,
+          "confidence": 0.999266
+        },
+        {
+          "word": " off",
+          "start": 60.04,
+          "end": 60.17,
+          "confidence": 0.97934
+        },
+        {
+          "word": " the",
+          "start": 60.17,
+          "end": 60.3,
+          "confidence": 0.984994
+        },
+        {
+          "word": " poison",
+          "start": 60.3,
+          "end": 60.57,
+          "confidence": 0.997187
+        },
+        {
+          "word": " much",
+          "start": 60.57,
+          "end": 60.75,
+          "confidence": 0.995376
+        },
+        {
+          "word": " longer",
+          "start": 60.75,
+          "end": 60.76,
+          "confidence": 0.999502
+        },
+        {
+          "word": ".",
+          "start": 61.02,
+          "end": 61.2,
+          "confidence": 0.86159
+        },
+        {
+          "word": "[_TT_180]",
+          "start": 61.2,
+          "end": 61.2,
+          "confidence": 0.115536
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 61.2,
+      "end": 62.2,
+      "text": "Got it.",
+      "words": [
+        {
+          "word": " Got",
+          "start": 61.45,
+          "end": 61.57,
+          "confidence": 0.984337
+        },
+        {
+          "word": " it",
+          "start": 61.57,
+          "end": 61.77,
+          "confidence": 0.998803
+        },
+        {
+          "word": ".",
+          "start": 61.86,
+          "end": 62.19,
+          "confidence": 0.943995
+        },
+        {
+          "word": "[_TT_230]",
+          "start": 62.2,
+          "end": 62.2,
+          "confidence": 0.685406
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 64.6,
+      "end": 66.6,
+      "text": "It hurts even worse.",
+      "words": [
+        {
+          "word": " It",
+          "start": 64.6,
+          "end": 64.6,
+          "confidence": 0.568157
+        },
+        {
+          "word": " hurts",
+          "start": 64.6,
+          "end": 64.6,
+          "confidence": 0.985752
+        },
+        {
+          "word": " even",
+          "start": 64.72,
+          "end": 64.73,
+          "confidence": 0.986692
+        },
+        {
+          "word": " worse",
+          "start": 64.85,
+          "end": 65.76,
+          "confidence": 0.998327
+        },
+        {
+          "word": ".",
+          "start": 66.02,
+          "end": 66.6,
+          "confidence": 0.488686
+        },
+        {
+          "word": "[_TT_450]",
+          "start": 66.6,
+          "end": 66.6,
+          "confidence": 0.437244
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 66.6,
+      "end": 68.6,
+      "text": "My skill mutated.",
+      "words": [
+        {
+          "word": " My",
+          "start": 66.83,
+          "end": 66.83,
+          "confidence": 0.744184
+        },
+        {
+          "word": " skill",
+          "start": 66.85,
+          "end": 67.41,
+          "confidence": 0.989113
+        },
+        {
+          "word": " mutated",
+          "start": 67.41,
+          "end": 68.23,
+          "confidence": 0.937788
+        },
+        {
+          "word": ".",
+          "start": 68.23,
+          "end": 68.6,
+          "confidence": 0.881224
+        },
+        {
+          "word": "[_TT_550]",
+          "start": 68.6,
+          "end": 68.6,
+          "confidence": 0.360414
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 68.6,
+      "end": 69.6,
+      "text": "It can't heal anymore.",
+      "words": [
+        {
+          "word": " It",
+          "start": 68.69,
+          "end": 68.69,
+          "confidence": 0.89464
+        },
+        {
+          "word": " can",
+          "start": 68.83,
+          "end": 68.83,
+          "confidence": 0.997685
+        },
+        {
+          "word": "'t",
+          "start": 68.85,
+          "end": 68.92,
+          "confidence": 0.998993
+        },
+        {
+          "word": " heal",
+          "start": 68.92,
+          "end": 69.04,
+          "confidence": 0.999577
+        },
+        {
+          "word": " anymore",
+          "start": 69.13,
+          "end": 69.44,
+          "confidence": 0.885532
+        },
+        {
+          "word": ".",
+          "start": 69.44,
+          "end": 69.59,
+          "confidence": 0.99159
+        },
+        {
+          "word": "[_TT_600]",
+          "start": 69.6,
+          "end": 69.6,
+          "confidence": 0.705021
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 69.6,
+      "end": 72.6,
+      "text": "Hurt your teammates, then I can't stay with you.",
+      "words": [
+        {
+          "word": " Hurt",
+          "start": 69.85,
+          "end": 69.87,
+          "confidence": 0.303818
+        },
+        {
+          "word": " your",
+          "start": 69.87,
+          "end": 70.14,
+          "confidence": 0.996778
+        },
+        {
+          "word": " teammates",
+          "start": 70.14,
+          "end": 70.76,
+          "confidence": 0.95474
+        },
+        {
+          "word": ",",
+          "start": 70.76,
+          "end": 70.76,
+          "confidence": 0.579892
+        },
+        {
+          "word": " then",
+          "start": 71.02,
+          "end": 71.1,
+          "confidence": 0.972934
+        },
+        {
+          "word": " I",
+          "start": 71.19,
+          "end": 71.23,
+          "confidence": 0.99503
+        },
+        {
+          "word": " can",
+          "start": 71.23,
+          "end": 71.43,
+          "confidence": 0.997923
+        },
+        {
+          "word": "'t",
+          "start": 71.43,
+          "end": 71.56,
+          "confidence": 0.999394
+        },
+        {
+          "word": " stay",
+          "start": 71.56,
+          "end": 71.77,
+          "confidence": 0.998856
+        },
+        {
+          "word": " with",
+          "start": 71.89,
+          "end": 72.1,
+          "confidence": 0.999363
+        },
+        {
+          "word": " you",
+          "start": 72.1,
+          "end": 72.16,
+          "confidence": 0.999466
+        },
+        {
+          "word": ".",
+          "start": 72.28,
+          "end": 72.6,
+          "confidence": 0.995361
+        },
+        {
+          "word": "[_TT_750]",
+          "start": 72.6,
+          "end": 72.6,
+          "confidence": 0.385643
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 72.6,
+      "end": 73.6,
+      "text": "Knew it.",
+      "words": [
+        {
+          "word": " K",
+          "start": 72.7,
+          "end": 72.71,
+          "confidence": 0.595877
+        },
+        {
+          "word": "new",
+          "start": 72.85,
+          "end": 73.04,
+          "confidence": 0.992144
+        },
+        {
+          "word": " it",
+          "start": 73.13,
+          "end": 73.26,
+          "confidence": 0.998376
+        },
+        {
+          "word": ".",
+          "start": 73.26,
+          "end": 73.59,
+          "confidence": 0.83968
+        },
+        {
+          "word": "[_TT_800]",
+          "start": 73.6,
+          "end": 73.6,
+          "confidence": 0.4421
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 73.6,
+      "end": 75.6,
+      "text": "He's nothing but trouble.",
+      "words": [
+        {
+          "word": " He",
+          "start": 73.76,
+          "end": 73.76,
+          "confidence": 0.996206
+        },
+        {
+          "word": "'s",
+          "start": 73.85,
+          "end": 73.92,
+          "confidence": 0.992089
+        },
+        {
+          "word": " nothing",
+          "start": 73.92,
+          "end": 74.45,
+          "confidence": 0.99866
+        },
+        {
+          "word": " but",
+          "start": 74.54,
+          "end": 74.75,
+          "confidence": 0.996098
+        },
+        {
+          "word": " trouble",
+          "start": 74.75,
+          "end": 75.33,
+          "confidence": 0.993591
+        },
+        {
+          "word": ".",
+          "start": 75.33,
+          "end": 75.6,
+          "confidence": 0.971271
+        },
+        {
+          "word": "[_TT_900]",
+          "start": 75.6,
+          "end": 75.6,
+          "confidence": 0.286747
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 75.6,
+      "end": 76.6,
+      "text": "What a useless priest.",
+      "words": [
+        {
+          "word": " What",
+          "start": 75.79,
+          "end": 75.79,
+          "confidence": 0.997075
+        },
+        {
+          "word": " a",
+          "start": 75.83,
+          "end": 75.83,
+          "confidence": 0.998155
+        },
+        {
+          "word": " useless",
+          "start": 75.85,
+          "end": 76.16,
+          "confidence": 0.999493
+        },
+        {
+          "word": " priest",
+          "start": 76.16,
+          "end": 76.44,
+          "confidence": 0.953928
+        },
+        {
+          "word": ".",
+          "start": 76.44,
+          "end": 76.59,
+          "confidence": 0.907348
+        },
+        {
+          "word": "[_TT_950]",
+          "start": 76.6,
+          "end": 76.6,
+          "confidence": 0.483288
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 81.083,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/priest/ep03/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 13.191
+      }
+    ],
+    "elapsed_s": 13.191
+  },
+  "source": {
+    "episode": 3,
+    "path": "/Users/pengman/Movies/The Cursed Holy Priest/The Cursed Holy Priest-0003.mp4",
+    "size": 31247110,
+    "mtime_ns": 1793875085918499583,
+    "duration": 81.083333,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ]
+  }
+}
