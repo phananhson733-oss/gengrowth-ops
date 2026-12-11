@@ -1,0 +1,40 @@
+0000.00-0002.00 Mrs. Wall?
+0002.00-0003.00 Shut up!
+0003.00-0004.00 Selena, stop it!
+0004.00-0006.00 Don't hit Liz anymore!
+0006.00-0010.00 Rita, tell me, do you think you deserve these gifts?
+0010.00-0012.00 No, I don't.
+0012.00-0013.00 Dad never bought me gifts.
+0013.00-0015.00 This could never be mine.
+0015.00-0016.00 Rita?
+0016.00-0017.00 Shut up!
+0017.00-0019.00 Did I tell you to speak?
+0019.00-0022.00 Rita, tell me, where are you from?
+0022.00-0026.00 I was rescued from a pile of trash.
+0026.00-0029.00 What's that smell coming from the trash pile?
+0029.00-0030.00 Something.
+0030.00-0031.00 Stinky.
+0031.00-0032.00 Stinky.
+0032.00-0036.00 Does a stinky piece of trash deserve to have these things?
+0036.00-0038.00 Selena, they are all yours.
+0038.00-0040.00 I'll bring them to your room shortly.
+0040.00-0043.00 That's more like it.
+0043.00-0047.00 Tomorrow, my dad will announce that I'm the heiress to the Howard group.
+0047.00-0049.00 I'll take charge of the entire company.
+0049.00-0054.00 Even if she's the real daughter, she's still nothing but trash that can't be shown in public.
+0054.00-0056.00 Liz, take these gifts to my room.
+0056.00-0057.00 Yes.
+0057.00-0060.00 Oh.
+0060.00-0063.00 By the way, Liz, don't let her touch my stuff.
+0063.00-0067.00 Or she might dirty the gifts my dad gave me.
+0067.00-0070.00 Rita, wait for your father to return.
+0070.00-0073.00 Don't tell dad I upset Selena again.
+0073.00-0081.00 He'll be angry if he knows.
+0081.00-0086.00 Welcome back, Mr. Wall.
+0086.00-0089.00 What happened to your face?
+0089.00-0091.00 Who hit you?
+0091.00-0094.00 Was it Selena?
+0094.00-0097.00 What about my gifts Selena must have taken them too?
+0097.00-0104.00 Mr. Wall, I did tell Selena that the gifts were bought for Rita, but she didn't believe me.
+0104.00-0105.00 Hello.
+0105.00-0108.00 I want to report a crime.

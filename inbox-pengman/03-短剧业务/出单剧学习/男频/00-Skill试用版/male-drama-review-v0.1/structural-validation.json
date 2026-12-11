@@ -1,0 +1,32 @@
+{
+  "real_source_scan": {
+    "new": 0,
+    "changed": 0,
+    "missing": 0,
+    "unchanged": 22
+  },
+  "read_only": true,
+  "read_claim_false": true,
+  "changed_new_missing_and_unicode": {
+    "new": 1,
+    "changed": 1,
+    "missing": 1,
+    "unchanged": 0
+  },
+  "fixture_source_unchanged": true,
+  "missing_root_reports_error_without_write": true,
+  "malformed_baseline_reports_error": true,
+  "skill_local_reference_links_ok": true,
+  "no_scaffold_placeholders": true,
+  "files": [
+    "SKILL.md",
+    "references/local-sources.md",
+    "references/evidence.md",
+    "references/source-ledger.json",
+    "references/case-mechanisms.md",
+    "references/source-index.json",
+    "references/evaluation.md",
+    "agents/openai.yaml",
+    "scripts/scan_sources.py"
+  ]
+}

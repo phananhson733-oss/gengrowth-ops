@@ -1,0 +1,522 @@
+[
+  {
+    "episode": 1,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_1.mp4",
+    "size": 54666143,
+    "mtime_ns": 1793866374859354166,
+    "duration": 241.72,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 2,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_2.mp4",
+    "size": 18062495,
+    "mtime_ns": 1793866026729793749,
+    "duration": 77.4,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 3,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_3.mp4",
+    "size": 20577403,
+    "mtime_ns": 1793866050613052166,
+    "duration": 103.16,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 4,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_4.mp4",
+    "size": 23176594,
+    "mtime_ns": 1793866083421293749,
+    "duration": 100.48,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 5,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_5.mp4",
+    "size": 24742489,
+    "mtime_ns": 1793866074052099208,
+    "duration": 109.52,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 6,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_6.mp4",
+    "size": 24084097,
+    "mtime_ns": 1793866048212556499,
+    "duration": 121.649002,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 7,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_7.mp4",
+    "size": 24306812,
+    "mtime_ns": 1793866067573053458,
+    "duration": 106.24,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 8,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_8.mp4",
+    "size": 20889443,
+    "mtime_ns": 1793866139438320374,
+    "duration": 93.041995,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 9,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_9.mp4",
+    "size": 17252780,
+    "mtime_ns": 1793866136098702041,
+    "duration": 76.44,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 10,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_10.mp4",
+    "size": 20737479,
+    "mtime_ns": 1793866169016236916,
+    "duration": 83.04,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 11,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_11.mp4",
+    "size": 24488474,
+    "mtime_ns": 1793866167569886333,
+    "duration": 90.256009,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 12,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_12.mp4",
+    "size": 21495273,
+    "mtime_ns": 1793866177910296541,
+    "duration": 93.64,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 13,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_13.mp4",
+    "size": 23480047,
+    "mtime_ns": 1793866205451283541,
+    "duration": 90.68,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 14,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_14.mp4",
+    "size": 20270174,
+    "mtime_ns": 1793866266817729416,
+    "duration": 100.24,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 15,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_15.mp4",
+    "size": 28639858,
+    "mtime_ns": 1793866288721173708,
+    "duration": 143.64,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 16,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_16.mp4",
+    "size": 18064207,
+    "mtime_ns": 1793866236515348541,
+    "duration": 79.4,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 17,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_17.mp4",
+    "size": 15061223,
+    "mtime_ns": 1793866236526730958,
+    "duration": 66.04,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 18,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_18.mp4",
+    "size": 18386449,
+    "mtime_ns": 1793866236804891999,
+    "duration": 74.56,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 19,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_19.mp4",
+    "size": 26132578,
+    "mtime_ns": 1793866307016628833,
+    "duration": 105.52,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  {
+    "episode": 20,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_20.mp4",
+    "size": 18194169,
+    "mtime_ns": 1793866283700643916,
+    "duration": 91.52,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  }
+]

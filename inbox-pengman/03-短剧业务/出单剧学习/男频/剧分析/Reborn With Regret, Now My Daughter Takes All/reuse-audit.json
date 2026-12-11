@@ -1,0 +1,247 @@
+{
+  "episodes": [
+    {
+      "episode": 1,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/001_138183322_1/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_1.mp4",
+        "size": 54666143,
+        "mtime_ns": 1793866374859354166,
+        "sample_sha256": "eca13bab0ab54e8950f18e32dc8a0ad4ea5120b5069f07e6c1e8baa0bbf03110"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 2,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/002_138183322_2/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_2.mp4",
+        "size": 18062495,
+        "mtime_ns": 1793866026729793749,
+        "sample_sha256": "0855a986d4ce1dfba93b15522d9ff62e3f1a4ee7b8271ececcff738af157fb11"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 3,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/003_138183322_3/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_3.mp4",
+        "size": 20577403,
+        "mtime_ns": 1793866050613052166,
+        "sample_sha256": "254016889bc82d0a1867d053a7de22c0fef52c3e30a9c371caaf2a916b79c4da"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 4,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/004_138183322_4/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_4.mp4",
+        "size": 23176594,
+        "mtime_ns": 1793866083421293749,
+        "sample_sha256": "48430a4ff478a03fecc94952a8ebbdd611a78d3f967f129d65889446223f2fd7"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 5,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/005_138183322_5/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_5.mp4",
+        "size": 24742489,
+        "mtime_ns": 1793866074052099208,
+        "sample_sha256": "ee424cacd1052060afba12db9218c6e4620ef01ea64cae17b96ea1ad4582a3be"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 6,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/006_138183322_6/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_6.mp4",
+        "size": 24084097,
+        "mtime_ns": 1793866048212556499,
+        "sample_sha256": "9710af85e3e0ed22bd0b59426d5e54fa1c1c77bb73bc0d81bc92abdda2c18a05"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 7,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/007_138183322_7/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_7.mp4",
+        "size": 24306812,
+        "mtime_ns": 1793866067573053458,
+        "sample_sha256": "773263ce3e41b49479facdb85b1d06b3c65ad31ddd7fc8fd2a08ca2ff05e3531"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 8,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/008_138183322_8/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_8.mp4",
+        "size": 20889443,
+        "mtime_ns": 1793866139438320374,
+        "sample_sha256": "582bc58a1197d485595582b36dd249cb4592b43e928e71495c6092e23005d9e8"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 9,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/009_138183322_9/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_9.mp4",
+        "size": 17252780,
+        "mtime_ns": 1793866136098702041,
+        "sample_sha256": "d7e1457f5b30d63aaa944c59e9fcaf7a2a78ec8e727ae5e0b5c6cdf749f4d1d2"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 10,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/010_138183322_10/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_10.mp4",
+        "size": 20737479,
+        "mtime_ns": 1793866169016236916,
+        "sample_sha256": "079877d01677b2015acef95a13e7453fd6f4f7433ef0a287db1092ca007213e3"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 11,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/011_138183322_11/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_11.mp4",
+        "size": 24488474,
+        "mtime_ns": 1793866167569886333,
+        "sample_sha256": "70d5005b654a141ef0ab941b11cc3c6b481a63e060a99f31482eb14a6ff34fd3"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 12,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/012_138183322_12/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_12.mp4",
+        "size": 21495273,
+        "mtime_ns": 1793866177910296541,
+        "sample_sha256": "a0f6f40011635b4ef7dccdd2f2f9bac3b214ad3339a74ea4829d625924c5e71b"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 13,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/013_138183322_13/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_13.mp4",
+        "size": 23480047,
+        "mtime_ns": 1793866205451283541,
+        "sample_sha256": "4b031db626d3a22eeaa839bbbb810048e6600c07a4b9e8f653dd47b563111eef"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 14,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/014_138183322_14/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_14.mp4",
+        "size": 20270174,
+        "mtime_ns": 1793866266817729416,
+        "sample_sha256": "cef63b1db56ae1de07aebdbaf53a5aba8a89ab3c31f9891d6c29442862deee6e"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 15,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/015_138183322_15/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_15.mp4",
+        "size": 28639858,
+        "mtime_ns": 1793866288721173708,
+        "sample_sha256": "7bbacde46fea8c2fa5be69c9b0ebf954c0eb49035c0bdfb2b9862540b865a0d5"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 16,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/016_138183322_16/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_16.mp4",
+        "size": 18064207,
+        "mtime_ns": 1793866236515348541,
+        "sample_sha256": "979feb12995c543da2cb956f939e01032ceadea3951685ad8ca77d98e39f7740"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 17,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/017_138183322_17/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_17.mp4",
+        "size": 15061223,
+        "mtime_ns": 1793866236526730958,
+        "sample_sha256": "ac3e0343a302770b33f1abb1228f6ced269176d05126e8c362367d63a6d19eef"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 18,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/018_138183322_18/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_18.mp4",
+        "size": 18386449,
+        "mtime_ns": 1793866236804891999,
+        "sample_sha256": "7e691ada741279dc3bf0ae50853db45a28adfbbbb5fe43cc352a3f6a7c700a5f"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 19,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/019_138183322_19/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_19.mp4",
+        "size": 26132578,
+        "mtime_ns": 1793866307016628833,
+        "sample_sha256": "c9f25096e87c1e0cd19e8e8e11b5a6fe8aa6a81f6f04561bbee03cb79de20ba2"
+      },
+      "representative_frames": 8
+    },
+    {
+      "episode": 20,
+      "cache_identity_verified": true,
+      "cache_source": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/020_138183322_20/timeline_segments.json",
+      "original_fingerprint": {
+        "path": "/Users/pengman/Movies/daughter mobo/138183322_20.mp4",
+        "size": 18194169,
+        "mtime_ns": 1793866283700643916,
+        "sample_sha256": "0536ab0b03ea520e181af0430489640b9646744613216f6f6da70fb2829e99e4"
+      },
+      "representative_frames": 8
+    }
+  ],
+  "verified_reused_asr": 20,
+  "new_asr_runs": 0,
+  "representative_frames_generated": 160
+}

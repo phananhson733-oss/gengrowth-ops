@@ -1,0 +1,1107 @@
+{
+  "text": "Listen well. Spatial rifts are widening by the day. This tournament serves one purpose. To identify a successor worthy of humanity's defense. The victor claims the radiant signet and succeeds me as head of the council. Full executive authority. The ring. The seat. All mine. Full council authority on the table. Good day to show up. Hold on. Isn't that Arthur Shelby's sickly kid? What's he doing here? You sure he's not lost? The pharmacy's three blocks that way. The brackets go up. Pray you don't draw me. That is on schedule. Every piece in position. The convergence trials. First round. Lucas Shelby versus Damien.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.78,
+      "text": "Listen well.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.681168
+        },
+        {
+          "word": " Listen",
+          "start": 0.0,
+          "end": 2.38,
+          "confidence": 0.797197
+        },
+        {
+          "word": " well",
+          "start": 2.38,
+          "end": 4.0,
+          "confidence": 0.910293
+        },
+        {
+          "word": ".",
+          "start": 4.0,
+          "end": 4.77,
+          "confidence": 0.534453
+        },
+        {
+          "word": "[_TT_239]",
+          "start": 4.78,
+          "end": 4.78,
+          "confidence": 0.00489851
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4.78,
+      "end": 7.1,
+      "text": "Spatial rifts are widening by the day.",
+      "words": [
+        {
+          "word": " Sp",
+          "start": 4.78,
+          "end": 4.91,
+          "confidence": 0.575951
+        },
+        {
+          "word": "atial",
+          "start": 4.91,
+          "end": 5.25,
+          "confidence": 0.932127
+        },
+        {
+          "word": " r",
+          "start": 5.25,
+          "end": 5.31,
+          "confidence": 0.791799
+        },
+        {
+          "word": "ifts",
+          "start": 5.31,
+          "end": 5.58,
+          "confidence": 0.493266
+        },
+        {
+          "word": " are",
+          "start": 5.58,
+          "end": 5.78,
+          "confidence": 0.943032
+        },
+        {
+          "word": " widening",
+          "start": 5.78,
+          "end": 6.32,
+          "confidence": 0.993691
+        },
+        {
+          "word": " by",
+          "start": 6.32,
+          "end": 6.45,
+          "confidence": 0.993909
+        },
+        {
+          "word": " the",
+          "start": 6.45,
+          "end": 6.65,
+          "confidence": 0.986103
+        },
+        {
+          "word": " day",
+          "start": 6.65,
+          "end": 6.85,
+          "confidence": 0.998635
+        },
+        {
+          "word": ".",
+          "start": 6.85,
+          "end": 7.09,
+          "confidence": 0.937941
+        },
+        {
+          "word": "[_TT_355]",
+          "start": 7.1,
+          "end": 7.1,
+          "confidence": 0.247606
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.1,
+      "end": 9.42,
+      "text": "This tournament serves one purpose.",
+      "words": [
+        {
+          "word": " This",
+          "start": 7.1,
+          "end": 7.4,
+          "confidence": 0.99779
+        },
+        {
+          "word": " tournament",
+          "start": 7.4,
+          "end": 8.15,
+          "confidence": 0.99124
+        },
+        {
+          "word": " serves",
+          "start": 8.15,
+          "end": 8.6,
+          "confidence": 0.998022
+        },
+        {
+          "word": " one",
+          "start": 8.6,
+          "end": 8.82,
+          "confidence": 0.992258
+        },
+        {
+          "word": " purpose",
+          "start": 8.82,
+          "end": 9.37,
+          "confidence": 0.995592
+        },
+        {
+          "word": ".",
+          "start": 9.37,
+          "end": 9.42,
+          "confidence": 0.279997
+        },
+        {
+          "word": "[_TT_471]",
+          "start": 9.42,
+          "end": 9.42,
+          "confidence": 0.255789
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 9.42,
+      "end": 13.66,
+      "text": "To identify a successor worthy of humanity's defense.",
+      "words": [
+        {
+          "word": " To",
+          "start": 9.42,
+          "end": 9.59,
+          "confidence": 0.998557
+        },
+        {
+          "word": " identify",
+          "start": 9.59,
+          "end": 10.29,
+          "confidence": 0.995767
+        },
+        {
+          "word": " a",
+          "start": 10.29,
+          "end": 10.37,
+          "confidence": 0.997843
+        },
+        {
+          "word": " successor",
+          "start": 10.37,
+          "end": 11.16,
+          "confidence": 0.992733
+        },
+        {
+          "word": " worthy",
+          "start": 11.16,
+          "end": 11.68,
+          "confidence": 0.975816
+        },
+        {
+          "word": " of",
+          "start": 11.68,
+          "end": 11.86,
+          "confidence": 0.995374
+        },
+        {
+          "word": " humanity",
+          "start": 11.86,
+          "end": 12.56,
+          "confidence": 0.953656
+        },
+        {
+          "word": "'s",
+          "start": 12.56,
+          "end": 12.73,
+          "confidence": 0.990346
+        },
+        {
+          "word": " defense",
+          "start": 12.73,
+          "end": 13.34,
+          "confidence": 0.811032
+        },
+        {
+          "word": ".",
+          "start": 13.34,
+          "end": 13.66,
+          "confidence": 0.958625
+        },
+        {
+          "word": "[_TT_683]",
+          "start": 13.66,
+          "end": 13.66,
+          "confidence": 0.32223
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 13.66,
+      "end": 18.56,
+      "text": "The victor claims the radiant signet and succeeds me as head of the council.",
+      "words": [
+        {
+          "word": " The",
+          "start": 13.66,
+          "end": 13.86,
+          "confidence": 0.995061
+        },
+        {
+          "word": " vict",
+          "start": 13.87,
+          "end": 14.15,
+          "confidence": 0.834241
+        },
+        {
+          "word": "or",
+          "start": 14.15,
+          "end": 14.29,
+          "confidence": 0.999447
+        },
+        {
+          "word": " claims",
+          "start": 14.29,
+          "end": 14.71,
+          "confidence": 0.995017
+        },
+        {
+          "word": " the",
+          "start": 14.71,
+          "end": 14.92,
+          "confidence": 0.988451
+        },
+        {
+          "word": " radiant",
+          "start": 14.92,
+          "end": 15.41,
+          "confidence": 0.53607
+        },
+        {
+          "word": " sign",
+          "start": 15.41,
+          "end": 15.69,
+          "confidence": 0.716457
+        },
+        {
+          "word": "et",
+          "start": 15.69,
+          "end": 15.84,
+          "confidence": 0.894916
+        },
+        {
+          "word": " and",
+          "start": 15.84,
+          "end": 16.01,
+          "confidence": 0.738873
+        },
+        {
+          "word": " succeeds",
+          "start": 16.01,
+          "end": 16.48,
+          "confidence": 0.975783
+        },
+        {
+          "word": " me",
+          "start": 16.48,
+          "end": 16.67,
+          "confidence": 0.979718
+        },
+        {
+          "word": " as",
+          "start": 16.67,
+          "end": 16.86,
+          "confidence": 0.986109
+        },
+        {
+          "word": " head",
+          "start": 16.86,
+          "end": 17.25,
+          "confidence": 0.913216
+        },
+        {
+          "word": " of",
+          "start": 17.25,
+          "end": 17.44,
+          "confidence": 0.992773
+        },
+        {
+          "word": " the",
+          "start": 17.44,
+          "end": 17.73,
+          "confidence": 0.983682
+        },
+        {
+          "word": " council",
+          "start": 17.73,
+          "end": 18.46,
+          "confidence": 0.927915
+        },
+        {
+          "word": ".",
+          "start": 18.46,
+          "end": 18.56,
+          "confidence": 0.775041
+        },
+        {
+          "word": "[_TT_928]",
+          "start": 18.56,
+          "end": 18.56,
+          "confidence": 0.18402
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 18.56,
+      "end": 23.7,
+      "text": "Full executive authority.",
+      "words": [
+        {
+          "word": " Full",
+          "start": 18.56,
+          "end": 19.38,
+          "confidence": 0.966674
+        },
+        {
+          "word": " executive",
+          "start": 19.38,
+          "end": 21.23,
+          "confidence": 0.886443
+        },
+        {
+          "word": " authority",
+          "start": 21.23,
+          "end": 23.08,
+          "confidence": 0.995357
+        },
+        {
+          "word": ".",
+          "start": 23.08,
+          "end": 23.7,
+          "confidence": 0.924239
+        },
+        {
+          "word": "[_TT_1185]",
+          "start": 23.7,
+          "end": 23.7,
+          "confidence": 0.150918
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 23.7,
+      "end": 31.28,
+      "text": "The ring. The seat. All mine.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 23.7,
+          "end": 23.7,
+          "confidence": 0.999992
+        },
+        {
+          "word": " The",
+          "start": 23.7,
+          "end": 25.79,
+          "confidence": 0.985314
+        },
+        {
+          "word": " ring",
+          "start": 25.8,
+          "end": 28.6,
+          "confidence": 0.968581
+        },
+        {
+          "word": ".",
+          "start": 28.6,
+          "end": 30.7,
+          "confidence": 0.350043
+        },
+        {
+          "word": " The",
+          "start": 30.7,
+          "end": 30.78,
+          "confidence": 0.934131
+        },
+        {
+          "word": " seat",
+          "start": 30.78,
+          "end": 30.89,
+          "confidence": 0.99228
+        },
+        {
+          "word": ".",
+          "start": 30.89,
+          "end": 30.97,
+          "confidence": 0.978398
+        },
+        {
+          "word": " All",
+          "start": 30.97,
+          "end": 31.05,
+          "confidence": 0.98895
+        },
+        {
+          "word": " mine",
+          "start": 31.05,
+          "end": 31.16,
+          "confidence": 0.995397
+        },
+        {
+          "word": ".",
+          "start": 31.16,
+          "end": 31.28,
+          "confidence": 0.989464
+        },
+        {
+          "word": "[_TT_379]",
+          "start": 31.28,
+          "end": 31.28,
+          "confidence": 0.0934322
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 31.28,
+      "end": 37.52,
+      "text": "Full council authority on the table. Good day to show up.",
+      "words": [
+        {
+          "word": " Full",
+          "start": 31.28,
+          "end": 31.52,
+          "confidence": 0.994626
+        },
+        {
+          "word": " council",
+          "start": 31.53,
+          "end": 31.97,
+          "confidence": 0.967743
+        },
+        {
+          "word": " authority",
+          "start": 31.97,
+          "end": 32.53,
+          "confidence": 0.995636
+        },
+        {
+          "word": " on",
+          "start": 32.53,
+          "end": 32.65,
+          "confidence": 0.994727
+        },
+        {
+          "word": " the",
+          "start": 32.65,
+          "end": 32.83,
+          "confidence": 0.997925
+        },
+        {
+          "word": " table",
+          "start": 32.83,
+          "end": 33.14,
+          "confidence": 0.998154
+        },
+        {
+          "word": ".",
+          "start": 33.14,
+          "end": 33.35,
+          "confidence": 0.950969
+        },
+        {
+          "word": " Good",
+          "start": 33.36,
+          "end": 34.28,
+          "confidence": 0.611505
+        },
+        {
+          "word": " day",
+          "start": 34.28,
+          "end": 34.97,
+          "confidence": 0.99485
+        },
+        {
+          "word": " to",
+          "start": 34.97,
+          "end": 35.43,
+          "confidence": 0.990603
+        },
+        {
+          "word": " show",
+          "start": 35.43,
+          "end": 36.35,
+          "confidence": 0.996898
+        },
+        {
+          "word": " up",
+          "start": 36.35,
+          "end": 36.81,
+          "confidence": 0.995892
+        },
+        {
+          "word": ".",
+          "start": 36.81,
+          "end": 37.52,
+          "confidence": 0.977644
+        },
+        {
+          "word": "[_TT_691]",
+          "start": 37.52,
+          "end": 37.52,
+          "confidence": 0.0681133
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 37.52,
+      "end": 42.3,
+      "text": "Hold on. Isn't that Arthur Shelby's sickly kid? What's he doing here?",
+      "words": [
+        {
+          "word": " Hold",
+          "start": 37.52,
+          "end": 37.96,
+          "confidence": 0.982002
+        },
+        {
+          "word": " on",
+          "start": 37.96,
+          "end": 38.17,
+          "confidence": 0.99731
+        },
+        {
+          "word": ".",
+          "start": 38.18,
+          "end": 38.52,
+          "confidence": 0.659826
+        },
+        {
+          "word": " Isn",
+          "start": 38.52,
+          "end": 38.64,
+          "confidence": 0.905909
+        },
+        {
+          "word": "'t",
+          "start": 38.64,
+          "end": 38.72,
+          "confidence": 0.99907
+        },
+        {
+          "word": " that",
+          "start": 38.72,
+          "end": 38.88,
+          "confidence": 0.992261
+        },
+        {
+          "word": " Arthur",
+          "start": 38.88,
+          "end": 39.12,
+          "confidence": 0.56133
+        },
+        {
+          "word": " Shelby",
+          "start": 39.12,
+          "end": 39.36,
+          "confidence": 0.956577
+        },
+        {
+          "word": "'s",
+          "start": 39.36,
+          "end": 39.44,
+          "confidence": 0.739246
+        },
+        {
+          "word": " sick",
+          "start": 39.44,
+          "end": 39.59,
+          "confidence": 0.971099
+        },
+        {
+          "word": "ly",
+          "start": 39.6,
+          "end": 39.68,
+          "confidence": 0.979882
+        },
+        {
+          "word": " kid",
+          "start": 39.68,
+          "end": 39.79,
+          "confidence": 0.992779
+        },
+        {
+          "word": "?",
+          "start": 39.79,
+          "end": 39.94,
+          "confidence": 0.729588
+        },
+        {
+          "word": " What",
+          "start": 39.94,
+          "end": 40.41,
+          "confidence": 0.786986
+        },
+        {
+          "word": "'s",
+          "start": 40.41,
+          "end": 40.64,
+          "confidence": 0.967999
+        },
+        {
+          "word": " he",
+          "start": 40.64,
+          "end": 40.87,
+          "confidence": 0.997824
+        },
+        {
+          "word": " doing",
+          "start": 40.87,
+          "end": 41.46,
+          "confidence": 0.997459
+        },
+        {
+          "word": " here",
+          "start": 41.46,
+          "end": 41.93,
+          "confidence": 0.992583
+        },
+        {
+          "word": "?",
+          "start": 41.93,
+          "end": 42.29,
+          "confidence": 0.989823
+        },
+        {
+          "word": "[_TT_930]",
+          "start": 42.3,
+          "end": 42.3,
+          "confidence": 0.0272
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 42.3,
+      "end": 50.14,
+      "text": "You sure he's not lost? The pharmacy's three blocks that way.",
+      "words": [
+        {
+          "word": " You",
+          "start": 42.3,
+          "end": 42.59,
+          "confidence": 0.623022
+        },
+        {
+          "word": " sure",
+          "start": 42.59,
+          "end": 42.97,
+          "confidence": 0.923162
+        },
+        {
+          "word": " he",
+          "start": 42.97,
+          "end": 43.16,
+          "confidence": 0.990792
+        },
+        {
+          "word": "'s",
+          "start": 43.16,
+          "end": 43.35,
+          "confidence": 0.993462
+        },
+        {
+          "word": " not",
+          "start": 43.35,
+          "end": 43.64,
+          "confidence": 0.998723
+        },
+        {
+          "word": " lost",
+          "start": 43.64,
+          "end": 44.02,
+          "confidence": 0.810228
+        },
+        {
+          "word": "?",
+          "start": 44.02,
+          "end": 44.34,
+          "confidence": 0.959294
+        },
+        {
+          "word": " The",
+          "start": 44.34,
+          "end": 44.85,
+          "confidence": 0.659249
+        },
+        {
+          "word": " pharmacy",
+          "start": 44.85,
+          "end": 46.21,
+          "confidence": 0.925179
+        },
+        {
+          "word": "'s",
+          "start": 46.21,
+          "end": 46.55,
+          "confidence": 0.688897
+        },
+        {
+          "word": " three",
+          "start": 46.55,
+          "end": 47.4,
+          "confidence": 0.925239
+        },
+        {
+          "word": " blocks",
+          "start": 47.4,
+          "end": 48.42,
+          "confidence": 0.996154
+        },
+        {
+          "word": " that",
+          "start": 48.42,
+          "end": 49.09,
+          "confidence": 0.993921
+        },
+        {
+          "word": " way",
+          "start": 49.1,
+          "end": 49.61,
+          "confidence": 0.998963
+        },
+        {
+          "word": ".",
+          "start": 49.61,
+          "end": 50.14,
+          "confidence": 0.957731
+        },
+        {
+          "word": "[_TT_1322]",
+          "start": 50.14,
+          "end": 50.14,
+          "confidence": 0.0753844
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 50.14,
+      "end": 66.02,
+      "text": "The brackets go up. Pray you don't draw me.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 50.14,
+          "end": 50.14,
+          "confidence": 0.999998
+        },
+        {
+          "word": " The",
+          "start": 50.14,
+          "end": 51.36,
+          "confidence": 0.313538
+        },
+        {
+          "word": " brackets",
+          "start": 51.36,
+          "end": 54.61,
+          "confidence": 0.981551
+        },
+        {
+          "word": " go",
+          "start": 54.61,
+          "end": 55.37,
+          "confidence": 0.995063
+        },
+        {
+          "word": " up",
+          "start": 55.46,
+          "end": 56.23,
+          "confidence": 0.998936
+        },
+        {
+          "word": ".",
+          "start": 56.23,
+          "end": 57.44,
+          "confidence": 0.967949
+        },
+        {
+          "word": " Pr",
+          "start": 57.44,
+          "end": 58.25,
+          "confidence": 0.526434
+        },
+        {
+          "word": "ay",
+          "start": 58.25,
+          "end": 59.05,
+          "confidence": 0.983856
+        },
+        {
+          "word": " you",
+          "start": 59.06,
+          "end": 60.28,
+          "confidence": 0.914112
+        },
+        {
+          "word": " don",
+          "start": 60.28,
+          "end": 61.5,
+          "confidence": 0.992188
+        },
+        {
+          "word": "'t",
+          "start": 61.5,
+          "end": 62.3,
+          "confidence": 0.999451
+        },
+        {
+          "word": " draw",
+          "start": 62.3,
+          "end": 63.93,
+          "confidence": 0.996103
+        },
+        {
+          "word": " me",
+          "start": 63.93,
+          "end": 64.74,
+          "confidence": 0.998942
+        },
+        {
+          "word": ".",
+          "start": 64.74,
+          "end": 66.02,
+          "confidence": 0.974739
+        },
+        {
+          "word": "[_TT_794]",
+          "start": 66.02,
+          "end": 66.02,
+          "confidence": 0.00332395
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 66.02,
+      "end": 88.38,
+      "text": "That is on schedule. Every piece in position.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 66.02,
+          "end": 66.02,
+          "confidence": 0.999992
+        },
+        {
+          "word": " That",
+          "start": 66.02,
+          "end": 68.15,
+          "confidence": 0.315784
+        },
+        {
+          "word": " is",
+          "start": 68.15,
+          "end": 69.21,
+          "confidence": 0.969398
+        },
+        {
+          "word": " on",
+          "start": 69.21,
+          "end": 70.27,
+          "confidence": 0.260407
+        },
+        {
+          "word": " schedule",
+          "start": 70.27,
+          "end": 74.52,
+          "confidence": 0.995201
+        },
+        {
+          "word": ".",
+          "start": 74.52,
+          "end": 76.11,
+          "confidence": 0.256576
+        },
+        {
+          "word": " Every",
+          "start": 76.11,
+          "end": 78.77,
+          "confidence": 0.976727
+        },
+        {
+          "word": " piece",
+          "start": 78.77,
+          "end": 81.43,
+          "confidence": 0.877996
+        },
+        {
+          "word": " in",
+          "start": 81.43,
+          "end": 82.49,
+          "confidence": 0.853165
+        },
+        {
+          "word": " position",
+          "start": 82.49,
+          "end": 86.69,
+          "confidence": 0.996772
+        },
+        {
+          "word": ".",
+          "start": 86.74,
+          "end": 88.38,
+          "confidence": 0.984594
+        },
+        {
+          "word": "[_TT_1118]",
+          "start": 88.38,
+          "end": 88.38,
+          "confidence": 0.0526439
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 88.38,
+      "end": 110.68,
+      "text": "The convergence trials. First round. Lucas Shelby versus Damien.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 88.38,
+          "end": 88.38,
+          "confidence": 0.999998
+        },
+        {
+          "word": " The",
+          "start": 88.38,
+          "end": 89.2,
+          "confidence": 0.29592
+        },
+        {
+          "word": " convergence",
+          "start": 89.2,
+          "end": 92.21,
+          "confidence": 0.529004
+        },
+        {
+          "word": " trials",
+          "start": 92.21,
+          "end": 93.85,
+          "confidence": 0.972099
+        },
+        {
+          "word": ".",
+          "start": 93.85,
+          "end": 94.67,
+          "confidence": 0.832493
+        },
+        {
+          "word": " First",
+          "start": 94.67,
+          "end": 96.04,
+          "confidence": 0.800241
+        },
+        {
+          "word": " round",
+          "start": 96.04,
+          "end": 97.41,
+          "confidence": 0.989727
+        },
+        {
+          "word": ".",
+          "start": 97.41,
+          "end": 98.22,
+          "confidence": 0.273614
+        },
+        {
+          "word": " Lucas",
+          "start": 98.29,
+          "end": 100.56,
+          "confidence": 0.445159
+        },
+        {
+          "word": " Shelby",
+          "start": 100.65,
+          "end": 103.5,
+          "confidence": 0.978581
+        },
+        {
+          "word": " versus",
+          "start": 103.5,
+          "end": 106.35,
+          "confidence": 0.686271
+        },
+        {
+          "word": " Damien",
+          "start": 106.35,
+          "end": 109.2,
+          "confidence": 0.395975
+        },
+        {
+          "word": ".",
+          "start": 109.24,
+          "end": 110.68,
+          "confidence": 0.921567
+        },
+        {
+          "word": "[_TT_1115]",
+          "start": 110.68,
+          "end": 110.68,
+          "confidence": 0.00315773
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 112.512,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/keeper/ep04/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 10.361
+      }
+    ],
+    "elapsed_s": 10.361
+  },
+  "source": {
+    "episode": 4,
+    "path": "/Users/pengman/Movies/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret-0004.mp4",
+    "size": 43698710,
+    "mtime_ns": 1793876074707248083,
+    "duration": 112.511995,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1272 @@
+{
+  "text": "Selena there's a million dollars in this card use it to buy a birthday gift for your dad to make him happy Grandma, you're the best Some cheap stuff for a few bucks would be enough Anyway, that idiot won't even recognize it. He treasures all the junk. I gave him before like it's precious What an idiot Mr. Wall, here's the investigation report on Selena Bullying drinking smoking borrowing high-interest loans stealing She commits every crime imaginable. How did I not notice this before mr. Wall? Are you really going to make your adopted daughter your heiress wilt go draft a new contract for my heiress? I want to name my real daughter Rita as my heiress Selena has deceived the family for so many years now that I got this it's time to kick her out for good",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 7.08,
+      "text": "Selena there's a million dollars in this card use it to buy a birthday gift for your dad to make him happy",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.948468
+        },
+        {
+          "word": " Sel",
+          "start": 0.17,
+          "end": 0.25,
+          "confidence": 0.82893
+        },
+        {
+          "word": "ena",
+          "start": 0.25,
+          "end": 0.5,
+          "confidence": 0.917525
+        },
+        {
+          "word": " there",
+          "start": 0.5,
+          "end": 0.7,
+          "confidence": 0.161991
+        },
+        {
+          "word": "'s",
+          "start": 0.93,
+          "end": 1.1,
+          "confidence": 0.986207
+        },
+        {
+          "word": " a",
+          "start": 1.1,
+          "end": 1.18,
+          "confidence": 0.980309
+        },
+        {
+          "word": " million",
+          "start": 1.18,
+          "end": 1.78,
+          "confidence": 0.995576
+        },
+        {
+          "word": " dollars",
+          "start": 1.78,
+          "end": 2.3,
+          "confidence": 0.992909
+        },
+        {
+          "word": " in",
+          "start": 2.38,
+          "end": 2.55,
+          "confidence": 0.996816
+        },
+        {
+          "word": " this",
+          "start": 2.55,
+          "end": 2.89,
+          "confidence": 0.997567
+        },
+        {
+          "word": " card",
+          "start": 2.89,
+          "end": 3.19,
+          "confidence": 0.9899
+        },
+        {
+          "word": " use",
+          "start": 3.28,
+          "end": 3.54,
+          "confidence": 0.577873
+        },
+        {
+          "word": " it",
+          "start": 3.71,
+          "end": 3.71,
+          "confidence": 0.998165
+        },
+        {
+          "word": " to",
+          "start": 3.72,
+          "end": 3.88,
+          "confidence": 0.996888
+        },
+        {
+          "word": " buy",
+          "start": 3.88,
+          "end": 4.11,
+          "confidence": 0.997421
+        },
+        {
+          "word": " a",
+          "start": 4.14,
+          "end": 4.22,
+          "confidence": 0.999174
+        },
+        {
+          "word": " birthday",
+          "start": 4.22,
+          "end": 4.91,
+          "confidence": 0.98008
+        },
+        {
+          "word": " gift",
+          "start": 4.91,
+          "end": 5.27,
+          "confidence": 0.998671
+        },
+        {
+          "word": " for",
+          "start": 5.28,
+          "end": 5.52,
+          "confidence": 0.970608
+        },
+        {
+          "word": " your",
+          "start": 5.52,
+          "end": 5.81,
+          "confidence": 0.922027
+        },
+        {
+          "word": " dad",
+          "start": 5.81,
+          "end": 6.03,
+          "confidence": 0.971788
+        },
+        {
+          "word": " to",
+          "start": 6.03,
+          "end": 6.12,
+          "confidence": 0.993134
+        },
+        {
+          "word": " make",
+          "start": 6.17,
+          "end": 6.45,
+          "confidence": 0.998201
+        },
+        {
+          "word": " him",
+          "start": 6.5,
+          "end": 6.68,
+          "confidence": 0.998572
+        },
+        {
+          "word": " happy",
+          "start": 6.68,
+          "end": 7.07,
+          "confidence": 0.995416
+        },
+        {
+          "word": "[_TT_354]",
+          "start": 7.08,
+          "end": 7.08,
+          "confidence": 0.103569
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 10.16,
+      "end": 12.16,
+      "text": "Grandma, you're the best",
+      "words": [
+        {
+          "word": " Grand",
+          "start": 10.16,
+          "end": 8.23,
+          "confidence": 0.709403
+        },
+        {
+          "word": "ma",
+          "start": 10.16,
+          "end": 8.69,
+          "confidence": 0.999346
+        },
+        {
+          "word": ",",
+          "start": 10.16,
+          "end": 9.15,
+          "confidence": 0.35446
+        },
+        {
+          "word": " you",
+          "start": 10.16,
+          "end": 9.84,
+          "confidence": 0.996462
+        },
+        {
+          "word": "'re",
+          "start": 10.38,
+          "end": 10.53,
+          "confidence": 0.999531
+        },
+        {
+          "word": " the",
+          "start": 10.53,
+          "end": 10.86,
+          "confidence": 0.999775
+        },
+        {
+          "word": " best",
+          "start": 11.26,
+          "end": 12.16,
+          "confidence": 0.999045
+        },
+        {
+          "word": "[_TT_608]",
+          "start": 12.16,
+          "end": 12.16,
+          "confidence": 0.779469
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 12.84,
+      "end": 15.2,
+      "text": "Some cheap stuff for a few bucks would be enough",
+      "words": [
+        {
+          "word": " Some",
+          "start": 12.84,
+          "end": 12.47,
+          "confidence": 0.818966
+        },
+        {
+          "word": " cheap",
+          "start": 12.84,
+          "end": 12.85,
+          "confidence": 0.998005
+        },
+        {
+          "word": " stuff",
+          "start": 13.06,
+          "end": 13.23,
+          "confidence": 0.999089
+        },
+        {
+          "word": " for",
+          "start": 13.23,
+          "end": 13.46,
+          "confidence": 0.995129
+        },
+        {
+          "word": " a",
+          "start": 13.46,
+          "end": 13.53,
+          "confidence": 0.99987
+        },
+        {
+          "word": " few",
+          "start": 13.53,
+          "end": 13.61,
+          "confidence": 0.999807
+        },
+        {
+          "word": " bucks",
+          "start": 13.93,
+          "end": 14.13,
+          "confidence": 0.99508
+        },
+        {
+          "word": " would",
+          "start": 14.15,
+          "end": 14.52,
+          "confidence": 0.996324
+        },
+        {
+          "word": " be",
+          "start": 14.52,
+          "end": 14.67,
+          "confidence": 0.999874
+        },
+        {
+          "word": " enough",
+          "start": 14.67,
+          "end": 15.14,
+          "confidence": 0.999836
+        },
+        {
+          "word": "[_TT_760]",
+          "start": 15.2,
+          "end": 15.2,
+          "confidence": 0.0370656
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 15.76,
+      "end": 21.68,
+      "text": "Anyway, that idiot won't even recognize it. He treasures all the junk. I gave him before like it's precious",
+      "words": [
+        {
+          "word": " Anyway",
+          "start": 15.76,
+          "end": 15.69,
+          "confidence": 0.961925
+        },
+        {
+          "word": ",",
+          "start": 15.77,
+          "end": 15.77,
+          "confidence": 0.642025
+        },
+        {
+          "word": " that",
+          "start": 15.98,
+          "end": 16.18,
+          "confidence": 0.99898
+        },
+        {
+          "word": " idiot",
+          "start": 16.18,
+          "end": 16.46,
+          "confidence": 0.996903
+        },
+        {
+          "word": " won",
+          "start": 16.61,
+          "end": 16.82,
+          "confidence": 0.995017
+        },
+        {
+          "word": "'t",
+          "start": 16.85,
+          "end": 16.99,
+          "confidence": 0.999985
+        },
+        {
+          "word": " even",
+          "start": 16.99,
+          "end": 17.32,
+          "confidence": 0.999664
+        },
+        {
+          "word": " recognize",
+          "start": 17.32,
+          "end": 18.06,
+          "confidence": 0.998799
+        },
+        {
+          "word": " it",
+          "start": 18.06,
+          "end": 18.26,
+          "confidence": 0.994683
+        },
+        {
+          "word": ".",
+          "start": 18.26,
+          "end": 18.39,
+          "confidence": 0.76231
+        },
+        {
+          "word": " He",
+          "start": 18.44,
+          "end": 18.56,
+          "confidence": 0.99198
+        },
+        {
+          "word": " treasures",
+          "start": 18.62,
+          "end": 18.98,
+          "confidence": 0.98519
+        },
+        {
+          "word": " all",
+          "start": 19.04,
+          "end": 19.33,
+          "confidence": 0.969553
+        },
+        {
+          "word": " the",
+          "start": 19.48,
+          "end": 19.52,
+          "confidence": 0.998228
+        },
+        {
+          "word": " junk",
+          "start": 19.52,
+          "end": 19.78,
+          "confidence": 0.998824
+        },
+        {
+          "word": ".",
+          "start": 19.84,
+          "end": 19.97,
+          "confidence": 0.474612
+        },
+        {
+          "word": " I",
+          "start": 19.97,
+          "end": 20.02,
+          "confidence": 0.998466
+        },
+        {
+          "word": " gave",
+          "start": 20.02,
+          "end": 20.24,
+          "confidence": 0.999546
+        },
+        {
+          "word": " him",
+          "start": 20.24,
+          "end": 20.41,
+          "confidence": 0.999647
+        },
+        {
+          "word": " before",
+          "start": 20.41,
+          "end": 20.75,
+          "confidence": 0.99879
+        },
+        {
+          "word": " like",
+          "start": 20.75,
+          "end": 20.97,
+          "confidence": 0.998028
+        },
+        {
+          "word": " it",
+          "start": 20.97,
+          "end": 21.06,
+          "confidence": 0.945182
+        },
+        {
+          "word": "'s",
+          "start": 21.08,
+          "end": 21.19,
+          "confidence": 0.9996
+        },
+        {
+          "word": " precious",
+          "start": 21.23,
+          "end": 21.68,
+          "confidence": 0.998441
+        },
+        {
+          "word": "[_TT_1084]",
+          "start": 21.68,
+          "end": 21.68,
+          "confidence": 0.0635871
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 22.24,
+      "end": 24.24,
+      "text": "What an idiot",
+      "words": [
+        {
+          "word": " What",
+          "start": 22.46,
+          "end": 22.61,
+          "confidence": 0.790795
+        },
+        {
+          "word": " an",
+          "start": 22.61,
+          "end": 22.94,
+          "confidence": 0.997446
+        },
+        {
+          "word": " idiot",
+          "start": 23.34,
+          "end": 24.24,
+          "confidence": 0.996816
+        },
+        {
+          "word": "[_TT_1212]",
+          "start": 24.24,
+          "end": 24.24,
+          "confidence": 0.929255
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 28.92,
+      "end": 31.76,
+      "text": "Mr. Wall, here's the investigation report on Selena",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 28.92,
+          "end": 28.92,
+          "confidence": 0.999992
+        },
+        {
+          "word": " Mr",
+          "start": 29.03,
+          "end": 29.04,
+          "confidence": 0.964845
+        },
+        {
+          "word": ".",
+          "start": 29.14,
+          "end": 29.22,
+          "confidence": 0.845787
+        },
+        {
+          "word": " Wall",
+          "start": 29.22,
+          "end": 29.46,
+          "confidence": 0.884025
+        },
+        {
+          "word": ",",
+          "start": 29.46,
+          "end": 29.58,
+          "confidence": 0.383386
+        },
+        {
+          "word": " here",
+          "start": 29.58,
+          "end": 29.68,
+          "confidence": 0.987251
+        },
+        {
+          "word": "'s",
+          "start": 29.82,
+          "end": 29.93,
+          "confidence": 0.997212
+        },
+        {
+          "word": " the",
+          "start": 30.01,
+          "end": 30.12,
+          "confidence": 0.999354
+        },
+        {
+          "word": " investigation",
+          "start": 30.12,
+          "end": 30.9,
+          "confidence": 0.968388
+        },
+        {
+          "word": " report",
+          "start": 30.9,
+          "end": 31.22,
+          "confidence": 0.998782
+        },
+        {
+          "word": " on",
+          "start": 31.3,
+          "end": 31.38,
+          "confidence": 0.999255
+        },
+        {
+          "word": " Sel",
+          "start": 31.38,
+          "end": 31.55,
+          "confidence": 0.990582
+        },
+        {
+          "word": "ena",
+          "start": 31.56,
+          "end": 31.63,
+          "confidence": 0.999053
+        },
+        {
+          "word": "[_TT_142]",
+          "start": 31.76,
+          "end": 31.76,
+          "confidence": 0.194095
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 40.76,
+      "end": 46.04,
+      "text": "Bullying drinking smoking borrowing high-interest loans stealing",
+      "words": [
+        {
+          "word": " Bull",
+          "start": 40.76,
+          "end": 33.67,
+          "confidence": 0.394761
+        },
+        {
+          "word": "ying",
+          "start": 40.76,
+          "end": 35.58,
+          "confidence": 0.968989
+        },
+        {
+          "word": " drinking",
+          "start": 40.76,
+          "end": 39.4,
+          "confidence": 0.896032
+        },
+        {
+          "word": " smoking",
+          "start": 40.98,
+          "end": 42.76,
+          "confidence": 0.988775
+        },
+        {
+          "word": " borrowing",
+          "start": 42.76,
+          "end": 43.38,
+          "confidence": 0.527773
+        },
+        {
+          "word": " high",
+          "start": 43.44,
+          "end": 43.71,
+          "confidence": 0.996018
+        },
+        {
+          "word": "-",
+          "start": 43.71,
+          "end": 43.78,
+          "confidence": 0.43339
+        },
+        {
+          "word": "interest",
+          "start": 43.78,
+          "end": 44.34,
+          "confidence": 0.999653
+        },
+        {
+          "word": " loans",
+          "start": 44.48,
+          "end": 44.76,
+          "confidence": 0.996514
+        },
+        {
+          "word": " stealing",
+          "start": 44.76,
+          "end": 46.03,
+          "confidence": 0.562162
+        },
+        {
+          "word": "[_TT_856]",
+          "start": 46.04,
+          "end": 46.04,
+          "confidence": 0.220663
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 46.88,
+      "end": 51.56,
+      "text": "She commits every crime imaginable. How did I not notice this before mr. Wall?",
+      "words": [
+        {
+          "word": " She",
+          "start": 46.88,
+          "end": 46.32,
+          "confidence": 0.978862
+        },
+        {
+          "word": " commits",
+          "start": 46.89,
+          "end": 46.89,
+          "confidence": 0.997603
+        },
+        {
+          "word": " every",
+          "start": 47.1,
+          "end": 47.45,
+          "confidence": 0.998346
+        },
+        {
+          "word": " crime",
+          "start": 47.45,
+          "end": 47.58,
+          "confidence": 0.996497
+        },
+        {
+          "word": " imaginable",
+          "start": 47.98,
+          "end": 48.88,
+          "confidence": 0.986235
+        },
+        {
+          "word": ".",
+          "start": 48.88,
+          "end": 49.06,
+          "confidence": 0.729734
+        },
+        {
+          "word": " How",
+          "start": 49.06,
+          "end": 49.18,
+          "confidence": 0.993045
+        },
+        {
+          "word": " did",
+          "start": 49.26,
+          "end": 49.42,
+          "confidence": 0.998491
+        },
+        {
+          "word": " I",
+          "start": 49.42,
+          "end": 49.48,
+          "confidence": 0.995338
+        },
+        {
+          "word": " not",
+          "start": 49.48,
+          "end": 49.59,
+          "confidence": 0.955726
+        },
+        {
+          "word": " notice",
+          "start": 49.74,
+          "end": 50.02,
+          "confidence": 0.994419
+        },
+        {
+          "word": " this",
+          "start": 50.02,
+          "end": 50.25,
+          "confidence": 0.998872
+        },
+        {
+          "word": " before",
+          "start": 50.29,
+          "end": 50.64,
+          "confidence": 0.989261
+        },
+        {
+          "word": " m",
+          "start": 50.64,
+          "end": 50.99,
+          "confidence": 0.290664
+        },
+        {
+          "word": "r",
+          "start": 51.02,
+          "end": 51.38,
+          "confidence": 0.950095
+        },
+        {
+          "word": ".",
+          "start": 51.38,
+          "end": 51.41,
+          "confidence": 0.781392
+        },
+        {
+          "word": " Wall",
+          "start": 51.47,
+          "end": 51.56,
+          "confidence": 0.867736
+        },
+        {
+          "word": "?",
+          "start": 51.56,
+          "end": 51.56,
+          "confidence": 0.803918
+        },
+        {
+          "word": "[_TT_1132]",
+          "start": 51.56,
+          "end": 51.56,
+          "confidence": 0.193287
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 51.56,
+      "end": 57.24,
+      "text": "Are you really going to make your adopted daughter your heiress wilt go draft a new contract for my heiress?",
+      "words": [
+        {
+          "word": " Are",
+          "start": 51.68,
+          "end": 51.69,
+          "confidence": 0.982131
+        },
+        {
+          "word": " you",
+          "start": 51.73,
+          "end": 51.82,
+          "confidence": 0.999809
+        },
+        {
+          "word": " really",
+          "start": 51.82,
+          "end": 52.08,
+          "confidence": 0.999333
+        },
+        {
+          "word": " going",
+          "start": 52.08,
+          "end": 52.26,
+          "confidence": 0.99756
+        },
+        {
+          "word": " to",
+          "start": 52.3,
+          "end": 52.34,
+          "confidence": 0.99987
+        },
+        {
+          "word": " make",
+          "start": 52.34,
+          "end": 52.54,
+          "confidence": 0.99958
+        },
+        {
+          "word": " your",
+          "start": 52.65,
+          "end": 52.71,
+          "confidence": 0.984833
+        },
+        {
+          "word": " adopted",
+          "start": 52.71,
+          "end": 53.01,
+          "confidence": 0.962693
+        },
+        {
+          "word": " daughter",
+          "start": 53.01,
+          "end": 53.35,
+          "confidence": 0.996893
+        },
+        {
+          "word": " your",
+          "start": 53.35,
+          "end": 53.52,
+          "confidence": 0.794258
+        },
+        {
+          "word": " he",
+          "start": 53.52,
+          "end": 53.6,
+          "confidence": 0.12057
+        },
+        {
+          "word": "i",
+          "start": 53.6,
+          "end": 53.64,
+          "confidence": 0.745731
+        },
+        {
+          "word": "ress",
+          "start": 53.64,
+          "end": 53.86,
+          "confidence": 0.994281
+        },
+        {
+          "word": " w",
+          "start": 53.86,
+          "end": 53.95,
+          "confidence": 0.202943
+        },
+        {
+          "word": "ilt",
+          "start": 53.95,
+          "end": 54.2,
+          "confidence": 0.996869
+        },
+        {
+          "word": " go",
+          "start": 54.24,
+          "end": 54.27,
+          "confidence": 0.898645
+        },
+        {
+          "word": " draft",
+          "start": 54.42,
+          "end": 54.75,
+          "confidence": 0.974325
+        },
+        {
+          "word": " a",
+          "start": 54.83,
+          "end": 54.99,
+          "confidence": 0.996156
+        },
+        {
+          "word": " new",
+          "start": 54.99,
+          "end": 55.13,
+          "confidence": 0.999226
+        },
+        {
+          "word": " contract",
+          "start": 55.28,
+          "end": 56.04,
+          "confidence": 0.997016
+        },
+        {
+          "word": " for",
+          "start": 56.04,
+          "end": 56.28,
+          "confidence": 0.911583
+        },
+        {
+          "word": " my",
+          "start": 56.43,
+          "end": 56.51,
+          "confidence": 0.964729
+        },
+        {
+          "word": " he",
+          "start": 56.51,
+          "end": 56.7,
+          "confidence": 0.560272
+        },
+        {
+          "word": "i",
+          "start": 56.7,
+          "end": 56.79,
+          "confidence": 0.986365
+        },
+        {
+          "word": "ress",
+          "start": 56.83,
+          "end": 57.24,
+          "confidence": 0.994788
+        },
+        {
+          "word": "?",
+          "start": 57.24,
+          "end": 57.24,
+          "confidence": 0.736745
+        },
+        {
+          "word": "[_TT_1416]",
+          "start": 57.24,
+          "end": 57.24,
+          "confidence": 0.0699805
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 57.24,
+      "end": 60.44,
+      "text": "I want to name my real daughter Rita as my heiress",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 57.24,
+          "end": 57.24,
+          "confidence": 0.999989
+        },
+        {
+          "word": " I",
+          "start": 57.25,
+          "end": 57.25,
+          "confidence": 0.996341
+        },
+        {
+          "word": " want",
+          "start": 57.46,
+          "end": 57.63,
+          "confidence": 0.993756
+        },
+        {
+          "word": " to",
+          "start": 57.63,
+          "end": 57.79,
+          "confidence": 0.999569
+        },
+        {
+          "word": " name",
+          "start": 57.79,
+          "end": 57.94,
+          "confidence": 0.996552
+        },
+        {
+          "word": " my",
+          "start": 58.1,
+          "end": 58.25,
+          "confidence": 0.996877
+        },
+        {
+          "word": " real",
+          "start": 58.33,
+          "end": 58.57,
+          "confidence": 0.999193
+        },
+        {
+          "word": " daughter",
+          "start": 58.57,
+          "end": 59.2,
+          "confidence": 0.993312
+        },
+        {
+          "word": " Rita",
+          "start": 59.2,
+          "end": 59.51,
+          "confidence": 0.988202
+        },
+        {
+          "word": " as",
+          "start": 59.51,
+          "end": 59.67,
+          "confidence": 0.99582
+        },
+        {
+          "word": " my",
+          "start": 59.67,
+          "end": 59.83,
+          "confidence": 0.992721
+        },
+        {
+          "word": " he",
+          "start": 59.83,
+          "end": 59.95,
+          "confidence": 0.872874
+        },
+        {
+          "word": "i",
+          "start": 60.0,
+          "end": 60.04,
+          "confidence": 0.997318
+        },
+        {
+          "word": "ress",
+          "start": 60.1,
+          "end": 60.43,
+          "confidence": 0.999664
+        },
+        {
+          "word": "[_TT_160]",
+          "start": 60.44,
+          "end": 60.44,
+          "confidence": 0.107517
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 69.4,
+      "end": 75.72,
+      "text": "Selena has deceived the family for so many years now that I got this it's time to kick her out for good",
+      "words": [
+        {
+          "word": " Sel",
+          "start": 69.4,
+          "end": 61.31,
+          "confidence": 0.991176
+        },
+        {
+          "word": "ena",
+          "start": 69.4,
+          "end": 62.18,
+          "confidence": 0.997845
+        },
+        {
+          "word": " has",
+          "start": 69.4,
+          "end": 63.05,
+          "confidence": 0.998161
+        },
+        {
+          "word": " deceived",
+          "start": 69.4,
+          "end": 65.38,
+          "confidence": 0.993477
+        },
+        {
+          "word": " the",
+          "start": 69.4,
+          "end": 66.25,
+          "confidence": 0.998833
+        },
+        {
+          "word": " family",
+          "start": 69.4,
+          "end": 68.0,
+          "confidence": 0.999758
+        },
+        {
+          "word": " for",
+          "start": 69.4,
+          "end": 68.87,
+          "confidence": 0.999428
+        },
+        {
+          "word": " so",
+          "start": 69.4,
+          "end": 69.44,
+          "confidence": 0.999771
+        },
+        {
+          "word": " many",
+          "start": 69.62,
+          "end": 70.61,
+          "confidence": 0.999338
+        },
+        {
+          "word": " years",
+          "start": 70.61,
+          "end": 72.02,
+          "confidence": 0.9991
+        },
+        {
+          "word": " now",
+          "start": 72.26,
+          "end": 72.37,
+          "confidence": 0.848271
+        },
+        {
+          "word": " that",
+          "start": 72.37,
+          "end": 72.59,
+          "confidence": 0.991567
+        },
+        {
+          "word": " I",
+          "start": 72.67,
+          "end": 72.79,
+          "confidence": 0.979042
+        },
+        {
+          "word": " got",
+          "start": 72.79,
+          "end": 73.04,
+          "confidence": 0.99827
+        },
+        {
+          "word": " this",
+          "start": 73.12,
+          "end": 73.38,
+          "confidence": 0.999323
+        },
+        {
+          "word": " it",
+          "start": 73.38,
+          "end": 73.55,
+          "confidence": 0.784083
+        },
+        {
+          "word": "'s",
+          "start": 73.55,
+          "end": 73.72,
+          "confidence": 0.99987
+        },
+        {
+          "word": " time",
+          "start": 73.72,
+          "end": 74.06,
+          "confidence": 0.998891
+        },
+        {
+          "word": " to",
+          "start": 74.06,
+          "end": 74.12,
+          "confidence": 0.999661
+        },
+        {
+          "word": " kick",
+          "start": 74.25,
+          "end": 74.57,
+          "confidence": 0.979595
+        },
+        {
+          "word": " her",
+          "start": 74.57,
+          "end": 74.82,
+          "confidence": 0.9995
+        },
+        {
+          "word": " out",
+          "start": 74.82,
+          "end": 75.07,
+          "confidence": 0.999407
+        },
+        {
+          "word": " for",
+          "start": 75.07,
+          "end": 75.32,
+          "confidence": 0.997912
+        },
+        {
+          "word": " good",
+          "start": 75.32,
+          "end": 75.72,
+          "confidence": 0.99256
+        },
+        {
+          "word": "[_TT_924]",
+          "start": 75.72,
+          "end": 75.72,
+          "confidence": 0.283256
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 76.44,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "auto",
+    "backend": "metal",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "gpu",
+        "log": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/009_138183322_9/whisper_gpu.log",
+        "status": "ok",
+        "backend": "metal",
+        "elapsed_s": 0.837
+      }
+    ],
+    "elapsed_s": 0.837
+  },
+  "cache_identity": {
+    "schema": 2,
+    "source": {
+      "path": "/Users/pengman/Movies/daughter mobo/138183322_9.mp4",
+      "size": 17252780,
+      "mtime_ns": 1793866136098702041,
+      "sample_sha256": "d7e1457f5b30d63aaa944c59e9fcaf7a2a78ec8e727ae5e0b5c6cdf749f4d1d2"
+    },
+    "model": {
+      "path": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+      "size": 147964211,
+      "mtime_ns": 1787630086693319791,
+      "sample_sha256": "dca827a230813d340b9f0083d39f515f8401ccef1cf9a72b37e51868e5ca9e03"
+    },
+    "language": "en",
+    "device": "auto",
+    "threads": 8
+  },
+  "source": {
+    "episode": 9,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_9.mp4",
+    "size": 17252780,
+    "mtime_ns": 1793866136098702041,
+    "duration": 76.44,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  "reuse_provenance": {
+    "path": "/Users/pengman/Movies/daughter mobo/.edit_work/remaining/009_138183322_9/timeline_segments.json",
+    "sha256": "65c665064cf5df7dd8136f9e4a2adf9e610c1431892049ea8662d432a7caadb1",
+    "identity_verified": true,
+    "verification": "resolved path/stat plus beginning-middle-end 64KiB samples; not full-file cryptographic proof"
+  }
+}

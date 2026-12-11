@@ -1,0 +1,2045 @@
+{
+  "text": "See what your garbage waxing did, sponger? It wasn't the wax. It was your board. So it's my fault? I was trying to unlock her power. You've been holding her back. Up. What? I think what you meant to say was, you've been holding her up. Your post-surfer pops on that. But I know my island. I know my break. And I know how to kick your ass. You think so? Let's go then. Duke, stop showing off. Chad's a professional athlete. You're a professional stoner. You don't want to fight him. Is that the kind of guy you are? Need to be rescued by your girl? I don't know what happened out there. I swear I'll do better in the Expo tomorrow. Don't sweat it. The sponsorship's yours. You looked amazing. But I just had an epic wipeout. It's not just about your surfing. You're hot, and you've got a great man behind you. Looking forward to having you both represent Quick Mapple at the Expo tomorrow. We gotta celebrate my tie. Yes, absolutely. Fix the wax on my new board. She thinks Chad is the great man behind her. One more day, and she can have it.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.0,
+      "text": "See what your garbage waxing did, sponger?",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.730822
+        },
+        {
+          "word": " See",
+          "start": 0.26,
+          "end": 0.3,
+          "confidence": 0.15277
+        },
+        {
+          "word": " what",
+          "start": 0.4,
+          "end": 0.71,
+          "confidence": 0.978381
+        },
+        {
+          "word": " your",
+          "start": 0.71,
+          "end": 1.1,
+          "confidence": 0.973682
+        },
+        {
+          "word": " garbage",
+          "start": 1.11,
+          "end": 1.78,
+          "confidence": 0.977341
+        },
+        {
+          "word": " wax",
+          "start": 1.82,
+          "end": 2.13,
+          "confidence": 0.954926
+        },
+        {
+          "word": "ing",
+          "start": 2.13,
+          "end": 2.43,
+          "confidence": 0.997255
+        },
+        {
+          "word": " did",
+          "start": 2.43,
+          "end": 2.72,
+          "confidence": 0.977805
+        },
+        {
+          "word": ",",
+          "start": 2.73,
+          "end": 2.93,
+          "confidence": 0.745037
+        },
+        {
+          "word": " sp",
+          "start": 2.93,
+          "end": 3.13,
+          "confidence": 0.191459
+        },
+        {
+          "word": "ong",
+          "start": 3.13,
+          "end": 3.42,
+          "confidence": 0.74415
+        },
+        {
+          "word": "er",
+          "start": 3.43,
+          "end": 3.63,
+          "confidence": 0.943558
+        },
+        {
+          "word": "?",
+          "start": 3.63,
+          "end": 3.99,
+          "confidence": 0.74978
+        },
+        {
+          "word": "[_TT_200]",
+          "start": 4.0,
+          "end": 4.0,
+          "confidence": 0.0220199
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4.0,
+      "end": 7.0,
+      "text": "It wasn't the wax. It was your board.",
+      "words": [
+        {
+          "word": " It",
+          "start": 4.0,
+          "end": 4.11,
+          "confidence": 0.913677
+        },
+        {
+          "word": " wasn",
+          "start": 4.26,
+          "end": 4.34,
+          "confidence": 0.998098
+        },
+        {
+          "word": "'t",
+          "start": 4.35,
+          "end": 4.45,
+          "confidence": 0.997622
+        },
+        {
+          "word": " the",
+          "start": 4.45,
+          "end": 4.62,
+          "confidence": 0.984881
+        },
+        {
+          "word": " wax",
+          "start": 4.62,
+          "end": 4.79,
+          "confidence": 0.976947
+        },
+        {
+          "word": ".",
+          "start": 4.79,
+          "end": 5.0,
+          "confidence": 0.636949
+        },
+        {
+          "word": " It",
+          "start": 5.0,
+          "end": 5.28,
+          "confidence": 0.641244
+        },
+        {
+          "word": " was",
+          "start": 5.28,
+          "end": 5.69,
+          "confidence": 0.999382
+        },
+        {
+          "word": " your",
+          "start": 5.7,
+          "end": 6.27,
+          "confidence": 0.993506
+        },
+        {
+          "word": " board",
+          "start": 6.28,
+          "end": 7.0,
+          "confidence": 0.97864
+        },
+        {
+          "word": ".",
+          "start": 7.0,
+          "end": 7.0,
+          "confidence": 0.979955
+        },
+        {
+          "word": "[_TT_350]",
+          "start": 7.0,
+          "end": 7.0,
+          "confidence": 0.227459
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.0,
+      "end": 10.0,
+      "text": "So it's my fault?",
+      "words": [
+        {
+          "word": " So",
+          "start": 7.26,
+          "end": 7.37,
+          "confidence": 0.898496
+        },
+        {
+          "word": " it",
+          "start": 7.4,
+          "end": 7.74,
+          "confidence": 0.782077
+        },
+        {
+          "word": "'s",
+          "start": 7.74,
+          "end": 8.1,
+          "confidence": 0.991457
+        },
+        {
+          "word": " my",
+          "start": 8.12,
+          "end": 8.48,
+          "confidence": 0.992394
+        },
+        {
+          "word": " fault",
+          "start": 8.48,
+          "end": 9.41,
+          "confidence": 0.999748
+        },
+        {
+          "word": "?",
+          "start": 9.41,
+          "end": 10.0,
+          "confidence": 0.924061
+        },
+        {
+          "word": "[_TT_500]",
+          "start": 10.0,
+          "end": 10.0,
+          "confidence": 0.407159
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.0,
+      "end": 12.0,
+      "text": "I was trying to unlock her power.",
+      "words": [
+        {
+          "word": " I",
+          "start": 10.0,
+          "end": 10.06,
+          "confidence": 0.995494
+        },
+        {
+          "word": " was",
+          "start": 10.26,
+          "end": 10.26,
+          "confidence": 0.995273
+        },
+        {
+          "word": " trying",
+          "start": 10.26,
+          "end": 10.67,
+          "confidence": 0.989125
+        },
+        {
+          "word": " to",
+          "start": 10.67,
+          "end": 10.8,
+          "confidence": 0.993803
+        },
+        {
+          "word": " unlock",
+          "start": 10.8,
+          "end": 11.21,
+          "confidence": 0.997649
+        },
+        {
+          "word": " her",
+          "start": 11.21,
+          "end": 11.41,
+          "confidence": 0.997575
+        },
+        {
+          "word": " power",
+          "start": 11.41,
+          "end": 11.75,
+          "confidence": 0.998715
+        },
+        {
+          "word": ".",
+          "start": 11.75,
+          "end": 12.0,
+          "confidence": 0.924558
+        },
+        {
+          "word": "[_TT_600]",
+          "start": 12.0,
+          "end": 12.0,
+          "confidence": 0.429763
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 12.0,
+      "end": 13.0,
+      "text": "You've been holding her back.",
+      "words": [
+        {
+          "word": " You",
+          "start": 12.0,
+          "end": 12.11,
+          "confidence": 0.94137
+        },
+        {
+          "word": "'ve",
+          "start": 12.22,
+          "end": 12.22,
+          "confidence": 0.986895
+        },
+        {
+          "word": " been",
+          "start": 12.26,
+          "end": 12.36,
+          "confidence": 0.999636
+        },
+        {
+          "word": " holding",
+          "start": 12.4,
+          "end": 12.61,
+          "confidence": 0.999739
+        },
+        {
+          "word": " her",
+          "start": 12.61,
+          "end": 12.71,
+          "confidence": 0.998586
+        },
+        {
+          "word": " back",
+          "start": 12.72,
+          "end": 12.86,
+          "confidence": 0.999506
+        },
+        {
+          "word": ".",
+          "start": 12.86,
+          "end": 13.0,
+          "confidence": 0.602909
+        },
+        {
+          "word": "[_TT_650]",
+          "start": 13.0,
+          "end": 13.0,
+          "confidence": 0.442221
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Up.",
+      "words": [
+        {
+          "word": " Up",
+          "start": 13.26,
+          "end": 13.8,
+          "confidence": 0.963031
+        },
+        {
+          "word": ".",
+          "start": 13.8,
+          "end": 15.0,
+          "confidence": 0.883063
+        },
+        {
+          "word": "[_TT_750]",
+          "start": 15.0,
+          "end": 15.0,
+          "confidence": 0.386716
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 18.0,
+      "end": 19.0,
+      "text": "What?",
+      "words": [
+        {
+          "word": " What",
+          "start": 18.0,
+          "end": 18.0,
+          "confidence": 0.972131
+        },
+        {
+          "word": "?",
+          "start": 18.26,
+          "end": 19.0,
+          "confidence": 0.983535
+        },
+        {
+          "word": "[_TT_950]",
+          "start": 19.0,
+          "end": 19.0,
+          "confidence": 0.653723
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 19.0,
+      "end": 21.0,
+      "text": "I think what you meant to say was,",
+      "words": [
+        {
+          "word": " I",
+          "start": 19.0,
+          "end": 19.07,
+          "confidence": 0.994402
+        },
+        {
+          "word": " think",
+          "start": 19.26,
+          "end": 19.45,
+          "confidence": 0.999272
+        },
+        {
+          "word": " what",
+          "start": 19.45,
+          "end": 19.75,
+          "confidence": 0.995664
+        },
+        {
+          "word": " you",
+          "start": 19.75,
+          "end": 19.97,
+          "confidence": 0.996569
+        },
+        {
+          "word": " meant",
+          "start": 19.98,
+          "end": 20.36,
+          "confidence": 0.996466
+        },
+        {
+          "word": " to",
+          "start": 20.36,
+          "end": 20.51,
+          "confidence": 0.99794
+        },
+        {
+          "word": " say",
+          "start": 20.51,
+          "end": 20.73,
+          "confidence": 0.997798
+        },
+        {
+          "word": " was",
+          "start": 20.74,
+          "end": 21.0,
+          "confidence": 0.98393
+        },
+        {
+          "word": ",",
+          "start": 21.0,
+          "end": 21.0,
+          "confidence": 0.410474
+        },
+        {
+          "word": "[_TT_1050]",
+          "start": 21.0,
+          "end": 21.0,
+          "confidence": 0.506051
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 21.0,
+      "end": 23.0,
+      "text": "you've been holding her up.",
+      "words": [
+        {
+          "word": " you",
+          "start": 21.24,
+          "end": 21.24,
+          "confidence": 0.548833
+        },
+        {
+          "word": "'ve",
+          "start": 21.26,
+          "end": 21.47,
+          "confidence": 0.991041
+        },
+        {
+          "word": " been",
+          "start": 21.47,
+          "end": 21.79,
+          "confidence": 0.999826
+        },
+        {
+          "word": " holding",
+          "start": 21.79,
+          "end": 22.34,
+          "confidence": 0.99951
+        },
+        {
+          "word": " her",
+          "start": 22.34,
+          "end": 22.58,
+          "confidence": 0.999195
+        },
+        {
+          "word": " up",
+          "start": 22.58,
+          "end": 22.73,
+          "confidence": 0.998938
+        },
+        {
+          "word": ".",
+          "start": 22.74,
+          "end": 23.0,
+          "confidence": 0.990065
+        },
+        {
+          "word": "[_TT_1150]",
+          "start": 23.0,
+          "end": 23.0,
+          "confidence": 0.501265
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 23.0,
+      "end": 26.0,
+      "text": "Your post-surfer pops on that.",
+      "words": [
+        {
+          "word": " Your",
+          "start": 23.26,
+          "end": 23.48,
+          "confidence": 0.607322
+        },
+        {
+          "word": " post",
+          "start": 23.48,
+          "end": 23.96,
+          "confidence": 0.290938
+        },
+        {
+          "word": "-",
+          "start": 23.96,
+          "end": 24.07,
+          "confidence": 0.882153
+        },
+        {
+          "word": "sur",
+          "start": 24.07,
+          "end": 24.42,
+          "confidence": 0.326156
+        },
+        {
+          "word": "fer",
+          "start": 24.42,
+          "end": 24.77,
+          "confidence": 0.636289
+        },
+        {
+          "word": " pops",
+          "start": 24.77,
+          "end": 25.25,
+          "confidence": 0.774428
+        },
+        {
+          "word": " on",
+          "start": 25.25,
+          "end": 25.49,
+          "confidence": 0.995306
+        },
+        {
+          "word": " that",
+          "start": 25.49,
+          "end": 26.0,
+          "confidence": 0.987922
+        },
+        {
+          "word": ".",
+          "start": 26.0,
+          "end": 26.0,
+          "confidence": 0.429752
+        },
+        {
+          "word": "[_TT_1300]",
+          "start": 26.0,
+          "end": 26.0,
+          "confidence": 0.852598
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 26.0,
+      "end": 29.0,
+      "text": "But I know my island. I know my break.",
+      "words": [
+        {
+          "word": " But",
+          "start": 26.15,
+          "end": 26.15,
+          "confidence": 0.875032
+        },
+        {
+          "word": " I",
+          "start": 26.2,
+          "end": 26.2,
+          "confidence": 0.986771
+        },
+        {
+          "word": " know",
+          "start": 26.26,
+          "end": 26.41,
+          "confidence": 0.999255
+        },
+        {
+          "word": " my",
+          "start": 26.41,
+          "end": 26.51,
+          "confidence": 0.998094
+        },
+        {
+          "word": " island",
+          "start": 26.51,
+          "end": 26.82,
+          "confidence": 0.96458
+        },
+        {
+          "word": ".",
+          "start": 26.82,
+          "end": 27.0,
+          "confidence": 0.845617
+        },
+        {
+          "word": " I",
+          "start": 27.0,
+          "end": 27.13,
+          "confidence": 0.698231
+        },
+        {
+          "word": " know",
+          "start": 27.13,
+          "end": 27.65,
+          "confidence": 0.998896
+        },
+        {
+          "word": " my",
+          "start": 27.65,
+          "end": 27.92,
+          "confidence": 0.999148
+        },
+        {
+          "word": " break",
+          "start": 27.92,
+          "end": 28.58,
+          "confidence": 0.51081
+        },
+        {
+          "word": ".",
+          "start": 28.58,
+          "end": 29.0,
+          "confidence": 0.995611
+        },
+        {
+          "word": "[_TT_1450]",
+          "start": 29.0,
+          "end": 29.0,
+          "confidence": 0.712881
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 29.0,
+      "end": 33.0,
+      "text": "And I know how to kick your ass.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 29.0,
+          "end": 29.0,
+          "confidence": 0.999995
+        },
+        {
+          "word": " And",
+          "start": 29.26,
+          "end": 29.44,
+          "confidence": 0.645873
+        },
+        {
+          "word": " I",
+          "start": 29.44,
+          "end": 29.58,
+          "confidence": 0.989447
+        },
+        {
+          "word": " know",
+          "start": 29.58,
+          "end": 30.17,
+          "confidence": 0.997883
+        },
+        {
+          "word": " how",
+          "start": 30.17,
+          "end": 30.6,
+          "confidence": 0.997978
+        },
+        {
+          "word": " to",
+          "start": 30.61,
+          "end": 30.89,
+          "confidence": 0.996687
+        },
+        {
+          "word": " kick",
+          "start": 30.9,
+          "end": 31.49,
+          "confidence": 0.907584
+        },
+        {
+          "word": " your",
+          "start": 31.49,
+          "end": 32.07,
+          "confidence": 0.985851
+        },
+        {
+          "word": " ass",
+          "start": 32.08,
+          "end": 32.52,
+          "confidence": 0.990437
+        },
+        {
+          "word": ".",
+          "start": 32.52,
+          "end": 32.99,
+          "confidence": 0.977471
+        },
+        {
+          "word": "[_TT_200]",
+          "start": 33.0,
+          "end": 33.0,
+          "confidence": 0.631866
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 33.0,
+      "end": 36.0,
+      "text": "You think so? Let's go then.",
+      "words": [
+        {
+          "word": " You",
+          "start": 33.26,
+          "end": 33.46,
+          "confidence": 0.651812
+        },
+        {
+          "word": " think",
+          "start": 33.46,
+          "end": 34.22,
+          "confidence": 0.99871
+        },
+        {
+          "word": " so",
+          "start": 34.22,
+          "end": 34.52,
+          "confidence": 0.995473
+        },
+        {
+          "word": "?",
+          "start": 34.52,
+          "end": 35.0,
+          "confidence": 0.971189
+        },
+        {
+          "word": " Let",
+          "start": 35.0,
+          "end": 35.21,
+          "confidence": 0.709967
+        },
+        {
+          "word": "'s",
+          "start": 35.21,
+          "end": 35.35,
+          "confidence": 0.999253
+        },
+        {
+          "word": " go",
+          "start": 35.35,
+          "end": 35.49,
+          "confidence": 0.999376
+        },
+        {
+          "word": " then",
+          "start": 35.49,
+          "end": 35.77,
+          "confidence": 0.875507
+        },
+        {
+          "word": ".",
+          "start": 35.77,
+          "end": 36.0,
+          "confidence": 0.940598
+        },
+        {
+          "word": "[_TT_350]",
+          "start": 36.0,
+          "end": 36.0,
+          "confidence": 0.491504
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 45.0,
+      "end": 47.0,
+      "text": "Duke, stop showing off.",
+      "words": [
+        {
+          "word": " Duke",
+          "start": 45.0,
+          "end": 45.0,
+          "confidence": 0.903115
+        },
+        {
+          "word": ",",
+          "start": 45.0,
+          "end": 45.0,
+          "confidence": 0.57487
+        },
+        {
+          "word": " stop",
+          "start": 45.0,
+          "end": 45.0,
+          "confidence": 0.990966
+        },
+        {
+          "word": " showing",
+          "start": 45.0,
+          "end": 45.0,
+          "confidence": 0.990174
+        },
+        {
+          "word": " off",
+          "start": 45.26,
+          "end": 45.54,
+          "confidence": 0.996504
+        },
+        {
+          "word": ".",
+          "start": 45.54,
+          "end": 47.0,
+          "confidence": 0.618449
+        },
+        {
+          "word": "[_TT_900]",
+          "start": 47.0,
+          "end": 47.0,
+          "confidence": 0.631025
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 47.0,
+      "end": 49.0,
+      "text": "Chad's a professional athlete. You're a professional stoner.",
+      "words": [
+        {
+          "word": " Chad",
+          "start": 47.0,
+          "end": 47.13,
+          "confidence": 0.798569
+        },
+        {
+          "word": "'s",
+          "start": 47.19,
+          "end": 47.19,
+          "confidence": 0.902274
+        },
+        {
+          "word": " a",
+          "start": 47.22,
+          "end": 47.22,
+          "confidence": 0.992271
+        },
+        {
+          "word": " professional",
+          "start": 47.26,
+          "end": 47.63,
+          "confidence": 0.995197
+        },
+        {
+          "word": " athlete",
+          "start": 47.63,
+          "end": 47.87,
+          "confidence": 0.996824
+        },
+        {
+          "word": ".",
+          "start": 47.87,
+          "end": 48.0,
+          "confidence": 0.77988
+        },
+        {
+          "word": " You",
+          "start": 48.0,
+          "end": 48.1,
+          "confidence": 0.737025
+        },
+        {
+          "word": "'re",
+          "start": 48.1,
+          "end": 48.2,
+          "confidence": 0.953548
+        },
+        {
+          "word": " a",
+          "start": 48.2,
+          "end": 48.23,
+          "confidence": 0.986901
+        },
+        {
+          "word": " professional",
+          "start": 48.23,
+          "end": 48.64,
+          "confidence": 0.997769
+        },
+        {
+          "word": " st",
+          "start": 48.64,
+          "end": 48.72,
+          "confidence": 0.961038
+        },
+        {
+          "word": "oner",
+          "start": 48.72,
+          "end": 48.85,
+          "confidence": 0.977781
+        },
+        {
+          "word": ".",
+          "start": 48.86,
+          "end": 49.0,
+          "confidence": 0.96064
+        },
+        {
+          "word": "[_TT_1000]",
+          "start": 49.0,
+          "end": 49.0,
+          "confidence": 0.511873
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 49.0,
+      "end": 51.0,
+      "text": "You don't want to fight him.",
+      "words": [
+        {
+          "word": " You",
+          "start": 49.24,
+          "end": 49.24,
+          "confidence": 0.997862
+        },
+        {
+          "word": " don",
+          "start": 49.26,
+          "end": 49.48,
+          "confidence": 0.998936
+        },
+        {
+          "word": "'t",
+          "start": 49.48,
+          "end": 49.63,
+          "confidence": 0.999664
+        },
+        {
+          "word": " want",
+          "start": 49.63,
+          "end": 49.95,
+          "confidence": 0.82989
+        },
+        {
+          "word": " to",
+          "start": 49.95,
+          "end": 50.1,
+          "confidence": 0.997938
+        },
+        {
+          "word": " fight",
+          "start": 50.12,
+          "end": 50.5,
+          "confidence": 0.998595
+        },
+        {
+          "word": " him",
+          "start": 50.5,
+          "end": 50.73,
+          "confidence": 0.999216
+        },
+        {
+          "word": ".",
+          "start": 50.74,
+          "end": 51.0,
+          "confidence": 0.98292
+        },
+        {
+          "word": "[_TT_1100]",
+          "start": 51.0,
+          "end": 51.0,
+          "confidence": 0.584514
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 53.0,
+      "end": 55.0,
+      "text": "Is that the kind of guy you are?",
+      "words": [
+        {
+          "word": " Is",
+          "start": 53.0,
+          "end": 53.0,
+          "confidence": 0.96815
+        },
+        {
+          "word": " that",
+          "start": 53.0,
+          "end": 53.0,
+          "confidence": 0.99782
+        },
+        {
+          "word": " the",
+          "start": 53.0,
+          "end": 53.0,
+          "confidence": 0.996748
+        },
+        {
+          "word": " kind",
+          "start": 53.0,
+          "end": 53.0,
+          "confidence": 0.966066
+        },
+        {
+          "word": " of",
+          "start": 53.2,
+          "end": 53.2,
+          "confidence": 0.997004
+        },
+        {
+          "word": " guy",
+          "start": 53.26,
+          "end": 53.64,
+          "confidence": 0.997898
+        },
+        {
+          "word": " you",
+          "start": 53.64,
+          "end": 54.08,
+          "confidence": 0.996193
+        },
+        {
+          "word": " are",
+          "start": 54.08,
+          "end": 54.52,
+          "confidence": 0.997628
+        },
+        {
+          "word": "?",
+          "start": 54.52,
+          "end": 55.0,
+          "confidence": 0.950168
+        },
+        {
+          "word": "[_TT_1300]",
+          "start": 55.0,
+          "end": 55.0,
+          "confidence": 0.766914
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 55.0,
+      "end": 57.0,
+      "text": "Need to be rescued by your girl?",
+      "words": [
+        {
+          "word": " Need",
+          "start": 55.26,
+          "end": 55.28,
+          "confidence": 0.584769
+        },
+        {
+          "word": " to",
+          "start": 55.28,
+          "end": 55.42,
+          "confidence": 0.995368
+        },
+        {
+          "word": " be",
+          "start": 55.42,
+          "end": 55.56,
+          "confidence": 0.997175
+        },
+        {
+          "word": " rescued",
+          "start": 55.56,
+          "end": 56.05,
+          "confidence": 0.998864
+        },
+        {
+          "word": " by",
+          "start": 56.05,
+          "end": 56.19,
+          "confidence": 0.998974
+        },
+        {
+          "word": " your",
+          "start": 56.19,
+          "end": 56.47,
+          "confidence": 0.995649
+        },
+        {
+          "word": " girl",
+          "start": 56.47,
+          "end": 56.75,
+          "confidence": 0.998292
+        },
+        {
+          "word": "?",
+          "start": 56.75,
+          "end": 57.0,
+          "confidence": 0.947742
+        },
+        {
+          "word": "[_TT_1400]",
+          "start": 57.0,
+          "end": 57.0,
+          "confidence": 0.683982
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 59.0,
+      "end": 62.0,
+      "text": "I don't know what happened out there. I swear I'll do better in the Expo tomorrow.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 59.0,
+          "end": 59.0,
+          "confidence": 0.935171
+        },
+        {
+          "word": " I",
+          "start": 59.0,
+          "end": 59.03,
+          "confidence": 0.944997
+        },
+        {
+          "word": " don",
+          "start": 59.03,
+          "end": 59.12,
+          "confidence": 0.981727
+        },
+        {
+          "word": "'t",
+          "start": 59.18,
+          "end": 59.18,
+          "confidence": 0.999809
+        },
+        {
+          "word": " know",
+          "start": 59.26,
+          "end": 59.3,
+          "confidence": 0.996732
+        },
+        {
+          "word": " what",
+          "start": 59.3,
+          "end": 59.42,
+          "confidence": 0.99682
+        },
+        {
+          "word": " happened",
+          "start": 59.42,
+          "end": 59.66,
+          "confidence": 0.993748
+        },
+        {
+          "word": " out",
+          "start": 59.66,
+          "end": 59.75,
+          "confidence": 0.982191
+        },
+        {
+          "word": " there",
+          "start": 59.75,
+          "end": 59.9,
+          "confidence": 0.998296
+        },
+        {
+          "word": ".",
+          "start": 59.9,
+          "end": 60.0,
+          "confidence": 0.951773
+        },
+        {
+          "word": " I",
+          "start": 60.0,
+          "end": 60.05,
+          "confidence": 0.698762
+        },
+        {
+          "word": " swear",
+          "start": 60.05,
+          "end": 60.31,
+          "confidence": 0.999903
+        },
+        {
+          "word": " I",
+          "start": 60.31,
+          "end": 60.36,
+          "confidence": 0.871351
+        },
+        {
+          "word": "'ll",
+          "start": 60.36,
+          "end": 60.51,
+          "confidence": 0.975398
+        },
+        {
+          "word": " do",
+          "start": 60.51,
+          "end": 60.6,
+          "confidence": 0.99586
+        },
+        {
+          "word": " better",
+          "start": 60.61,
+          "end": 60.91,
+          "confidence": 0.991925
+        },
+        {
+          "word": " in",
+          "start": 60.91,
+          "end": 61.02,
+          "confidence": 0.976731
+        },
+        {
+          "word": " the",
+          "start": 61.02,
+          "end": 61.16,
+          "confidence": 0.983857
+        },
+        {
+          "word": " Expo",
+          "start": 61.17,
+          "end": 61.38,
+          "confidence": 0.920392
+        },
+        {
+          "word": " tomorrow",
+          "start": 61.38,
+          "end": 61.8,
+          "confidence": 0.985833
+        },
+        {
+          "word": ".",
+          "start": 61.8,
+          "end": 62.0,
+          "confidence": 0.98104
+        },
+        {
+          "word": "[_TT_150]",
+          "start": 62.0,
+          "end": 62.0,
+          "confidence": 0.552349
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 62.0,
+      "end": 64.0,
+      "text": "Don't sweat it. The sponsorship's yours.",
+      "words": [
+        {
+          "word": " Don",
+          "start": 62.2,
+          "end": 62.2,
+          "confidence": 0.995454
+        },
+        {
+          "word": "'t",
+          "start": 62.26,
+          "end": 62.33,
+          "confidence": 0.999893
+        },
+        {
+          "word": " sweat",
+          "start": 62.4,
+          "end": 62.66,
+          "confidence": 0.999397
+        },
+        {
+          "word": " it",
+          "start": 62.66,
+          "end": 62.79,
+          "confidence": 0.997801
+        },
+        {
+          "word": ".",
+          "start": 62.79,
+          "end": 63.0,
+          "confidence": 0.927883
+        },
+        {
+          "word": " The",
+          "start": 63.0,
+          "end": 63.1,
+          "confidence": 0.901988
+        },
+        {
+          "word": " sponsorship",
+          "start": 63.12,
+          "end": 63.57,
+          "confidence": 0.94276
+        },
+        {
+          "word": "'s",
+          "start": 63.57,
+          "end": 63.64,
+          "confidence": 0.892237
+        },
+        {
+          "word": " yours",
+          "start": 63.64,
+          "end": 63.83,
+          "confidence": 0.999508
+        },
+        {
+          "word": ".",
+          "start": 63.84,
+          "end": 64.0,
+          "confidence": 0.978541
+        },
+        {
+          "word": "[_TT_250]",
+          "start": 64.0,
+          "end": 64.0,
+          "confidence": 0.657896
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 64.0,
+      "end": 65.0,
+      "text": "You looked amazing.",
+      "words": [
+        {
+          "word": " You",
+          "start": 64.15,
+          "end": 64.15,
+          "confidence": 0.792669
+        },
+        {
+          "word": " looked",
+          "start": 64.26,
+          "end": 64.46,
+          "confidence": 0.916298
+        },
+        {
+          "word": " amazing",
+          "start": 64.46,
+          "end": 64.82,
+          "confidence": 0.998471
+        },
+        {
+          "word": ".",
+          "start": 64.82,
+          "end": 65.0,
+          "confidence": 0.896283
+        },
+        {
+          "word": "[_TT_300]",
+          "start": 65.0,
+          "end": 65.0,
+          "confidence": 0.341355
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 65.0,
+      "end": 67.0,
+      "text": "But I just had an epic wipeout.",
+      "words": [
+        {
+          "word": " But",
+          "start": 65.22,
+          "end": 65.22,
+          "confidence": 0.992941
+        },
+        {
+          "word": " I",
+          "start": 65.26,
+          "end": 65.29,
+          "confidence": 0.995748
+        },
+        {
+          "word": " just",
+          "start": 65.29,
+          "end": 65.58,
+          "confidence": 0.99083
+        },
+        {
+          "word": " had",
+          "start": 65.58,
+          "end": 65.8,
+          "confidence": 0.988438
+        },
+        {
+          "word": " an",
+          "start": 65.8,
+          "end": 65.93,
+          "confidence": 0.990269
+        },
+        {
+          "word": " epic",
+          "start": 65.94,
+          "end": 66.23,
+          "confidence": 0.989161
+        },
+        {
+          "word": " wipe",
+          "start": 66.23,
+          "end": 66.52,
+          "confidence": 0.995382
+        },
+        {
+          "word": "out",
+          "start": 66.52,
+          "end": 66.73,
+          "confidence": 0.4869
+        },
+        {
+          "word": ".",
+          "start": 66.74,
+          "end": 67.0,
+          "confidence": 0.987443
+        },
+        {
+          "word": "[_TT_400]",
+          "start": 67.0,
+          "end": 67.0,
+          "confidence": 0.571637
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 68.0,
+      "end": 70.0,
+      "text": "It's not just about your surfing.",
+      "words": [
+        {
+          "word": " It",
+          "start": 68.0,
+          "end": 68.0,
+          "confidence": 0.967349
+        },
+        {
+          "word": "'s",
+          "start": 68.0,
+          "end": 68.0,
+          "confidence": 0.999104
+        },
+        {
+          "word": " not",
+          "start": 68.0,
+          "end": 68.0,
+          "confidence": 0.998308
+        },
+        {
+          "word": " just",
+          "start": 68.0,
+          "end": 68.09,
+          "confidence": 0.998677
+        },
+        {
+          "word": " about",
+          "start": 68.26,
+          "end": 68.59,
+          "confidence": 0.99899
+        },
+        {
+          "word": " your",
+          "start": 68.59,
+          "end": 68.99,
+          "confidence": 0.985703
+        },
+        {
+          "word": " surfing",
+          "start": 68.99,
+          "end": 69.68,
+          "confidence": 0.99135
+        },
+        {
+          "word": ".",
+          "start": 69.68,
+          "end": 70.0,
+          "confidence": 0.931679
+        },
+        {
+          "word": "[_TT_550]",
+          "start": 70.0,
+          "end": 70.0,
+          "confidence": 0.820118
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 70.0,
+      "end": 73.0,
+      "text": "You're hot, and you've got a great man behind you.",
+      "words": [
+        {
+          "word": " You",
+          "start": 70.26,
+          "end": 70.27,
+          "confidence": 0.904637
+        },
+        {
+          "word": "'re",
+          "start": 70.28,
+          "end": 70.54,
+          "confidence": 0.998075
+        },
+        {
+          "word": " hot",
+          "start": 70.54,
+          "end": 70.81,
+          "confidence": 0.998961
+        },
+        {
+          "word": ",",
+          "start": 70.81,
+          "end": 71.0,
+          "confidence": 0.356462
+        },
+        {
+          "word": " and",
+          "start": 71.0,
+          "end": 71.18,
+          "confidence": 0.933026
+        },
+        {
+          "word": " you",
+          "start": 71.18,
+          "end": 71.36,
+          "confidence": 0.998155
+        },
+        {
+          "word": "'ve",
+          "start": 71.36,
+          "end": 71.53,
+          "confidence": 0.986952
+        },
+        {
+          "word": " got",
+          "start": 71.53,
+          "end": 71.72,
+          "confidence": 0.996269
+        },
+        {
+          "word": " a",
+          "start": 71.72,
+          "end": 71.78,
+          "confidence": 0.998146
+        },
+        {
+          "word": " great",
+          "start": 71.78,
+          "end": 72.08,
+          "confidence": 0.998616
+        },
+        {
+          "word": " man",
+          "start": 72.08,
+          "end": 72.26,
+          "confidence": 0.994905
+        },
+        {
+          "word": " behind",
+          "start": 72.26,
+          "end": 72.61,
+          "confidence": 0.998376
+        },
+        {
+          "word": " you",
+          "start": 72.62,
+          "end": 72.8,
+          "confidence": 0.998753
+        },
+        {
+          "word": ".",
+          "start": 72.8,
+          "end": 73.0,
+          "confidence": 0.99197
+        },
+        {
+          "word": "[_TT_700]",
+          "start": 73.0,
+          "end": 73.0,
+          "confidence": 0.543169
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 76.0,
+      "end": 80.0,
+      "text": "Looking forward to having you both represent Quick Mapple at the Expo tomorrow.",
+      "words": [
+        {
+          "word": " Looking",
+          "start": 76.0,
+          "end": 76.0,
+          "confidence": 0.967023
+        },
+        {
+          "word": " forward",
+          "start": 76.0,
+          "end": 76.0,
+          "confidence": 0.999455
+        },
+        {
+          "word": " to",
+          "start": 76.0,
+          "end": 76.0,
+          "confidence": 0.998647
+        },
+        {
+          "word": " having",
+          "start": 76.26,
+          "end": 76.77,
+          "confidence": 0.998725
+        },
+        {
+          "word": " you",
+          "start": 76.77,
+          "end": 77.28,
+          "confidence": 0.977318
+        },
+        {
+          "word": " both",
+          "start": 77.28,
+          "end": 78.0,
+          "confidence": 0.983172
+        },
+        {
+          "word": " represent",
+          "start": 78.0,
+          "end": 78.44,
+          "confidence": 0.971279
+        },
+        {
+          "word": " Quick",
+          "start": 78.44,
+          "end": 78.69,
+          "confidence": 0.60651
+        },
+        {
+          "word": " M",
+          "start": 78.69,
+          "end": 78.74,
+          "confidence": 0.316861
+        },
+        {
+          "word": "apple",
+          "start": 78.74,
+          "end": 78.98,
+          "confidence": 0.789398
+        },
+        {
+          "word": " at",
+          "start": 78.98,
+          "end": 79.07,
+          "confidence": 0.975455
+        },
+        {
+          "word": " the",
+          "start": 79.08,
+          "end": 79.23,
+          "confidence": 0.976381
+        },
+        {
+          "word": " Expo",
+          "start": 79.23,
+          "end": 79.42,
+          "confidence": 0.99636
+        },
+        {
+          "word": " tomorrow",
+          "start": 79.43,
+          "end": 79.82,
+          "confidence": 0.997727
+        },
+        {
+          "word": ".",
+          "start": 79.82,
+          "end": 79.99,
+          "confidence": 0.981208
+        },
+        {
+          "word": "[_TT_1050]",
+          "start": 80.0,
+          "end": 80.0,
+          "confidence": 0.754785
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 85.0,
+      "end": 87.0,
+      "text": "We gotta celebrate my tie.",
+      "words": [
+        {
+          "word": " We",
+          "start": 85.0,
+          "end": 85.0,
+          "confidence": 0.92926
+        },
+        {
+          "word": " gotta",
+          "start": 85.0,
+          "end": 85.0,
+          "confidence": 0.462698
+        },
+        {
+          "word": " celebrate",
+          "start": 85.0,
+          "end": 85.0,
+          "confidence": 0.998115
+        },
+        {
+          "word": " my",
+          "start": 85.23,
+          "end": 85.23,
+          "confidence": 0.626575
+        },
+        {
+          "word": " tie",
+          "start": 85.26,
+          "end": 86.1,
+          "confidence": 0.590886
+        },
+        {
+          "word": ".",
+          "start": 86.1,
+          "end": 87.0,
+          "confidence": 0.778559
+        },
+        {
+          "word": "[_TT_1400]",
+          "start": 87.0,
+          "end": 87.0,
+          "confidence": 0.897701
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 87.0,
+      "end": 90.0,
+      "text": "Yes, absolutely. Fix the wax on my new board.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 87.0,
+          "end": 87.0,
+          "confidence": 0.999998
+        },
+        {
+          "word": " Yes",
+          "start": 87.26,
+          "end": 87.33,
+          "confidence": 0.97789
+        },
+        {
+          "word": ",",
+          "start": 87.4,
+          "end": 87.55,
+          "confidence": 0.787331
+        },
+        {
+          "word": " absolutely",
+          "start": 87.55,
+          "end": 88.65,
+          "confidence": 0.996493
+        },
+        {
+          "word": ".",
+          "start": 88.65,
+          "end": 89.0,
+          "confidence": 0.809741
+        },
+        {
+          "word": " Fix",
+          "start": 89.0,
+          "end": 89.12,
+          "confidence": 0.628374
+        },
+        {
+          "word": " the",
+          "start": 89.12,
+          "end": 89.23,
+          "confidence": 0.992886
+        },
+        {
+          "word": " wax",
+          "start": 89.24,
+          "end": 89.36,
+          "confidence": 0.984453
+        },
+        {
+          "word": " on",
+          "start": 89.36,
+          "end": 89.44,
+          "confidence": 0.995875
+        },
+        {
+          "word": " my",
+          "start": 89.44,
+          "end": 89.52,
+          "confidence": 0.935292
+        },
+        {
+          "word": " new",
+          "start": 89.52,
+          "end": 89.64,
+          "confidence": 0.68385
+        },
+        {
+          "word": " board",
+          "start": 89.64,
+          "end": 89.84,
+          "confidence": 0.994543
+        },
+        {
+          "word": ".",
+          "start": 89.84,
+          "end": 90.0,
+          "confidence": 0.983847
+        },
+        {
+          "word": "[_TT_150]",
+          "start": 90.0,
+          "end": 90.0,
+          "confidence": 0.542959
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 95.0,
+      "end": 98.0,
+      "text": "She thinks Chad is the great man behind her.",
+      "words": [
+        {
+          "word": " She",
+          "start": 95.0,
+          "end": 95.0,
+          "confidence": 0.995459
+        },
+        {
+          "word": " thinks",
+          "start": 95.0,
+          "end": 95.0,
+          "confidence": 0.996343
+        },
+        {
+          "word": " Chad",
+          "start": 95.0,
+          "end": 95.0,
+          "confidence": 0.992173
+        },
+        {
+          "word": " is",
+          "start": 95.0,
+          "end": 95.0,
+          "confidence": 0.994275
+        },
+        {
+          "word": " the",
+          "start": 95.0,
+          "end": 95.0,
+          "confidence": 0.993978
+        },
+        {
+          "word": " great",
+          "start": 95.0,
+          "end": 95.0,
+          "confidence": 0.989849
+        },
+        {
+          "word": " man",
+          "start": 95.26,
+          "end": 95.46,
+          "confidence": 0.99751
+        },
+        {
+          "word": " behind",
+          "start": 95.46,
+          "end": 96.72,
+          "confidence": 0.998765
+        },
+        {
+          "word": " her",
+          "start": 96.72,
+          "end": 97.35,
+          "confidence": 0.992053
+        },
+        {
+          "word": ".",
+          "start": 97.35,
+          "end": 98.0,
+          "confidence": 0.85907
+        },
+        {
+          "word": "[_TT_550]",
+          "start": 98.0,
+          "end": 98.0,
+          "confidence": 0.44762
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 98.0,
+      "end": 100.0,
+      "text": "One more day, and she can have it.",
+      "words": [
+        {
+          "word": " One",
+          "start": 98.2,
+          "end": 98.2,
+          "confidence": 0.989257
+        },
+        {
+          "word": " more",
+          "start": 98.26,
+          "end": 98.46,
+          "confidence": 0.999622
+        },
+        {
+          "word": " day",
+          "start": 98.46,
+          "end": 98.66,
+          "confidence": 0.999577
+        },
+        {
+          "word": ",",
+          "start": 98.66,
+          "end": 98.79,
+          "confidence": 0.68919
+        },
+        {
+          "word": " and",
+          "start": 98.79,
+          "end": 98.99,
+          "confidence": 0.98325
+        },
+        {
+          "word": " she",
+          "start": 98.99,
+          "end": 99.19,
+          "confidence": 0.996538
+        },
+        {
+          "word": " can",
+          "start": 99.19,
+          "end": 99.39,
+          "confidence": 0.999041
+        },
+        {
+          "word": " have",
+          "start": 99.39,
+          "end": 99.64,
+          "confidence": 0.998801
+        },
+        {
+          "word": " it",
+          "start": 99.64,
+          "end": 99.78,
+          "confidence": 0.522729
+        },
+        {
+          "word": ".",
+          "start": 99.78,
+          "end": 100.0,
+          "confidence": 0.993405
+        },
+        {
+          "word": "[_TT_650]",
+          "start": 100.0,
+          "end": 100.0,
+          "confidence": 0.67216
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 102.458,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/surf/ep11/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 14.533
+      }
+    ],
+    "elapsed_s": 14.533
+  },
+  "source": {
+    "episode": 11,
+    "path": "/Users/pengman/Movies/Surf God's Revenge/Surf God's Revenge-0011.mp4",
+    "duration": 102.458333,
+    "size": 39738782,
+    "mtime_ns": 1793862637733183583
+  }
+}

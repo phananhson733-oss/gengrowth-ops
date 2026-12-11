@@ -1,0 +1,1131 @@
+{
+  "text": "You are very brave to do this, Alister. I will make sure you have the finest clothes from my palace and you can travel home in my private carriage. Majesty, I do have one request. Name it, and it is yours. I wish that my identity stays a secret, that no one outside of the people in this room will know what I have volunteered to do. I promise no one will know. Let no one here ever speak Alister's name or mention what he promised to do today, so long as Alister is alive. This is my command, under penalty of death. (dramatic music) Three days, and three days I will be gone. (dramatic music)",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.44,
+      "text": "You are very brave to do this, Alister.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.931079
+        },
+        {
+          "word": " You",
+          "start": 0.0,
+          "end": 0.18,
+          "confidence": 0.861387
+        },
+        {
+          "word": " are",
+          "start": 0.19,
+          "end": 0.36,
+          "confidence": 0.937308
+        },
+        {
+          "word": " very",
+          "start": 0.36,
+          "end": 0.61,
+          "confidence": 0.974247
+        },
+        {
+          "word": " brave",
+          "start": 0.61,
+          "end": 0.92,
+          "confidence": 0.99926
+        },
+        {
+          "word": " to",
+          "start": 0.92,
+          "end": 1.04,
+          "confidence": 0.996155
+        },
+        {
+          "word": " do",
+          "start": 1.04,
+          "end": 1.1,
+          "confidence": 0.992812
+        },
+        {
+          "word": " this",
+          "start": 1.19,
+          "end": 1.41,
+          "confidence": 0.997025
+        },
+        {
+          "word": ",",
+          "start": 1.41,
+          "end": 1.53,
+          "confidence": 0.902518
+        },
+        {
+          "word": " Al",
+          "start": 1.53,
+          "end": 1.64,
+          "confidence": 0.750276
+        },
+        {
+          "word": "ister",
+          "start": 1.64,
+          "end": 2.0,
+          "confidence": 0.198171
+        },
+        {
+          "word": ".",
+          "start": 2.0,
+          "end": 2.44,
+          "confidence": 0.947429
+        },
+        {
+          "word": "[_TT_122]",
+          "start": 2.44,
+          "end": 2.44,
+          "confidence": 0.0335244
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 2.44,
+      "end": 4.92,
+      "text": "I will make sure you have the finest clothes from my palace",
+      "words": [
+        {
+          "word": " I",
+          "start": 2.44,
+          "end": 2.48,
+          "confidence": 0.992526
+        },
+        {
+          "word": " will",
+          "start": 2.48,
+          "end": 2.65,
+          "confidence": 0.988565
+        },
+        {
+          "word": " make",
+          "start": 2.67,
+          "end": 2.84,
+          "confidence": 0.998195
+        },
+        {
+          "word": " sure",
+          "start": 2.84,
+          "end": 3.02,
+          "confidence": 0.996974
+        },
+        {
+          "word": " you",
+          "start": 3.02,
+          "end": 3.16,
+          "confidence": 0.979199
+        },
+        {
+          "word": " have",
+          "start": 3.16,
+          "end": 3.34,
+          "confidence": 0.996592
+        },
+        {
+          "word": " the",
+          "start": 3.34,
+          "end": 3.48,
+          "confidence": 0.992104
+        },
+        {
+          "word": " finest",
+          "start": 3.48,
+          "end": 3.75,
+          "confidence": 0.996958
+        },
+        {
+          "word": " clothes",
+          "start": 3.75,
+          "end": 4.11,
+          "confidence": 0.994487
+        },
+        {
+          "word": " from",
+          "start": 4.11,
+          "end": 4.38,
+          "confidence": 0.921779
+        },
+        {
+          "word": " my",
+          "start": 4.38,
+          "end": 4.51,
+          "confidence": 0.991847
+        },
+        {
+          "word": " palace",
+          "start": 4.51,
+          "end": 4.92,
+          "confidence": 0.972261
+        },
+        {
+          "word": "[_TT_246]",
+          "start": 4.92,
+          "end": 4.92,
+          "confidence": 0.0378742
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.92,
+      "end": 7.52,
+      "text": "and you can travel home in my private carriage.",
+      "words": [
+        {
+          "word": " and",
+          "start": 4.92,
+          "end": 5.11,
+          "confidence": 0.981478
+        },
+        {
+          "word": " you",
+          "start": 5.11,
+          "end": 5.3,
+          "confidence": 0.994228
+        },
+        {
+          "word": " can",
+          "start": 5.3,
+          "end": 5.49,
+          "confidence": 0.996126
+        },
+        {
+          "word": " travel",
+          "start": 5.49,
+          "end": 5.87,
+          "confidence": 0.998342
+        },
+        {
+          "word": " home",
+          "start": 5.87,
+          "end": 6.11,
+          "confidence": 0.99942
+        },
+        {
+          "word": " in",
+          "start": 6.11,
+          "end": 6.24,
+          "confidence": 0.993216
+        },
+        {
+          "word": " my",
+          "start": 6.24,
+          "end": 6.34,
+          "confidence": 0.998986
+        },
+        {
+          "word": " private",
+          "start": 6.36,
+          "end": 6.8,
+          "confidence": 0.999275
+        },
+        {
+          "word": " carriage",
+          "start": 6.8,
+          "end": 7.3,
+          "confidence": 0.985447
+        },
+        {
+          "word": ".",
+          "start": 7.3,
+          "end": 7.52,
+          "confidence": 0.989321
+        },
+        {
+          "word": "[_TT_376]",
+          "start": 7.52,
+          "end": 7.52,
+          "confidence": 0.0482227
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7.52,
+      "end": 9.44,
+      "text": "Majesty, I do have one request.",
+      "words": [
+        {
+          "word": " Majesty",
+          "start": 7.52,
+          "end": 7.98,
+          "confidence": 0.695287
+        },
+        {
+          "word": ",",
+          "start": 7.98,
+          "end": 8.11,
+          "confidence": 0.97296
+        },
+        {
+          "word": " I",
+          "start": 8.11,
+          "end": 8.17,
+          "confidence": 0.999115
+        },
+        {
+          "word": " do",
+          "start": 8.17,
+          "end": 8.29,
+          "confidence": 0.997822
+        },
+        {
+          "word": " have",
+          "start": 8.33,
+          "end": 8.56,
+          "confidence": 0.999394
+        },
+        {
+          "word": " one",
+          "start": 8.56,
+          "end": 8.75,
+          "confidence": 0.997002
+        },
+        {
+          "word": " request",
+          "start": 8.75,
+          "end": 9.21,
+          "confidence": 0.999306
+        },
+        {
+          "word": ".",
+          "start": 9.21,
+          "end": 9.44,
+          "confidence": 0.973372
+        },
+        {
+          "word": "[_TT_472]",
+          "start": 9.44,
+          "end": 9.44,
+          "confidence": 0.205655
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 9.44,
+      "end": 11.0,
+      "text": "Name it, and it is yours.",
+      "words": [
+        {
+          "word": " Name",
+          "start": 9.44,
+          "end": 9.7,
+          "confidence": 0.956003
+        },
+        {
+          "word": " it",
+          "start": 9.74,
+          "end": 9.84,
+          "confidence": 0.998083
+        },
+        {
+          "word": ",",
+          "start": 9.84,
+          "end": 9.96,
+          "confidence": 0.595031
+        },
+        {
+          "word": " and",
+          "start": 9.97,
+          "end": 10.17,
+          "confidence": 0.99902
+        },
+        {
+          "word": " it",
+          "start": 10.17,
+          "end": 10.3,
+          "confidence": 0.999104
+        },
+        {
+          "word": " is",
+          "start": 10.3,
+          "end": 10.43,
+          "confidence": 0.995349
+        },
+        {
+          "word": " yours",
+          "start": 10.43,
+          "end": 10.76,
+          "confidence": 0.99951
+        },
+        {
+          "word": ".",
+          "start": 10.76,
+          "end": 11.0,
+          "confidence": 0.995475
+        },
+        {
+          "word": "[_TT_550]",
+          "start": 11.0,
+          "end": 11.0,
+          "confidence": 0.132201
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 11.0,
+      "end": 13.36,
+      "text": "I wish that my identity stays a secret,",
+      "words": [
+        {
+          "word": " I",
+          "start": 11.0,
+          "end": 11.07,
+          "confidence": 0.996985
+        },
+        {
+          "word": " wish",
+          "start": 11.07,
+          "end": 11.37,
+          "confidence": 0.999415
+        },
+        {
+          "word": " that",
+          "start": 11.37,
+          "end": 11.67,
+          "confidence": 0.984151
+        },
+        {
+          "word": " my",
+          "start": 11.67,
+          "end": 11.81,
+          "confidence": 0.99898
+        },
+        {
+          "word": " identity",
+          "start": 11.83,
+          "end": 12.42,
+          "confidence": 0.999018
+        },
+        {
+          "word": " stays",
+          "start": 12.42,
+          "end": 12.8,
+          "confidence": 0.99131
+        },
+        {
+          "word": " a",
+          "start": 12.8,
+          "end": 12.87,
+          "confidence": 0.982486
+        },
+        {
+          "word": " secret",
+          "start": 12.87,
+          "end": 13.36,
+          "confidence": 0.998782
+        },
+        {
+          "word": ",",
+          "start": 13.36,
+          "end": 13.36,
+          "confidence": 0.612324
+        },
+        {
+          "word": "[_TT_668]",
+          "start": 13.36,
+          "end": 13.36,
+          "confidence": 0.243969
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 13.36,
+      "end": 15.88,
+      "text": "that no one outside of the people in this room",
+      "words": [
+        {
+          "word": " that",
+          "start": 13.36,
+          "end": 13.62,
+          "confidence": 0.988797
+        },
+        {
+          "word": " no",
+          "start": 13.66,
+          "end": 13.76,
+          "confidence": 0.997609
+        },
+        {
+          "word": " one",
+          "start": 13.76,
+          "end": 13.96,
+          "confidence": 0.942753
+        },
+        {
+          "word": " outside",
+          "start": 13.96,
+          "end": 14.43,
+          "confidence": 0.995883
+        },
+        {
+          "word": " of",
+          "start": 14.43,
+          "end": 14.56,
+          "confidence": 0.987758
+        },
+        {
+          "word": " the",
+          "start": 14.56,
+          "end": 14.76,
+          "confidence": 0.996592
+        },
+        {
+          "word": " people",
+          "start": 14.76,
+          "end": 15.16,
+          "confidence": 0.9983
+        },
+        {
+          "word": " in",
+          "start": 15.16,
+          "end": 15.29,
+          "confidence": 0.998586
+        },
+        {
+          "word": " this",
+          "start": 15.29,
+          "end": 15.56,
+          "confidence": 0.999188
+        },
+        {
+          "word": " room",
+          "start": 15.56,
+          "end": 15.88,
+          "confidence": 0.999752
+        },
+        {
+          "word": "[_TT_794]",
+          "start": 15.88,
+          "end": 15.88,
+          "confidence": 0.132675
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 15.88,
+      "end": 17.56,
+      "text": "will know what I have volunteered to do.",
+      "words": [
+        {
+          "word": " will",
+          "start": 15.88,
+          "end": 16.07,
+          "confidence": 0.999024
+        },
+        {
+          "word": " know",
+          "start": 16.07,
+          "end": 16.26,
+          "confidence": 0.999655
+        },
+        {
+          "word": " what",
+          "start": 16.26,
+          "end": 16.45,
+          "confidence": 0.9995
+        },
+        {
+          "word": " I",
+          "start": 16.45,
+          "end": 16.49,
+          "confidence": 0.998296
+        },
+        {
+          "word": " have",
+          "start": 16.49,
+          "end": 16.65,
+          "confidence": 0.995503
+        },
+        {
+          "word": " volunteered",
+          "start": 16.68,
+          "end": 17.2,
+          "confidence": 0.996303
+        },
+        {
+          "word": " to",
+          "start": 17.2,
+          "end": 17.29,
+          "confidence": 0.99979
+        },
+        {
+          "word": " do",
+          "start": 17.29,
+          "end": 17.38,
+          "confidence": 0.999584
+        },
+        {
+          "word": ".",
+          "start": 17.38,
+          "end": 17.56,
+          "confidence": 0.997343
+        },
+        {
+          "word": "[_TT_878]",
+          "start": 17.56,
+          "end": 17.56,
+          "confidence": 0.199759
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 17.56,
+      "end": 20.2,
+      "text": "I promise no one will know.",
+      "words": [
+        {
+          "word": " I",
+          "start": 17.56,
+          "end": 17.67,
+          "confidence": 0.989704
+        },
+        {
+          "word": " promise",
+          "start": 17.75,
+          "end": 18.43,
+          "confidence": 0.995533
+        },
+        {
+          "word": " no",
+          "start": 18.43,
+          "end": 18.63,
+          "confidence": 0.915192
+        },
+        {
+          "word": " one",
+          "start": 18.66,
+          "end": 18.98,
+          "confidence": 0.987867
+        },
+        {
+          "word": " will",
+          "start": 18.98,
+          "end": 19.41,
+          "confidence": 0.999561
+        },
+        {
+          "word": " know",
+          "start": 19.41,
+          "end": 19.85,
+          "confidence": 0.999152
+        },
+        {
+          "word": ".",
+          "start": 19.86,
+          "end": 20.2,
+          "confidence": 0.984647
+        },
+        {
+          "word": "[_TT_1010]",
+          "start": 20.2,
+          "end": 20.2,
+          "confidence": 0.0720378
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 20.2,
+      "end": 22.64,
+      "text": "Let no one here ever speak Alister's name",
+      "words": [
+        {
+          "word": " Let",
+          "start": 20.2,
+          "end": 20.41,
+          "confidence": 0.98912
+        },
+        {
+          "word": " no",
+          "start": 20.43,
+          "end": 20.55,
+          "confidence": 0.995368
+        },
+        {
+          "word": " one",
+          "start": 20.55,
+          "end": 20.75,
+          "confidence": 0.993633
+        },
+        {
+          "word": " here",
+          "start": 20.76,
+          "end": 21.03,
+          "confidence": 0.985071
+        },
+        {
+          "word": " ever",
+          "start": 21.05,
+          "end": 21.27,
+          "confidence": 0.995152
+        },
+        {
+          "word": " speak",
+          "start": 21.39,
+          "end": 21.67,
+          "confidence": 0.998771
+        },
+        {
+          "word": " Al",
+          "start": 21.67,
+          "end": 21.8,
+          "confidence": 0.986416
+        },
+        {
+          "word": "ister",
+          "start": 21.8,
+          "end": 22.16,
+          "confidence": 0.975546
+        },
+        {
+          "word": "'s",
+          "start": 22.16,
+          "end": 22.3,
+          "confidence": 0.999005
+        },
+        {
+          "word": " name",
+          "start": 22.3,
+          "end": 22.64,
+          "confidence": 0.998631
+        },
+        {
+          "word": "[_TT_1132]",
+          "start": 22.64,
+          "end": 22.64,
+          "confidence": 0.119604
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 22.64,
+      "end": 24.4,
+      "text": "or mention what he promised to do today,",
+      "words": [
+        {
+          "word": " or",
+          "start": 22.64,
+          "end": 22.75,
+          "confidence": 0.998883
+        },
+        {
+          "word": " mention",
+          "start": 22.75,
+          "end": 23.13,
+          "confidence": 0.997769
+        },
+        {
+          "word": " what",
+          "start": 23.13,
+          "end": 23.35,
+          "confidence": 0.999638
+        },
+        {
+          "word": " he",
+          "start": 23.35,
+          "end": 23.41,
+          "confidence": 0.991665
+        },
+        {
+          "word": " promised",
+          "start": 23.47,
+          "end": 23.87,
+          "confidence": 0.997756
+        },
+        {
+          "word": " to",
+          "start": 23.89,
+          "end": 24.0,
+          "confidence": 0.998401
+        },
+        {
+          "word": " do",
+          "start": 24.0,
+          "end": 24.1,
+          "confidence": 0.999192
+        },
+        {
+          "word": " today",
+          "start": 24.1,
+          "end": 24.4,
+          "confidence": 0.996404
+        },
+        {
+          "word": ",",
+          "start": 24.4,
+          "end": 24.4,
+          "confidence": 0.452326
+        },
+        {
+          "word": "[_TT_1220]",
+          "start": 24.4,
+          "end": 24.4,
+          "confidence": 0.307192
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 24.4,
+      "end": 26.36,
+      "text": "so long as Alister is alive.",
+      "words": [
+        {
+          "word": " so",
+          "start": 24.4,
+          "end": 24.55,
+          "confidence": 0.997316
+        },
+        {
+          "word": " long",
+          "start": 24.55,
+          "end": 24.86,
+          "confidence": 0.999043
+        },
+        {
+          "word": " as",
+          "start": 24.86,
+          "end": 25.01,
+          "confidence": 0.99631
+        },
+        {
+          "word": " Al",
+          "start": 25.01,
+          "end": 25.16,
+          "confidence": 0.993132
+        },
+        {
+          "word": "ister",
+          "start": 25.16,
+          "end": 25.47,
+          "confidence": 0.955817
+        },
+        {
+          "word": " is",
+          "start": 25.59,
+          "end": 25.7,
+          "confidence": 0.998955
+        },
+        {
+          "word": " alive",
+          "start": 25.7,
+          "end": 26.09,
+          "confidence": 0.99935
+        },
+        {
+          "word": ".",
+          "start": 26.09,
+          "end": 26.36,
+          "confidence": 0.992631
+        },
+        {
+          "word": "[_TT_1318]",
+          "start": 26.36,
+          "end": 26.36,
+          "confidence": 0.364747
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 26.36,
+      "end": 29.96,
+      "text": "This is my command, under penalty of death.",
+      "words": [
+        {
+          "word": " This",
+          "start": 26.36,
+          "end": 26.67,
+          "confidence": 0.879018
+        },
+        {
+          "word": " is",
+          "start": 26.68,
+          "end": 26.82,
+          "confidence": 0.998795
+        },
+        {
+          "word": " my",
+          "start": 26.82,
+          "end": 26.97,
+          "confidence": 0.998803
+        },
+        {
+          "word": " command",
+          "start": 26.97,
+          "end": 27.43,
+          "confidence": 0.998904
+        },
+        {
+          "word": ",",
+          "start": 27.55,
+          "end": 27.68,
+          "confidence": 0.345332
+        },
+        {
+          "word": " under",
+          "start": 27.68,
+          "end": 28.19,
+          "confidence": 0.715363
+        },
+        {
+          "word": " penalty",
+          "start": 28.19,
+          "end": 28.91,
+          "confidence": 0.983165
+        },
+        {
+          "word": " of",
+          "start": 28.92,
+          "end": 29.11,
+          "confidence": 0.999596
+        },
+        {
+          "word": " death",
+          "start": 29.11,
+          "end": 29.62,
+          "confidence": 0.998546
+        },
+        {
+          "word": ".",
+          "start": 29.62,
+          "end": 29.96,
+          "confidence": 0.92375
+        },
+        {
+          "word": "[_TT_1498]",
+          "start": 29.96,
+          "end": 29.96,
+          "confidence": 0.0686875
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 29.96,
+      "end": 32.7,
+      "text": "(dramatic music)",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 29.96,
+          "end": 29.96,
+          "confidence": 0.999983
+        },
+        {
+          "word": " (",
+          "start": 29.96,
+          "end": 30.14,
+          "confidence": 0.313248
+        },
+        {
+          "word": "d",
+          "start": 30.15,
+          "end": 30.32,
+          "confidence": 0.0541396
+        },
+        {
+          "word": "ram",
+          "start": 30.32,
+          "end": 30.86,
+          "confidence": 0.97296
+        },
+        {
+          "word": "atic",
+          "start": 30.86,
+          "end": 31.56,
+          "confidence": 0.999167
+        },
+        {
+          "word": " music",
+          "start": 31.56,
+          "end": 32.49,
+          "confidence": 0.868175
+        },
+        {
+          "word": ")",
+          "start": 32.52,
+          "end": 32.7,
+          "confidence": 0.980119
+        },
+        {
+          "word": "[_TT_137]",
+          "start": 32.7,
+          "end": 32.7,
+          "confidence": 0.180858
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 38.76,
+      "end": 42.2,
+      "text": "Three days, and three days I will be gone.",
+      "words": [
+        {
+          "word": " Three",
+          "start": 38.76,
+          "end": 38.76,
+          "confidence": 0.884518
+        },
+        {
+          "word": " days",
+          "start": 38.95,
+          "end": 40.12,
+          "confidence": 0.999636
+        },
+        {
+          "word": ",",
+          "start": 40.12,
+          "end": 40.26,
+          "confidence": 0.347478
+        },
+        {
+          "word": " and",
+          "start": 40.26,
+          "end": 40.48,
+          "confidence": 0.536184
+        },
+        {
+          "word": " three",
+          "start": 40.48,
+          "end": 40.85,
+          "confidence": 0.995167
+        },
+        {
+          "word": " days",
+          "start": 40.85,
+          "end": 41.14,
+          "confidence": 0.999777
+        },
+        {
+          "word": " I",
+          "start": 41.14,
+          "end": 41.21,
+          "confidence": 0.835544
+        },
+        {
+          "word": " will",
+          "start": 41.22,
+          "end": 41.5,
+          "confidence": 0.927515
+        },
+        {
+          "word": " be",
+          "start": 41.5,
+          "end": 41.64,
+          "confidence": 0.99865
+        },
+        {
+          "word": " gone",
+          "start": 41.64,
+          "end": 41.93,
+          "confidence": 0.999662
+        },
+        {
+          "word": ".",
+          "start": 41.93,
+          "end": 42.2,
+          "confidence": 0.994755
+        },
+        {
+          "word": "[_TT_612]",
+          "start": 42.2,
+          "end": 42.2,
+          "confidence": 0.0321716
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 42.2,
+      "end": 44.96,
+      "text": "(dramatic music)",
+      "words": [
+        {
+          "word": " (",
+          "start": 42.2,
+          "end": 42.38,
+          "confidence": 0.997042
+        },
+        {
+          "word": "d",
+          "start": 42.39,
+          "end": 42.56,
+          "confidence": 0.366294
+        },
+        {
+          "word": "ram",
+          "start": 42.56,
+          "end": 43.11,
+          "confidence": 0.996976
+        },
+        {
+          "word": "atic",
+          "start": 43.11,
+          "end": 43.82,
+          "confidence": 0.999819
+        },
+        {
+          "word": " music",
+          "start": 43.83,
+          "end": 44.76,
+          "confidence": 0.981997
+        },
+        {
+          "word": ")",
+          "start": 44.76,
+          "end": 44.96,
+          "confidence": 0.988023
+        },
+        {
+          "word": "[_TT_750]",
+          "start": 44.96,
+          "end": 44.96,
+          "confidence": 0.305712
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 47.808,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/brother/ep02/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 5.818
+      }
+    ],
+    "elapsed_s": 5.818
+  },
+  "source": {
+    "episode": 2,
+    "path": "/Users/pengman/Movies/Their Brother the Dragon Sacrifice/Their Brother the Dragon Sacrifice-0002.mp4",
+    "duration": 47.808005,
+    "size": 18173788,
+    "mtime_ns": 1793862759417358666
+  }
+}

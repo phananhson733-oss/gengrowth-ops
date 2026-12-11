@@ -1,0 +1,49 @@
+0000.00-0002.00 Who reported a crime?
+0002.00-0004.00 You actually called the police?
+0004.00-0006.00 Did you think I was joking?
+0006.00-0007.00 How could you do this to me?
+0007.00-0009.00 Honey, what's wrong with you?
+0009.00-0011.00 Why call the police over such minor issues?
+0011.00-0013.00 Officer, this is just a misunderstanding.
+0013.00-0015.00 Nobody here reported anything.
+0015.00-0017.00 It's just a family matter.
+0017.00-0019.00 Exactly.
+0019.00-0021.00 Officer, I'm the one who reported it.
+0021.00-0023.00 Please briefly state your case.
+0023.00-0025.00 She took valuable items worth two million dollars
+0025.00-0027.00 and refused to return them.
+0027.00-0028.00 Come with us, please.
+0028.00-0030.00 No, we're family.
+0030.00-0031.00 Selena is his daughter.
+0031.00-0034.00 He wouldn't actually call the police on his own daughter, right?
+0034.00-0035.00 The law is the law.
+0035.00-0037.00 Since someone reported a crime, we must investigate.
+0037.00-0041.00 Whether they are related or not is irrelevant unless he chooses to drop the charges.
+0041.00-0043.00 Honey, drop the charges now.
+0043.00-0045.00 Do you want to see Selena arrested?
+0045.00-0048.00 Ryan, you've already made Selena your heiress.
+0048.00-0050.00 Why fuss over a mere two million dollars?
+0050.00-0051.00 Exactly.
+0051.00-0053.00 It's not yet the time to settle with Selena.
+0053.00-0055.00 I must wait till tomorrow.
+0055.00-0057.00 Business is business.
+0057.00-0060.00 Return everything right now.
+0060.00-0063.00 Selena, go get the things.
+0063.00-0065.00 I will take you shopping tomorrow.
+0065.00-0067.00 Whatever you want, I will buy it for you.
+0067.00-0068.00 All right?
+0068.00-0069.00 Go.
+0069.00-0072.00 Do it in one minute or you'll spend the night at the police station.
+0079.00-0080.00 Happy now?
+0080.00-0083.00 Officer, she has returned everything.
+0083.00-0085.00 I'll not pursue this further.
+0085.00-0086.00 Thank you for your trouble.
+0086.00-0087.00 All right.
+0087.00-0089.00 Contact us if needed.
+0089.00-0091.00 Thank you, officer.
+0091.00-0094.00 Liz, take these things to read his room.
+0094.00-0096.00 Yes, Mr. Wall.
+0096.00-0100.00 Liz, who told you to let the policeman's in?
+0100.00-0102.00 I told Liz to do it.
+0102.00-0105.00 How could you treat Selena like this?
+0105.00-0106.00 Selena!

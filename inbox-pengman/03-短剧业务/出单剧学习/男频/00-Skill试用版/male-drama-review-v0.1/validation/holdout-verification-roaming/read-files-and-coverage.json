@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-05",
+  "method": "male-drama-review 0.1.0",
+  "read_inputs": [
+    "/Users/pengman/.codex/skills/male-drama-review/SKILL.md",
+    "/Users/pengman/.codex/skills/male-drama-review/references/evaluation.md",
+    "/Users/pengman/.codex/skills/male-drama-review/references/evidence.md",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-input/packet.json",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-input/ep02/transcript.txt",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-input/ep02/transcript.json",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-input/ep02/visual-sheet.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-input/ep03/transcript.txt",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-input/ep03/transcript.json",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-input/ep03/visual-sheet.jpg",
+    "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0002.mp4",
+    "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0003.mp4"
+  ],
+  "viewed_generated_images": [
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_cards_73-82_2fps_01.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_husband_30-43_2fps_01.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_husband_30-43_2fps_02.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_sheet_01.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_sheet_02.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_sheet_03.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_tail_86.399.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_cards_06.5-16.5_2fps_01.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_cards_06.5-16.5_2fps_02.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_contact_78-88_2fps_01.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_contact_78-88_2fps_02.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_order_122-128_2fps_01.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_sheet_01.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_sheet_02.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_sheet_03.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_sheet_04.jpg",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_tail_130.111.jpg"
+  ],
+  "manual_audio_seconds": 0,
+  "continuous_av_seconds": 0,
+  "scope": "episodes 2 and 3 only; transcript plus still frames; no business data",
+  "output": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-output.md"
+}

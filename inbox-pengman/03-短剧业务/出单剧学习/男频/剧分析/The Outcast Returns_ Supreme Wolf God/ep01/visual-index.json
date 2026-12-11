@@ -1,0 +1,19 @@
+{
+  "source": {
+    "episode": 1,
+    "path": "/Users/pengman/Movies/The Outcast Returns_ Supreme Wolf God/The Outcast Returns_ Supreme Wolf God-0001.mp4",
+    "duration": 241.429002,
+    "size": 93007605,
+    "mtime_ns": 1793863379128910499
+  },
+  "sample_times_seconds": [
+    0.0,
+    43.416666666666664,
+    91.70833333333333,
+    140.0,
+    188.29166666666666,
+    236.58333333333334
+  ],
+  "image": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/outcast/ep01/visual-strip.jpg",
+  "purpose": "six representative frames; not continuous viewing"
+}

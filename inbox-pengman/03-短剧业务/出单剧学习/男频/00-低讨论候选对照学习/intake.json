@@ -1,0 +1,766 @@
+[
+  {
+    "slug": "brother_won",
+    "title": "My Brother Thought He Won",
+    "episodes": [
+      {
+        "episode": 1,
+        "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0001.mp4",
+        "size": 62552190,
+        "mtime_ns": 1793876128902930666,
+        "duration": 164.309002,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 2,
+        "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0002.mp4",
+        "size": 46700467,
+        "mtime_ns": 1793876123474237874,
+        "duration": 121.515011,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 3,
+        "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0003.mp4",
+        "size": 41433662,
+        "mtime_ns": 1793876122585438791,
+        "duration": 108.309002,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 4,
+        "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0004.mp4",
+        "size": 37179260,
+        "mtime_ns": 1793876137756956833,
+        "duration": 94.208333,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 5,
+        "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0005.mp4",
+        "size": 40897147,
+        "mtime_ns": 1793876139906144041,
+        "duration": 105.471995,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 6,
+        "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0006.mp4",
+        "size": 50263347,
+        "mtime_ns": 1793876148120306708,
+        "duration": 131.083333,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 7,
+        "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0007.mp4",
+        "size": 48688179,
+        "mtime_ns": 1793876160275498583,
+        "duration": 123.208333,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 8,
+        "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0008.mp4",
+        "size": 40358362,
+        "mtime_ns": 1793876158121101374,
+        "duration": 102.677007,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      }
+    ],
+    "available_episode_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "series_completeness": "unknown"
+  },
+  {
+    "slug": "keeper",
+    "title": "Weak in Sight Keeper in Secret",
+    "episodes": [
+      {
+        "episode": 1,
+        "path": "/Users/pengman/Movies/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret-0001.mp4",
+        "size": 94342474,
+        "mtime_ns": 1793876076017383583,
+        "duration": 252.083333,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 2,
+        "path": "/Users/pengman/Movies/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret-0002.mp4",
+        "size": 45139905,
+        "mtime_ns": 1793876045501266166,
+        "duration": 116.500998,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 3,
+        "path": "/Users/pengman/Movies/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret-0003.mp4",
+        "size": 50650241,
+        "mtime_ns": 1793876048693371124,
+        "duration": 133.291667,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 4,
+        "path": "/Users/pengman/Movies/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret-0004.mp4",
+        "size": 43698710,
+        "mtime_ns": 1793876074707248083,
+        "duration": 112.511995,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 5,
+        "path": "/Users/pengman/Movies/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret-0005.mp4",
+        "size": 44760890,
+        "mtime_ns": 1793876078048440541,
+        "duration": 119.25,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      }
+    ],
+    "available_episode_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "series_completeness": "unknown"
+  },
+  {
+    "slug": "four_seas",
+    "title": "King of the Four Seas_ Legend Reborn",
+    "episodes": [
+      {
+        "episode": 1,
+        "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0001.mp4",
+        "size": 31172485,
+        "mtime_ns": 1793875163234364999,
+        "duration": 83.0,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 2,
+        "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0002.mp4",
+        "size": 26241206,
+        "mtime_ns": 1793875158007767583,
+        "duration": 70.75,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 3,
+        "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0003.mp4",
+        "size": 38361819,
+        "mtime_ns": 1793875172356619333,
+        "duration": 101.708333,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 4,
+        "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0004.mp4",
+        "size": 28397684,
+        "mtime_ns": 1793875185044710249,
+        "duration": 76.666667,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 5,
+        "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0005.mp4",
+        "size": 27752607,
+        "mtime_ns": 1793875189869092041,
+        "duration": 73.75,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 6,
+        "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0006.mp4",
+        "size": 34442453,
+        "mtime_ns": 1793875200305606958,
+        "duration": 90.375,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 7,
+        "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0007.mp4",
+        "size": 30241252,
+        "mtime_ns": 1793875206746877916,
+        "duration": 83.041667,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 8,
+        "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0008.mp4",
+        "size": 26025336,
+        "mtime_ns": 1793875207530458916,
+        "duration": 68.5,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 9,
+        "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0009.mp4",
+        "size": 26241692,
+        "mtime_ns": 1793875217526971916,
+        "duration": 70.708333,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 10,
+        "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0010.mp4",
+        "size": 22079581,
+        "mtime_ns": 1793875222946311708,
+        "duration": 59.083333,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      }
+    ],
+    "available_episode_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "series_completeness": "unknown"
+  },
+  {
+    "slug": "priest",
+    "title": "The Cursed Holy Priest",
+    "episodes": [
+      {
+        "episode": 1,
+        "path": "/Users/pengman/Movies/The Cursed Holy Priest/The Cursed Holy Priest-0001.mp4",
+        "size": 45844106,
+        "mtime_ns": 1793875093500221583,
+        "duration": 122.111995,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 2,
+        "path": "/Users/pengman/Movies/The Cursed Holy Priest/The Cursed Holy Priest-0002.mp4",
+        "size": 47211277,
+        "mtime_ns": 1793875095568780416,
+        "duration": 125.972993,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 3,
+        "path": "/Users/pengman/Movies/The Cursed Holy Priest/The Cursed Holy Priest-0003.mp4",
+        "size": 31247110,
+        "mtime_ns": 1793875085918499583,
+        "duration": 81.083333,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 4,
+        "path": "/Users/pengman/Movies/The Cursed Holy Priest/The Cursed Holy Priest-0004.mp4",
+        "size": 34693262,
+        "mtime_ns": 1793875110122593333,
+        "duration": 93.739002,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      },
+      {
+        "episode": 5,
+        "path": "/Users/pengman/Movies/The Cursed Holy Priest/The Cursed Holy Priest-0005.mp4",
+        "size": 31624605,
+        "mtime_ns": 1793875114982271999,
+        "duration": 85.909002,
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "24/1"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ]
+      }
+    ],
+    "available_episode_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "series_completeness": "unknown"
+  }
+]

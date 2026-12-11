@@ -1,0 +1,134 @@
+
+===== EPISODE 1 duration 252.083s =====
+0000.00-0013.18 [gunshots]
+0013.18-0016.08 Run! There's something on the street! Go!
+0016.08-0020.38 [screaming]
+0020.38-0023.48 Is he out of his mind? He's still walking forwards!
+0023.48-0038.82 [screaming]
+0038.82-0043.22 He got it! He took the thing down! Oh, thank God! We're okay!
+0043.22-0050.66 [screaming]
+0050.66-0053.76 No, no, it's getting bigger!
+0053.76-0057.76 [screaming]
+0057.76-0085.28 [screaming]
+0085.28-0090.90 Repeat, the Silver Guardian has appeared in the downtown district.
+0090.90-0104.18 [screaming]
+0104.18-0107.42 Miller resources confirm the entity is actively engaging hostile forces.
+0107.42-0111.02 Stay indoors, await further instructions.
+0111.02-0114.62 He's real! I thought he was just a legend!
+0114.62-0122.02 The Veil Keeper is actually real. It's him, the Veil Keeper.
+0122.02-0128.22 Silver Guardian, Silver Guardian, Silver Guardian!
+0128.22-0132.22 [music]
+0132.22-0136.84 In the past three months, rift expansion has accelerated.
+0136.84-0139.42 Someone is sabotaging it from within!
+0139.42-0142.22 If that barrier collapses entirely...
+0142.22-0147.50 [coughing]
+0147.50-0149.74 Who are you?
+0149.74-0155.34 Sorry Elder Holt. I didn't mean to interrupt.
+0155.34-0162.74 My apologies Elder Holten. Lucas has been frail, only worsened after Arthur passed.
+0162.74-0167.18 He insisted on attending today. I should have known better.
+0167.18-0178.30 Arthur was the strongest wielder of his generation, a shame his son inherited nothing.
+0178.30-0193.98 Take him out, let him rest.
+0193.98-0202.30 In years as your second Arthur, I'm done. I trusted you.
+0202.30-0212.78 Your seat's in good hands. Rest easy.
+0212.78-0218.82 Father, is he dead? Scared. No. What about Lucas?
+0218.82-0222.46 The old foxes in the Parliament will surely become suspicious. Let's keep him alive for
+0222.46-0231.10 now. He is nothing but a coughing wreck, incapable of causing any trouble.
+0231.10-0236.54 Grayson, I won't give you the mercy of a quick end. I'll climb to the top and strip
+0236.54-0253.10 away everything you stole, piece by piece.
+
+===== EPISODE 2 duration 116.501s =====
+0000.00-0005.00 Elder. Rift cleave energy signature. It's already inside the city walls.
+0005.00-0006.00 What?
+0010.00-0012.00 Kaya. Get down there. Now.
+0013.00-0014.00 On it.
+0030.00-0037.00 Get back!
+0040.00-0042.00 Get back!
+0046.00-0052.00 A worm from this dirt sphere. Dares stand in my way.
+0055.00-0059.00 A-Class. Good. I needed something to test this blade on.
+0061.00-0064.00 Arrogant creature.
+0078.00-0082.00 It's over little insect. Time to feed.
+0090.00-0095.00 Arrogant creature.
+0113.00-0116.00 There's a high tier out there.
+
+===== EPISODE 3 duration 133.292s =====
+0000.00-0005.16 What happened to you?
+0005.16-0008.34 Rift entity, subway, it almost had me.
+0008.34-0009.94 What?
+0009.94-0011.18 Someone pulled me out of it.
+0011.18-0013.76 In this city, someone stronger than you.
+0013.76-0016.10 Not just stronger, the energy signature.
+0016.10-0018.18 It felt like the power that raised the veil.
+0018.18-0019.46 That's impossible.
+0019.46-0022.42 The veil guardian vanished after the last war.
+0022.42-0024.74 I caught a silhouette.
+0024.74-0028.94 But the build, young, definitely young.
+0028.94-0030.58 You're telling me someone that powerful
+0030.58-0034.22 has been hiding among the heirs this entire time?
+0034.22-0036.26 Send the order.
+0036.26-0041.98 Tomorrow's convergence trial, mandatory for every air of blood.
+0041.98-0043.06 No exceptions.
+0056.58-0058.78 Lucas, you sound worse tonight.
+0058.78-0061.50 I brought you medicine myself.
+0061.50-0065.46 That's kind of you, always looking out for me.
+0065.46-0066.42 There's news.
+0066.42-0069.30 Executive Valette announced a convergence trial tomorrow.
+0069.30-0071.18 Compulsatory for all direct heirs.
+0071.18-0073.42 Why are you even telling him, Father?
+0073.42-0075.78 He can barely sit up, let alone fight.
+0075.78-0077.18 You really think high of me.
+0077.18-0079.18 Lucas, if you truly can't face it,
+0079.18-0080.94 I'll take it to the elder himself.
+0080.94-0082.42 No, I'll go.
+0082.42-0083.30 Are you certain?
+0083.30-0085.06 In your condition.
+0085.06-0088.02 Defying the council would cost me more.
+0088.02-0090.74 More than losing a match.
+0090.74-0092.94 Either way, I'm a joke.
+0092.94-0097.22 Might as well show my face and get it over with.
+0097.22-0101.98 Tomorrow, Adrienne will stay close.
+0101.98-0102.86 Keep an eye on you.
+0108.46-0111.74 You actually want that dead weight in the arena?
+0111.74-0116.46 I want to know whether Arthur's boy is truly rotting
+0116.46-0121.94 from the inside or hiding something behind that cough.
+0121.94-0124.54 Tomorrow, don't hold back.
+0124.54-0127.02 I want him humiliated publicly.
+0127.02-0128.10 Relax, Father.
+0128.10-0132.18 I'll have him crawling off that stage on his knees.
+
+===== EPISODE 4 duration 112.512s =====
+0000.00-0004.78 Listen well.
+0004.78-0007.10 Spatial rifts are widening by the day.
+0007.10-0009.42 This tournament serves one purpose.
+0009.42-0013.66 To identify a successor worthy of humanity's defense.
+0013.66-0018.56 The victor claims the radiant signet and succeeds me as head of the council.
+0018.56-0023.70 Full executive authority.
+0023.70-0031.28 The ring. The seat. All mine.
+0031.28-0037.52 Full council authority on the table. Good day to show up.
+0037.52-0042.30 Hold on. Isn't that Arthur Shelby's sickly kid? What's he doing here?
+0042.30-0050.14 You sure he's not lost? The pharmacy's three blocks that way.
+0050.14-0066.02 The brackets go up. Pray you don't draw me.
+0066.02-0088.38 That is on schedule. Every piece in position.
+0088.38-0110.68 The convergence trials. First round. Lucas Shelby versus Damien.
+
+===== EPISODE 5 duration 119.250s =====
+0000.00-0007.00 Sickly weakling, I suggest you walk off yourself, save yourself the trouble of crawling after I'm done with you.
+0007.00-0010.50 So much talking, I waste a lot of energy.
+0010.50-0013.00 Looking for death?
+0018.00-0021.00 All that fuss, and this is all you've got.
+0021.00-0024.00 Is that all you can do? Hide!
+0024.00-0028.00 I'm standing right here, and you still can't hit me.
+0030.00-0033.00 No!
+0033.00-0035.00 No!
+0051.00-0053.00 Interesting.
+0059.00-0062.00 That footwork.
+0062.00-0065.00 Was it him on the train?
+0070.00-0073.00 Victor! Luca's shovel.
+0073.00-0076.00 Did he just use basic hand to hand?
+0076.00-0081.00 A sickly weakling, using combat techniques, defeated demerian of the lightning plan.
+0081.00-0084.00 Thanks for going easy on this.
+0090.00-0095.00 Next match, Luca Sevely vs Adrian Walker.
+0095.00-0100.00 Pathetic. One lucky win off a cheap shot, and he's strutting like he owns the ring.
+0100.00-0103.00 Go. You know what to do.
+0110.00-0115.00 You think beating Damien makes you something? You're nothing.
+0115.00-0118.00 There you are. I've been waiting.
+0119.00-0121.58 (gentle music)

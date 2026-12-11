@@ -1,0 +1,170 @@
+[
+  {
+    "episode": 2,
+    "source": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0002.mp4",
+    "start_s": 30,
+    "duration_s": 13,
+    "fps": 2,
+    "label_note": "sheet labels start at 0; add start_s for source time",
+    "command": [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "2",
+      "-ss",
+      "30",
+      "-t",
+      "13",
+      "-i",
+      "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0002.mp4",
+      "-vf",
+      "fps=2,scale=300:-1,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='E02 %{pts\\:hms}':fontsize=18:fontcolor=white:box=1:boxcolor=black@0.7:x=3:y=3,tile=6x3:nb_frames=18:padding=2:margin=2",
+      "-vsync",
+      "0",
+      "-q:v",
+      "2",
+      "-y",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_husband_30-43_2fps_%02d.jpg"
+    ],
+    "sheets": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_husband_30-43_2fps_01.jpg",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_husband_30-43_2fps_02.jpg"
+    ]
+  },
+  {
+    "episode": 2,
+    "source": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0002.mp4",
+    "start_s": 73,
+    "duration_s": 9,
+    "fps": 2,
+    "label_note": "sheet labels start at 0; add start_s for source time",
+    "command": [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "2",
+      "-ss",
+      "73",
+      "-t",
+      "9",
+      "-i",
+      "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0002.mp4",
+      "-vf",
+      "fps=2,scale=300:-1,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='E02 %{pts\\:hms}':fontsize=18:fontcolor=white:box=1:boxcolor=black@0.7:x=3:y=3,tile=6x3:nb_frames=18:padding=2:margin=2",
+      "-vsync",
+      "0",
+      "-q:v",
+      "2",
+      "-y",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_cards_73-82_2fps_%02d.jpg"
+    ],
+    "sheets": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep02_cards_73-82_2fps_01.jpg"
+    ]
+  },
+  {
+    "episode": 3,
+    "source": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0003.mp4",
+    "start_s": 6.5,
+    "duration_s": 10,
+    "fps": 2,
+    "label_note": "sheet labels start at 0; add start_s for source time",
+    "command": [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "2",
+      "-ss",
+      "6.5",
+      "-t",
+      "10",
+      "-i",
+      "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0003.mp4",
+      "-vf",
+      "fps=2,scale=300:-1,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='E03 %{pts\\:hms}':fontsize=18:fontcolor=white:box=1:boxcolor=black@0.7:x=3:y=3,tile=6x3:nb_frames=18:padding=2:margin=2",
+      "-vsync",
+      "0",
+      "-q:v",
+      "2",
+      "-y",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_cards_06.5-16.5_2fps_%02d.jpg"
+    ],
+    "sheets": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_cards_06.5-16.5_2fps_01.jpg",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_cards_06.5-16.5_2fps_02.jpg"
+    ]
+  },
+  {
+    "episode": 3,
+    "source": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0003.mp4",
+    "start_s": 78,
+    "duration_s": 10,
+    "fps": 2,
+    "label_note": "sheet labels start at 0; add start_s for source time",
+    "command": [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "2",
+      "-ss",
+      "78",
+      "-t",
+      "10",
+      "-i",
+      "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0003.mp4",
+      "-vf",
+      "fps=2,scale=300:-1,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='E03 %{pts\\:hms}':fontsize=18:fontcolor=white:box=1:boxcolor=black@0.7:x=3:y=3,tile=6x3:nb_frames=18:padding=2:margin=2",
+      "-vsync",
+      "0",
+      "-q:v",
+      "2",
+      "-y",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_contact_78-88_2fps_%02d.jpg"
+    ],
+    "sheets": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_contact_78-88_2fps_01.jpg",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_contact_78-88_2fps_02.jpg"
+    ]
+  },
+  {
+    "episode": 3,
+    "source": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0003.mp4",
+    "start_s": 122,
+    "duration_s": 6,
+    "fps": 2,
+    "label_note": "sheet labels start at 0; add start_s for source time",
+    "command": [
+      "ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "2",
+      "-ss",
+      "122",
+      "-t",
+      "6",
+      "-i",
+      "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0003.mp4",
+      "-vf",
+      "fps=2,scale=300:-1,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='E03 %{pts\\:hms}':fontsize=18:fontcolor=white:box=1:boxcolor=black@0.7:x=3:y=3,tile=6x3:nb_frames=18:padding=2:margin=2",
+      "-vsync",
+      "0",
+      "-q:v",
+      "2",
+      "-y",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_order_122-128_2fps_%02d.jpg"
+    ],
+    "sheets": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-verification-roaming/ep03_order_122-128_2fps_01.jpg"
+    ]
+  }
+]

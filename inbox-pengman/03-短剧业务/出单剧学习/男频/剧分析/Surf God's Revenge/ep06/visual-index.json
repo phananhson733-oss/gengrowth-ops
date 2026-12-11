@@ -1,0 +1,19 @@
+{
+  "source": {
+    "episode": 6,
+    "path": "/Users/pengman/Movies/Surf God's Revenge/Surf God's Revenge-0006.mp4",
+    "duration": 131.179002,
+    "size": 51734039,
+    "mtime_ns": 1793862607151553666
+  },
+  "sample_times_seconds": [
+    0.0,
+    23.583333333333332,
+    49.833333333333336,
+    76.08333333333333,
+    102.29166666666667,
+    128.54166666666666
+  ],
+  "image": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/surf/ep06/visual-strip.jpg",
+  "purpose": "six representative frames; not continuous viewing"
+}

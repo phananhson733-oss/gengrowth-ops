@@ -1,0 +1,25 @@
+0000.00-0011.38 "Allister attacked me. He spooked the sheep and caused a stampede. It's not true. There
+0011.38-0014.40 was a dragon. I was only trying to save Dorian."
+0014.40-0018.20 "The dragon that almost burnt us both alive has disappeared. And where has this dragon
+0018.20-0020.48 gone? Why do you keep lying?"
+0020.48-0024.72 "Father, please, don't be so hard on Allister. He only lies like this because he is so jealous
+0024.72-0036.44 of me."
+0036.44-0049.28 "I can't remember, but we just have to lose. I'm sorry. I've chatted."
+0049.28-0063.04 "Father... father... Jory's place turned just out."
+0063.04-0076.92 "My hidden magic will reset your broken bones, but it will be painful. The pain of Emery's
+0076.92-0080.88 setting my bones back into place was great, but nothing compared to the pain of how my
+0080.88-0082.20 family treats me."
+0082.20-0091.76 "You have done so much for the quince. You saved your sister, Kia's life."
+0091.76-0103.04 "Don't worry, Kia. I'm here. Allister, go. Save yourself. I'm done for, brother."
+0103.04-0109.72 "The hell you are. You're gonna make it. I'll get you to your horse."
+0109.72-0117.44 "Allister! And nearly lost yours."
+0117.44-0120.40 "You nursed your blind sister Elaine through fever."
+0120.40-0123.04 "Back, back!"
+0123.04-0128.56 "And protected the animals of the stable with your life. And still your family leaves
+0128.56-0130.32 you on the ground like trash."
+0130.32-0134.36 "It's true that I love my family even though they treat me so poorly, but they once loved
+0134.36-0136.40 me too. And I can never forget that."
+0136.40-0140.96 "It doesn't matter. I'll soon be gone from this place forever."
+0140.96-0143.16 "Gone. Gone to where?"
+0143.16-0146.76 "My sister's heard my secret plan. I've been caught."
+0146.76-0148.28 "What have you been hiding from us?"

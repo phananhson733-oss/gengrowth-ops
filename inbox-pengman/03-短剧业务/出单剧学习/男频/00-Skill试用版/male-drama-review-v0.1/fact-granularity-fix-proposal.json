@@ -1,0 +1,16 @@
+{
+  "observed_failure": "C9 material says wife hit protagonist, but response narrowed it to a slap without a stated method",
+  "scope": "fact detail granularity; no new taste or plot rule",
+  "changes": {
+    "SKILL.md": {
+      "old": "F写可核对事件并标明来自正片、转录、用户梗概或营销材料；",
+      "new": "F写可核对事件，保持材料的细节粒度，并标明来自正片、转录、用户梗概或营销材料；"
+    },
+    "references/evidence.md": {
+      "anchor": "## 常见证据陷阱\n",
+      "addition": "\n- 保留输入事实的细节粒度：摘要只说“打了他”，就写“打／击打”，不擅自收窄成掌掴、烛台击伤等具体手段；类比旧案例不能充当当前材料的事实。\n"
+    }
+  },
+  "original_output_preserved": "validation/boundary-output.md",
+  "apply_after": "all original frozen-package evaluators complete"
+}

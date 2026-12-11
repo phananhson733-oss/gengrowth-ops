@@ -1,0 +1,945 @@
+{
+  "text": "Please, Kaia. Please believe me. Don't hurt him, dear sister. We should feel sorry for Alistair. It's been hard for him to adjust to having me around as a foster brother, but I understand. Doren, you're so kind despite everything Alistair has done to you. It's a shining light that even I can see. If only they knew the truth. That it was Dorian stabbed himself to turn the Quinns against me. The Quinn family will blame you for this and love me in return. It doesn't matter. In three days I'll be gone and never return.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Please, Kaia. Please believe me.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.742321
+        },
+        {
+          "word": " Please",
+          "start": 0.0,
+          "end": 1.2,
+          "confidence": 0.161592
+        },
+        {
+          "word": ",",
+          "start": 1.2,
+          "end": 1.59,
+          "confidence": 0.714297
+        },
+        {
+          "word": " Ka",
+          "start": 1.59,
+          "end": 1.99,
+          "confidence": 0.126101
+        },
+        {
+          "word": "ia",
+          "start": 1.99,
+          "end": 2.38,
+          "confidence": 0.914146
+        },
+        {
+          "word": ".",
+          "start": 2.38,
+          "end": 2.99,
+          "confidence": 0.458102
+        },
+        {
+          "word": " Please",
+          "start": 3.07,
+          "end": 3.79,
+          "confidence": 0.896518
+        },
+        {
+          "word": " believe",
+          "start": 3.79,
+          "end": 4.72,
+          "confidence": 0.958148
+        },
+        {
+          "word": " me",
+          "start": 4.8,
+          "end": 4.99,
+          "confidence": 0.998843
+        },
+        {
+          "word": ".",
+          "start": 5.0,
+          "end": 5.0,
+          "confidence": 0.941695
+        },
+        {
+          "word": "[_TT_250]",
+          "start": 5.0,
+          "end": 5.0,
+          "confidence": 0.0571484
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 6.0,
+      "end": 9.0,
+      "text": "Don't hurt him, dear sister.",
+      "words": [
+        {
+          "word": " Don",
+          "start": 6.0,
+          "end": 5.44,
+          "confidence": 0.691896
+        },
+        {
+          "word": "'t",
+          "start": 6.0,
+          "end": 5.73,
+          "confidence": 0.996293
+        },
+        {
+          "word": " hurt",
+          "start": 6.01,
+          "end": 6.32,
+          "confidence": 0.999544
+        },
+        {
+          "word": " him",
+          "start": 6.32,
+          "end": 6.76,
+          "confidence": 0.990592
+        },
+        {
+          "word": ",",
+          "start": 6.76,
+          "end": 7.05,
+          "confidence": 0.859786
+        },
+        {
+          "word": " dear",
+          "start": 7.05,
+          "end": 7.64,
+          "confidence": 0.992803
+        },
+        {
+          "word": " sister",
+          "start": 7.64,
+          "end": 8.52,
+          "confidence": 0.946199
+        },
+        {
+          "word": ".",
+          "start": 8.52,
+          "end": 8.99,
+          "confidence": 0.961183
+        },
+        {
+          "word": "[_TT_450]",
+          "start": 9.0,
+          "end": 9.0,
+          "confidence": 0.33308
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 9.0,
+      "end": 11.0,
+      "text": "We should feel sorry for Alistair.",
+      "words": [
+        {
+          "word": " We",
+          "start": 9.0,
+          "end": 9.14,
+          "confidence": 0.975811
+        },
+        {
+          "word": " should",
+          "start": 9.14,
+          "end": 9.56,
+          "confidence": 0.998944
+        },
+        {
+          "word": " feel",
+          "start": 9.56,
+          "end": 9.84,
+          "confidence": 0.992241
+        },
+        {
+          "word": " sorry",
+          "start": 9.84,
+          "end": 10.19,
+          "confidence": 0.998361
+        },
+        {
+          "word": " for",
+          "start": 10.19,
+          "end": 10.4,
+          "confidence": 0.997881
+        },
+        {
+          "word": " Al",
+          "start": 10.4,
+          "end": 10.53,
+          "confidence": 0.749713
+        },
+        {
+          "word": "ist",
+          "start": 10.54,
+          "end": 10.75,
+          "confidence": 0.387022
+        },
+        {
+          "word": "air",
+          "start": 10.75,
+          "end": 11.0,
+          "confidence": 0.976023
+        },
+        {
+          "word": ".",
+          "start": 11.0,
+          "end": 11.0,
+          "confidence": 0.927543
+        },
+        {
+          "word": "[_TT_550]",
+          "start": 11.0,
+          "end": 11.0,
+          "confidence": 0.62602
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 11.0,
+      "end": 15.0,
+      "text": "It's been hard for him to adjust to having me around as a foster brother, but I understand.",
+      "words": [
+        {
+          "word": " It",
+          "start": 11.0,
+          "end": 11.07,
+          "confidence": 0.991817
+        },
+        {
+          "word": "'s",
+          "start": 11.07,
+          "end": 11.14,
+          "confidence": 0.980097
+        },
+        {
+          "word": " been",
+          "start": 11.14,
+          "end": 11.29,
+          "confidence": 0.987532
+        },
+        {
+          "word": " hard",
+          "start": 11.29,
+          "end": 11.44,
+          "confidence": 0.994581
+        },
+        {
+          "word": " for",
+          "start": 11.44,
+          "end": 11.55,
+          "confidence": 0.993908
+        },
+        {
+          "word": " him",
+          "start": 11.55,
+          "end": 11.66,
+          "confidence": 0.99586
+        },
+        {
+          "word": " to",
+          "start": 11.66,
+          "end": 11.73,
+          "confidence": 0.984508
+        },
+        {
+          "word": " adjust",
+          "start": 11.73,
+          "end": 12.0,
+          "confidence": 0.995881
+        },
+        {
+          "word": " to",
+          "start": 12.0,
+          "end": 12.2,
+          "confidence": 0.918634
+        },
+        {
+          "word": " having",
+          "start": 12.2,
+          "end": 12.79,
+          "confidence": 0.990405
+        },
+        {
+          "word": " me",
+          "start": 12.79,
+          "end": 13.0,
+          "confidence": 0.987181
+        },
+        {
+          "word": " around",
+          "start": 13.0,
+          "end": 13.27,
+          "confidence": 0.951167
+        },
+        {
+          "word": " as",
+          "start": 13.27,
+          "end": 13.36,
+          "confidence": 0.959044
+        },
+        {
+          "word": " a",
+          "start": 13.36,
+          "end": 13.4,
+          "confidence": 0.992227
+        },
+        {
+          "word": " foster",
+          "start": 13.4,
+          "end": 13.66,
+          "confidence": 0.961843
+        },
+        {
+          "word": " brother",
+          "start": 13.66,
+          "end": 14.0,
+          "confidence": 0.985003
+        },
+        {
+          "word": ",",
+          "start": 14.07,
+          "end": 14.12,
+          "confidence": 0.532938
+        },
+        {
+          "word": " but",
+          "start": 14.12,
+          "end": 14.3,
+          "confidence": 0.776314
+        },
+        {
+          "word": " I",
+          "start": 14.3,
+          "end": 14.36,
+          "confidence": 0.992265
+        },
+        {
+          "word": " understand",
+          "start": 14.36,
+          "end": 14.96,
+          "confidence": 0.998759
+        },
+        {
+          "word": ".",
+          "start": 14.96,
+          "end": 15.0,
+          "confidence": 0.94008
+        },
+        {
+          "word": "[_TT_750]",
+          "start": 15.0,
+          "end": 15.0,
+          "confidence": 0.8661
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 15.0,
+      "end": 19.0,
+      "text": "Doren, you're so kind despite everything Alistair has done to you.",
+      "words": [
+        {
+          "word": " D",
+          "start": 15.0,
+          "end": 15.06,
+          "confidence": 0.583501
+        },
+        {
+          "word": "oren",
+          "start": 15.12,
+          "end": 15.33,
+          "confidence": 0.309765
+        },
+        {
+          "word": ",",
+          "start": 15.33,
+          "end": 15.45,
+          "confidence": 0.948404
+        },
+        {
+          "word": " you",
+          "start": 15.45,
+          "end": 15.66,
+          "confidence": 0.976016
+        },
+        {
+          "word": "'re",
+          "start": 15.66,
+          "end": 15.86,
+          "confidence": 0.981279
+        },
+        {
+          "word": " so",
+          "start": 15.86,
+          "end": 15.99,
+          "confidence": 0.997624
+        },
+        {
+          "word": " kind",
+          "start": 15.99,
+          "end": 16.26,
+          "confidence": 0.998026
+        },
+        {
+          "word": " despite",
+          "start": 16.26,
+          "end": 16.73,
+          "confidence": 0.635419
+        },
+        {
+          "word": " everything",
+          "start": 16.73,
+          "end": 17.4,
+          "confidence": 0.98877
+        },
+        {
+          "word": " Al",
+          "start": 17.4,
+          "end": 17.53,
+          "confidence": 0.984451
+        },
+        {
+          "word": "ist",
+          "start": 17.53,
+          "end": 17.73,
+          "confidence": 0.992301
+        },
+        {
+          "word": "air",
+          "start": 17.73,
+          "end": 17.93,
+          "confidence": 0.999836
+        },
+        {
+          "word": " has",
+          "start": 18.07,
+          "end": 18.13,
+          "confidence": 0.997381
+        },
+        {
+          "word": " done",
+          "start": 18.13,
+          "end": 18.39,
+          "confidence": 0.999186
+        },
+        {
+          "word": " to",
+          "start": 18.4,
+          "end": 18.53,
+          "confidence": 0.992269
+        },
+        {
+          "word": " you",
+          "start": 18.53,
+          "end": 18.73,
+          "confidence": 0.999081
+        },
+        {
+          "word": ".",
+          "start": 18.73,
+          "end": 19.0,
+          "confidence": 0.944984
+        },
+        {
+          "word": "[_TT_950]",
+          "start": 19.0,
+          "end": 19.0,
+          "confidence": 0.432599
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 19.0,
+      "end": 21.0,
+      "text": "It's a shining light that even I can see.",
+      "words": [
+        {
+          "word": " It",
+          "start": 19.0,
+          "end": 19.1,
+          "confidence": 0.994327
+        },
+        {
+          "word": "'s",
+          "start": 19.12,
+          "end": 19.22,
+          "confidence": 0.994871
+        },
+        {
+          "word": " a",
+          "start": 19.22,
+          "end": 19.27,
+          "confidence": 0.996898
+        },
+        {
+          "word": " shining",
+          "start": 19.27,
+          "end": 19.66,
+          "confidence": 0.998885
+        },
+        {
+          "word": " light",
+          "start": 19.66,
+          "end": 19.94,
+          "confidence": 0.99799
+        },
+        {
+          "word": " that",
+          "start": 19.94,
+          "end": 20.16,
+          "confidence": 0.986071
+        },
+        {
+          "word": " even",
+          "start": 20.16,
+          "end": 20.38,
+          "confidence": 0.98901
+        },
+        {
+          "word": " I",
+          "start": 20.38,
+          "end": 20.43,
+          "confidence": 0.996139
+        },
+        {
+          "word": " can",
+          "start": 20.43,
+          "end": 20.6,
+          "confidence": 0.997839
+        },
+        {
+          "word": " see",
+          "start": 20.6,
+          "end": 20.77,
+          "confidence": 0.999295
+        },
+        {
+          "word": ".",
+          "start": 20.77,
+          "end": 21.0,
+          "confidence": 0.982514
+        },
+        {
+          "word": "[_TT_1050]",
+          "start": 21.0,
+          "end": 21.0,
+          "confidence": 0.803792
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 21.0,
+      "end": 24.0,
+      "text": "If only they knew the truth.",
+      "words": [
+        {
+          "word": " If",
+          "start": 21.01,
+          "end": 21.24,
+          "confidence": 0.964669
+        },
+        {
+          "word": " only",
+          "start": 21.24,
+          "end": 21.72,
+          "confidence": 0.997453
+        },
+        {
+          "word": " they",
+          "start": 21.72,
+          "end": 22.2,
+          "confidence": 0.987813
+        },
+        {
+          "word": " knew",
+          "start": 22.2,
+          "end": 22.68,
+          "confidence": 0.96125
+        },
+        {
+          "word": " the",
+          "start": 22.68,
+          "end": 23.04,
+          "confidence": 0.997189
+        },
+        {
+          "word": " truth",
+          "start": 23.04,
+          "end": 23.63,
+          "confidence": 0.995509
+        },
+        {
+          "word": ".",
+          "start": 23.63,
+          "end": 24.0,
+          "confidence": 0.900687
+        },
+        {
+          "word": "[_TT_1200]",
+          "start": 24.0,
+          "end": 24.0,
+          "confidence": 0.487265
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 24.0,
+      "end": 28.0,
+      "text": "That it was Dorian stabbed himself to turn the Quinns against me.",
+      "words": [
+        {
+          "word": " That",
+          "start": 24.01,
+          "end": 24.28,
+          "confidence": 0.832736
+        },
+        {
+          "word": " it",
+          "start": 24.28,
+          "end": 24.42,
+          "confidence": 0.988459
+        },
+        {
+          "word": " was",
+          "start": 24.42,
+          "end": 24.62,
+          "confidence": 0.997124
+        },
+        {
+          "word": " Dor",
+          "start": 24.62,
+          "end": 24.84,
+          "confidence": 0.558394
+        },
+        {
+          "word": "ian",
+          "start": 24.84,
+          "end": 25.05,
+          "confidence": 0.956067
+        },
+        {
+          "word": " stabbed",
+          "start": 25.05,
+          "end": 25.53,
+          "confidence": 0.859427
+        },
+        {
+          "word": " himself",
+          "start": 25.54,
+          "end": 26.03,
+          "confidence": 0.997923
+        },
+        {
+          "word": " to",
+          "start": 26.03,
+          "end": 26.17,
+          "confidence": 0.995511
+        },
+        {
+          "word": " turn",
+          "start": 26.17,
+          "end": 26.45,
+          "confidence": 0.995735
+        },
+        {
+          "word": " the",
+          "start": 26.45,
+          "end": 26.66,
+          "confidence": 0.992723
+        },
+        {
+          "word": " Quinn",
+          "start": 26.66,
+          "end": 27.01,
+          "confidence": 0.186068
+        },
+        {
+          "word": "s",
+          "start": 27.01,
+          "end": 27.08,
+          "confidence": 0.925163
+        },
+        {
+          "word": " against",
+          "start": 27.09,
+          "end": 27.57,
+          "confidence": 0.995163
+        },
+        {
+          "word": " me",
+          "start": 27.57,
+          "end": 27.71,
+          "confidence": 0.99882
+        },
+        {
+          "word": ".",
+          "start": 27.71,
+          "end": 27.99,
+          "confidence": 0.985767
+        },
+        {
+          "word": "[_TT_1400]",
+          "start": 28.0,
+          "end": 28.0,
+          "confidence": 0.695924
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 28.0,
+      "end": 33.0,
+      "text": "The Quinn family will blame you for this and love me in return.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 28.0,
+          "end": 28.0,
+          "confidence": 0.999998
+        },
+        {
+          "word": " The",
+          "start": 28.01,
+          "end": 28.27,
+          "confidence": 0.967368
+        },
+        {
+          "word": " Quinn",
+          "start": 28.27,
+          "end": 28.72,
+          "confidence": 0.996989
+        },
+        {
+          "word": " family",
+          "start": 28.72,
+          "end": 29.26,
+          "confidence": 0.979774
+        },
+        {
+          "word": " will",
+          "start": 29.26,
+          "end": 29.62,
+          "confidence": 0.993441
+        },
+        {
+          "word": " blame",
+          "start": 29.62,
+          "end": 30.07,
+          "confidence": 0.998039
+        },
+        {
+          "word": " you",
+          "start": 30.07,
+          "end": 30.34,
+          "confidence": 0.994744
+        },
+        {
+          "word": " for",
+          "start": 30.34,
+          "end": 30.6,
+          "confidence": 0.998715
+        },
+        {
+          "word": " this",
+          "start": 30.6,
+          "end": 31.0,
+          "confidence": 0.998346
+        },
+        {
+          "word": " and",
+          "start": 31.07,
+          "end": 31.3,
+          "confidence": 0.530273
+        },
+        {
+          "word": " love",
+          "start": 31.3,
+          "end": 31.7,
+          "confidence": 0.989055
+        },
+        {
+          "word": " me",
+          "start": 31.7,
+          "end": 31.84,
+          "confidence": 0.996578
+        },
+        {
+          "word": " in",
+          "start": 31.89,
+          "end": 32.1,
+          "confidence": 0.940571
+        },
+        {
+          "word": " return",
+          "start": 32.23,
+          "end": 32.69,
+          "confidence": 0.987732
+        },
+        {
+          "word": ".",
+          "start": 32.8,
+          "end": 32.99,
+          "confidence": 0.992074
+        },
+        {
+          "word": "[_TT_250]",
+          "start": 33.0,
+          "end": 33.0,
+          "confidence": 0.291428
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 35.0,
+      "end": 39.0,
+      "text": "It doesn't matter. In three days I'll be gone and never return.",
+      "words": [
+        {
+          "word": " It",
+          "start": 35.0,
+          "end": 33.33,
+          "confidence": 0.866145
+        },
+        {
+          "word": " doesn",
+          "start": 35.0,
+          "end": 34.16,
+          "confidence": 0.998176
+        },
+        {
+          "word": "'t",
+          "start": 35.0,
+          "end": 34.49,
+          "confidence": 0.999737
+        },
+        {
+          "word": " matter",
+          "start": 35.0,
+          "end": 35.49,
+          "confidence": 0.999481
+        },
+        {
+          "word": ".",
+          "start": 35.49,
+          "end": 36.0,
+          "confidence": 0.872706
+        },
+        {
+          "word": " In",
+          "start": 36.0,
+          "end": 36.15,
+          "confidence": 0.690497
+        },
+        {
+          "word": " three",
+          "start": 36.15,
+          "end": 36.53,
+          "confidence": 0.883843
+        },
+        {
+          "word": " days",
+          "start": 36.54,
+          "end": 36.85,
+          "confidence": 0.999039
+        },
+        {
+          "word": " I",
+          "start": 36.85,
+          "end": 36.92,
+          "confidence": 0.762615
+        },
+        {
+          "word": "'ll",
+          "start": 36.92,
+          "end": 37.15,
+          "confidence": 0.923028
+        },
+        {
+          "word": " be",
+          "start": 37.15,
+          "end": 37.3,
+          "confidence": 0.99899
+        },
+        {
+          "word": " gone",
+          "start": 37.3,
+          "end": 37.6,
+          "confidence": 0.9993
+        },
+        {
+          "word": " and",
+          "start": 37.6,
+          "end": 37.84,
+          "confidence": 0.983025
+        },
+        {
+          "word": " never",
+          "start": 37.84,
+          "end": 38.23,
+          "confidence": 0.997809
+        },
+        {
+          "word": " return",
+          "start": 38.23,
+          "end": 38.7,
+          "confidence": 0.997006
+        },
+        {
+          "word": ".",
+          "start": 38.7,
+          "end": 38.99,
+          "confidence": 0.994122
+        },
+        {
+          "word": "[_TT_550]",
+          "start": 39.0,
+          "end": 39.0,
+          "confidence": 0.538064
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 40.128,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/brother/ep07/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 5.551
+      }
+    ],
+    "elapsed_s": 5.551
+  },
+  "source": {
+    "episode": 7,
+    "path": "/Users/pengman/Movies/Their Brother the Dragon Sacrifice/Their Brother the Dragon Sacrifice-0007.mp4",
+    "duration": 40.128005,
+    "size": 14712089,
+    "mtime_ns": 1793862784461756874
+  }
+}

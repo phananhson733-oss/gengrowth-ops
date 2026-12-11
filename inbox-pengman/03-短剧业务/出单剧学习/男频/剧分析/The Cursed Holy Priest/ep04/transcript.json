@@ -1,0 +1,1631 @@
+{
+  "text": "(birds chirping) - Kellen, go. I'll hold them off. (birds chirping) - Don't move. Let me try. (dramatic music) - Enjoy the show. Let's see how the heretic priest died. - I hope the demon rats knob him to the bone. (dramatic music) - Nether rapid bloodletting. (dramatic music) - He killed it in one hit. Isn't he a support priest? I've never seen anything like this. He's so powerful. - How is that possible? (birds chirping) - Kellen, you're incredible. That skill hits harder than a mages. - Keep it quiet. I don't want any trouble. (dramatic music) - Kellen, for killing the rat king, you earn a top please score. - He just got lucky. You'll see. (dramatic music)",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.84,
+      "text": "(birds chirping)",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.782896
+        },
+        {
+          "word": " (",
+          "start": 0.1,
+          "end": 0.19,
+          "confidence": 0.320477
+        },
+        {
+          "word": "birds",
+          "start": 0.19,
+          "end": 1.13,
+          "confidence": 0.416123
+        },
+        {
+          "word": " ch",
+          "start": 1.13,
+          "end": 1.51,
+          "confidence": 0.779511
+        },
+        {
+          "word": "ir",
+          "start": 1.51,
+          "end": 1.88,
+          "confidence": 0.98407
+        },
+        {
+          "word": "ping",
+          "start": 1.88,
+          "end": 2.63,
+          "confidence": 0.975963
+        },
+        {
+          "word": ")",
+          "start": 2.84,
+          "end": 2.84,
+          "confidence": 0.961006
+        },
+        {
+          "word": "[_TT_142]",
+          "start": 2.84,
+          "end": 2.84,
+          "confidence": 0.162309
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 2.84,
+      "end": 3.94,
+      "text": "- Kellen, go.",
+      "words": [
+        {
+          "word": " -",
+          "start": 2.91,
+          "end": 2.91,
+          "confidence": 0.637485
+        },
+        {
+          "word": " Kell",
+          "start": 2.94,
+          "end": 3.22,
+          "confidence": 0.561915
+        },
+        {
+          "word": "en",
+          "start": 3.22,
+          "end": 3.37,
+          "confidence": 0.511959
+        },
+        {
+          "word": ",",
+          "start": 3.37,
+          "end": 3.52,
+          "confidence": 0.952367
+        },
+        {
+          "word": " go",
+          "start": 3.52,
+          "end": 3.67,
+          "confidence": 0.991036
+        },
+        {
+          "word": ".",
+          "start": 3.67,
+          "end": 3.94,
+          "confidence": 0.27843
+        },
+        {
+          "word": "[_TT_197]",
+          "start": 3.94,
+          "end": 3.94,
+          "confidence": 0.233745
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.94,
+      "end": 5.04,
+      "text": "I'll hold them off.",
+      "words": [
+        {
+          "word": " I",
+          "start": 4.0,
+          "end": 4.0,
+          "confidence": 0.991904
+        },
+        {
+          "word": "'ll",
+          "start": 4.04,
+          "end": 4.18,
+          "confidence": 0.999001
+        },
+        {
+          "word": " hold",
+          "start": 4.18,
+          "end": 4.42,
+          "confidence": 0.999268
+        },
+        {
+          "word": " them",
+          "start": 4.42,
+          "end": 4.66,
+          "confidence": 0.700524
+        },
+        {
+          "word": " off",
+          "start": 4.66,
+          "end": 4.84,
+          "confidence": 0.998557
+        },
+        {
+          "word": ".",
+          "start": 4.84,
+          "end": 5.04,
+          "confidence": 0.991959
+        },
+        {
+          "word": "[_TT_252]",
+          "start": 5.04,
+          "end": 5.04,
+          "confidence": 0.0269129
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 5.04,
+      "end": 7.78,
+      "text": "(birds chirping)",
+      "words": [
+        {
+          "word": " (",
+          "start": 5.14,
+          "end": 5.22,
+          "confidence": 0.997476
+        },
+        {
+          "word": "birds",
+          "start": 5.22,
+          "end": 6.13,
+          "confidence": 0.459643
+        },
+        {
+          "word": " ch",
+          "start": 6.13,
+          "end": 6.49,
+          "confidence": 0.963596
+        },
+        {
+          "word": "ir",
+          "start": 6.49,
+          "end": 6.85,
+          "confidence": 0.997801
+        },
+        {
+          "word": "ping",
+          "start": 6.85,
+          "end": 7.57,
+          "confidence": 0.99681
+        },
+        {
+          "word": ")",
+          "start": 7.57,
+          "end": 7.78,
+          "confidence": 0.995126
+        },
+        {
+          "word": "[_TT_389]",
+          "start": 7.78,
+          "end": 7.78,
+          "confidence": 0.171671
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 10.68,
+      "end": 12.22,
+      "text": "- Don't move.",
+      "words": [
+        {
+          "word": " -",
+          "start": 10.68,
+          "end": 10.68,
+          "confidence": 0.543109
+        },
+        {
+          "word": " Don",
+          "start": 10.68,
+          "end": 10.68,
+          "confidence": 0.99879
+        },
+        {
+          "word": "'t",
+          "start": 10.68,
+          "end": 10.68,
+          "confidence": 0.999939
+        },
+        {
+          "word": " move",
+          "start": 10.78,
+          "end": 11.18,
+          "confidence": 0.999744
+        },
+        {
+          "word": ".",
+          "start": 11.18,
+          "end": 12.22,
+          "confidence": 0.855974
+        },
+        {
+          "word": "[_TT_611]",
+          "start": 12.22,
+          "end": 12.22,
+          "confidence": 0.309123
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 12.22,
+      "end": 13.22,
+      "text": "Let me try.",
+      "words": [
+        {
+          "word": " Let",
+          "start": 12.32,
+          "end": 12.49,
+          "confidence": 0.975394
+        },
+        {
+          "word": " me",
+          "start": 12.49,
+          "end": 12.66,
+          "confidence": 0.999668
+        },
+        {
+          "word": " try",
+          "start": 12.67,
+          "end": 12.94,
+          "confidence": 0.999144
+        },
+        {
+          "word": ".",
+          "start": 12.94,
+          "end": 13.22,
+          "confidence": 0.980823
+        },
+        {
+          "word": "[_TT_661]",
+          "start": 13.22,
+          "end": 13.22,
+          "confidence": 0.131411
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 13.22,
+      "end": 15.2,
+      "text": "(dramatic music)",
+      "words": [
+        {
+          "word": " (",
+          "start": 13.31,
+          "end": 13.35,
+          "confidence": 0.998433
+        },
+        {
+          "word": "d",
+          "start": 13.35,
+          "end": 13.48,
+          "confidence": 0.266117
+        },
+        {
+          "word": "ram",
+          "start": 13.48,
+          "end": 13.87,
+          "confidence": 0.970712
+        },
+        {
+          "word": "atic",
+          "start": 13.87,
+          "end": 14.39,
+          "confidence": 0.999131
+        },
+        {
+          "word": " music",
+          "start": 14.39,
+          "end": 15.05,
+          "confidence": 0.844406
+        },
+        {
+          "word": ")",
+          "start": 15.05,
+          "end": 15.2,
+          "confidence": 0.990169
+        },
+        {
+          "word": "[_TT_760]",
+          "start": 15.2,
+          "end": 15.2,
+          "confidence": 0.315131
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 15.2,
+      "end": 16.22,
+      "text": "- Enjoy the show.",
+      "words": [
+        {
+          "word": " -",
+          "start": 15.26,
+          "end": 15.26,
+          "confidence": 0.75771
+        },
+        {
+          "word": " Enjoy",
+          "start": 15.3,
+          "end": 15.57,
+          "confidence": 0.994002
+        },
+        {
+          "word": " the",
+          "start": 15.57,
+          "end": 15.75,
+          "confidence": 0.973097
+        },
+        {
+          "word": " show",
+          "start": 15.76,
+          "end": 16.01,
+          "confidence": 0.999161
+        },
+        {
+          "word": ".",
+          "start": 16.01,
+          "end": 16.22,
+          "confidence": 0.974093
+        },
+        {
+          "word": "[_TT_811]",
+          "start": 16.22,
+          "end": 16.22,
+          "confidence": 0.268483
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 17.12,
+      "end": 19.04,
+      "text": "Let's see how the heretic priest died.",
+      "words": [
+        {
+          "word": " Let",
+          "start": 17.12,
+          "end": 17.12,
+          "confidence": 0.979821
+        },
+        {
+          "word": "'s",
+          "start": 17.12,
+          "end": 17.12,
+          "confidence": 0.997725
+        },
+        {
+          "word": " see",
+          "start": 17.12,
+          "end": 17.12,
+          "confidence": 0.998372
+        },
+        {
+          "word": " how",
+          "start": 17.12,
+          "end": 17.12,
+          "confidence": 0.99778
+        },
+        {
+          "word": " the",
+          "start": 17.22,
+          "end": 17.34,
+          "confidence": 0.994985
+        },
+        {
+          "word": " here",
+          "start": 17.34,
+          "end": 17.67,
+          "confidence": 0.405367
+        },
+        {
+          "word": "tic",
+          "start": 17.67,
+          "end": 17.91,
+          "confidence": 0.980018
+        },
+        {
+          "word": " priest",
+          "start": 17.91,
+          "end": 18.4,
+          "confidence": 0.559045
+        },
+        {
+          "word": " died",
+          "start": 18.4,
+          "end": 18.73,
+          "confidence": 0.96867
+        },
+        {
+          "word": ".",
+          "start": 18.73,
+          "end": 19.04,
+          "confidence": 0.997345
+        },
+        {
+          "word": "[_TT_952]",
+          "start": 19.04,
+          "end": 19.04,
+          "confidence": 0.0288362
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 21.2,
+      "end": 24.76,
+      "text": "- I hope the demon rats knob him to the bone.",
+      "words": [
+        {
+          "word": " -",
+          "start": 21.2,
+          "end": 21.2,
+          "confidence": 0.9969
+        },
+        {
+          "word": " I",
+          "start": 21.2,
+          "end": 21.2,
+          "confidence": 0.998677
+        },
+        {
+          "word": " hope",
+          "start": 21.2,
+          "end": 21.2,
+          "confidence": 0.988981
+        },
+        {
+          "word": " the",
+          "start": 21.2,
+          "end": 21.2,
+          "confidence": 0.969466
+        },
+        {
+          "word": " demon",
+          "start": 21.3,
+          "end": 22.06,
+          "confidence": 0.977879
+        },
+        {
+          "word": " rats",
+          "start": 22.06,
+          "end": 22.96,
+          "confidence": 0.909331
+        },
+        {
+          "word": " knob",
+          "start": 22.96,
+          "end": 23.33,
+          "confidence": 0.685006
+        },
+        {
+          "word": " him",
+          "start": 23.33,
+          "end": 23.61,
+          "confidence": 0.99794
+        },
+        {
+          "word": " to",
+          "start": 23.61,
+          "end": 23.79,
+          "confidence": 0.996141
+        },
+        {
+          "word": " the",
+          "start": 24.06,
+          "end": 24.07,
+          "confidence": 0.998769
+        },
+        {
+          "word": " bone",
+          "start": 24.07,
+          "end": 24.33,
+          "confidence": 0.994842
+        },
+        {
+          "word": ".",
+          "start": 24.61,
+          "end": 24.76,
+          "confidence": 0.993616
+        },
+        {
+          "word": "[_TT_1238]",
+          "start": 24.76,
+          "end": 24.76,
+          "confidence": 0.0402538
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 24.76,
+      "end": 26.8,
+      "text": "(dramatic music)",
+      "words": [
+        {
+          "word": " (",
+          "start": 24.85,
+          "end": 24.89,
+          "confidence": 0.996088
+        },
+        {
+          "word": "d",
+          "start": 24.89,
+          "end": 25.02,
+          "confidence": 0.398308
+        },
+        {
+          "word": "ram",
+          "start": 25.02,
+          "end": 25.42,
+          "confidence": 0.993177
+        },
+        {
+          "word": "atic",
+          "start": 25.42,
+          "end": 25.96,
+          "confidence": 0.99988
+        },
+        {
+          "word": " music",
+          "start": 25.96,
+          "end": 26.64,
+          "confidence": 0.985117
+        },
+        {
+          "word": ")",
+          "start": 26.64,
+          "end": 26.8,
+          "confidence": 0.995983
+        },
+        {
+          "word": "[_TT_1340]",
+          "start": 26.8,
+          "end": 26.8,
+          "confidence": 0.487537
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 26.8,
+      "end": 28.2,
+      "text": "- Nether rapid bloodletting.",
+      "words": [
+        {
+          "word": " -",
+          "start": 26.85,
+          "end": 26.85,
+          "confidence": 0.951582
+        },
+        {
+          "word": " Nether",
+          "start": 26.9,
+          "end": 27.16,
+          "confidence": 0.724842
+        },
+        {
+          "word": " rapid",
+          "start": 27.16,
+          "end": 27.4,
+          "confidence": 0.632445
+        },
+        {
+          "word": " blood",
+          "start": 27.4,
+          "end": 27.66,
+          "confidence": 0.969825
+        },
+        {
+          "word": "let",
+          "start": 27.66,
+          "end": 27.81,
+          "confidence": 0.874663
+        },
+        {
+          "word": "ting",
+          "start": 27.81,
+          "end": 28.01,
+          "confidence": 0.965471
+        },
+        {
+          "word": ".",
+          "start": 28.01,
+          "end": 28.2,
+          "confidence": 0.503703
+        },
+        {
+          "word": "[_TT_1410]",
+          "start": 28.2,
+          "end": 28.2,
+          "confidence": 0.0516968
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 28.2,
+      "end": 30.96,
+      "text": "(dramatic music)",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 28.2,
+          "end": 28.2,
+          "confidence": 0.999994
+        },
+        {
+          "word": " (",
+          "start": 28.3,
+          "end": 28.38,
+          "confidence": 0.990739
+        },
+        {
+          "word": "d",
+          "start": 28.38,
+          "end": 28.56,
+          "confidence": 0.207
+        },
+        {
+          "word": "ram",
+          "start": 28.56,
+          "end": 29.11,
+          "confidence": 0.996726
+        },
+        {
+          "word": "atic",
+          "start": 29.11,
+          "end": 29.84,
+          "confidence": 0.999973
+        },
+        {
+          "word": " music",
+          "start": 29.84,
+          "end": 30.76,
+          "confidence": 0.978585
+        },
+        {
+          "word": ")",
+          "start": 30.76,
+          "end": 30.96,
+          "confidence": 0.994757
+        },
+        {
+          "word": "[_TT_138]",
+          "start": 30.96,
+          "end": 30.96,
+          "confidence": 0.354202
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 33.32,
+      "end": 35.28,
+      "text": "- He killed it in one hit.",
+      "words": [
+        {
+          "word": " -",
+          "start": 33.32,
+          "end": 33.32,
+          "confidence": 0.745236
+        },
+        {
+          "word": " He",
+          "start": 33.32,
+          "end": 33.32,
+          "confidence": 0.988229
+        },
+        {
+          "word": " killed",
+          "start": 33.32,
+          "end": 33.32,
+          "confidence": 0.701008
+        },
+        {
+          "word": " it",
+          "start": 33.32,
+          "end": 33.32,
+          "confidence": 0.991885
+        },
+        {
+          "word": " in",
+          "start": 33.42,
+          "end": 33.49,
+          "confidence": 0.993547
+        },
+        {
+          "word": " one",
+          "start": 33.49,
+          "end": 34.07,
+          "confidence": 0.997841
+        },
+        {
+          "word": " hit",
+          "start": 34.07,
+          "end": 34.62,
+          "confidence": 0.995919
+        },
+        {
+          "word": ".",
+          "start": 34.65,
+          "end": 35.28,
+          "confidence": 0.847141
+        },
+        {
+          "word": "[_TT_354]",
+          "start": 35.28,
+          "end": 35.28,
+          "confidence": 0.212489
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 35.28,
+      "end": 36.64,
+      "text": "Isn't he a support priest?",
+      "words": [
+        {
+          "word": " Isn",
+          "start": 35.38,
+          "end": 35.45,
+          "confidence": 0.921776
+        },
+        {
+          "word": "'t",
+          "start": 35.45,
+          "end": 35.56,
+          "confidence": 0.999865
+        },
+        {
+          "word": " he",
+          "start": 35.56,
+          "end": 35.67,
+          "confidence": 0.994987
+        },
+        {
+          "word": " a",
+          "start": 35.67,
+          "end": 35.72,
+          "confidence": 0.996014
+        },
+        {
+          "word": " support",
+          "start": 35.72,
+          "end": 36.11,
+          "confidence": 0.989146
+        },
+        {
+          "word": " priest",
+          "start": 36.11,
+          "end": 36.44,
+          "confidence": 0.993741
+        },
+        {
+          "word": "?",
+          "start": 36.44,
+          "end": 36.64,
+          "confidence": 0.988418
+        },
+        {
+          "word": "[_TT_422]",
+          "start": 36.64,
+          "end": 36.64,
+          "confidence": 0.0736056
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 37.64,
+      "end": 39.84,
+      "text": "I've never seen anything like this.",
+      "words": [
+        {
+          "word": " I",
+          "start": 37.64,
+          "end": 37.64,
+          "confidence": 0.862819
+        },
+        {
+          "word": "'ve",
+          "start": 37.64,
+          "end": 37.64,
+          "confidence": 0.997444
+        },
+        {
+          "word": " never",
+          "start": 37.64,
+          "end": 37.64,
+          "confidence": 0.99947
+        },
+        {
+          "word": " seen",
+          "start": 37.74,
+          "end": 37.93,
+          "confidence": 0.999053
+        },
+        {
+          "word": " anything",
+          "start": 37.93,
+          "end": 38.72,
+          "confidence": 0.998748
+        },
+        {
+          "word": " like",
+          "start": 38.72,
+          "end": 39.12,
+          "confidence": 0.999112
+        },
+        {
+          "word": " this",
+          "start": 39.12,
+          "end": 39.52,
+          "confidence": 0.999367
+        },
+        {
+          "word": ".",
+          "start": 39.52,
+          "end": 39.84,
+          "confidence": 0.959313
+        },
+        {
+          "word": "[_TT_582]",
+          "start": 39.84,
+          "end": 39.84,
+          "confidence": 0.348306
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 39.84,
+      "end": 41.72,
+      "text": "He's so powerful.",
+      "words": [
+        {
+          "word": " He",
+          "start": 39.94,
+          "end": 40.06,
+          "confidence": 0.996637
+        },
+        {
+          "word": "'s",
+          "start": 40.06,
+          "end": 40.28,
+          "confidence": 0.996079
+        },
+        {
+          "word": " so",
+          "start": 40.28,
+          "end": 40.5,
+          "confidence": 0.999577
+        },
+        {
+          "word": " powerful",
+          "start": 40.5,
+          "end": 41.38,
+          "confidence": 0.999378
+        },
+        {
+          "word": ".",
+          "start": 41.38,
+          "end": 41.72,
+          "confidence": 0.996259
+        },
+        {
+          "word": "[_TT_676]",
+          "start": 41.72,
+          "end": 41.72,
+          "confidence": 0.312774
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 41.72,
+      "end": 43.08,
+      "text": "- How is that possible?",
+      "words": [
+        {
+          "word": " -",
+          "start": 41.78,
+          "end": 41.78,
+          "confidence": 0.941751
+        },
+        {
+          "word": " How",
+          "start": 41.82,
+          "end": 41.97,
+          "confidence": 0.998784
+        },
+        {
+          "word": " is",
+          "start": 41.97,
+          "end": 42.09,
+          "confidence": 0.997504
+        },
+        {
+          "word": " that",
+          "start": 42.09,
+          "end": 42.34,
+          "confidence": 0.9995
+        },
+        {
+          "word": " possible",
+          "start": 42.34,
+          "end": 42.85,
+          "confidence": 0.999216
+        },
+        {
+          "word": "?",
+          "start": 42.85,
+          "end": 43.08,
+          "confidence": 0.985641
+        },
+        {
+          "word": "[_TT_744]",
+          "start": 43.08,
+          "end": 43.08,
+          "confidence": 0.0606475
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 44.56,
+      "end": 47.32,
+      "text": "(birds chirping)",
+      "words": [
+        {
+          "word": " (",
+          "start": 44.56,
+          "end": 44.56,
+          "confidence": 0.996421
+        },
+        {
+          "word": "birds",
+          "start": 44.66,
+          "end": 44.77,
+          "confidence": 0.268395
+        },
+        {
+          "word": " ch",
+          "start": 44.77,
+          "end": 45.33,
+          "confidence": 0.962116
+        },
+        {
+          "word": "ir",
+          "start": 45.33,
+          "end": 45.86,
+          "confidence": 0.994974
+        },
+        {
+          "word": "ping",
+          "start": 45.89,
+          "end": 47.0,
+          "confidence": 0.990014
+        },
+        {
+          "word": ")",
+          "start": 47.0,
+          "end": 47.32,
+          "confidence": 0.991324
+        },
+        {
+          "word": "[_TT_956]",
+          "start": 47.32,
+          "end": 47.32,
+          "confidence": 0.377117
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 56.96,
+      "end": 58.6,
+      "text": "- Kellen, you're incredible.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 56.96,
+          "end": 56.96,
+          "confidence": 0.999994
+        },
+        {
+          "word": " -",
+          "start": 57.01,
+          "end": 57.01,
+          "confidence": 0.98006
+        },
+        {
+          "word": " Kell",
+          "start": 57.06,
+          "end": 57.24,
+          "confidence": 0.72471
+        },
+        {
+          "word": "en",
+          "start": 57.24,
+          "end": 57.35,
+          "confidence": 0.996476
+        },
+        {
+          "word": ",",
+          "start": 57.35,
+          "end": 57.46,
+          "confidence": 0.878652
+        },
+        {
+          "word": " you",
+          "start": 57.46,
+          "end": 57.62,
+          "confidence": 0.978989
+        },
+        {
+          "word": "'re",
+          "start": 57.62,
+          "end": 57.8,
+          "confidence": 0.995942
+        },
+        {
+          "word": " incredible",
+          "start": 57.8,
+          "end": 58.38,
+          "confidence": 0.997404
+        },
+        {
+          "word": ".",
+          "start": 58.38,
+          "end": 58.6,
+          "confidence": 0.93357
+        },
+        {
+          "word": "[_TT_82]",
+          "start": 58.6,
+          "end": 58.6,
+          "confidence": 0.171449
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 58.6,
+      "end": 60.8,
+      "text": "That skill hits harder than a mages.",
+      "words": [
+        {
+          "word": " That",
+          "start": 58.7,
+          "end": 58.87,
+          "confidence": 0.998995
+        },
+        {
+          "word": " skill",
+          "start": 58.87,
+          "end": 59.2,
+          "confidence": 0.983961
+        },
+        {
+          "word": " hits",
+          "start": 59.2,
+          "end": 59.48,
+          "confidence": 0.969483
+        },
+        {
+          "word": " harder",
+          "start": 59.48,
+          "end": 59.89,
+          "confidence": 0.998519
+        },
+        {
+          "word": " than",
+          "start": 59.89,
+          "end": 60.16,
+          "confidence": 0.998296
+        },
+        {
+          "word": " a",
+          "start": 60.16,
+          "end": 60.21,
+          "confidence": 0.9788
+        },
+        {
+          "word": " mages",
+          "start": 60.22,
+          "end": 60.56,
+          "confidence": 0.332072
+        },
+        {
+          "word": ".",
+          "start": 60.56,
+          "end": 60.8,
+          "confidence": 0.982787
+        },
+        {
+          "word": "[_TT_192]",
+          "start": 60.8,
+          "end": 60.8,
+          "confidence": 0.303573
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 63.04,
+      "end": 63.98,
+      "text": "- Keep it quiet.",
+      "words": [
+        {
+          "word": " -",
+          "start": 63.04,
+          "end": 63.04,
+          "confidence": 0.880323
+        },
+        {
+          "word": " Keep",
+          "start": 63.04,
+          "end": 63.04,
+          "confidence": 0.998938
+        },
+        {
+          "word": " it",
+          "start": 63.04,
+          "end": 63.04,
+          "confidence": 0.994042
+        },
+        {
+          "word": " quiet",
+          "start": 63.14,
+          "end": 63.32,
+          "confidence": 0.999163
+        },
+        {
+          "word": ".",
+          "start": 63.32,
+          "end": 63.98,
+          "confidence": 0.916034
+        },
+        {
+          "word": "[_TT_351]",
+          "start": 63.98,
+          "end": 63.98,
+          "confidence": 0.236877
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 64.92,
+      "end": 66.08,
+      "text": "I don't want any trouble.",
+      "words": [
+        {
+          "word": " I",
+          "start": 64.92,
+          "end": 64.92,
+          "confidence": 0.994311
+        },
+        {
+          "word": " don",
+          "start": 64.92,
+          "end": 64.92,
+          "confidence": 0.999706
+        },
+        {
+          "word": "'t",
+          "start": 64.92,
+          "end": 64.92,
+          "confidence": 0.999969
+        },
+        {
+          "word": " want",
+          "start": 64.92,
+          "end": 64.92,
+          "confidence": 0.998064
+        },
+        {
+          "word": " any",
+          "start": 65.02,
+          "end": 65.15,
+          "confidence": 0.998763
+        },
+        {
+          "word": " trouble",
+          "start": 65.15,
+          "end": 65.78,
+          "confidence": 0.999899
+        },
+        {
+          "word": ".",
+          "start": 65.78,
+          "end": 66.08,
+          "confidence": 0.997668
+        },
+        {
+          "word": "[_TT_456]",
+          "start": 66.08,
+          "end": 66.08,
+          "confidence": 0.0565538
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 66.08,
+      "end": 68.82,
+      "text": "(dramatic music)",
+      "words": [
+        {
+          "word": " (",
+          "start": 66.18,
+          "end": 66.26,
+          "confidence": 0.998329
+        },
+        {
+          "word": "d",
+          "start": 66.26,
+          "end": 66.44,
+          "confidence": 0.125737
+        },
+        {
+          "word": "ram",
+          "start": 66.44,
+          "end": 66.98,
+          "confidence": 0.997388
+        },
+        {
+          "word": "atic",
+          "start": 66.98,
+          "end": 67.69,
+          "confidence": 0.999954
+        },
+        {
+          "word": " music",
+          "start": 67.69,
+          "end": 68.61,
+          "confidence": 0.977767
+        },
+        {
+          "word": ")",
+          "start": 68.61,
+          "end": 68.82,
+          "confidence": 0.998785
+        },
+        {
+          "word": "[_TT_593]",
+          "start": 68.82,
+          "end": 68.82,
+          "confidence": 0.417783
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 71.14,
+      "end": 73.28,
+      "text": "- Kellen, for killing the rat king,",
+      "words": [
+        {
+          "word": " -",
+          "start": 71.14,
+          "end": 71.14,
+          "confidence": 0.993068
+        },
+        {
+          "word": " Kell",
+          "start": 71.14,
+          "end": 71.14,
+          "confidence": 0.970991
+        },
+        {
+          "word": "en",
+          "start": 71.14,
+          "end": 71.14,
+          "confidence": 0.996987
+        },
+        {
+          "word": ",",
+          "start": 71.14,
+          "end": 71.14,
+          "confidence": 0.944829
+        },
+        {
+          "word": " for",
+          "start": 71.14,
+          "end": 71.14,
+          "confidence": 0.989551
+        },
+        {
+          "word": " killing",
+          "start": 71.24,
+          "end": 71.71,
+          "confidence": 0.977566
+        },
+        {
+          "word": " the",
+          "start": 71.71,
+          "end": 72.17,
+          "confidence": 0.973944
+        },
+        {
+          "word": " rat",
+          "start": 72.17,
+          "end": 72.63,
+          "confidence": 0.662915
+        },
+        {
+          "word": " king",
+          "start": 72.63,
+          "end": 73.27,
+          "confidence": 0.874923
+        },
+        {
+          "word": ",",
+          "start": 73.27,
+          "end": 73.28,
+          "confidence": 0.749759
+        },
+        {
+          "word": "[_TT_816]",
+          "start": 73.28,
+          "end": 73.28,
+          "confidence": 0.319292
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 73.28,
+      "end": 74.68,
+      "text": "you earn a top please score.",
+      "words": [
+        {
+          "word": " you",
+          "start": 73.38,
+          "end": 73.44,
+          "confidence": 0.998864
+        },
+        {
+          "word": " earn",
+          "start": 73.44,
+          "end": 73.66,
+          "confidence": 0.992752
+        },
+        {
+          "word": " a",
+          "start": 73.66,
+          "end": 73.71,
+          "confidence": 0.996884
+        },
+        {
+          "word": " top",
+          "start": 73.71,
+          "end": 73.87,
+          "confidence": 0.978037
+        },
+        {
+          "word": " please",
+          "start": 73.87,
+          "end": 74.2,
+          "confidence": 0.180595
+        },
+        {
+          "word": " score",
+          "start": 74.2,
+          "end": 74.47,
+          "confidence": 0.971974
+        },
+        {
+          "word": ".",
+          "start": 74.47,
+          "end": 74.68,
+          "confidence": 0.993843
+        },
+        {
+          "word": "[_TT_886]",
+          "start": 74.68,
+          "end": 74.68,
+          "confidence": 0.223969
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 79.68,
+      "end": 81.0,
+      "text": "- He just got lucky.",
+      "words": [
+        {
+          "word": " -",
+          "start": 79.68,
+          "end": 79.68,
+          "confidence": 0.550274
+        },
+        {
+          "word": " He",
+          "start": 79.68,
+          "end": 79.68,
+          "confidence": 0.956756
+        },
+        {
+          "word": " just",
+          "start": 79.68,
+          "end": 79.68,
+          "confidence": 0.994829
+        },
+        {
+          "word": " got",
+          "start": 79.68,
+          "end": 79.68,
+          "confidence": 0.999762
+        },
+        {
+          "word": " lucky",
+          "start": 79.78,
+          "end": 79.93,
+          "confidence": 0.997293
+        },
+        {
+          "word": ".",
+          "start": 79.93,
+          "end": 80.98,
+          "confidence": 0.751994
+        },
+        {
+          "word": "[_TT_1202]",
+          "start": 81.0,
+          "end": 81.0,
+          "confidence": 0.392953
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 81.0,
+      "end": 81.84,
+      "text": "You'll see.",
+      "words": [
+        {
+          "word": " You",
+          "start": 81.1,
+          "end": 81.21,
+          "confidence": 0.89807
+        },
+        {
+          "word": "'ll",
+          "start": 81.21,
+          "end": 81.41,
+          "confidence": 0.996136
+        },
+        {
+          "word": " see",
+          "start": 81.41,
+          "end": 81.62,
+          "confidence": 0.999657
+        },
+        {
+          "word": ".",
+          "start": 81.62,
+          "end": 81.84,
+          "confidence": 0.995816
+        },
+        {
+          "word": "[_TT_1244]",
+          "start": 81.84,
+          "end": 81.84,
+          "confidence": 0.493807
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 84.52,
+      "end": 87.28,
+      "text": "(dramatic music)",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 84.52,
+          "end": 84.52,
+          "confidence": 0.999998
+        },
+        {
+          "word": " (",
+          "start": 84.62,
+          "end": 84.7,
+          "confidence": 0.994917
+        },
+        {
+          "word": "d",
+          "start": 84.7,
+          "end": 84.88,
+          "confidence": 0.263656
+        },
+        {
+          "word": "ram",
+          "start": 84.88,
+          "end": 85.43,
+          "confidence": 0.995616
+        },
+        {
+          "word": "atic",
+          "start": 85.43,
+          "end": 86.16,
+          "confidence": 0.999983
+        },
+        {
+          "word": " music",
+          "start": 86.16,
+          "end": 87.08,
+          "confidence": 0.990958
+        },
+        {
+          "word": ")",
+          "start": 87.08,
+          "end": 87.28,
+          "confidence": 0.996673
+        },
+        {
+          "word": "[_TT_138]",
+          "start": 87.28,
+          "end": 87.28,
+          "confidence": 0.437309
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 93.739,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/priest/ep04/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 16.419
+      }
+    ],
+    "elapsed_s": 16.419
+  },
+  "source": {
+    "episode": 4,
+    "path": "/Users/pengman/Movies/The Cursed Holy Priest/The Cursed Holy Priest-0004.mp4",
+    "size": 34693262,
+    "mtime_ns": 1793875110122593333,
+    "duration": 93.739002,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ]
+  }
+}

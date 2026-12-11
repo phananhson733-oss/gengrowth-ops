@@ -1,0 +1,45 @@
+[
+  {
+    "slug": "brother_won",
+    "episode": 6,
+    "file": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/brother_won/ep06/detail-78-120-3.jpg",
+    "sample_times_seconds": [
+      78.0,
+      81.0,
+      84.0,
+      87.0,
+      90.0,
+      93.0,
+      96.0,
+      99.0,
+      102.0,
+      105.0,
+      108.0,
+      111.0,
+      114.0,
+      117.0,
+      120.0
+    ],
+    "frames": 15
+  },
+  {
+    "slug": "brother_won",
+    "episode": 7,
+    "file": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/brother_won/ep07/detail-34-78-4.jpg",
+    "sample_times_seconds": [
+      34.0,
+      38.0,
+      42.0,
+      46.0,
+      50.0,
+      54.0,
+      58.0,
+      62.0,
+      66.0,
+      70.0,
+      74.0,
+      78.0
+    ],
+    "frames": 12
+  }
+]

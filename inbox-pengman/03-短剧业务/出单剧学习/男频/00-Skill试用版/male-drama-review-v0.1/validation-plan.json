@@ -1,0 +1,23 @@
+{
+  "scope": "v0.1 frozen local skill; no outcomes known at preparation",
+  "test_groups": [
+    {
+      "id": "H1",
+      "kind": "new raw continuation; same-drama partial holdout, not whole-drama blind",
+      "episodes": [
+        2,
+        3
+      ],
+      "raw_evidence_seconds": 216.81,
+      "input": "validation/holdout-input"
+    },
+    {
+      "id": "C1-C9",
+      "kind": "summary, incomplete material, still-image, genre, market routing and creation boundary checks",
+      "input": "validation/boundary-input.json"
+    }
+  ],
+  "whole_drama_blind_test_available": false,
+  "automatic_UI_selection": "not verified; current executor skills list did not show new skill",
+  "side_effects": "read-only evaluation; outputs restricted to workspace; no publishing or story production"
+}

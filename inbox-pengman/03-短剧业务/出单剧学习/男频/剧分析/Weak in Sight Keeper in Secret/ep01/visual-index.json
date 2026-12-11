@@ -1,0 +1,39 @@
+{
+  "source": {
+    "episode": 1,
+    "path": "/Users/pengman/Movies/Weak in Sight Keeper in Secret/Weak in Sight Keeper in Secret-0001.mp4",
+    "size": 94342474,
+    "mtime_ns": 1793876076017383583,
+    "duration": 252.083333,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ]
+  },
+  "sample_times_seconds": [
+    0.0,
+    35.25,
+    70.54166666666667,
+    105.83333333333333,
+    141.125,
+    176.41666666666666,
+    211.70833333333334,
+    247.0
+  ],
+  "image": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/keeper/ep01/visual-sheet.jpg",
+  "purpose": "eight representative frames; not continuous viewing"
+}

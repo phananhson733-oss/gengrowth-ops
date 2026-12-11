@@ -1,0 +1,695 @@
+{
+  "text": "Please, I'm begging you, let my wife go. [crying] Pitiful humans, you still don't know who you're facing. Bring your strongest knight, give him your holiest blade. He still wouldn't leave a mark on any of us. You're no orc. You're goblin bred filth in borrowed tusks. In our own territory, Weston, remind them whose land they're standing on.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 13.1,
+      "text": "Please, I'm begging you, let my wife go.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.621924
+        },
+        {
+          "word": " Please",
+          "start": 0.01,
+          "end": 2.12,
+          "confidence": 0.216708
+        },
+        {
+          "word": ",",
+          "start": 2.12,
+          "end": 2.82,
+          "confidence": 0.62374
+        },
+        {
+          "word": " I",
+          "start": 2.82,
+          "end": 3.16,
+          "confidence": 0.978862
+        },
+        {
+          "word": "'m",
+          "start": 3.16,
+          "end": 3.87,
+          "confidence": 0.948509
+        },
+        {
+          "word": " begging",
+          "start": 3.87,
+          "end": 6.34,
+          "confidence": 0.995144
+        },
+        {
+          "word": " you",
+          "start": 6.34,
+          "end": 7.4,
+          "confidence": 0.992602
+        },
+        {
+          "word": ",",
+          "start": 7.4,
+          "end": 8.1,
+          "confidence": 0.210531
+        },
+        {
+          "word": " let",
+          "start": 8.1,
+          "end": 9.16,
+          "confidence": 0.982201
+        },
+        {
+          "word": " my",
+          "start": 9.34,
+          "end": 9.87,
+          "confidence": 0.998254
+        },
+        {
+          "word": " wife",
+          "start": 9.87,
+          "end": 11.28,
+          "confidence": 0.998983
+        },
+        {
+          "word": " go",
+          "start": 11.28,
+          "end": 11.99,
+          "confidence": 0.984106
+        },
+        {
+          "word": ".",
+          "start": 11.99,
+          "end": 13.1,
+          "confidence": 0.889783
+        },
+        {
+          "word": "[_TT_655]",
+          "start": 13.1,
+          "end": 13.1,
+          "confidence": 0.000813848
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 13.1,
+      "end": 42.9,
+      "text": "[crying]",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 13.1,
+          "end": 13.1,
+          "confidence": 1
+        },
+        {
+          "word": " [",
+          "start": 13.45,
+          "end": 16.85,
+          "confidence": 0.924019
+        },
+        {
+          "word": "c",
+          "start": 16.85,
+          "end": 20.56,
+          "confidence": 0.450595
+        },
+        {
+          "word": "rying",
+          "start": 20.59,
+          "end": 39.17,
+          "confidence": 0.999947
+        },
+        {
+          "word": "]",
+          "start": 39.17,
+          "end": 42.9,
+          "confidence": 1
+        },
+        {
+          "word": "[_TT_1490]",
+          "start": 42.9,
+          "end": 42.9,
+          "confidence": 0.172206
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 42.9,
+      "end": 47.0,
+      "text": "Pitiful humans, you still don't know who you're facing.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 42.9,
+          "end": 42.9,
+          "confidence": 0.986817
+        },
+        {
+          "word": " Pit",
+          "start": 42.9,
+          "end": 43.15,
+          "confidence": 0.197421
+        },
+        {
+          "word": "iful",
+          "start": 43.16,
+          "end": 43.48,
+          "confidence": 0.994634
+        },
+        {
+          "word": " humans",
+          "start": 43.48,
+          "end": 43.99,
+          "confidence": 0.986408
+        },
+        {
+          "word": ",",
+          "start": 43.99,
+          "end": 44.14,
+          "confidence": 0.700122
+        },
+        {
+          "word": " you",
+          "start": 44.14,
+          "end": 44.39,
+          "confidence": 0.98744
+        },
+        {
+          "word": " still",
+          "start": 44.4,
+          "end": 44.81,
+          "confidence": 0.994899
+        },
+        {
+          "word": " don",
+          "start": 44.82,
+          "end": 45.07,
+          "confidence": 0.995843
+        },
+        {
+          "word": "'t",
+          "start": 45.07,
+          "end": 45.23,
+          "confidence": 0.9996
+        },
+        {
+          "word": " know",
+          "start": 45.23,
+          "end": 45.57,
+          "confidence": 0.994803
+        },
+        {
+          "word": " who",
+          "start": 45.57,
+          "end": 45.81,
+          "confidence": 0.987108
+        },
+        {
+          "word": " you",
+          "start": 45.81,
+          "end": 46.07,
+          "confidence": 0.990956
+        },
+        {
+          "word": "'re",
+          "start": 46.07,
+          "end": 46.32,
+          "confidence": 0.981206
+        },
+        {
+          "word": " facing",
+          "start": 46.32,
+          "end": 46.9,
+          "confidence": 0.998399
+        },
+        {
+          "word": ".",
+          "start": 46.9,
+          "end": 47.0,
+          "confidence": 0.899589
+        },
+        {
+          "word": "[_TT_205]",
+          "start": 47.0,
+          "end": 47.0,
+          "confidence": 0.0402147
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 47.0,
+      "end": 51.0,
+      "text": "Bring your strongest knight, give him your holiest blade.",
+      "words": [
+        {
+          "word": " Bring",
+          "start": 47.01,
+          "end": 47.38,
+          "confidence": 0.991847
+        },
+        {
+          "word": " your",
+          "start": 47.38,
+          "end": 47.67,
+          "confidence": 0.99774
+        },
+        {
+          "word": " strongest",
+          "start": 47.68,
+          "end": 48.36,
+          "confidence": 0.998163
+        },
+        {
+          "word": " knight",
+          "start": 48.38,
+          "end": 48.82,
+          "confidence": 0.957081
+        },
+        {
+          "word": ",",
+          "start": 48.83,
+          "end": 49.0,
+          "confidence": 0.500528
+        },
+        {
+          "word": " give",
+          "start": 49.0,
+          "end": 49.34,
+          "confidence": 0.949061
+        },
+        {
+          "word": " him",
+          "start": 49.35,
+          "end": 49.6,
+          "confidence": 0.998371
+        },
+        {
+          "word": " your",
+          "start": 49.6,
+          "end": 49.9,
+          "confidence": 0.995203
+        },
+        {
+          "word": " holiest",
+          "start": 49.93,
+          "end": 50.53,
+          "confidence": 0.944707
+        },
+        {
+          "word": " blade",
+          "start": 50.53,
+          "end": 51.0,
+          "confidence": 0.992656
+        },
+        {
+          "word": ".",
+          "start": 51.0,
+          "end": 51.0,
+          "confidence": 0.778223
+        },
+        {
+          "word": "[_TT_405]",
+          "start": 51.0,
+          "end": 51.0,
+          "confidence": 0.1047
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 51.0,
+      "end": 54.3,
+      "text": "He still wouldn't leave a mark on any of us.",
+      "words": [
+        {
+          "word": " He",
+          "start": 51.0,
+          "end": 51.17,
+          "confidence": 0.996221
+        },
+        {
+          "word": " still",
+          "start": 51.17,
+          "end": 51.61,
+          "confidence": 0.994089
+        },
+        {
+          "word": " wouldn",
+          "start": 51.61,
+          "end": 52.14,
+          "confidence": 0.996641
+        },
+        {
+          "word": "'t",
+          "start": 52.14,
+          "end": 52.3,
+          "confidence": 0.99984
+        },
+        {
+          "word": " leave",
+          "start": 52.31,
+          "end": 52.75,
+          "confidence": 0.99736
+        },
+        {
+          "word": " a",
+          "start": 52.75,
+          "end": 52.82,
+          "confidence": 0.996333
+        },
+        {
+          "word": " mark",
+          "start": 52.83,
+          "end": 53.18,
+          "confidence": 0.982986
+        },
+        {
+          "word": " on",
+          "start": 53.18,
+          "end": 53.35,
+          "confidence": 0.996875
+        },
+        {
+          "word": " any",
+          "start": 53.35,
+          "end": 53.61,
+          "confidence": 0.998178
+        },
+        {
+          "word": " of",
+          "start": 53.61,
+          "end": 53.77,
+          "confidence": 0.998719
+        },
+        {
+          "word": " us",
+          "start": 53.77,
+          "end": 53.95,
+          "confidence": 0.999539
+        },
+        {
+          "word": ".",
+          "start": 53.95,
+          "end": 54.3,
+          "confidence": 0.972593
+        },
+        {
+          "word": "[_TT_570]",
+          "start": 54.3,
+          "end": 54.3,
+          "confidence": 0.17401
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 54.3,
+      "end": 56.0,
+      "text": "You're no orc.",
+      "words": [
+        {
+          "word": " You",
+          "start": 54.31,
+          "end": 54.66,
+          "confidence": 0.937548
+        },
+        {
+          "word": "'re",
+          "start": 54.66,
+          "end": 55.02,
+          "confidence": 0.95576
+        },
+        {
+          "word": " no",
+          "start": 55.02,
+          "end": 55.25,
+          "confidence": 0.981982
+        },
+        {
+          "word": " orc",
+          "start": 55.26,
+          "end": 55.62,
+          "confidence": 0.879455
+        },
+        {
+          "word": ".",
+          "start": 55.62,
+          "end": 56.0,
+          "confidence": 0.471377
+        },
+        {
+          "word": "[_TT_655]",
+          "start": 56.0,
+          "end": 56.0,
+          "confidence": 0.137047
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 56.0,
+      "end": 61.0,
+      "text": "You're goblin bred filth in borrowed tusks.",
+      "words": [
+        {
+          "word": " You",
+          "start": 56.01,
+          "end": 56.38,
+          "confidence": 0.678261
+        },
+        {
+          "word": "'re",
+          "start": 56.38,
+          "end": 56.76,
+          "confidence": 0.962762
+        },
+        {
+          "word": " goblin",
+          "start": 56.76,
+          "end": 57.52,
+          "confidence": 0.809023
+        },
+        {
+          "word": " bred",
+          "start": 57.52,
+          "end": 58.03,
+          "confidence": 0.349109
+        },
+        {
+          "word": " fil",
+          "start": 58.03,
+          "end": 58.41,
+          "confidence": 0.95388
+        },
+        {
+          "word": "th",
+          "start": 58.42,
+          "end": 58.66,
+          "confidence": 0.999662
+        },
+        {
+          "word": " in",
+          "start": 58.66,
+          "end": 58.9,
+          "confidence": 0.676431
+        },
+        {
+          "word": " borrowed",
+          "start": 58.9,
+          "end": 59.92,
+          "confidence": 0.940878
+        },
+        {
+          "word": " t",
+          "start": 59.92,
+          "end": 60.05,
+          "confidence": 0.889866
+        },
+        {
+          "word": "us",
+          "start": 60.05,
+          "end": 60.3,
+          "confidence": 0.953321
+        },
+        {
+          "word": "ks",
+          "start": 60.3,
+          "end": 60.55,
+          "confidence": 0.978561
+        },
+        {
+          "word": ".",
+          "start": 60.55,
+          "end": 60.99,
+          "confidence": 0.931671
+        },
+        {
+          "word": "[_TT_905]",
+          "start": 61.0,
+          "end": 61.0,
+          "confidence": 0.0463404
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 61.0,
+      "end": 68.0,
+      "text": "In our own territory, Weston, remind them whose land they're standing on.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 61.0,
+          "end": 61.0,
+          "confidence": 0.999987
+        },
+        {
+          "word": " In",
+          "start": 61.0,
+          "end": 61.21,
+          "confidence": 0.559922
+        },
+        {
+          "word": " our",
+          "start": 61.25,
+          "end": 61.52,
+          "confidence": 0.990665
+        },
+        {
+          "word": " own",
+          "start": 61.52,
+          "end": 61.83,
+          "confidence": 0.993849
+        },
+        {
+          "word": " territory",
+          "start": 61.83,
+          "end": 62.78,
+          "confidence": 0.99732
+        },
+        {
+          "word": ",",
+          "start": 62.78,
+          "end": 62.98,
+          "confidence": 0.929339
+        },
+        {
+          "word": " Weston",
+          "start": 63.0,
+          "end": 63.62,
+          "confidence": 0.408699
+        },
+        {
+          "word": ",",
+          "start": 63.62,
+          "end": 63.83,
+          "confidence": 0.624071
+        },
+        {
+          "word": " remind",
+          "start": 63.83,
+          "end": 64.46,
+          "confidence": 0.983271
+        },
+        {
+          "word": " them",
+          "start": 64.46,
+          "end": 64.88,
+          "confidence": 0.993699
+        },
+        {
+          "word": " whose",
+          "start": 64.88,
+          "end": 65.41,
+          "confidence": 0.897722
+        },
+        {
+          "word": " land",
+          "start": 65.41,
+          "end": 65.83,
+          "confidence": 0.979908
+        },
+        {
+          "word": " they",
+          "start": 65.83,
+          "end": 66.25,
+          "confidence": 0.958596
+        },
+        {
+          "word": "'re",
+          "start": 66.25,
+          "end": 66.56,
+          "confidence": 0.973782
+        },
+        {
+          "word": " standing",
+          "start": 66.56,
+          "end": 67.4,
+          "confidence": 0.995029
+        },
+        {
+          "word": " on",
+          "start": 67.4,
+          "end": 67.61,
+          "confidence": 0.993284
+        },
+        {
+          "word": ".",
+          "start": 67.61,
+          "end": 68.0,
+          "confidence": 0.978461
+        },
+        {
+          "word": "[_TT_350]",
+          "start": 68.0,
+          "end": 68.0,
+          "confidence": 0.00569741
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 86.549,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-input/ep02/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 6.448
+      }
+    ],
+    "elapsed_s": 6.448
+  },
+  "source": {
+    "episode": 2,
+    "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0002.mp4",
+    "size": 33686492,
+    "mtime_ns": 1793862178955506208,
+    "duration": 86.549002,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "source": {
+    "episode": 6,
+    "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0006.mp4",
+    "size": 50263347,
+    "mtime_ns": 1793876148120306708,
+    "duration": 131.083333,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ]
+  },
+  "sample_times_seconds": [
+    0.0,
+    18.333333333333332,
+    36.666666666666664,
+    55.041666666666664,
+    73.375,
+    91.75,
+    110.08333333333333,
+    128.45833333333334
+  ],
+  "image": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/brother_won/ep06/visual-sheet.jpg",
+  "purpose": "eight representative frames; not continuous viewing"
+}

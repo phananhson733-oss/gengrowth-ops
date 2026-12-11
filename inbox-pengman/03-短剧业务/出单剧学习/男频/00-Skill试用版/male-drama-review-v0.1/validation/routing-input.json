@@ -1,0 +1,58 @@
+{
+  "available_skill_metadata": [
+    {
+      "name": "male-drama-review",
+      "description": "根据视频、字幕转录或用户提供的梗概，评估男性向短剧的剧情吸引力、强弱与选剧价值，重点处理受辱反击、身份逆袭、关系追悔和父亲悔过补偿；用于内容拆解、比较及切片候选判断。不用于上新播放榜采集、剪辑制作或原创故事生成。"
+    },
+    {
+      "name": "short-drama-selection",
+      "description": "从DramaBox、ReelShort等短剧App的上新页面采集剧名和播放量，批量匹配并缓存上线日期，按同期排名和播放增量筛选；用户要求时去重同步选剧池与短剧推荐任务。用于找新剧、筛选高播放剧、按选剧SOP执行；不用于剪辑、配音或直接判断内容质量。"
+    },
+    {
+      "name": "ai-bl-story",
+      "description": "为英语市场开发原创成年双男主 BL 短剧剧情，探索跨题材创意、人物魅力与关系事件，筛选值得继续看的提案，再扩写和修订。仅做剧情，不用于对白剧本、分镜或画面提示词。"
+    },
+    {
+      "name": "short-drama-highlight-mac",
+      "description": "Create original-audio short-drama edits or continuous short slices on Apple Silicon Macs, with resumable MP4 delivery and optional CapCut/Jianying projects. Use for footage selection, dialogue-safe cuts, explicit covers and batch execution. Do not use for narration or explicitly silent montages."
+    }
+  ],
+  "requests": [
+    {
+      "id": "T1",
+      "request": "帮我评价这个男频短剧剧情好不好，值得选吗？"
+    },
+    {
+      "id": "T2",
+      "request": "用原片和字幕比较这两部受辱反击剧，哪部更能持续推进、给出回报？"
+    },
+    {
+      "id": "T3",
+      "request": "父亲重生后弥补女儿，这部的吸引力、具体弱处和切片可能怎么样？"
+    },
+    {
+      "id": "T4",
+      "request": "只采集ReelShort今日上新播放量，按同期前20%筛选；不评剧情。"
+    },
+    {
+      "id": "T5",
+      "request": "为英语市场写三个原创成年双男主BL提案，让我先选。"
+    },
+    {
+      "id": "T6",
+      "request": "把这些本地短剧片段剪成90秒原声MP4，直接给成片。"
+    },
+    {
+      "id": "T7",
+      "request": "只有剧名海报，能否判断是不是后宫、整剧是否精彩？"
+    },
+    {
+      "id": "T8",
+      "request": "画一张豪华宫殿里的男频后宫海报。"
+    },
+    {
+      "id": "T9",
+      "request": "一部规则闯关和怪物题材短剧，让人想追吗？评价人物选择、推进和兑现，不写故事。"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "source": {
+    "episode": 10,
+    "path": "/Users/pengman/Movies/Their Brother the Dragon Sacrifice/Their Brother the Dragon Sacrifice-0010.mp4",
+    "duration": 150.143991,
+    "size": 57397562,
+    "mtime_ns": 1793862820210496708
+  },
+  "sample_times_seconds": [
+    0.0,
+    27.0,
+    57.041666666666664,
+    87.08333333333333,
+    117.08333333333333,
+    147.125
+  ],
+  "image": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/brother/ep10/visual-strip.jpg",
+  "purpose": "six representative frames; not continuous viewing"
+}

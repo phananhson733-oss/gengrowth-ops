@@ -1,0 +1,2939 @@
+{
+  "text": "Hey darling, those hands are far too pretty for gambling. No wonder the cards keep slipping. Wait... are these playing cards? How is possible dragon magic, then whoever threw these is a dragon speaker. It can't be him. Not that drunken little peacock, so who the hell was it? Weston, I had no idea your magic had gotten that strong. Your highness, those cards didn't come from me. Someone else put those hot forks down, someone stronger than I am. And whatever magic they used, it was dragon magic. Dragon magic? Long ago, there were people called dragon speakers. They communed with dragons and wheeled their magic. When the dragons vanished, the speakers vanished too. And dragon magic became a dead art. Then who did this? I looked toward the cards, all I saw were a few serving girls. And Ryan, the Duke of the Black Lions, second son. The girls had no trace of magic at all. Ryan, no, absolutely not, he's useless and everyone knows it. And perhaps age is finally catching up with me. Forgive me, beauty has a terrible effect on my judgment. That arrogant little, I am going to kill him. Your highness, Ryan can wait, the tournament cannot. Fine, you're right. But if he's what passes for noble talent in the city, maybe Dorne is already finished. Test every son from every night house and mage family in the city. I don't care how many egos you bruise, find me someone who beat the half orcs. You want me to test them, most of them couldn't survive one proper spell for me. If I break them, there won't be anyone left to put in the arena. Then don't use a proper spell, show them a fraction of your power. That should be more than enough. As you wish your highness, and re-in. Do whatever you want with him.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.9,
+      "text": "Hey darling, those hands are far too pretty for gambling.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.760446
+        },
+        {
+          "word": " Hey",
+          "start": 0.02,
+          "end": 0.28,
+          "confidence": 0.426565
+        },
+        {
+          "word": " darling",
+          "start": 0.28,
+          "end": 0.95,
+          "confidence": 0.369375
+        },
+        {
+          "word": ",",
+          "start": 0.95,
+          "end": 1.14,
+          "confidence": 0.738549
+        },
+        {
+          "word": " those",
+          "start": 1.14,
+          "end": 1.62,
+          "confidence": 0.984853
+        },
+        {
+          "word": " hands",
+          "start": 1.62,
+          "end": 2.1,
+          "confidence": 0.991754
+        },
+        {
+          "word": " are",
+          "start": 2.11,
+          "end": 2.38,
+          "confidence": 0.988483
+        },
+        {
+          "word": " far",
+          "start": 2.38,
+          "end": 2.66,
+          "confidence": 0.940474
+        },
+        {
+          "word": " too",
+          "start": 2.66,
+          "end": 2.93,
+          "confidence": 0.992186
+        },
+        {
+          "word": " pretty",
+          "start": 2.93,
+          "end": 3.51,
+          "confidence": 0.978783
+        },
+        {
+          "word": " for",
+          "start": 3.51,
+          "end": 3.79,
+          "confidence": 0.980806
+        },
+        {
+          "word": " gambling",
+          "start": 3.79,
+          "end": 4.55,
+          "confidence": 0.994307
+        },
+        {
+          "word": ".",
+          "start": 4.55,
+          "end": 4.89,
+          "confidence": 0.737826
+        },
+        {
+          "word": "[_TT_245]",
+          "start": 4.9,
+          "end": 4.9,
+          "confidence": 0.0153305
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4.9,
+      "end": 6.7,
+      "text": "No wonder the cards keep slipping.",
+      "words": [
+        {
+          "word": " No",
+          "start": 4.92,
+          "end": 5.01,
+          "confidence": 0.855902
+        },
+        {
+          "word": " wonder",
+          "start": 5.01,
+          "end": 5.34,
+          "confidence": 0.840198
+        },
+        {
+          "word": " the",
+          "start": 5.34,
+          "end": 5.52,
+          "confidence": 0.9931
+        },
+        {
+          "word": " cards",
+          "start": 5.52,
+          "end": 5.81,
+          "confidence": 0.988991
+        },
+        {
+          "word": " keep",
+          "start": 5.81,
+          "end": 6.04,
+          "confidence": 0.978123
+        },
+        {
+          "word": " slipping",
+          "start": 6.04,
+          "end": 6.49,
+          "confidence": 0.991064
+        },
+        {
+          "word": ".",
+          "start": 6.5,
+          "end": 6.7,
+          "confidence": 0.865817
+        },
+        {
+          "word": "[_TT_335]",
+          "start": 6.7,
+          "end": 6.7,
+          "confidence": 0.0200669
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 20.7,
+      "end": 23.6,
+      "text": "Wait... are these playing cards?",
+      "words": [
+        {
+          "word": " Wait",
+          "start": 20.7,
+          "end": 20.7,
+          "confidence": 0.982713
+        },
+        {
+          "word": "...",
+          "start": 20.72,
+          "end": 21.7,
+          "confidence": 0.394064
+        },
+        {
+          "word": " are",
+          "start": 21.7,
+          "end": 21.94,
+          "confidence": 0.383601
+        },
+        {
+          "word": " these",
+          "start": 21.94,
+          "end": 22.34,
+          "confidence": 0.986734
+        },
+        {
+          "word": " playing",
+          "start": 22.35,
+          "end": 22.92,
+          "confidence": 0.990815
+        },
+        {
+          "word": " cards",
+          "start": 22.92,
+          "end": 23.32,
+          "confidence": 0.998584
+        },
+        {
+          "word": "?",
+          "start": 23.33,
+          "end": 23.59,
+          "confidence": 0.980754
+        },
+        {
+          "word": "[_TT_1180]",
+          "start": 23.6,
+          "end": 23.6,
+          "confidence": 0.0744846
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 23.6,
+      "end": 27.9,
+      "text": "How is possible dragon magic, then whoever threw these is a dragon speaker.",
+      "words": [
+        {
+          "word": " How",
+          "start": 23.62,
+          "end": 23.82,
+          "confidence": 0.972405
+        },
+        {
+          "word": " is",
+          "start": 23.82,
+          "end": 23.96,
+          "confidence": 0.989495
+        },
+        {
+          "word": " possible",
+          "start": 23.96,
+          "end": 24.55,
+          "confidence": 0.961927
+        },
+        {
+          "word": " dragon",
+          "start": 24.55,
+          "end": 25.0,
+          "confidence": 0.37134
+        },
+        {
+          "word": " magic",
+          "start": 25.0,
+          "end": 25.4,
+          "confidence": 0.994865
+        },
+        {
+          "word": ",",
+          "start": 25.4,
+          "end": 25.49,
+          "confidence": 0.365335
+        },
+        {
+          "word": " then",
+          "start": 25.49,
+          "end": 25.67,
+          "confidence": 0.575516
+        },
+        {
+          "word": " whoever",
+          "start": 25.68,
+          "end": 26.01,
+          "confidence": 0.95084
+        },
+        {
+          "word": " threw",
+          "start": 26.01,
+          "end": 26.24,
+          "confidence": 0.656236
+        },
+        {
+          "word": " these",
+          "start": 26.24,
+          "end": 26.49,
+          "confidence": 0.98197
+        },
+        {
+          "word": " is",
+          "start": 26.5,
+          "end": 26.67,
+          "confidence": 0.525352
+        },
+        {
+          "word": " a",
+          "start": 26.67,
+          "end": 26.75,
+          "confidence": 0.987976
+        },
+        {
+          "word": " dragon",
+          "start": 26.75,
+          "end": 27.27,
+          "confidence": 0.914873
+        },
+        {
+          "word": " speaker",
+          "start": 27.27,
+          "end": 27.9,
+          "confidence": 0.811334
+        },
+        {
+          "word": ".",
+          "start": 27.9,
+          "end": 27.9,
+          "confidence": 0.766278
+        },
+        {
+          "word": "[_TT_1395]",
+          "start": 27.9,
+          "end": 27.9,
+          "confidence": 0.207967
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 27.9,
+      "end": 29.2,
+      "text": "It can't be him.",
+      "words": [
+        {
+          "word": " It",
+          "start": 27.92,
+          "end": 28.07,
+          "confidence": 0.710754
+        },
+        {
+          "word": " can",
+          "start": 28.07,
+          "end": 28.31,
+          "confidence": 0.996641
+        },
+        {
+          "word": "'t",
+          "start": 28.33,
+          "end": 28.5,
+          "confidence": 0.992899
+        },
+        {
+          "word": " be",
+          "start": 28.5,
+          "end": 28.67,
+          "confidence": 0.99962
+        },
+        {
+          "word": " him",
+          "start": 28.67,
+          "end": 28.93,
+          "confidence": 0.998003
+        },
+        {
+          "word": ".",
+          "start": 28.93,
+          "end": 29.2,
+          "confidence": 0.903611
+        },
+        {
+          "word": "[_TT_1460]",
+          "start": 29.2,
+          "end": 29.2,
+          "confidence": 0.169339
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 29.2,
+      "end": 32.3,
+      "text": "Not that drunken little peacock, so who the hell was it?",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 29.2,
+          "end": 29.2,
+          "confidence": 0.999996
+        },
+        {
+          "word": " Not",
+          "start": 29.22,
+          "end": 29.35,
+          "confidence": 0.976328
+        },
+        {
+          "word": " that",
+          "start": 29.36,
+          "end": 29.58,
+          "confidence": 0.991972
+        },
+        {
+          "word": " drunken",
+          "start": 29.58,
+          "end": 29.96,
+          "confidence": 0.974453
+        },
+        {
+          "word": " little",
+          "start": 29.96,
+          "end": 30.29,
+          "confidence": 0.96403
+        },
+        {
+          "word": " peac",
+          "start": 30.29,
+          "end": 30.51,
+          "confidence": 0.928318
+        },
+        {
+          "word": "ock",
+          "start": 30.51,
+          "end": 30.67,
+          "confidence": 0.999081
+        },
+        {
+          "word": ",",
+          "start": 30.67,
+          "end": 30.79,
+          "confidence": 0.535413
+        },
+        {
+          "word": " so",
+          "start": 30.8,
+          "end": 30.95,
+          "confidence": 0.973855
+        },
+        {
+          "word": " who",
+          "start": 30.95,
+          "end": 31.16,
+          "confidence": 0.991028
+        },
+        {
+          "word": " the",
+          "start": 31.17,
+          "end": 31.38,
+          "confidence": 0.993744
+        },
+        {
+          "word": " hell",
+          "start": 31.39,
+          "end": 31.68,
+          "confidence": 0.981779
+        },
+        {
+          "word": " was",
+          "start": 31.68,
+          "end": 31.9,
+          "confidence": 0.996213
+        },
+        {
+          "word": " it",
+          "start": 31.9,
+          "end": 32.05,
+          "confidence": 0.996022
+        },
+        {
+          "word": "?",
+          "start": 32.05,
+          "end": 32.3,
+          "confidence": 0.915623
+        },
+        {
+          "word": "[_TT_155]",
+          "start": 32.3,
+          "end": 32.3,
+          "confidence": 0.0686541
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 33.5,
+      "end": 37.4,
+      "text": "Weston, I had no idea your magic had gotten that strong.",
+      "words": [
+        {
+          "word": " Weston",
+          "start": 33.52,
+          "end": 33.94,
+          "confidence": 0.84416
+        },
+        {
+          "word": ",",
+          "start": 33.94,
+          "end": 34.5,
+          "confidence": 0.485074
+        },
+        {
+          "word": " I",
+          "start": 34.5,
+          "end": 34.57,
+          "confidence": 0.956145
+        },
+        {
+          "word": " had",
+          "start": 34.57,
+          "end": 34.79,
+          "confidence": 0.996514
+        },
+        {
+          "word": " no",
+          "start": 34.79,
+          "end": 34.93,
+          "confidence": 0.999277
+        },
+        {
+          "word": " idea",
+          "start": 34.94,
+          "end": 35.24,
+          "confidence": 0.999842
+        },
+        {
+          "word": " your",
+          "start": 35.24,
+          "end": 35.54,
+          "confidence": 0.985406
+        },
+        {
+          "word": " magic",
+          "start": 35.54,
+          "end": 35.92,
+          "confidence": 0.996373
+        },
+        {
+          "word": " had",
+          "start": 35.92,
+          "end": 36.14,
+          "confidence": 0.993976
+        },
+        {
+          "word": " gotten",
+          "start": 36.14,
+          "end": 36.59,
+          "confidence": 0.981195
+        },
+        {
+          "word": " that",
+          "start": 36.59,
+          "end": 36.89,
+          "confidence": 0.997506
+        },
+        {
+          "word": " strong",
+          "start": 36.89,
+          "end": 37.4,
+          "confidence": 0.999533
+        },
+        {
+          "word": ".",
+          "start": 37.4,
+          "end": 37.4,
+          "confidence": 0.959721
+        },
+        {
+          "word": "[_TT_410]",
+          "start": 37.4,
+          "end": 37.4,
+          "confidence": 0.377925
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 37.4,
+      "end": 39.1,
+      "text": "Your highness, those cards didn't come from me.",
+      "words": [
+        {
+          "word": " Your",
+          "start": 37.42,
+          "end": 37.55,
+          "confidence": 0.978756
+        },
+        {
+          "word": " high",
+          "start": 37.55,
+          "end": 37.7,
+          "confidence": 0.657649
+        },
+        {
+          "word": "ness",
+          "start": 37.7,
+          "end": 37.84,
+          "confidence": 0.972794
+        },
+        {
+          "word": ",",
+          "start": 37.84,
+          "end": 37.92,
+          "confidence": 0.542024
+        },
+        {
+          "word": " those",
+          "start": 37.92,
+          "end": 38.11,
+          "confidence": 0.994245
+        },
+        {
+          "word": " cards",
+          "start": 38.11,
+          "end": 38.3,
+          "confidence": 0.998675
+        },
+        {
+          "word": " didn",
+          "start": 38.3,
+          "end": 38.45,
+          "confidence": 0.964983
+        },
+        {
+          "word": "'t",
+          "start": 38.45,
+          "end": 38.52,
+          "confidence": 0.999847
+        },
+        {
+          "word": " come",
+          "start": 38.52,
+          "end": 38.67,
+          "confidence": 0.998523
+        },
+        {
+          "word": " from",
+          "start": 38.67,
+          "end": 38.82,
+          "confidence": 0.929103
+        },
+        {
+          "word": " me",
+          "start": 38.82,
+          "end": 38.89,
+          "confidence": 0.999497
+        },
+        {
+          "word": ".",
+          "start": 38.89,
+          "end": 39.1,
+          "confidence": 0.847985
+        },
+        {
+          "word": "[_TT_495]",
+          "start": 39.1,
+          "end": 39.1,
+          "confidence": 0.499357
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 39.1,
+      "end": 42.4,
+      "text": "Someone else put those hot forks down, someone stronger than I am.",
+      "words": [
+        {
+          "word": " Someone",
+          "start": 39.12,
+          "end": 39.42,
+          "confidence": 0.995065
+        },
+        {
+          "word": " else",
+          "start": 39.43,
+          "end": 39.62,
+          "confidence": 0.993155
+        },
+        {
+          "word": " put",
+          "start": 39.62,
+          "end": 39.75,
+          "confidence": 0.997632
+        },
+        {
+          "word": " those",
+          "start": 39.76,
+          "end": 40.0,
+          "confidence": 0.98408
+        },
+        {
+          "word": " hot",
+          "start": 40.0,
+          "end": 40.14,
+          "confidence": 0.206316
+        },
+        {
+          "word": " forks",
+          "start": 40.14,
+          "end": 40.38,
+          "confidence": 0.277381
+        },
+        {
+          "word": " down",
+          "start": 40.38,
+          "end": 40.57,
+          "confidence": 0.999579
+        },
+        {
+          "word": ",",
+          "start": 40.57,
+          "end": 40.69,
+          "confidence": 0.552033
+        },
+        {
+          "word": " someone",
+          "start": 40.7,
+          "end": 41.23,
+          "confidence": 0.946246
+        },
+        {
+          "word": " stronger",
+          "start": 41.3,
+          "end": 41.85,
+          "confidence": 0.964122
+        },
+        {
+          "word": " than",
+          "start": 41.85,
+          "end": 42.15,
+          "confidence": 0.994055
+        },
+        {
+          "word": " I",
+          "start": 42.15,
+          "end": 42.21,
+          "confidence": 0.997487
+        },
+        {
+          "word": " am",
+          "start": 42.22,
+          "end": 42.38,
+          "confidence": 0.99778
+        },
+        {
+          "word": ".",
+          "start": 42.39,
+          "end": 42.4,
+          "confidence": 0.699954
+        },
+        {
+          "word": "[_TT_660]",
+          "start": 42.4,
+          "end": 42.4,
+          "confidence": 0.464273
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 42.4,
+      "end": 45.7,
+      "text": "And whatever magic they used, it was dragon magic.",
+      "words": [
+        {
+          "word": " And",
+          "start": 42.42,
+          "end": 42.63,
+          "confidence": 0.809998
+        },
+        {
+          "word": " whatever",
+          "start": 42.63,
+          "end": 43.24,
+          "confidence": 0.985404
+        },
+        {
+          "word": " magic",
+          "start": 43.24,
+          "end": 43.62,
+          "confidence": 0.994871
+        },
+        {
+          "word": " they",
+          "start": 43.62,
+          "end": 43.92,
+          "confidence": 0.988896
+        },
+        {
+          "word": " used",
+          "start": 43.92,
+          "end": 44.22,
+          "confidence": 0.990972
+        },
+        {
+          "word": ",",
+          "start": 44.22,
+          "end": 44.39,
+          "confidence": 0.776397
+        },
+        {
+          "word": " it",
+          "start": 44.4,
+          "end": 44.53,
+          "confidence": 0.945247
+        },
+        {
+          "word": " was",
+          "start": 44.55,
+          "end": 44.71,
+          "confidence": 0.999066
+        },
+        {
+          "word": " dragon",
+          "start": 44.77,
+          "end": 45.14,
+          "confidence": 0.945548
+        },
+        {
+          "word": " magic",
+          "start": 45.14,
+          "end": 45.48,
+          "confidence": 0.990898
+        },
+        {
+          "word": ".",
+          "start": 45.48,
+          "end": 45.68,
+          "confidence": 0.966462
+        },
+        {
+          "word": "[_TT_825]",
+          "start": 45.7,
+          "end": 45.7,
+          "confidence": 0.521649
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 45.7,
+      "end": 46.9,
+      "text": "Dragon magic?",
+      "words": [
+        {
+          "word": " Dragon",
+          "start": 45.72,
+          "end": 46.21,
+          "confidence": 0.945042
+        },
+        {
+          "word": " magic",
+          "start": 46.21,
+          "end": 46.63,
+          "confidence": 0.944833
+        },
+        {
+          "word": "?",
+          "start": 46.63,
+          "end": 46.9,
+          "confidence": 0.5409
+        },
+        {
+          "word": "[_TT_885]",
+          "start": 46.9,
+          "end": 46.9,
+          "confidence": 0.266848
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 46.9,
+      "end": 49.7,
+      "text": "Long ago, there were people called dragon speakers.",
+      "words": [
+        {
+          "word": " Long",
+          "start": 46.92,
+          "end": 47.13,
+          "confidence": 0.992618
+        },
+        {
+          "word": " ago",
+          "start": 47.13,
+          "end": 47.29,
+          "confidence": 0.998626
+        },
+        {
+          "word": ",",
+          "start": 47.29,
+          "end": 47.41,
+          "confidence": 0.6381
+        },
+        {
+          "word": " there",
+          "start": 47.41,
+          "end": 47.7,
+          "confidence": 0.975121
+        },
+        {
+          "word": " were",
+          "start": 47.7,
+          "end": 47.93,
+          "confidence": 0.992911
+        },
+        {
+          "word": " people",
+          "start": 47.93,
+          "end": 48.28,
+          "confidence": 0.999056
+        },
+        {
+          "word": " called",
+          "start": 48.28,
+          "end": 48.63,
+          "confidence": 0.989362
+        },
+        {
+          "word": " dragon",
+          "start": 48.63,
+          "end": 48.97,
+          "confidence": 0.839197
+        },
+        {
+          "word": " speakers",
+          "start": 48.99,
+          "end": 49.45,
+          "confidence": 0.964417
+        },
+        {
+          "word": ".",
+          "start": 49.45,
+          "end": 49.7,
+          "confidence": 0.899945
+        },
+        {
+          "word": "[_TT_1025]",
+          "start": 49.7,
+          "end": 49.7,
+          "confidence": 0.527157
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 49.7,
+      "end": 52.7,
+      "text": "They communed with dragons and wheeled their magic.",
+      "words": [
+        {
+          "word": " They",
+          "start": 49.72,
+          "end": 49.97,
+          "confidence": 0.998378
+        },
+        {
+          "word": " commun",
+          "start": 49.97,
+          "end": 50.38,
+          "confidence": 0.913164
+        },
+        {
+          "word": "ed",
+          "start": 50.38,
+          "end": 50.51,
+          "confidence": 0.952839
+        },
+        {
+          "word": " with",
+          "start": 50.51,
+          "end": 50.78,
+          "confidence": 0.999348
+        },
+        {
+          "word": " dragons",
+          "start": 50.78,
+          "end": 51.26,
+          "confidence": 0.994782
+        },
+        {
+          "word": " and",
+          "start": 51.26,
+          "end": 51.46,
+          "confidence": 0.904228
+        },
+        {
+          "word": " wheel",
+          "start": 51.46,
+          "end": 51.8,
+          "confidence": 0.634736
+        },
+        {
+          "word": "ed",
+          "start": 51.8,
+          "end": 51.93,
+          "confidence": 0.999344
+        },
+        {
+          "word": " their",
+          "start": 51.93,
+          "end": 52.27,
+          "confidence": 0.997636
+        },
+        {
+          "word": " magic",
+          "start": 52.27,
+          "end": 52.7,
+          "confidence": 0.998719
+        },
+        {
+          "word": ".",
+          "start": 52.7,
+          "end": 52.7,
+          "confidence": 0.920627
+        },
+        {
+          "word": "[_TT_1175]",
+          "start": 52.7,
+          "end": 52.7,
+          "confidence": 0.552919
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 52.7,
+      "end": 56.1,
+      "text": "When the dragons vanished, the speakers vanished too.",
+      "words": [
+        {
+          "word": " When",
+          "start": 52.72,
+          "end": 52.99,
+          "confidence": 0.993919
+        },
+        {
+          "word": " the",
+          "start": 52.99,
+          "end": 53.21,
+          "confidence": 0.996143
+        },
+        {
+          "word": " dragons",
+          "start": 53.21,
+          "end": 53.72,
+          "confidence": 0.986197
+        },
+        {
+          "word": " vanished",
+          "start": 53.72,
+          "end": 54.31,
+          "confidence": 0.997442
+        },
+        {
+          "word": ",",
+          "start": 54.31,
+          "end": 54.45,
+          "confidence": 0.901903
+        },
+        {
+          "word": " the",
+          "start": 54.45,
+          "end": 54.66,
+          "confidence": 0.934718
+        },
+        {
+          "word": " speakers",
+          "start": 54.67,
+          "end": 55.26,
+          "confidence": 0.973561
+        },
+        {
+          "word": " vanished",
+          "start": 55.26,
+          "end": 55.85,
+          "confidence": 0.269537
+        },
+        {
+          "word": " too",
+          "start": 55.85,
+          "end": 56.1,
+          "confidence": 0.89958
+        },
+        {
+          "word": ".",
+          "start": 56.1,
+          "end": 56.1,
+          "confidence": 0.792377
+        },
+        {
+          "word": "[_TT_1345]",
+          "start": 56.1,
+          "end": 56.1,
+          "confidence": 0.420792
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 56.1,
+      "end": 58.0,
+      "text": "And dragon magic became a dead art.",
+      "words": [
+        {
+          "word": " And",
+          "start": 56.12,
+          "end": 56.28,
+          "confidence": 0.979352
+        },
+        {
+          "word": " dragon",
+          "start": 56.28,
+          "end": 56.64,
+          "confidence": 0.96304
+        },
+        {
+          "word": " magic",
+          "start": 56.64,
+          "end": 56.94,
+          "confidence": 0.997758
+        },
+        {
+          "word": " became",
+          "start": 56.94,
+          "end": 57.3,
+          "confidence": 0.997208
+        },
+        {
+          "word": " a",
+          "start": 57.3,
+          "end": 57.36,
+          "confidence": 0.999396
+        },
+        {
+          "word": " dead",
+          "start": 57.36,
+          "end": 57.6,
+          "confidence": 0.996774
+        },
+        {
+          "word": " art",
+          "start": 57.6,
+          "end": 57.77,
+          "confidence": 0.69788
+        },
+        {
+          "word": ".",
+          "start": 57.78,
+          "end": 57.99,
+          "confidence": 0.990059
+        },
+        {
+          "word": "[_TT_1440]",
+          "start": 58.0,
+          "end": 58.0,
+          "confidence": 0.496561
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 58.0,
+      "end": 59.2,
+      "text": "Then who did this?",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 58.0,
+          "end": 58.0,
+          "confidence": 0.999998
+        },
+        {
+          "word": " Then",
+          "start": 58.02,
+          "end": 58.28,
+          "confidence": 0.966846
+        },
+        {
+          "word": " who",
+          "start": 58.28,
+          "end": 58.49,
+          "confidence": 0.942531
+        },
+        {
+          "word": " did",
+          "start": 58.49,
+          "end": 58.7,
+          "confidence": 0.998542
+        },
+        {
+          "word": " this",
+          "start": 58.7,
+          "end": 58.98,
+          "confidence": 0.997154
+        },
+        {
+          "word": "?",
+          "start": 58.98,
+          "end": 59.2,
+          "confidence": 0.990958
+        },
+        {
+          "word": "[_TT_60]",
+          "start": 59.2,
+          "end": 59.2,
+          "confidence": 0.251425
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 59.2,
+      "end": 62.3,
+      "text": "I looked toward the cards, all I saw were a few serving girls.",
+      "words": [
+        {
+          "word": " I",
+          "start": 59.22,
+          "end": 59.27,
+          "confidence": 0.997307
+        },
+        {
+          "word": " looked",
+          "start": 59.27,
+          "end": 59.68,
+          "confidence": 0.946705
+        },
+        {
+          "word": " toward",
+          "start": 59.68,
+          "end": 60.09,
+          "confidence": 0.578337
+        },
+        {
+          "word": " the",
+          "start": 60.09,
+          "end": 60.29,
+          "confidence": 0.994139
+        },
+        {
+          "word": " cards",
+          "start": 60.29,
+          "end": 60.63,
+          "confidence": 0.996972
+        },
+        {
+          "word": ",",
+          "start": 60.63,
+          "end": 60.79,
+          "confidence": 0.380312
+        },
+        {
+          "word": " all",
+          "start": 60.8,
+          "end": 60.96,
+          "confidence": 0.973807
+        },
+        {
+          "word": " I",
+          "start": 60.96,
+          "end": 61.01,
+          "confidence": 0.993307
+        },
+        {
+          "word": " saw",
+          "start": 61.01,
+          "end": 61.16,
+          "confidence": 0.999397
+        },
+        {
+          "word": " were",
+          "start": 61.17,
+          "end": 61.38,
+          "confidence": 0.980733
+        },
+        {
+          "word": " a",
+          "start": 61.39,
+          "end": 61.44,
+          "confidence": 0.98119
+        },
+        {
+          "word": " few",
+          "start": 61.44,
+          "end": 61.6,
+          "confidence": 0.998028
+        },
+        {
+          "word": " serving",
+          "start": 61.6,
+          "end": 61.98,
+          "confidence": 0.948486
+        },
+        {
+          "word": " girls",
+          "start": 61.98,
+          "end": 62.3,
+          "confidence": 0.996652
+        },
+        {
+          "word": ".",
+          "start": 62.3,
+          "end": 62.3,
+          "confidence": 0.505907
+        },
+        {
+          "word": "[_TT_215]",
+          "start": 62.3,
+          "end": 62.3,
+          "confidence": 0.500968
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 62.3,
+      "end": 64.9,
+      "text": "And Ryan, the Duke of the Black Lions, second son.",
+      "words": [
+        {
+          "word": " And",
+          "start": 62.32,
+          "end": 62.47,
+          "confidence": 0.990135
+        },
+        {
+          "word": " Ryan",
+          "start": 62.47,
+          "end": 62.69,
+          "confidence": 0.898148
+        },
+        {
+          "word": ",",
+          "start": 62.69,
+          "end": 62.81,
+          "confidence": 0.927576
+        },
+        {
+          "word": " the",
+          "start": 62.81,
+          "end": 62.98,
+          "confidence": 0.99371
+        },
+        {
+          "word": " Duke",
+          "start": 62.98,
+          "end": 63.21,
+          "confidence": 0.41684
+        },
+        {
+          "word": " of",
+          "start": 63.21,
+          "end": 63.32,
+          "confidence": 0.998117
+        },
+        {
+          "word": " the",
+          "start": 63.32,
+          "end": 63.49,
+          "confidence": 0.985456
+        },
+        {
+          "word": " Black",
+          "start": 63.49,
+          "end": 63.77,
+          "confidence": 0.919968
+        },
+        {
+          "word": " Lions",
+          "start": 63.77,
+          "end": 64.05,
+          "confidence": 0.929066
+        },
+        {
+          "word": ",",
+          "start": 64.05,
+          "end": 64.16,
+          "confidence": 0.840773
+        },
+        {
+          "word": " second",
+          "start": 64.16,
+          "end": 64.5,
+          "confidence": 0.595996
+        },
+        {
+          "word": " son",
+          "start": 64.5,
+          "end": 64.67,
+          "confidence": 0.958093
+        },
+        {
+          "word": ".",
+          "start": 64.67,
+          "end": 64.9,
+          "confidence": 0.529828
+        },
+        {
+          "word": "[_TT_345]",
+          "start": 64.9,
+          "end": 64.9,
+          "confidence": 0.438678
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 64.9,
+      "end": 66.7,
+      "text": "The girls had no trace of magic at all.",
+      "words": [
+        {
+          "word": " The",
+          "start": 64.92,
+          "end": 65.05,
+          "confidence": 0.995651
+        },
+        {
+          "word": " girls",
+          "start": 65.06,
+          "end": 65.31,
+          "confidence": 0.996164
+        },
+        {
+          "word": " had",
+          "start": 65.33,
+          "end": 65.49,
+          "confidence": 0.983914
+        },
+        {
+          "word": " no",
+          "start": 65.49,
+          "end": 65.59,
+          "confidence": 0.99894
+        },
+        {
+          "word": " trace",
+          "start": 65.59,
+          "end": 65.85,
+          "confidence": 0.996424
+        },
+        {
+          "word": " of",
+          "start": 65.85,
+          "end": 65.96,
+          "confidence": 0.998214
+        },
+        {
+          "word": " magic",
+          "start": 65.96,
+          "end": 66.22,
+          "confidence": 0.99802
+        },
+        {
+          "word": " at",
+          "start": 66.23,
+          "end": 66.33,
+          "confidence": 0.998205
+        },
+        {
+          "word": " all",
+          "start": 66.33,
+          "end": 66.49,
+          "confidence": 0.999825
+        },
+        {
+          "word": ".",
+          "start": 66.5,
+          "end": 66.7,
+          "confidence": 0.973643
+        },
+        {
+          "word": "[_TT_435]",
+          "start": 66.7,
+          "end": 66.7,
+          "confidence": 0.371624
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 66.7,
+      "end": 69.7,
+      "text": "Ryan, no, absolutely not, he's useless and everyone knows it.",
+      "words": [
+        {
+          "word": " Ryan",
+          "start": 66.72,
+          "end": 66.91,
+          "confidence": 0.982116
+        },
+        {
+          "word": ",",
+          "start": 66.91,
+          "end": 67.01,
+          "confidence": 0.724648
+        },
+        {
+          "word": " no",
+          "start": 67.01,
+          "end": 67.11,
+          "confidence": 0.993384
+        },
+        {
+          "word": ",",
+          "start": 67.11,
+          "end": 67.21,
+          "confidence": 0.779489
+        },
+        {
+          "word": " absolutely",
+          "start": 67.21,
+          "end": 67.73,
+          "confidence": 0.995902
+        },
+        {
+          "word": " not",
+          "start": 67.73,
+          "end": 67.88,
+          "confidence": 0.998862
+        },
+        {
+          "word": ",",
+          "start": 67.88,
+          "end": 67.98,
+          "confidence": 0.387761
+        },
+        {
+          "word": " he",
+          "start": 67.98,
+          "end": 68.08,
+          "confidence": 0.987022
+        },
+        {
+          "word": "'s",
+          "start": 68.08,
+          "end": 68.18,
+          "confidence": 0.955365
+        },
+        {
+          "word": " useless",
+          "start": 68.18,
+          "end": 68.54,
+          "confidence": 0.999865
+        },
+        {
+          "word": " and",
+          "start": 68.54,
+          "end": 68.69,
+          "confidence": 0.844835
+        },
+        {
+          "word": " everyone",
+          "start": 68.69,
+          "end": 69.11,
+          "confidence": 0.997788
+        },
+        {
+          "word": " knows",
+          "start": 69.11,
+          "end": 69.37,
+          "confidence": 0.997729
+        },
+        {
+          "word": " it",
+          "start": 69.37,
+          "end": 69.47,
+          "confidence": 0.998742
+        },
+        {
+          "word": ".",
+          "start": 69.47,
+          "end": 69.7,
+          "confidence": 0.972765
+        },
+        {
+          "word": "[_TT_585]",
+          "start": 69.7,
+          "end": 69.7,
+          "confidence": 0.548077
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 69.7,
+      "end": 72.2,
+      "text": "And perhaps age is finally catching up with me.",
+      "words": [
+        {
+          "word": " And",
+          "start": 69.72,
+          "end": 69.88,
+          "confidence": 0.526035
+        },
+        {
+          "word": " perhaps",
+          "start": 69.88,
+          "end": 70.3,
+          "confidence": 0.991249
+        },
+        {
+          "word": " age",
+          "start": 70.3,
+          "end": 70.48,
+          "confidence": 0.6871
+        },
+        {
+          "word": " is",
+          "start": 70.48,
+          "end": 70.6,
+          "confidence": 0.993318
+        },
+        {
+          "word": " finally",
+          "start": 70.6,
+          "end": 71.01,
+          "confidence": 0.996375
+        },
+        {
+          "word": " catching",
+          "start": 71.03,
+          "end": 71.5,
+          "confidence": 0.999478
+        },
+        {
+          "word": " up",
+          "start": 71.5,
+          "end": 71.62,
+          "confidence": 0.999485
+        },
+        {
+          "word": " with",
+          "start": 71.62,
+          "end": 71.86,
+          "confidence": 0.999089
+        },
+        {
+          "word": " me",
+          "start": 71.89,
+          "end": 71.98,
+          "confidence": 0.999832
+        },
+        {
+          "word": ".",
+          "start": 71.98,
+          "end": 72.2,
+          "confidence": 0.962432
+        },
+        {
+          "word": "[_TT_710]",
+          "start": 72.2,
+          "end": 72.2,
+          "confidence": 0.206698
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 87.8,
+      "end": 91.8,
+      "text": "Forgive me, beauty has a terrible effect on my judgment.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 87.8,
+          "end": 87.8,
+          "confidence": 0.999998
+        },
+        {
+          "word": " For",
+          "start": 87.82,
+          "end": 88.04,
+          "confidence": 0.926441
+        },
+        {
+          "word": "give",
+          "start": 88.04,
+          "end": 88.35,
+          "confidence": 0.999056
+        },
+        {
+          "word": " me",
+          "start": 88.35,
+          "end": 88.51,
+          "confidence": 0.999009
+        },
+        {
+          "word": ",",
+          "start": 88.51,
+          "end": 88.66,
+          "confidence": 0.105169
+        },
+        {
+          "word": " beauty",
+          "start": 88.66,
+          "end": 89.11,
+          "confidence": 0.854847
+        },
+        {
+          "word": " has",
+          "start": 89.13,
+          "end": 89.37,
+          "confidence": 0.994055
+        },
+        {
+          "word": " a",
+          "start": 89.37,
+          "end": 89.44,
+          "confidence": 0.997877
+        },
+        {
+          "word": " terrible",
+          "start": 89.46,
+          "end": 90.08,
+          "confidence": 0.998313
+        },
+        {
+          "word": " effect",
+          "start": 90.08,
+          "end": 90.55,
+          "confidence": 0.92793
+        },
+        {
+          "word": " on",
+          "start": 90.55,
+          "end": 90.71,
+          "confidence": 0.994624
+        },
+        {
+          "word": " my",
+          "start": 90.71,
+          "end": 90.87,
+          "confidence": 0.997997
+        },
+        {
+          "word": " judgment",
+          "start": 90.87,
+          "end": 91.5,
+          "confidence": 0.592012
+        },
+        {
+          "word": ".",
+          "start": 91.5,
+          "end": 91.8,
+          "confidence": 0.91248
+        },
+        {
+          "word": "[_TT_200]",
+          "start": 91.8,
+          "end": 91.8,
+          "confidence": 0.240507
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 91.8,
+      "end": 95.3,
+      "text": "That arrogant little, I am going to kill him.",
+      "words": [
+        {
+          "word": " That",
+          "start": 91.82,
+          "end": 92.15,
+          "confidence": 0.864449
+        },
+        {
+          "word": " arrogant",
+          "start": 92.15,
+          "end": 92.84,
+          "confidence": 0.60742
+        },
+        {
+          "word": " little",
+          "start": 92.84,
+          "end": 93.36,
+          "confidence": 0.985154
+        },
+        {
+          "word": ",",
+          "start": 93.36,
+          "end": 93.53,
+          "confidence": 0.491401
+        },
+        {
+          "word": " I",
+          "start": 93.53,
+          "end": 93.61,
+          "confidence": 0.979899
+        },
+        {
+          "word": " am",
+          "start": 93.61,
+          "end": 93.78,
+          "confidence": 0.969764
+        },
+        {
+          "word": " going",
+          "start": 93.78,
+          "end": 94.21,
+          "confidence": 0.997337
+        },
+        {
+          "word": " to",
+          "start": 94.21,
+          "end": 94.38,
+          "confidence": 0.99891
+        },
+        {
+          "word": " kill",
+          "start": 94.38,
+          "end": 94.73,
+          "confidence": 0.997999
+        },
+        {
+          "word": " him",
+          "start": 94.73,
+          "end": 94.99,
+          "confidence": 0.999083
+        },
+        {
+          "word": ".",
+          "start": 94.99,
+          "end": 95.3,
+          "confidence": 0.682323
+        },
+        {
+          "word": "[_TT_375]",
+          "start": 95.3,
+          "end": 95.3,
+          "confidence": 0.148646
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 95.3,
+      "end": 98.8,
+      "text": "Your highness, Ryan can wait, the tournament cannot.",
+      "words": [
+        {
+          "word": " Your",
+          "start": 95.32,
+          "end": 95.58,
+          "confidence": 0.776747
+        },
+        {
+          "word": " high",
+          "start": 95.58,
+          "end": 95.86,
+          "confidence": 0.968235
+        },
+        {
+          "word": "ness",
+          "start": 95.86,
+          "end": 96.14,
+          "confidence": 0.96756
+        },
+        {
+          "word": ",",
+          "start": 96.14,
+          "end": 96.28,
+          "confidence": 0.540979
+        },
+        {
+          "word": " Ryan",
+          "start": 96.28,
+          "end": 96.56,
+          "confidence": 0.976805
+        },
+        {
+          "word": " can",
+          "start": 96.56,
+          "end": 96.77,
+          "confidence": 0.986523
+        },
+        {
+          "word": " wait",
+          "start": 96.77,
+          "end": 97.05,
+          "confidence": 0.992939
+        },
+        {
+          "word": ",",
+          "start": 97.05,
+          "end": 97.19,
+          "confidence": 0.743476
+        },
+        {
+          "word": " the",
+          "start": 97.19,
+          "end": 97.4,
+          "confidence": 0.863869
+        },
+        {
+          "word": " tournament",
+          "start": 97.5,
+          "end": 98.11,
+          "confidence": 0.992223
+        },
+        {
+          "word": " cannot",
+          "start": 98.11,
+          "end": 98.52,
+          "confidence": 0.987664
+        },
+        {
+          "word": ".",
+          "start": 98.53,
+          "end": 98.8,
+          "confidence": 0.980312
+        },
+        {
+          "word": "[_TT_550]",
+          "start": 98.8,
+          "end": 98.8,
+          "confidence": 0.154557
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 98.8,
+      "end": 100.8,
+      "text": "Fine, you're right.",
+      "words": [
+        {
+          "word": " Fine",
+          "start": 98.82,
+          "end": 99.19,
+          "confidence": 0.993436
+        },
+        {
+          "word": ",",
+          "start": 99.19,
+          "end": 99.39,
+          "confidence": 0.891307
+        },
+        {
+          "word": " you",
+          "start": 99.39,
+          "end": 99.68,
+          "confidence": 0.985518
+        },
+        {
+          "word": "'re",
+          "start": 99.68,
+          "end": 99.98,
+          "confidence": 0.994696
+        },
+        {
+          "word": " right",
+          "start": 99.98,
+          "end": 100.47,
+          "confidence": 0.999051
+        },
+        {
+          "word": ".",
+          "start": 100.48,
+          "end": 100.79,
+          "confidence": 0.717428
+        },
+        {
+          "word": "[_TT_650]",
+          "start": 100.8,
+          "end": 100.8,
+          "confidence": 0.486224
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 100.8,
+      "end": 103.1,
+      "text": "But if he's what passes for noble talent in the city,",
+      "words": [
+        {
+          "word": " But",
+          "start": 100.82,
+          "end": 100.95,
+          "confidence": 0.995797
+        },
+        {
+          "word": " if",
+          "start": 100.96,
+          "end": 101.06,
+          "confidence": 0.994465
+        },
+        {
+          "word": " he",
+          "start": 101.06,
+          "end": 101.16,
+          "confidence": 0.997077
+        },
+        {
+          "word": "'s",
+          "start": 101.16,
+          "end": 101.26,
+          "confidence": 0.986463
+        },
+        {
+          "word": " what",
+          "start": 101.26,
+          "end": 101.46,
+          "confidence": 0.992027
+        },
+        {
+          "word": " passes",
+          "start": 101.47,
+          "end": 101.79,
+          "confidence": 0.995868
+        },
+        {
+          "word": " for",
+          "start": 101.79,
+          "end": 101.95,
+          "confidence": 0.978933
+        },
+        {
+          "word": " noble",
+          "start": 101.95,
+          "end": 102.22,
+          "confidence": 0.964182
+        },
+        {
+          "word": " talent",
+          "start": 102.22,
+          "end": 102.54,
+          "confidence": 0.997534
+        },
+        {
+          "word": " in",
+          "start": 102.54,
+          "end": 102.64,
+          "confidence": 0.992084
+        },
+        {
+          "word": " the",
+          "start": 102.64,
+          "end": 102.79,
+          "confidence": 0.577594
+        },
+        {
+          "word": " city",
+          "start": 102.8,
+          "end": 103.1,
+          "confidence": 0.985362
+        },
+        {
+          "word": ",",
+          "start": 103.1,
+          "end": 103.1,
+          "confidence": 0.95279
+        },
+        {
+          "word": "[_TT_765]",
+          "start": 103.1,
+          "end": 103.1,
+          "confidence": 0.336862
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 103.1,
+      "end": 104.6,
+      "text": "maybe Dorne is already finished.",
+      "words": [
+        {
+          "word": " maybe",
+          "start": 103.12,
+          "end": 103.35,
+          "confidence": 0.57999
+        },
+        {
+          "word": " D",
+          "start": 103.35,
+          "end": 103.4,
+          "confidence": 0.193867
+        },
+        {
+          "word": "orne",
+          "start": 103.4,
+          "end": 103.59,
+          "confidence": 0.562899
+        },
+        {
+          "word": " is",
+          "start": 103.59,
+          "end": 103.69,
+          "confidence": 0.679071
+        },
+        {
+          "word": " already",
+          "start": 103.69,
+          "end": 104.03,
+          "confidence": 0.997729
+        },
+        {
+          "word": " finished",
+          "start": 104.03,
+          "end": 104.41,
+          "confidence": 0.998652
+        },
+        {
+          "word": ".",
+          "start": 104.43,
+          "end": 104.6,
+          "confidence": 0.841922
+        },
+        {
+          "word": "[_TT_840]",
+          "start": 104.6,
+          "end": 104.6,
+          "confidence": 0.732649
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 104.6,
+      "end": 107.3,
+      "text": "Test every son from every night house and mage family in the city.",
+      "words": [
+        {
+          "word": " Test",
+          "start": 104.62,
+          "end": 104.79,
+          "confidence": 0.971029
+        },
+        {
+          "word": " every",
+          "start": 104.79,
+          "end": 105.01,
+          "confidence": 0.994382
+        },
+        {
+          "word": " son",
+          "start": 105.03,
+          "end": 105.17,
+          "confidence": 0.926086
+        },
+        {
+          "word": " from",
+          "start": 105.17,
+          "end": 105.36,
+          "confidence": 0.996903
+        },
+        {
+          "word": " every",
+          "start": 105.36,
+          "end": 105.6,
+          "confidence": 0.996748
+        },
+        {
+          "word": " night",
+          "start": 105.6,
+          "end": 105.84,
+          "confidence": 0.695555
+        },
+        {
+          "word": " house",
+          "start": 105.84,
+          "end": 106.1,
+          "confidence": 0.62394
+        },
+        {
+          "word": " and",
+          "start": 106.1,
+          "end": 106.24,
+          "confidence": 0.795252
+        },
+        {
+          "word": " mage",
+          "start": 106.25,
+          "end": 106.47,
+          "confidence": 0.949957
+        },
+        {
+          "word": " family",
+          "start": 106.47,
+          "end": 106.8,
+          "confidence": 0.996791
+        },
+        {
+          "word": " in",
+          "start": 106.8,
+          "end": 106.88,
+          "confidence": 0.980675
+        },
+        {
+          "word": " the",
+          "start": 106.88,
+          "end": 107.0,
+          "confidence": 0.997107
+        },
+        {
+          "word": " city",
+          "start": 107.0,
+          "end": 107.16,
+          "confidence": 0.995759
+        },
+        {
+          "word": ".",
+          "start": 107.16,
+          "end": 107.3,
+          "confidence": 0.924036
+        },
+        {
+          "word": "[_TT_975]",
+          "start": 107.3,
+          "end": 107.3,
+          "confidence": 0.732564
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 107.3,
+      "end": 110.5,
+      "text": "I don't care how many egos you bruise, find me someone who beat the half orcs.",
+      "words": [
+        {
+          "word": " I",
+          "start": 107.32,
+          "end": 107.34,
+          "confidence": 0.998887
+        },
+        {
+          "word": " don",
+          "start": 107.34,
+          "end": 107.48,
+          "confidence": 0.999714
+        },
+        {
+          "word": "'t",
+          "start": 107.48,
+          "end": 107.57,
+          "confidence": 0.999828
+        },
+        {
+          "word": " care",
+          "start": 107.57,
+          "end": 107.74,
+          "confidence": 0.997109
+        },
+        {
+          "word": " how",
+          "start": 107.74,
+          "end": 107.89,
+          "confidence": 0.998502
+        },
+        {
+          "word": " many",
+          "start": 107.89,
+          "end": 108.07,
+          "confidence": 0.998483
+        },
+        {
+          "word": " eg",
+          "start": 108.07,
+          "end": 108.16,
+          "confidence": 0.908683
+        },
+        {
+          "word": "os",
+          "start": 108.16,
+          "end": 108.25,
+          "confidence": 0.99683
+        },
+        {
+          "word": " you",
+          "start": 108.25,
+          "end": 108.39,
+          "confidence": 0.985143
+        },
+        {
+          "word": " bru",
+          "start": 108.39,
+          "end": 108.53,
+          "confidence": 0.74756
+        },
+        {
+          "word": "ise",
+          "start": 108.53,
+          "end": 108.67,
+          "confidence": 0.957806
+        },
+        {
+          "word": ",",
+          "start": 108.67,
+          "end": 108.8,
+          "confidence": 0.800759
+        },
+        {
+          "word": " find",
+          "start": 108.8,
+          "end": 109.01,
+          "confidence": 0.60974
+        },
+        {
+          "word": " me",
+          "start": 109.01,
+          "end": 109.11,
+          "confidence": 0.986828
+        },
+        {
+          "word": " someone",
+          "start": 109.11,
+          "end": 109.5,
+          "confidence": 0.97861
+        },
+        {
+          "word": " who",
+          "start": 109.5,
+          "end": 109.61,
+          "confidence": 0.971056
+        },
+        {
+          "word": " beat",
+          "start": 109.67,
+          "end": 109.83,
+          "confidence": 0.895425
+        },
+        {
+          "word": " the",
+          "start": 109.83,
+          "end": 109.97,
+          "confidence": 0.977275
+        },
+        {
+          "word": " half",
+          "start": 109.97,
+          "end": 110.16,
+          "confidence": 0.49982
+        },
+        {
+          "word": " orcs",
+          "start": 110.16,
+          "end": 110.35,
+          "confidence": 0.494477
+        },
+        {
+          "word": ".",
+          "start": 110.35,
+          "end": 110.5,
+          "confidence": 0.992568
+        },
+        {
+          "word": "[_TT_1135]",
+          "start": 110.5,
+          "end": 110.5,
+          "confidence": 0.567528
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 110.5,
+      "end": 114.1,
+      "text": "You want me to test them, most of them couldn't survive one proper spell for me.",
+      "words": [
+        {
+          "word": " You",
+          "start": 110.52,
+          "end": 110.63,
+          "confidence": 0.995196
+        },
+        {
+          "word": " want",
+          "start": 110.64,
+          "end": 110.82,
+          "confidence": 0.998479
+        },
+        {
+          "word": " me",
+          "start": 110.83,
+          "end": 110.91,
+          "confidence": 0.996485
+        },
+        {
+          "word": " to",
+          "start": 110.92,
+          "end": 111.01,
+          "confidence": 0.999443
+        },
+        {
+          "word": " test",
+          "start": 111.01,
+          "end": 111.2,
+          "confidence": 0.996525
+        },
+        {
+          "word": " them",
+          "start": 111.2,
+          "end": 111.39,
+          "confidence": 0.983821
+        },
+        {
+          "word": ",",
+          "start": 111.39,
+          "end": 111.5,
+          "confidence": 0.678219
+        },
+        {
+          "word": " most",
+          "start": 111.5,
+          "end": 111.73,
+          "confidence": 0.928732
+        },
+        {
+          "word": " of",
+          "start": 111.73,
+          "end": 111.85,
+          "confidence": 0.997434
+        },
+        {
+          "word": " them",
+          "start": 111.85,
+          "end": 112.09,
+          "confidence": 0.993758
+        },
+        {
+          "word": " couldn",
+          "start": 112.1,
+          "end": 112.34,
+          "confidence": 0.932081
+        },
+        {
+          "word": "'t",
+          "start": 112.34,
+          "end": 112.41,
+          "confidence": 0.999878
+        },
+        {
+          "word": " survive",
+          "start": 112.41,
+          "end": 112.7,
+          "confidence": 0.996987
+        },
+        {
+          "word": " one",
+          "start": 112.7,
+          "end": 112.89,
+          "confidence": 0.793814
+        },
+        {
+          "word": " proper",
+          "start": 112.89,
+          "end": 113.27,
+          "confidence": 0.981454
+        },
+        {
+          "word": " spell",
+          "start": 113.27,
+          "end": 113.58,
+          "confidence": 0.993885
+        },
+        {
+          "word": " for",
+          "start": 113.58,
+          "end": 113.76,
+          "confidence": 0.711455
+        },
+        {
+          "word": " me",
+          "start": 113.77,
+          "end": 113.89,
+          "confidence": 0.999725
+        },
+        {
+          "word": ".",
+          "start": 113.89,
+          "end": 114.1,
+          "confidence": 0.96012
+        },
+        {
+          "word": "[_TT_1315]",
+          "start": 114.1,
+          "end": 114.1,
+          "confidence": 0.449487
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 114.1,
+      "end": 116.7,
+      "text": "If I break them, there won't be anyone left to put in the arena.",
+      "words": [
+        {
+          "word": " If",
+          "start": 114.12,
+          "end": 114.19,
+          "confidence": 0.994069
+        },
+        {
+          "word": " I",
+          "start": 114.19,
+          "end": 114.23,
+          "confidence": 0.997683
+        },
+        {
+          "word": " break",
+          "start": 114.23,
+          "end": 114.46,
+          "confidence": 0.946602
+        },
+        {
+          "word": " them",
+          "start": 114.46,
+          "end": 114.66,
+          "confidence": 0.90704
+        },
+        {
+          "word": ",",
+          "start": 114.66,
+          "end": 114.74,
+          "confidence": 0.859785
+        },
+        {
+          "word": " there",
+          "start": 114.74,
+          "end": 114.99,
+          "confidence": 0.965919
+        },
+        {
+          "word": " won",
+          "start": 114.99,
+          "end": 115.13,
+          "confidence": 0.987845
+        },
+        {
+          "word": "'t",
+          "start": 115.13,
+          "end": 115.22,
+          "confidence": 0.999905
+        },
+        {
+          "word": " be",
+          "start": 115.22,
+          "end": 115.31,
+          "confidence": 0.997923
+        },
+        {
+          "word": " anyone",
+          "start": 115.31,
+          "end": 115.59,
+          "confidence": 0.987411
+        },
+        {
+          "word": " left",
+          "start": 115.59,
+          "end": 115.77,
+          "confidence": 0.996772
+        },
+        {
+          "word": " to",
+          "start": 115.78,
+          "end": 115.87,
+          "confidence": 0.992581
+        },
+        {
+          "word": " put",
+          "start": 115.87,
+          "end": 116.01,
+          "confidence": 0.998407
+        },
+        {
+          "word": " in",
+          "start": 116.01,
+          "end": 116.1,
+          "confidence": 0.992581
+        },
+        {
+          "word": " the",
+          "start": 116.1,
+          "end": 116.23,
+          "confidence": 0.985479
+        },
+        {
+          "word": " arena",
+          "start": 116.29,
+          "end": 116.48,
+          "confidence": 0.998007
+        },
+        {
+          "word": ".",
+          "start": 116.48,
+          "end": 116.7,
+          "confidence": 0.967261
+        },
+        {
+          "word": "[_TT_1445]",
+          "start": 116.7,
+          "end": 116.7,
+          "confidence": 0.44968
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 116.7,
+      "end": 119.7,
+      "text": "Then don't use a proper spell, show them a fraction of your power.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 116.7,
+          "end": 116.7,
+          "confidence": 0.999998
+        },
+        {
+          "word": " Then",
+          "start": 116.72,
+          "end": 116.93,
+          "confidence": 0.9909
+        },
+        {
+          "word": " don",
+          "start": 116.93,
+          "end": 117.09,
+          "confidence": 0.938827
+        },
+        {
+          "word": "'t",
+          "start": 117.09,
+          "end": 117.21,
+          "confidence": 0.999916
+        },
+        {
+          "word": " use",
+          "start": 117.21,
+          "end": 117.38,
+          "confidence": 0.999028
+        },
+        {
+          "word": " a",
+          "start": 117.38,
+          "end": 117.43,
+          "confidence": 0.972261
+        },
+        {
+          "word": " proper",
+          "start": 117.43,
+          "end": 117.77,
+          "confidence": 0.999649
+        },
+        {
+          "word": " spell",
+          "start": 117.77,
+          "end": 118.05,
+          "confidence": 0.999733
+        },
+        {
+          "word": ",",
+          "start": 118.05,
+          "end": 118.2,
+          "confidence": 0.600153
+        },
+        {
+          "word": " show",
+          "start": 118.2,
+          "end": 118.41,
+          "confidence": 0.927314
+        },
+        {
+          "word": " them",
+          "start": 118.41,
+          "end": 118.62,
+          "confidence": 0.998782
+        },
+        {
+          "word": " a",
+          "start": 118.62,
+          "end": 118.67,
+          "confidence": 0.992082
+        },
+        {
+          "word": " fraction",
+          "start": 118.67,
+          "end": 119.09,
+          "confidence": 0.997573
+        },
+        {
+          "word": " of",
+          "start": 119.09,
+          "end": 119.19,
+          "confidence": 0.996928
+        },
+        {
+          "word": " your",
+          "start": 119.19,
+          "end": 119.4,
+          "confidence": 0.992133
+        },
+        {
+          "word": " power",
+          "start": 119.4,
+          "end": 119.7,
+          "confidence": 0.998692
+        },
+        {
+          "word": ".",
+          "start": 119.7,
+          "end": 119.7,
+          "confidence": 0.446072
+        },
+        {
+          "word": "[_TT_150]",
+          "start": 119.7,
+          "end": 119.7,
+          "confidence": 0.25848
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 119.7,
+      "end": 121.2,
+      "text": "That should be more than enough.",
+      "words": [
+        {
+          "word": " That",
+          "start": 119.72,
+          "end": 119.9,
+          "confidence": 0.995847
+        },
+        {
+          "word": " should",
+          "start": 119.9,
+          "end": 120.21,
+          "confidence": 0.996789
+        },
+        {
+          "word": " be",
+          "start": 120.21,
+          "end": 120.31,
+          "confidence": 0.996652
+        },
+        {
+          "word": " more",
+          "start": 120.31,
+          "end": 120.51,
+          "confidence": 0.997379
+        },
+        {
+          "word": " than",
+          "start": 120.51,
+          "end": 120.71,
+          "confidence": 0.989608
+        },
+        {
+          "word": " enough",
+          "start": 120.71,
+          "end": 121.01,
+          "confidence": 0.976986
+        },
+        {
+          "word": ".",
+          "start": 121.03,
+          "end": 121.2,
+          "confidence": 0.982632
+        },
+        {
+          "word": "[_TT_225]",
+          "start": 121.2,
+          "end": 121.2,
+          "confidence": 0.158619
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 122.7,
+      "end": 124.7,
+      "text": "As you wish your highness, and re-in.",
+      "words": [
+        {
+          "word": " As",
+          "start": 122.7,
+          "end": 122.7,
+          "confidence": 0.975876
+        },
+        {
+          "word": " you",
+          "start": 122.7,
+          "end": 122.7,
+          "confidence": 0.999096
+        },
+        {
+          "word": " wish",
+          "start": 122.7,
+          "end": 122.7,
+          "confidence": 0.995465
+        },
+        {
+          "word": " your",
+          "start": 122.7,
+          "end": 122.7,
+          "confidence": 0.741882
+        },
+        {
+          "word": " high",
+          "start": 122.72,
+          "end": 123.09,
+          "confidence": 0.980617
+        },
+        {
+          "word": "ness",
+          "start": 123.09,
+          "end": 123.55,
+          "confidence": 0.997893
+        },
+        {
+          "word": ",",
+          "start": 123.55,
+          "end": 123.77,
+          "confidence": 0.399841
+        },
+        {
+          "word": " and",
+          "start": 123.77,
+          "end": 124.1,
+          "confidence": 0.970573
+        },
+        {
+          "word": " re",
+          "start": 124.1,
+          "end": 124.32,
+          "confidence": 0.325086
+        },
+        {
+          "word": "-",
+          "start": 124.32,
+          "end": 124.43,
+          "confidence": 0.784252
+        },
+        {
+          "word": "in",
+          "start": 124.43,
+          "end": 124.69,
+          "confidence": 0.842322
+        },
+        {
+          "word": ".",
+          "start": 124.69,
+          "end": 124.7,
+          "confidence": 0.843932
+        },
+        {
+          "word": "[_TT_400]",
+          "start": 124.7,
+          "end": 124.7,
+          "confidence": 0.376265
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 126.2,
+      "end": 128.2,
+      "text": "Do whatever you want with him.",
+      "words": [
+        {
+          "word": " Do",
+          "start": 126.2,
+          "end": 126.2,
+          "confidence": 0.988649
+        },
+        {
+          "word": " whatever",
+          "start": 126.2,
+          "end": 126.2,
+          "confidence": 0.995087
+        },
+        {
+          "word": " you",
+          "start": 126.22,
+          "end": 126.35,
+          "confidence": 0.9991
+        },
+        {
+          "word": " want",
+          "start": 126.35,
+          "end": 126.86,
+          "confidence": 0.999657
+        },
+        {
+          "word": " with",
+          "start": 126.87,
+          "end": 127.38,
+          "confidence": 0.996485
+        },
+        {
+          "word": " him",
+          "start": 127.38,
+          "end": 127.76,
+          "confidence": 0.997459
+        },
+        {
+          "word": ".",
+          "start": 127.76,
+          "end": 128.19,
+          "confidence": 0.975121
+        },
+        {
+          "word": "[_TT_575]",
+          "start": 128.2,
+          "end": 128.2,
+          "confidence": 0.311043
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 130.261,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-review-v0.1/validation/holdout-input/ep03/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 12.75
+      }
+    ],
+    "elapsed_s": 12.75
+  },
+  "source": {
+    "episode": 3,
+    "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0003.mp4",
+    "size": 49165536,
+    "mtime_ns": 1793862185331027499,
+    "duration": 130.260998,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "codec_type": "audio",
+        "r_frame_rate": "0/0"
+      }
+    ]
+  }
+}

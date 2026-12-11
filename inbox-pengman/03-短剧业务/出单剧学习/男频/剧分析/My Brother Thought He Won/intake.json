@@ -1,0 +1,217 @@
+{
+  "slug": "brother_won",
+  "title": "My Brother Thought He Won",
+  "episodes": [
+    {
+      "episode": 1,
+      "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0001.mp4",
+      "size": 62552190,
+      "mtime_ns": 1793876128902930666,
+      "duration": 164.309002,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ]
+    },
+    {
+      "episode": 2,
+      "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0002.mp4",
+      "size": 46700467,
+      "mtime_ns": 1793876123474237874,
+      "duration": 121.515011,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ]
+    },
+    {
+      "episode": 3,
+      "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0003.mp4",
+      "size": 41433662,
+      "mtime_ns": 1793876122585438791,
+      "duration": 108.309002,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ]
+    },
+    {
+      "episode": 4,
+      "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0004.mp4",
+      "size": 37179260,
+      "mtime_ns": 1793876137756956833,
+      "duration": 94.208333,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ]
+    },
+    {
+      "episode": 5,
+      "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0005.mp4",
+      "size": 40897147,
+      "mtime_ns": 1793876139906144041,
+      "duration": 105.471995,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ]
+    },
+    {
+      "episode": 6,
+      "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0006.mp4",
+      "size": 50263347,
+      "mtime_ns": 1793876148120306708,
+      "duration": 131.083333,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ]
+    },
+    {
+      "episode": 7,
+      "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0007.mp4",
+      "size": 48688179,
+      "mtime_ns": 1793876160275498583,
+      "duration": 123.208333,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ]
+    },
+    {
+      "episode": 8,
+      "path": "/Users/pengman/Movies/My Brother Thought He Won/My Brother Thought He Won-0008.mp4",
+      "size": 40358362,
+      "mtime_ns": 1793876158121101374,
+      "duration": 102.677007,
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1"
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ]
+    }
+  ],
+  "available_episode_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "series_completeness": "unknown"
+}

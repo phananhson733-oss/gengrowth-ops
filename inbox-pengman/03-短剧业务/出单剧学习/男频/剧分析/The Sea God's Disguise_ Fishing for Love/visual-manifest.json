@@ -1,0 +1,286 @@
+[
+  {
+    "episode": 1,
+    "source": "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0001.mp4",
+    "duration_seconds": 207.168,
+    "sampling_interval_seconds": 5,
+    "expected_sample_count": 42,
+    "sheet_files": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep01/sheet-01.jpg",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep01/sheet-02-cropped.jpg"
+    ],
+    "command": [
+      "/Users/pengman/.local/bin/ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "4",
+      "-i",
+      "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0001.mp4",
+      "-vf",
+      "select=not(mod(n\\,120)),scale=270:480,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='%{pts\\:hms}':fontcolor=white:fontsize=18:box=1:boxcolor=black@0.8:x=3:y=3,tile=5x7:nb_frames=35:padding=2:margin=2",
+      "-an",
+      "-fps_mode",
+      "vfr",
+      "-q:v",
+      "3",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep01/sheet-%02d.jpg"
+    ]
+  },
+  {
+    "episode": 2,
+    "source": "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0002.mp4",
+    "duration_seconds": 165.125,
+    "sampling_interval_seconds": 5,
+    "expected_sample_count": 34,
+    "sheet_files": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep02/sheet-01-cropped.jpg"
+    ],
+    "command": [
+      "/Users/pengman/.local/bin/ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "4",
+      "-i",
+      "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0002.mp4",
+      "-vf",
+      "select=not(mod(n\\,120)),scale=270:480,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='%{pts\\:hms}':fontcolor=white:fontsize=18:box=1:boxcolor=black@0.8:x=3:y=3,tile=5x7:nb_frames=35:padding=2:margin=2",
+      "-an",
+      "-fps_mode",
+      "vfr",
+      "-q:v",
+      "3",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep02/sheet-%02d.jpg"
+    ]
+  },
+  {
+    "episode": 3,
+    "source": "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0003.mp4",
+    "duration_seconds": 141.76,
+    "sampling_interval_seconds": 5,
+    "expected_sample_count": 29,
+    "sheet_files": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep03/sheet-01-cropped.jpg"
+    ],
+    "command": [
+      "/Users/pengman/.local/bin/ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "4",
+      "-i",
+      "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0003.mp4",
+      "-vf",
+      "select=not(mod(n\\,120)),scale=270:480,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='%{pts\\:hms}':fontcolor=white:fontsize=18:box=1:boxcolor=black@0.8:x=3:y=3,tile=5x7:nb_frames=35:padding=2:margin=2",
+      "-an",
+      "-fps_mode",
+      "vfr",
+      "-q:v",
+      "3",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep03/sheet-%02d.jpg"
+    ]
+  },
+  {
+    "episode": 4,
+    "source": "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0004.mp4",
+    "duration_seconds": 206.763,
+    "sampling_interval_seconds": 5,
+    "expected_sample_count": 42,
+    "sheet_files": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep04/sheet-01.jpg",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep04/sheet-02-cropped.jpg"
+    ],
+    "command": [
+      "/Users/pengman/.local/bin/ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "4",
+      "-i",
+      "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0004.mp4",
+      "-vf",
+      "select=not(mod(n\\,120)),scale=270:480,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='%{pts\\:hms}':fontcolor=white:fontsize=18:box=1:boxcolor=black@0.8:x=3:y=3,tile=5x7:nb_frames=35:padding=2:margin=2",
+      "-an",
+      "-fps_mode",
+      "vfr",
+      "-q:v",
+      "3",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep04/sheet-%02d.jpg"
+    ]
+  },
+  {
+    "episode": 5,
+    "source": "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0005.mp4",
+    "duration_seconds": 179.627,
+    "sampling_interval_seconds": 5,
+    "expected_sample_count": 36,
+    "sheet_files": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep05/sheet-01.jpg",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep05/sheet-02-cropped.jpg"
+    ],
+    "command": [
+      "/Users/pengman/.local/bin/ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "4",
+      "-i",
+      "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0005.mp4",
+      "-vf",
+      "select=not(mod(n\\,120)),scale=270:480,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='%{pts\\:hms}':fontcolor=white:fontsize=18:box=1:boxcolor=black@0.8:x=3:y=3,tile=5x7:nb_frames=35:padding=2:margin=2",
+      "-an",
+      "-fps_mode",
+      "vfr",
+      "-q:v",
+      "3",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep05/sheet-%02d.jpg"
+    ]
+  },
+  {
+    "episode": 6,
+    "source": "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0006.mp4",
+    "duration_seconds": 156.928,
+    "sampling_interval_seconds": 5,
+    "expected_sample_count": 32,
+    "sheet_files": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep06/sheet-01-cropped.jpg"
+    ],
+    "command": [
+      "/Users/pengman/.local/bin/ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "4",
+      "-i",
+      "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0006.mp4",
+      "-vf",
+      "select=not(mod(n\\,120)),scale=270:480,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='%{pts\\:hms}':fontcolor=white:fontsize=18:box=1:boxcolor=black@0.8:x=3:y=3,tile=5x7:nb_frames=35:padding=2:margin=2",
+      "-an",
+      "-fps_mode",
+      "vfr",
+      "-q:v",
+      "3",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep06/sheet-%02d.jpg"
+    ]
+  },
+  {
+    "episode": 7,
+    "source": "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0007.mp4",
+    "duration_seconds": 133.973,
+    "sampling_interval_seconds": 5,
+    "expected_sample_count": 27,
+    "sheet_files": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep07/sheet-01-cropped.jpg"
+    ],
+    "command": [
+      "/Users/pengman/.local/bin/ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "4",
+      "-i",
+      "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0007.mp4",
+      "-vf",
+      "select=not(mod(n\\,120)),scale=270:480,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='%{pts\\:hms}':fontcolor=white:fontsize=18:box=1:boxcolor=black@0.8:x=3:y=3,tile=5x7:nb_frames=35:padding=2:margin=2",
+      "-an",
+      "-fps_mode",
+      "vfr",
+      "-q:v",
+      "3",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep07/sheet-%02d.jpg"
+    ]
+  },
+  {
+    "episode": 8,
+    "source": "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0008.mp4",
+    "duration_seconds": 106.816,
+    "sampling_interval_seconds": 5,
+    "expected_sample_count": 22,
+    "sheet_files": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep08/sheet-01-cropped.jpg"
+    ],
+    "command": [
+      "/Users/pengman/.local/bin/ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "4",
+      "-i",
+      "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0008.mp4",
+      "-vf",
+      "select=not(mod(n\\,120)),scale=270:480,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='%{pts\\:hms}':fontcolor=white:fontsize=18:box=1:boxcolor=black@0.8:x=3:y=3,tile=5x7:nb_frames=35:padding=2:margin=2",
+      "-an",
+      "-fps_mode",
+      "vfr",
+      "-q:v",
+      "3",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep08/sheet-%02d.jpg"
+    ]
+  },
+  {
+    "episode": 9,
+    "source": "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0009.mp4",
+    "duration_seconds": 139.733,
+    "sampling_interval_seconds": 5,
+    "expected_sample_count": 28,
+    "sheet_files": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep09/sheet-01-cropped.jpg"
+    ],
+    "command": [
+      "/Users/pengman/.local/bin/ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "4",
+      "-i",
+      "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0009.mp4",
+      "-vf",
+      "select=not(mod(n\\,120)),scale=270:480,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='%{pts\\:hms}':fontcolor=white:fontsize=18:box=1:boxcolor=black@0.8:x=3:y=3,tile=5x7:nb_frames=35:padding=2:margin=2",
+      "-an",
+      "-fps_mode",
+      "vfr",
+      "-q:v",
+      "3",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep09/sheet-%02d.jpg"
+    ]
+  },
+  {
+    "episode": 10,
+    "source": "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0010.mp4",
+    "duration_seconds": 190.5,
+    "sampling_interval_seconds": 5,
+    "expected_sample_count": 39,
+    "sheet_files": [
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep10/sheet-01.jpg",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep10/sheet-02-cropped.jpg"
+    ],
+    "command": [
+      "/Users/pengman/.local/bin/ffmpeg",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-threads",
+      "4",
+      "-i",
+      "/Users/pengman/Movies/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love-0010.mp4",
+      "-vf",
+      "select=not(mod(n\\,120)),scale=270:480,drawtext=fontfile=/System/Library/Fonts/Monaco.ttf:text='%{pts\\:hms}':fontcolor=white:fontsize=18:box=1:boxcolor=black@0.8:x=3:y=3,tile=5x7:nb_frames=35:padding=2:margin=2",
+      "-an",
+      "-fps_mode",
+      "vfr",
+      "-q:v",
+      "3",
+      "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/ep10/sheet-%02d.jpg"
+    ]
+  }
+]

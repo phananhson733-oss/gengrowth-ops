@@ -1,0 +1,1833 @@
+{
+  "created_at_utc": "2026-11-05T08:56:21.158905+00:00",
+  "intended_destination": "/Users/pengman/gengrowth-ops/inbox-pengman/03-短剧业务/出单剧学习/男频",
+  "source_report_sha256": {
+    "/Users/pengman/Documents/Codex/2026-11-05/task/sea-god-study/analysis.md": "0b333e28cf9801b57ccbeac3f7da5592d3102e7e7b3541063e8af17ab64b1b8d",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/holdout-notes.md": "5d7869b0e71aa1eb87a9dac1298dccfe09a7815260d0da5d462f9d0737529c83",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/selection-method.md": "604628f358f43a4fc41bb45db4cc432953ca7b4a9d091ffc0c77465e7c131436",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/index.md": "359e9cacc89dc001760680a2770d737c5982638ec2fe17ee363877bad38f243f",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/business-comparison.md": "ac6e47dbd957787e757323c935e0ba9d01e906d968ebf33a9018af600ed1259d",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/surf/analysis.md": "f66a3a5dd2c5fb146011d5c360f5b256208781a45bf8947ae5d584ab5e35c3b0",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/rejecting/analysis.md": "1cdf6963f14796e87254ee3100913e32497a7051e35990cb115a04bf3d63e69d",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/brother/analysis.md": "e41cdb7d075c86e15126e181640e5976e32199067524c975dd7f5d82a9ca3e99",
+    "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/outcast/analysis.md": "cf5f0124b2fd5a25c3fb95bf334e6eb7c462ddcc5a39f2f6dd95e2d64ab5a1e9"
+  },
+  "original_reports_unchanged": true,
+  "file_count_before_this_manifest": 362,
+  "total_bytes_before_this_manifest": 28903314,
+  "copied_audio_or_original_video": false,
+  "analyzed_source_file_count": 59,
+  "new_verified_later_episode_count": 0,
+  "files": [
+    {
+      "path": "00-业务对照/business-snapshot.json",
+      "size": 4072,
+      "sha256": "8cf28979cad12ab4a4895721f36c64919cefe193bbe7029cfb2bbb3d5e87f888"
+    },
+    {
+      "path": "00-业务对照/男频业务快照与内容判断对照_2026-11-05.md",
+      "size": 3761,
+      "sha256": "ac6e47dbd957787e757323c935e0ba9d01e906d968ebf33a9018af600ed1259d"
+    },
+    {
+      "path": "00-五剧综合学习/五部男频短剧_综合学习与选剧参考_2026-11-05.md",
+      "size": 7150,
+      "sha256": "5bfc09c34ef84930282eaa9f7052baecebb14e87831d4bf1145ef61158ba137e"
+    },
+    {
+      "path": "00-五剧综合学习/男频选剧方法_待验证_2026-11-05.md",
+      "size": 7972,
+      "sha256": "fbe5212dd41db79b46b8933ec7d7cd8b07bfd4a6c9cd296fee97d44af6ce2c7a"
+    },
+    {
+      "path": "00-证据与范围/intake.json",
+      "size": 13047,
+      "sha256": "1614ad1b5747053bcc7bb0a23820ba2f7b21fa160ee6034a2cc3bc159d799171"
+    },
+    {
+      "path": "00-证据与范围/study-audit.json",
+      "size": 6106,
+      "sha256": "e7776e8e269e161f92e8934ac5102c0fb776c66a05e327454055f8adba43ebb6"
+    },
+    {
+      "path": "00-证据与范围/两部首集检查与留出边界.md",
+      "size": 2850,
+      "sha256": "67430a3e1d8115b1246063ed43d857964ef86661afab8df1ca401b09a4fdb510"
+    },
+    {
+      "path": "00-证据与范围/官方补集检查记录_2026-11-05.md",
+      "size": 1555,
+      "sha256": "0cfe2c5ec8fd62e03e8aa64c172168bb8445e493241c8d480299811b479e9b49"
+    },
+    {
+      "path": "00-证据与范围/来源与分析覆盖.md",
+      "size": 3895,
+      "sha256": "0c322944a760460721c5cf04ffdd3c6ee03c79fa59cbaeac1ed0f902e7492a98"
+    },
+    {
+      "path": "README.md",
+      "size": 5300,
+      "sha256": "b01f63ec3f6b99aaaa7831dabdeb1be7572ecfb079264d3e73af3b775f09c7cd"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/Rejecting My Five Female Mates_现有集剧情事件详解.md",
+      "size": 6344,
+      "sha256": "6803862c955dd6996b351bc869703a242f194c167396b7494a3677af6bc17f4a"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/Rejecting My Five Female Mates_现有集剧情学习与选剧参考.md",
+      "size": 7436,
+      "sha256": "ca41a5d03c7698203ed586c47abdebc3ac5ba21b4af91db9f7233f7e3cfe43c9"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/all-transcripts.txt",
+      "size": 21998,
+      "sha256": "a84fa78b5df4816c7d97b1e00f43b478025db334611d53e2d1dc0479f89582f9"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep01/transcript.json",
+      "size": 63930,
+      "sha256": "b22cb957f01ea66060a6d60f5c488493c581d0fc10197c58d2be8cba0f99f0e5"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep01/transcript.txt",
+      "size": 2071,
+      "sha256": "0159bc656de9ef787e6eefa356a09ac7805ec3dffd0456b259ee5248ff0f069a"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep01/transcription_execution.json",
+      "size": 339,
+      "sha256": "c74f9fbfe9cb13be3783b1f6a1429cc47d813c1a4f82ea86efeb6afd1dbb3e19"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep01/visual-index.json",
+      "size": 570,
+      "sha256": "5e55d351052039b1574517f08d7bd3b76629aec84f55cfc91deac4667cab5558"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep01/visual-strip.jpg",
+      "size": 115948,
+      "sha256": "73a0a9846f17ab0e5e1ccca1a0addd32c4b76a5b5ef468831ed43be2bcaaa868"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep02/transcript.json",
+      "size": 47682,
+      "sha256": "b8b73e4c973dd9553f3c898b82a08dc354a2a89bdb90f4c40848a4d599832514"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep02/transcript.txt",
+      "size": 1604,
+      "sha256": "e47d354451871fc7274f61e9d16f2c2d3e1ead35cbeb7f295b91fd4917aeffef"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep02/transcription_execution.json",
+      "size": 339,
+      "sha256": "e1b2a306c586f7646c27dcbb9d6d52f6e32bc804c3a6062961975f4f52898d83"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep02/visual-index.json",
+      "size": 544,
+      "sha256": "a2fa2a9e5c1bf9dad78768ea7d61862e749f6aec37e4b6dee02ef5f9edd83328"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep02/visual-strip.jpg",
+      "size": 108629,
+      "sha256": "7a00875d3b27103f087ec5d230d853014a8c4ee1a1d13845ca74a897491c4bd5"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep03/transcript.json",
+      "size": 94929,
+      "sha256": "f72ba1269953c5d75f2bc78d5886bd9b123ef1f54d1b894647781a6bd5d2e7ee"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep03/transcript.txt",
+      "size": 3222,
+      "sha256": "f8f06b1604de2611a26742bd88bf294fc6bf47b82487c3ecd7dff6a07782a465"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep03/transcription_execution.json",
+      "size": 339,
+      "sha256": "261c4cb9370b901f68800e6bac6448de5a1cf118d4875821667b89574fba8f4c"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep03/visual-index.json",
+      "size": 545,
+      "sha256": "6b91146a5fe09870b6869c37729f3c5e4d14250eb48db3a18a8cc69f82eaa40f"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep03/visual-strip.jpg",
+      "size": 116534,
+      "sha256": "d9b4c28776619943ca2deb038eb6352b71fdba0c12f8c6341ab0a01df9af5689"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep04/transcript.json",
+      "size": 43891,
+      "sha256": "0ec7c9501cc761caabf478668938054f028f6aaf8d298110e95df461d1e16a62"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep04/transcript.txt",
+      "size": 1462,
+      "sha256": "943e6f074a024dfe120797812081e092f5d84acefdb8910658490867555ffcf2"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep04/transcription_execution.json",
+      "size": 339,
+      "sha256": "1a8310b15da552d704bbc3defd8fdf76eccc7b41adb6385b8b7628ec5feb0550"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep04/visual-index.json",
+      "size": 556,
+      "sha256": "8c9aaa131572f5c36ddd1541a627993132d82aa8882068eee54ed3f046f404e6"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep04/visual-strip.jpg",
+      "size": 118096,
+      "sha256": "93c244d81132da66fd676ebe60f84d58ca030541d36c29566b943000bfb29c81"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep05/transcript.json",
+      "size": 69270,
+      "sha256": "e0ab5df9ae32d1453edbb09e5187b79b95403badf40c5154c2cfe43eff98b26d"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep05/transcript.txt",
+      "size": 2411,
+      "sha256": "95f64073d104e3b1d14ee6084f8530d72fffe84c6decca5217564c1ca6e4add7"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep05/transcription_execution.json",
+      "size": 339,
+      "sha256": "92a487f11d23388b38f9fef3e36d9cfe2cb4e91495031a978546c24703fbd098"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep05/visual-index.json",
+      "size": 546,
+      "sha256": "f9ef27c8810a341352f51bcc20bc69adc1937e742d7ea1c6cb1421deea02c580"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep05/visual-strip.jpg",
+      "size": 119344,
+      "sha256": "405a0109191571d26721e1fa9cef19f4328821bbc40db4e6252d6de91c69a232"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep06/transcript.json",
+      "size": 55203,
+      "sha256": "ac70472b6fafc61ae0ff37ea4518061bd65c868c2eabe95bbd1052ca7ea41766"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep06/transcript.txt",
+      "size": 1952,
+      "sha256": "69c70363f22bee2e3c63de5ea8308af9c070434cd4a4892aabca3806f608092b"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep06/transcription_execution.json",
+      "size": 339,
+      "sha256": "c38a30bbea49f83e79c3ebae87eb3c7e0d1e8fadfc6261c72808001067344f24"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep06/visual-index.json",
+      "size": 546,
+      "sha256": "a5e2a5623827b36946af5d67f11eb7cf0faafa6348597a19d28733b9cba716d7"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep06/visual-strip.jpg",
+      "size": 123227,
+      "sha256": "622831062c141ccdc1f81e31279d012dc48223be40ced8a1cf05a2b589271c4f"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep07/transcript.json",
+      "size": 64972,
+      "sha256": "950cdf61cab6cc1a31dda260dca9ddf8ba57499ea69abae967e7576f713c8d9f"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep07/transcript.txt",
+      "size": 2189,
+      "sha256": "97bded63ee8751e988e86a0a9bbe0454b9e76775cb3e8a2d9a6b78d5648af79e"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep07/transcription_execution.json",
+      "size": 339,
+      "sha256": "b6c188a23f868867afda1b4d22ceea98dff38cc190259cf26d4f3022ad870a21"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep07/visual-index.json",
+      "size": 532,
+      "sha256": "efd8244de3cbd5cdfb32e068619baa98d534561359b6d1fedb96c75c081d0652"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep07/visual-strip.jpg",
+      "size": 127900,
+      "sha256": "5331bae0c5e7ac29c1563d7350608d763d30c29f5b539250c1189bb5b1803770"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep08/transcript.json",
+      "size": 34217,
+      "sha256": "cc0b52b9a45eda2ba42c12077020ab036199373be51ff56d835b934526113091"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep08/transcript.txt",
+      "size": 1058,
+      "sha256": "f3cf3288130ddc288708441664b00bc18f69c8ba97e72a521490dfcef4ca0306"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep08/transcription_execution.json",
+      "size": 339,
+      "sha256": "ab6aaa047fa0600dcccbdfba59178a362d68eb328b66df6a07237e0ffcdd3933"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep08/visual-index.json",
+      "size": 558,
+      "sha256": "a8a8af70d3b6625b31e892bc27176e7fce7490b40d5e94352e950a39f1f45b6d"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep08/visual-strip.jpg",
+      "size": 127440,
+      "sha256": "f0674f80a6a660a61174009609f0512f192f833310eeb76a18f5bafa34509c21"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep09/transcript.json",
+      "size": 28621,
+      "sha256": "dcfbd16a13d91c25e265e5eb9b25ffb58752b0c78aca337ff67b8cd5a8a843bd"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep09/transcript.txt",
+      "size": 916,
+      "sha256": "840fb4ed3fe8b30c674b4a34c16dd3ebcda017c8fafbaf98fd1acaa527cedf9e"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep09/transcription_execution.json",
+      "size": 337,
+      "sha256": "d79d793d2d37a69cc6b1b01c64a8b66ab6d700d7ff01a269b2267c0c9f335c35"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep09/visual-index.json",
+      "size": 542,
+      "sha256": "7a82849b6bdf8d2cc0758ea1e7fd90ad16de97f615f64d2917440d2f2f120aab"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep09/visual-strip.jpg",
+      "size": 139144,
+      "sha256": "b779bc19258034425ba080da94d476f4d07389d59d8534e936f64885dcb44dc0"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep10/transcript.json",
+      "size": 46789,
+      "sha256": "a96815cca0755686371652b974228b4f66a786b996d69f7bbeb788ed1e69931d"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep10/transcript.txt",
+      "size": 1540,
+      "sha256": "77dcac7d5ccc553b2b47aa5a1026229ae02c7e7a25efcf64e1238fc8293c185c"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep10/transcription_execution.json",
+      "size": 339,
+      "sha256": "c8a3b7509916663c915d39a215b734b1dc7119be5f9042c8c85fcea0fbd7bc5e"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep10/visual-index.json",
+      "size": 514,
+      "sha256": "50b013160d1ed5a1cf56b4ff123417d1f3c9a2baeca77fcfa122535d181e8466"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep10/visual-strip.jpg",
+      "size": 114072,
+      "sha256": "c288e3ae583c2fb55de15d96e986cad9dd856104002b8f885dbb5339bd176341"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep11/transcript.json",
+      "size": 24264,
+      "sha256": "8238b06794877c82c2687126bd4490af2e1679456fdae068b5e931b96a2fb6c9"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep11/transcript.txt",
+      "size": 837,
+      "sha256": "37b0cef0f671fc51c6d99566d7b36b6a5f8159f5da715cb125916e3f748bae85"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep11/transcription_execution.json",
+      "size": 337,
+      "sha256": "ecf76c95dea3549829b21d25c43094f253938067a0b2635222c26f6a5d68ab5f"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep11/visual-index.json",
+      "size": 545,
+      "sha256": "cf1e01efb086c9f8a86fc892392d1b6e1f36dab04b0882846e7fdd1b1b9179c8"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep11/visual-strip.jpg",
+      "size": 122433,
+      "sha256": "01cad46ffe5e34d481195ea2355d1bd1e6066362ec9b18662b486ecf145fa768"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep12/transcript.json",
+      "size": 23975,
+      "sha256": "4886dcf9060b51c6980c81fd2c5767c83e866149b81d8e111eec8c8a9341f1bd"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep12/transcript.txt",
+      "size": 791,
+      "sha256": "7a43d57d4658f39642c02b14343e190471c6f472bee626c5614e0fec94b605d3"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep12/transcription_execution.json",
+      "size": 339,
+      "sha256": "500639d7154878d812fdbe52582c6b5a4f92529f7d29237a9e9c21265a4e3474"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep12/visual-index.json",
+      "size": 536,
+      "sha256": "c79847bbac541071663b2b6e429c38d9722837c47414e3e4aea978ee2c224f1d"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep12/visual-strip.jpg",
+      "size": 107924,
+      "sha256": "b3f0ffed93d3cfca6b5fa560c262f5421ce6cee8127f923e4622b97b4f8a824f"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep13/detail-115-145-2.jpg",
+      "size": 550777,
+      "sha256": "d49176dded5220c84228c4b6931217ef0bece3a72da8089622a30781a1621584"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep13/transcript.json",
+      "size": 45892,
+      "sha256": "350088a0829bdc3fd21f39883cb8b9633397a7e563cb356e964527bbd899b098"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep13/transcript.txt",
+      "size": 1412,
+      "sha256": "f82a1ee9906ccb8f1601a042b7c95997b80a348a7b9a14ee9f94484cc3788322"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep13/transcription_execution.json",
+      "size": 339,
+      "sha256": "7a81b34a680af98ffbc59726a0b882348d6d7008641a6678d0384480a9ce7956"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep13/visual-index.json",
+      "size": 558,
+      "sha256": "0a2cd14fa103a7402a2c7109eb4f9694b5a5d31383bdff0e79264c1721232ce5"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/ep13/visual-strip.jpg",
+      "size": 127169,
+      "sha256": "cd273654f57433284c319e0202a0f9fdfd36b2aaea096423f7c620d5c2f7e006"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/overview-01.jpg",
+      "size": 331990,
+      "sha256": "4db1d21131fa639696e8ef435f096f17354e479124bced98aced544c9f9c395c"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/overview-02.jpg",
+      "size": 350719,
+      "sha256": "e92e962de9b0d0bff3e981bdc8ecf099467eb0cf77f9f26d3be4041471cd29c7"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/overview-03.jpg",
+      "size": 383455,
+      "sha256": "fb8287343a040df290d4d8c1cc0cf5c4e845cfbcd666a7e2826591da1f4ab376"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/overview-04.jpg",
+      "size": 334030,
+      "sha256": "838ca316fd80fb78151b7988df741cbd6d973b3ed3bc678c5643d64683b12ebe"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/overview-05.jpg",
+      "size": 127169,
+      "sha256": "cd273654f57433284c319e0202a0f9fdfd36b2aaea096423f7c620d5c2f7e006"
+    },
+    {
+      "path": "剧分析/Rejecting My Five Female Mates/visual-overviews.json",
+      "size": 478,
+      "sha256": "4966ba5cd41169157557bd3a88bc3770c7adb0ac6044fc20794ac0deea0e0ef1"
+    },
+    {
+      "path": "剧分析/Roaming the World Untamed/Roaming the World Untamed_首集剧情检查与选剧边界.md",
+      "size": 1365,
+      "sha256": "dd90d6c4b87cec27706c6b38f8f76fe94b4f7afa98902cd3e1dde92bee77386f"
+    },
+    {
+      "path": "剧分析/Roaming the World Untamed/all-transcripts.txt",
+      "size": 3624,
+      "sha256": "942fdb2c3afcfe352766e5adf8b98f2896f1b762b265d158e1635c2b197b00fa"
+    },
+    {
+      "path": "剧分析/Roaming the World Untamed/ep01/transcript.json",
+      "size": 104183,
+      "sha256": "6809375ef668700a4d85aefedc50e4b1d585edb74a289c028346850874c26320"
+    },
+    {
+      "path": "剧分析/Roaming the World Untamed/ep01/transcript.txt",
+      "size": 3583,
+      "sha256": "9302404084886cf867158384a605ebf344363825c7927baf86129f8b4bf3fc1f"
+    },
+    {
+      "path": "剧分析/Roaming the World Untamed/ep01/transcription_execution.json",
+      "size": 335,
+      "sha256": "9a7c547267a1cf6c44318c503392b2ceaa1377c17236dd72fa8e9d15ef4751f5"
+    },
+    {
+      "path": "剧分析/Roaming the World Untamed/ep01/visual-index.json",
+      "size": 547,
+      "sha256": "3dd2aadf789d0f49f7d391e91bad1dfc6f7fc6b095b76c10db18622b6c2f0b75"
+    },
+    {
+      "path": "剧分析/Roaming the World Untamed/ep01/visual-strip.jpg",
+      "size": 117673,
+      "sha256": "17191aef00798fc1cdeb46d5f5c99f8b38bc8ddb5f692aeb7b2d4bbea6bb67f1"
+    },
+    {
+      "path": "剧分析/Roaming the World Untamed/overview-01.jpg",
+      "size": 117673,
+      "sha256": "17191aef00798fc1cdeb46d5f5c99f8b38bc8ddb5f692aeb7b2d4bbea6bb67f1"
+    },
+    {
+      "path": "剧分析/Roaming the World Untamed/visual-overviews.json",
+      "size": 96,
+      "sha256": "78ca701a6903d7d13c091274facffdeaf5163d1275ea824d90650e5fba7756e6"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/Surf God's Revenge_现有集剧情事件详解.md",
+      "size": 6344,
+      "sha256": "b9f9b013cd0ac611aa3dbce6131d92c0513adf102961c17b3e0597748126f8d8"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/Surf God's Revenge_现有集剧情学习与选剧参考.md",
+      "size": 7326,
+      "sha256": "66610cbf9ece75f7a5553186f49a8d1f62d655204d2f940617639bbc73bff6ae"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/all-transcripts.txt",
+      "size": 20117,
+      "sha256": "26a5a6bd9b22557ffa66a78038a2aea44dadbd8147a473623e1d8e1eeabc02bb"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep01/transcript.json",
+      "size": 19837,
+      "sha256": "7b2e113a51b461d16d5f4fed4a80c38d042d86579dcbe78f501c6aaa933f5730"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep01/transcript.txt",
+      "size": 634,
+      "sha256": "3457306f1a13c393d2aa4c2ae35fd502aa0c81dcc6617cd746081cdb48989e30"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep01/transcription_execution.json",
+      "size": 332,
+      "sha256": "b0653cffff8869418653421d93dfa947b2d21b877a9bb6ff5c5892aeaf3ef559"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep01/visual-index.json",
+      "size": 516,
+      "sha256": "94e0ed9fe3f5cebe5d836b90b8ae3fb7e077bb13ee079e825293582582b917e8"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep01/visual-strip.jpg",
+      "size": 124252,
+      "sha256": "7594adab2ce071102986eeca5b372863d8d3dbb6d80918146082e93ea69b8bc9"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep02/transcript.json",
+      "size": 14644,
+      "sha256": "4e21112089f0fff128da979bdf7af5574e032aed141d59f7cf6bc13130e05ccf"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep02/transcript.txt",
+      "size": 512,
+      "sha256": "d094486360d9e9c9b7519498a1c11785dc0d864cdeeeb57b65cc12a566db3db4"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep02/transcription_execution.json",
+      "size": 332,
+      "sha256": "02941a31e92ee83da0c321c508c9bf751e589079d8a5ceb3ad866640426bff8d"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep02/visual-index.json",
+      "size": 469,
+      "sha256": "d1346953a7b03ebe2952caf520ff71dc3472f3a515d5562ce421c74ded4ea270"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep02/visual-strip.jpg",
+      "size": 128895,
+      "sha256": "654bc8dbb110866fa06607753d881769dc1e3887bfdfb4c07bf9f8ef51e34388"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep03/transcript.json",
+      "size": 19855,
+      "sha256": "65aabf1785d46c655679fadeb5b7f18ab943d21cd06ed1fdcb1e6ad883c9356f"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep03/transcript.txt",
+      "size": 630,
+      "sha256": "cc2c89cb5e902a6cb69b243c14b28b8d0b7b882c8ece6d9d8b5a21503b8273c9"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep03/transcription_execution.json",
+      "size": 332,
+      "sha256": "dae604931dbfcbc5275bc035e3878ea906c5d6fb9d815756b36807f9b726a32a"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep03/visual-index.json",
+      "size": 540,
+      "sha256": "3473a990aefc443c167a087050e911ea637c01ffdf1966dc7f530665c7194e57"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep03/visual-strip.jpg",
+      "size": 139066,
+      "sha256": "e56182417e509bcb9cd43faa86e64220719dc1846458ce533a78b5516d6f501f"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep04/transcript.json",
+      "size": 58168,
+      "sha256": "586768a40f976dfcc7f448147b43a27069bee8a7f2301e262beba6d3ee80c27c"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep04/transcript.txt",
+      "size": 1975,
+      "sha256": "d6c85764907775bdb6754f494505295467027ee31c648972144bf82e94d97d7d"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep04/transcription_execution.json",
+      "size": 334,
+      "sha256": "065774dcacf9d9cf8d7662a48b77690d323a23e80de83162597b58a3074e10fe"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep04/visual-index.json",
+      "size": 515,
+      "sha256": "9973565904b211e4037e277da17925387b6ac4ff39bd235f6be340b5ae987d8f"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep04/visual-strip.jpg",
+      "size": 125987,
+      "sha256": "2c607c5fc51655b8cee45ce49e6cb32b0f0bf65b37a7be586e48f96c5d90c953"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep05/transcript.json",
+      "size": 44419,
+      "sha256": "1de1b73e974ec2d0658b17b9f1500b81d12ce9b3d7fe1548565ba5703d3bb3ed"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep05/transcript.txt",
+      "size": 1437,
+      "sha256": "3e428072f63d426e36d2e731d45cba16e26ce759fbc1fd384fc7ca6be67ee2c1"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep05/transcription_execution.json",
+      "size": 332,
+      "sha256": "f6a54034e28c8c0da67bceb06e7a1907a8fd727eaaacbb9c26fffe7f330c76e1"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep05/visual-index.json",
+      "size": 516,
+      "sha256": "a6049afe5e6353ed75e8b3fa61fadb0095fd31b9ed83dc84cecfc8c070beb015"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep05/visual-strip.jpg",
+      "size": 107704,
+      "sha256": "f3b7e1ab79c63fe97ff5447bd3086470c47c280f3107cdb8c65fec997afb8789"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep06/transcript.json",
+      "size": 58900,
+      "sha256": "497914c66e0b96668118952c15c78606b7fa0bc9cbb6736b3c1920a921027fa4"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep06/transcript.txt",
+      "size": 2012,
+      "sha256": "9c9757a5795fb0e2f7d703549557f7a8678ecaadbf9ede5758b8f338250aa5f9"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep06/transcription_execution.json",
+      "size": 334,
+      "sha256": "91c9da264a0731b3161f830f825df6662c434ea65da7ac1329141f6abe86fe2b"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep06/visual-index.json",
+      "size": 541,
+      "sha256": "a375be8a419ec8712915b7deed0ea76a020e0b7ee57662981aad945ef8497a56"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep06/visual-strip.jpg",
+      "size": 118260,
+      "sha256": "d8adf0880159c206d2416ce288e6a4a610aeb760f35fd1fcb2eee07b409f9e57"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep07/transcript.json",
+      "size": 51220,
+      "sha256": "e9ff755839639b868850959e7cb64ef5718c1a20bb49438aa3adcf7738d19797"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep07/transcript.txt",
+      "size": 1711,
+      "sha256": "103608305f3621feacd830464184831eaae38f800523c45843f7b6fe4b0a44e5"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep07/transcription_execution.json",
+      "size": 334,
+      "sha256": "df49a638b1a53ef2c2aa489c7739b223d4a76b82116da4f9b7f498e4decc292a"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep07/visual-index.json",
+      "size": 514,
+      "sha256": "1770c94e4753e879def166d1d2d28a20aa5682f793ce5483e0ce9fa2aaabeb5e"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep07/visual-strip.jpg",
+      "size": 151511,
+      "sha256": "ec3aeebce5e75df2d31528c4b253e4a43a1ecd13fd0309c3d6446ab2e3a73ba6"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep08/transcript.json",
+      "size": 78865,
+      "sha256": "13cb7024b5ace230ac73ed2b86df42f54319c5bdfccb965c90c15e01510b2388"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep08/transcript.txt",
+      "size": 2727,
+      "sha256": "e304debef252772b1cc2f9f04b6cfef68fd733e9bc1c783c04208feab2247e01"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep08/transcription_execution.json",
+      "size": 334,
+      "sha256": "eaeed3c874d3aaaeec1e6f6778dd4e116e1c8caaaa12bc80f2e240317393ab9c"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep08/visual-index.json",
+      "size": 515,
+      "sha256": "7db1717530c408d7eb6a213a8f7d7fbbca0b4cc166fc94eead432041f2ee4c0a"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep08/visual-strip.jpg",
+      "size": 99579,
+      "sha256": "d55160fb6a9fa5ab9a2d49e464c582bb42b3ddef630ec6d162d29728f87b8b53"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep09/transcript.json",
+      "size": 38170,
+      "sha256": "c129ad6569544f7a64fef51bce7bde3c13960bc01a36489f03390a77b60efe79"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep09/transcript.txt",
+      "size": 1261,
+      "sha256": "3137f418324d988e600ee8f52085bbf8120cff8c51a11318c991c6887e612590"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep09/transcription_execution.json",
+      "size": 334,
+      "sha256": "45b6c2ed21adcbb22ed06a1b8efa856adfeb1ebe39aef473f6da750bace0fbf5"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep09/visual-index.json",
+      "size": 514,
+      "sha256": "19f96f6244c11408fef966cbbb6717580ffcaaadd68611b97bd2211de76a057b"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep09/visual-strip.jpg",
+      "size": 120098,
+      "sha256": "f366b1ff2bf97137fd0717caea0a5bc453d714574ef796a3e2a8936c7046dcab"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep10/transcript.json",
+      "size": 34872,
+      "sha256": "dee8c355367e76e660e5282c3eb9c447c80918d41658a8e28967dae540e06b22"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep10/transcript.txt",
+      "size": 1067,
+      "sha256": "37657d4ce895f3baf31f6f24b19037df927a7af7bb0a3b0411102aa8ac235fb9"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep10/transcription_execution.json",
+      "size": 334,
+      "sha256": "4d267004126a1b23688de872696210d94b737fdf85e2d1598d906794ecf97b93"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep10/visual-index.json",
+      "size": 510,
+      "sha256": "d3bdea00689bfa32147b581b95444e043d18e1a68b1e4727de6ea4274a97d45f"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep10/visual-strip.jpg",
+      "size": 112822,
+      "sha256": "edd94296146efeec17466628274470e7eab98f868e88564b7f2b9682941576d1"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep11/detail-10-45-2.jpg",
+      "size": 686906,
+      "sha256": "ded2b1e2a9c086f82cacaf73cd1a0d57dd3d662f6734452f56d8ee2deb0f58da"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep11/transcript.json",
+      "size": 44478,
+      "sha256": "9985c5cdb4aaa6c72ec5320c4f57b2b61f5bc9803d7ae0d166a549dad483eca2"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep11/transcript.txt",
+      "size": 1506,
+      "sha256": "4defceedb88dbe7f8ddddbea101fbda60b084d960068b854fdfddec1ff05d027"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep11/transcription_execution.json",
+      "size": 334,
+      "sha256": "ed56c89dbcedb4853a578c632b35efaccc2f1ea2a37ec703d5f8047e522a5c13"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep11/visual-index.json",
+      "size": 531,
+      "sha256": "cb6f5319d4766800a5b60ab79a28794f095aba1f8adb3aeabbdcdc5cc0bd0353"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep11/visual-strip.jpg",
+      "size": 126875,
+      "sha256": "fc2a752b7d5f0f99f3a91160a283ea74992483b12b8987a3afe6f744622b046b"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep12/transcript.json",
+      "size": 29214,
+      "sha256": "4b079754772255b9007c30e9d3008ab5af6570d5bab934d167d3cd8ad0f34cd3"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep12/transcript.txt",
+      "size": 980,
+      "sha256": "a46149340a5404d1af7090be4212ca43539723e2edc1a0ea0b060bd7d15b1ce1"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep12/transcription_execution.json",
+      "size": 334,
+      "sha256": "d45f82668d40ab282d4a40da05f1f33ebbd09ce1df19de90444b91cf1f0918e2"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep12/visual-index.json",
+      "size": 478,
+      "sha256": "a0ece3b0d22904f38d1903e3687dffc1356dc7136df0cc707a902acaddc4bb93"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep12/visual-strip.jpg",
+      "size": 113655,
+      "sha256": "cf399f7f972f1c1864a5b038639d07a710a40ca43276677e46d8598f2b5c5ed4"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep13/detail-10-32-1.jpg",
+      "size": 673036,
+      "sha256": "8e1a89de82064461ba46939dbc09e7dcf2a3734b455e7f12f2798d5c2cf896b2"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep13/transcript.json",
+      "size": 29622,
+      "sha256": "3ebfa4fd9b3efc95d190e7dc31b042f672b7227d453228a029506bd64cea96f5"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep13/transcript.txt",
+      "size": 1055,
+      "sha256": "3b05703c0c7577ae3487d1dc55486ecbb0dfead42e37d4bbf784e9118bd1d49d"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep13/transcription_execution.json",
+      "size": 334,
+      "sha256": "671c416088a47725a214567ecc0a0556754e46e9b6c36c9f6267c1e6c0ceff4e"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep13/visual-index.json",
+      "size": 506,
+      "sha256": "16ca6bfa17955068ed4a018f6abc17991a3bb4e6d896bf84a3122644084de89c"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep13/visual-strip.jpg",
+      "size": 103514,
+      "sha256": "f1d1b0d2f5d722844600124c354af8baab241fd83a91062f5c0851280c2ec55a"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep14/transcript.json",
+      "size": 58097,
+      "sha256": "ee2e1a04202ec9b5481275d1adf75514108e605a53e39b32737b77992bc9fb62"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep14/transcript.txt",
+      "size": 2036,
+      "sha256": "5235378c000e81376c692a576c26000ae7c36bb005a436fb9dbcb5003335e915"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep14/transcription_execution.json",
+      "size": 334,
+      "sha256": "e63c2c3164f2cd8e8adbf5ae382beb190fee82cb0fd47512e67a96bb4258e8a4"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep14/visual-index.json",
+      "size": 529,
+      "sha256": "20993a3779eadbc80cb4e180271676c29af6c2b18fac4d51c29d44be19a7edbb"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/ep14/visual-strip.jpg",
+      "size": 126653,
+      "sha256": "9e136b4c05f337aa4f38d07587dd0da08da5b499cb910d84fc50a4276deee458"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/overview-01.jpg",
+      "size": 382275,
+      "sha256": "ead1db70d8909c14246b9a7c4ecfa668790b81f0f557521c1b3251a3b3817082"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/overview-02.jpg",
+      "size": 341542,
+      "sha256": "171718362113cea6d0a6b6f0b8768247944f8d7fc638ae96e78c8c7c69ab0697"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/overview-03.jpg",
+      "size": 361121,
+      "sha256": "e218928272297c28afb900c450bb267fb91e245b8884d4faf428acfb8a9591b6"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/overview-04.jpg",
+      "size": 343797,
+      "sha256": "87ed75a0b093168a964dc445c7504c3074517397f105c37774669868ac0aab14"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/overview-05.jpg",
+      "size": 221669,
+      "sha256": "acf8e59690d3eadda261cdc7e8fa75d0ddd2deff98ec6f206310369bfaf5bebf"
+    },
+    {
+      "path": "剧分析/Surf God's Revenge/visual-overviews.json",
+      "size": 453,
+      "sha256": "f92235585bade987fff12e9812b4d5be3f1c4296ad2929bc24a402ed67cc062d"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/The Outcast Returns_ Supreme Wolf God_现有集剧情事件详解.md",
+      "size": 6356,
+      "sha256": "67b142dcda4b15b173ab2d656b97f1587e0fab203de71453d855d7df76b44776"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/The Outcast Returns_ Supreme Wolf God_现有集剧情学习与选剧参考.md",
+      "size": 7777,
+      "sha256": "d32a53f5a8291d715d690bd82af981e8aa41f52ff933dbd10bcb6c0febbf5b5d"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/all-transcripts.txt",
+      "size": 27548,
+      "sha256": "38df98d0656ff1963d62a5f84bdd38bc0fef6cf048dc19d5f2deb522944d5daa"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep01/transcript.json",
+      "size": 92344,
+      "sha256": "9cbace1f40e656f0118dad6f8b544ff96f13565a0a4e89f4788a01ab76560c79"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep01/transcript.txt",
+      "size": 2905,
+      "sha256": "4b80c5e07cc2e3680889730d5d432016fa2e94a5e452efc63b5740e219edd6bf"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep01/transcription_execution.json",
+      "size": 337,
+      "sha256": "26f57e11ef5176fda92ca9c68ab7e2a4f8182bc0cc73ee1469aded685da66c07"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep01/visual-index.json",
+      "size": 569,
+      "sha256": "cd04d98901038aa016410c1b40e4d3e75a5b1041702aad259c4e645262292c87"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep01/visual-strip.jpg",
+      "size": 131156,
+      "sha256": "2c0ff50fb88142ebf3e143be36f398d4b977acebcedc66c26bd70dc5c53b734b"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep02/transcript.json",
+      "size": 77566,
+      "sha256": "38a78f79a445daf0519946f1349760e752a76d12ddf0deb13fc187d92e284624"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep02/transcript.txt",
+      "size": 2641,
+      "sha256": "2933e7cb3d640b9ccabed9f7ec9b0addfc02965a026264652d431a85c48ee8da"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep02/transcription_execution.json",
+      "size": 337,
+      "sha256": "48721f35606431207a2db7a4c0b6f0631b58e8e30499817b214d65d48ad59a23"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep02/visual-index.json",
+      "size": 558,
+      "sha256": "683f8d9be8874ee903518c835ddc34380e9826ea9013fbd4c90812c29c6f2cd5"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep02/visual-strip.jpg",
+      "size": 147946,
+      "sha256": "0fc963d44aa4bee25460c130d8b4b67a64ba9f3a5fbad63ca5af0423bf657ce3"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep03/transcript.json",
+      "size": 25085,
+      "sha256": "12f1e90483cf4c8a14776e4359f70298b37dfa0d7b3db7535b7bb1a93934c82b"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep03/transcript.txt",
+      "size": 829,
+      "sha256": "a6a5d213c853d8d660555b81aed59342747d11379a97fbbf3a7125a7a39ff948"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep03/transcription_execution.json",
+      "size": 337,
+      "sha256": "377f10e1ae518a5f6be5699f9fce26623c694342e73b29778ad53265ef0205e0"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep03/visual-index.json",
+      "size": 556,
+      "sha256": "ab4ef5c0aa0060104b3008d6dd44593d7735add3dc18d176b0675c03d4fcde61"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep03/visual-strip.jpg",
+      "size": 115745,
+      "sha256": "668e9af5f6e13276697e7c6c57c3b5c76dd0d8a283c0f5a4138af1469427114b"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep04/transcript.json",
+      "size": 74800,
+      "sha256": "608b3893dd538df96c9c53cb4d286e65bebb247a84418a1814ae5853fd8da7da"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep04/transcript.txt",
+      "size": 2543,
+      "sha256": "99cd2afcb55146e8507bb9398bafa277d2112b6c93a7fb1365b48456dea08d24"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep04/transcription_execution.json",
+      "size": 337,
+      "sha256": "08e00bed28d944fa91444ae072a54ce0a2a56c5d1f54d90f0ad665fc9b4aab5e"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep04/visual-index.json",
+      "size": 569,
+      "sha256": "46b97407222c51cff3487bfb3c4d13a84dfb9579aedf4734d26f9320792f9551"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep04/visual-strip.jpg",
+      "size": 113011,
+      "sha256": "3d152618ad03e9aa11d92d6155e6c726ae6c70719366613c1acb172bb703ad0c"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep05/transcript.json",
+      "size": 101220,
+      "sha256": "084d5efb243cff6c5e49b02d4e43c5349fa0fb0ec6f5eb87cf3eb0e7ed5ccb66"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep05/transcript.txt",
+      "size": 3534,
+      "sha256": "0d948cfc6733c2e386e9ecb950b2b14672b97cb64892b452aac9a964505ebd11"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep05/transcription_execution.json",
+      "size": 337,
+      "sha256": "5fdee2097e7352c205085812eeb241cb4fa3cf3688ae2ea1069804ed128e08bb"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep05/visual-index.json",
+      "size": 570,
+      "sha256": "a361ca9ea8549551aaec2b70b3a6ae7951e682b33237ded0a75253194e3079e2"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep05/visual-strip.jpg",
+      "size": 152908,
+      "sha256": "6a8883f81053046e34f9e1bda3041816a0f63331354d34a4bc68d417b34b1bc8"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep06/transcript.json",
+      "size": 58618,
+      "sha256": "9d18c37cc3b855eb631b3356b1534eecff2437cd505b00ac040b2b92150a74d5"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep06/transcript.txt",
+      "size": 1902,
+      "sha256": "b15f4398373bdbfc24a0c2330a196c74e7a01bac8ca1d251efb5a5f50c9ebb29"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep06/transcription_execution.json",
+      "size": 337,
+      "sha256": "33b10cc402f36e1ced45e5e3892d470d62f900947e6aabdb48659030c0b597e6"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep06/visual-index.json",
+      "size": 557,
+      "sha256": "d69e8fd07f074b5eb0851a17ca538360d5fb43916042e3645549fa777d646ab8"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep06/visual-strip.jpg",
+      "size": 141767,
+      "sha256": "df6e9d578acf6283ae27f6c2c7c122203e1b04d83908c906aeb02c9469b7bde7"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep07/transcript.json",
+      "size": 65237,
+      "sha256": "c491063a203f594498c22af584c54a9c9b68da8be7d6da73ec95bfd1d45d29c8"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep07/transcript.txt",
+      "size": 2277,
+      "sha256": "f535d3ffa8affd981f1ea944a3cd463597136dc1a057092ab94840f0c4561c24"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep07/transcription_execution.json",
+      "size": 337,
+      "sha256": "c98f6805a09ffa061ca9e12c1de351094ee4b107e50857b6ea9819643eb439b3"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep07/visual-index.json",
+      "size": 570,
+      "sha256": "1d61b2e10add5acb20223971db37b92ef7b94f252555c80c456baa0bb4e206b3"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep07/visual-strip.jpg",
+      "size": 131683,
+      "sha256": "540d64be8b1e30b2f386b85da792c048b773ad77d77f2b2420c6c77c42348cc2"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep08/transcript.json",
+      "size": 66616,
+      "sha256": "33240a4429c572ef36fbd15ef0fb19548819f1a631f0aa8b01298b44bd669c9f"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep08/transcript.txt",
+      "size": 2274,
+      "sha256": "80b893252c37676a887b89e7dc844bf2509fb6c69ad7fadbe5a28b8f9770bc39"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep08/transcription_execution.json",
+      "size": 337,
+      "sha256": "34107a3414ec38839b9c778a8dc5aadf58dca1146e7095b157408834dd8c7b76"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep08/visual-index.json",
+      "size": 558,
+      "sha256": "e40ca63b2f2cd980e9eca0581e252efbe32e7196f582e803ae2006db9ef7e5c4"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep08/visual-strip.jpg",
+      "size": 116649,
+      "sha256": "86aadd4e563833f2562f2ef805ab064d2f33b1d22ad13255c2d4265fbb9345fc"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep09/transcript.json",
+      "size": 78685,
+      "sha256": "5a9f5175e3b52e97d15d1768b64eb8c9b01bdf64b82e4d53c9071fe0a78086ee"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep09/transcript.txt",
+      "size": 2798,
+      "sha256": "95331dfe87f715fd4d234c460d22016634d846eb47a386c72218038f7ae32bfb"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep09/transcription_execution.json",
+      "size": 337,
+      "sha256": "40839ad9c95dfc5c3e8264a736623c7e7f3ce376e988a97e72f03c25893484a4"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep09/visual-index.json",
+      "size": 557,
+      "sha256": "c35c6a1de8cf3f4b509eebc7040e795ac714dc80ead48bb79536072eabd32e27"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep09/visual-strip.jpg",
+      "size": 148806,
+      "sha256": "be37d231763427fb2364528df46a95ef641f8822cf58a462bce0669f45561670"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep10/transcript.json",
+      "size": 113127,
+      "sha256": "1e1eab9faed9ba802b62fbabed6c635e56dac030ce1ecd8beda1d1ae9c53ca07"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep10/transcript.txt",
+      "size": 3971,
+      "sha256": "14f1f1262ce405a8962d5e4e8014fcc8877fe3e7ccdac707a559f1f4af1d5cc6"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep10/transcription_execution.json",
+      "size": 335,
+      "sha256": "8f240ed9b693168d9cc9c2c0cfba6738f9e539ec5c26ec6101101eec73abc278"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep10/visual-index.json",
+      "size": 571,
+      "sha256": "453e556f27ed717d6e75e32369851142435a2cab1abb6cb95ba1f81e8a4452d8"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep10/visual-strip.jpg",
+      "size": 121141,
+      "sha256": "5a176a655b1dcf80e36d770de0ebaf34e84d4a752342b20e392b23f6e58e0c16"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep11/detail-100-136-2.jpg",
+      "size": 707053,
+      "sha256": "84bcd46f5d592a724cee8396b507163a3b7529eb48967674f76cc4323f3ad487"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep11/transcript.json",
+      "size": 45693,
+      "sha256": "758c102a9cf91422760a7e97548dd4c88b3d325e2a2792ec8658c33f2e4daf9d"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep11/transcript.txt",
+      "size": 1421,
+      "sha256": "eb17ca5629527cbb80769ea2142b7f0063986c80a8f3edfad6243b7175b1a959"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep11/transcription_execution.json",
+      "size": 337,
+      "sha256": "04e7d0bd3d4463f781d66c2f46bc4adf1730442d2be518f8396730e83aa48615"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep11/visual-index.json",
+      "size": 570,
+      "sha256": "f76e693087523fed06f4ba71e7750ec3a00ec82c1daf6b4614abe5d2a3ab8f58"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/ep11/visual-strip.jpg",
+      "size": 138034,
+      "sha256": "2f58ab694722c05b88fe0525ef3d7328f8191a3e53ea41123f1a22e9b36fc6da"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/overview-01.jpg",
+      "size": 382752,
+      "sha256": "8c4c81446082e66788580ff7484b33d1c838131732f54cc4e9c2f534365794b6"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/overview-02.jpg",
+      "size": 396817,
+      "sha256": "dde0866fff032a3f99adf34a3c7543146570230ac1d4eb40d79ada6764fa2030"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/overview-03.jpg",
+      "size": 386559,
+      "sha256": "c9cf60b5fa87df398546210b530a8df755601bc96e616c7d008ac5d711fb641b"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/overview-04.jpg",
+      "size": 250332,
+      "sha256": "78d484d885fcd23d9065defc38a610c495b0ffe622f1ea64305d180657983cc9"
+    },
+    {
+      "path": "剧分析/The Outcast Returns_ Supreme Wolf God/visual-overviews.json",
+      "size": 375,
+      "sha256": "c8e57807f0cb483540e1ed540e065198094ab3d633a845cfadcb324c2ed7dddb"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love_现有集剧情事件详解.md",
+      "size": 5393,
+      "sha256": "cb546d36e9ab3d23211d71039f453d2ecca6ab32da92815844029e75ff43e88a"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/The Sea God's Disguise_ Fishing for Love_现有集剧情学习与选剧参考.md",
+      "size": 6802,
+      "sha256": "dcd081c4937f3e4330a3706ee1514920b28704c4d35ac1f034b3dc3c89c7afdb"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep01/sheet-01.jpg",
+      "size": 747326,
+      "sha256": "450e62ac6aadc268eda92fbef2c316755b9a04f9126f3c8f1a22d3c8426f2c4f"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep01/sheet-02-cropped.jpg",
+      "size": 73833,
+      "sha256": "272c8b2c32a13d7febe06556316d2b1e9781de00455a37591c9274b3527fd933"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep01/sheet-02.jpg",
+      "size": 161960,
+      "sha256": "bfda6d879be12bc5c296a8d99cdff83960afeda55d262401d7f157f2c3cdd729"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep01/transcript.json",
+      "size": 81903,
+      "sha256": "28b1bb296029110868faf10abdd422f5a1e954e1e122334d5d4f1ec9b8220eab"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep01/transcript.txt",
+      "size": 2523,
+      "sha256": "0df671b78d77fc820398894d5ace3a7d0538fe982e03c714c887eee0a98e5e46"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep01/transcription_execution.json",
+      "size": 907,
+      "sha256": "51f1fdba17eb28f3390f2e1b2d11e121210dbb6754876406b093dd6e72a9154d"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep02/sheet-01-cropped.jpg",
+      "size": 279133,
+      "sha256": "888511fdec1d1814a9fe5e5cffe37db838867b43b31f2e84d15691df8d749925"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep02/sheet-01.jpg",
+      "size": 681164,
+      "sha256": "2ea36d07d094d70e556a6964122e3cef5fedab9d2d05e48e7c532abb7898e520"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep02/transcript.json",
+      "size": 53189,
+      "sha256": "64d39099ba1db0946c9869a014fabb9552bcb61f4f3b1aab4c68660170572074"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep02/transcript.txt",
+      "size": 1645,
+      "sha256": "03e30761d233625a38b0327ce64f9f8b15184c748193cf25c7aec3fcbec310a8"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep02/transcription_execution.json",
+      "size": 909,
+      "sha256": "3ede6e955ec3344355f876f4272a0f3d4cb3bb91d9ea5e0463a858d41a9119c3"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep03/sheet-01-cropped.jpg",
+      "size": 248492,
+      "sha256": "615a0daf55c8fadb4a349c12ada80d16343f726934f1b66155b14933d369be5f"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep03/sheet-01.jpg",
+      "size": 609219,
+      "sha256": "b35f3528ea63c28781a0936116d7b91f955efe408f64bea0a3eeb81cca7372bb"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep03/transcript.json",
+      "size": 57772,
+      "sha256": "9a888adfe0c72551c10538e477e14cac2e9e60c7fb146859a1017d36b2e32bd5"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep03/transcript.txt",
+      "size": 1692,
+      "sha256": "9b96cb7a72eb77986c9e19b3326c3e1bfd788d80666fc635fa502531cab2e626"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep03/transcription_execution.json",
+      "size": 908,
+      "sha256": "731d47a8feffb5d157a5b06aabb26dc4c94abf283721bdc3cd8e5172565fe229"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep04/sheet-01.jpg",
+      "size": 720268,
+      "sha256": "dd96550895670f7b510b121c3c4d6b6055f6a67c1a2ee20eeedd09277f5288ac"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep04/sheet-02-cropped.jpg",
+      "size": 85844,
+      "sha256": "ff383b1ff0bb97da966b1c26bed8b51f7998c8ae11fc75ea9ec64811827425be"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep04/sheet-02.jpg",
+      "size": 182979,
+      "sha256": "6406be53637caf970ca696de3129e73a46d5b6ebb0d2687201995665381cb09a"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep04/transcript.json",
+      "size": 86840,
+      "sha256": "eb35478136860cd439299ae29a45a04e45a38060b11f9afc80d240b42ad8a855"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep04/transcript.txt",
+      "size": 2676,
+      "sha256": "87e6c29c3f08e2c83dd1d70637a77d99670650abd05b5614bc9df266bc62e991"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep04/transcription_execution.json",
+      "size": 909,
+      "sha256": "232fc8f3952e5908216ff3988d8bce86b6ced0ca34c56166c7cf37df302431b4"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep05/sheet-01.jpg",
+      "size": 661055,
+      "sha256": "5382d440c5e186a0e0d07659118bec84eab301716b017bc576eece8a1e7a2f06"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep05/sheet-02-cropped.jpg",
+      "size": 15222,
+      "sha256": "7eb6877eff27992f397a11396c3490c4d9f776217b5205a2af893fa7a50d7051"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep05/sheet-02.jpg",
+      "size": 43069,
+      "sha256": "06a0edd44382183f7730d435048806e45c06b9506dbb5f27c9e945d61759173d"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep05/transcript.json",
+      "size": 43323,
+      "sha256": "4f2ade45afd0d45f12678b74c5006ef919275cc8919e9b5140e32941c344d0d9"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep05/transcript.txt",
+      "size": 1273,
+      "sha256": "817a809a64ffc65463f6751bba7d2bf776efcc9395575d9260de6f4c95cc96af"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep05/transcription_execution.json",
+      "size": 909,
+      "sha256": "ae9b27d07f1e3b9f41d6fd8349af49a930cf32009de9cbcfaf71cb3a949c07b8"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep06/sheet-01-cropped.jpg",
+      "size": 263484,
+      "sha256": "d3d6eca951f81d9c7f302754964d2fc1f1fb5a4b36bbc43f1c6aa83fa0329c5c"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep06/sheet-01.jpg",
+      "size": 631123,
+      "sha256": "179858d3ed87d5ffb14ec67f0dc2fc5f549e3541cbbeaf4c2138dc9363c157a2"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep06/transcript.json",
+      "size": 89726,
+      "sha256": "1abaf9e0fda3a762fee1339a54a19acdd27e48f2ab0c924f4e115dc99c3307d4"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep06/transcript.txt",
+      "size": 2995,
+      "sha256": "b608c2ed8f177c749d38d50e41f308b9fd117e172bbc9cf31bba19384b3d0bf2"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep06/transcription_execution.json",
+      "size": 908,
+      "sha256": "395ba5dc916d9fde6212cd2e4e2a8acbf05701456e54e23e8439b1d2c023f5c1"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep07/sheet-01-cropped.jpg",
+      "size": 208587,
+      "sha256": "e2b9b5ed1f942824d386558cb625bdc7e55b3b15db0dc8e6ef3b2492c0d308a3"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep07/sheet-01.jpg",
+      "size": 490772,
+      "sha256": "d9642540788d0ecf8d9b6dac914e64dc4dec751101ceab8eded8b5a460863ce0"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep07/transcript.json",
+      "size": 42692,
+      "sha256": "22899f8f50bec0f1b5fdb6af28f843a1c6acdc545372f5088713c0a6458bde3e"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep07/transcript.txt",
+      "size": 1308,
+      "sha256": "28d3d9d6dd32117adef846df88b5a9390036785a357fb3429d7cc7ca5ad30964"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep07/transcription_execution.json",
+      "size": 907,
+      "sha256": "2a6b29900a540de196f9fa85e300bca1113ee2374b70a6ac2497f4886d03f12e"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep08/detail-92-106.jpg",
+      "size": 447534,
+      "sha256": "287b25c41bbe8c15fe02d0b9553a5799aefec35d58a3e6357ee14a0417f1219c"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep08/detail-impact.jpg",
+      "size": 342173,
+      "sha256": "7990a90bd7b50a1f0b1ae0a79002a5e5a4f81aaf3969bc9be40d7e625071ba64"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep08/sheet-01-cropped.jpg",
+      "size": 200426,
+      "sha256": "26b02c7e440d6eee6544d168bd46cdf0f9bd53fc8f5527d13079cfee79e37f2f"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep08/sheet-01.jpg",
+      "size": 405214,
+      "sha256": "259b25b896c5e4a538180fbc4ae9eda4c7679871f8aa2603d563951f3498a829"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep08/transcript.json",
+      "size": 36192,
+      "sha256": "60689138a13f7a5323f61135a607ac156356dc8149a9ba26ace9da931e9642a3"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep08/transcript.txt",
+      "size": 1041,
+      "sha256": "f4a3fbcc3cf029143716086e47d065e7bf218a84f7851c6027c0fe5cad28e3ea"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep08/transcription_execution.json",
+      "size": 907,
+      "sha256": "b8f883db5216c7e5611a38ec5a7909067be36cb92cb3b678003c125c8b0948e1"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep09/detail-0-12.jpg",
+      "size": 353380,
+      "sha256": "b85c562b483646a6b36de787bb332123cd09dca87ae5b92322fa9698cfeb850f"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep09/sheet-01-cropped.jpg",
+      "size": 205166,
+      "sha256": "31e2daacd6b54af8283b3f071c767c0359a58deecac3b3d94fa72ad7deb4703f"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep09/sheet-01.jpg",
+      "size": 480345,
+      "sha256": "8026a36a66a170d275217c5ee38e36424454b6795e4f2304c411dc52a6209fa4"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep09/transcript.json",
+      "size": 29680,
+      "sha256": "c072f4422220cc2200f351d3a14394bacb994f37fbc05a5045a5121494b7208e"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep09/transcript.txt",
+      "size": 956,
+      "sha256": "d95a0c04ada7aa5b191c35c8b9e28b8831d014e6dca575efd583da09d2b8e9c9"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep09/transcription_execution.json",
+      "size": 906,
+      "sha256": "ef4ae6647ac124a0ba2339c24f62cc8783fdf2fbd8281a64cca12ad0371a96bc"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep10/detail-160-190.jpg",
+      "size": 938482,
+      "sha256": "c0d38a629a63a84b7f5cf8ff6395f0f6744b3dd29f11432ed767488823ca46c9"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep10/sheet-01.jpg",
+      "size": 610028,
+      "sha256": "ba67863adcb0e0f6ffbb5fc424b831851a4e460c8ec55af7b78127144a7ae545"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep10/sheet-02-cropped.jpg",
+      "size": 51275,
+      "sha256": "53e4ec703f5bbf172806561c9d29619a3a76425ac59629224b6cade72819cb96"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep10/sheet-02.jpg",
+      "size": 119775,
+      "sha256": "aab5fb60c36d87447832e5e4abc9b54e3717323c0af7da28091a46da3461fdb8"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep10/transcript.json",
+      "size": 73176,
+      "sha256": "d25cd589c89b1fdf7b1b203aa542338daa4e32a08e1409ea9e4859b47dc4c4b2"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep10/transcript.txt",
+      "size": 2287,
+      "sha256": "b888fb3682c86995fb55ca4d43fbc7ee10487cb03eff391246d11864a1908117"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/ep10/transcription_execution.json",
+      "size": 909,
+      "sha256": "13b339bd5d6798c695a14259fbe39dcaf19e68e4d9ef0b17ac0706fe7f750bbe"
+    },
+    {
+      "path": "剧分析/The Sea God's Disguise_ Fishing for Love/visual-manifest.json",
+      "size": 10942,
+      "sha256": "2d587da0854bcd0bed4e24fbb16c76ddf6e1b27f2e2f3f048039ff9b50f3da95"
+    },
+    {
+      "path": "剧分析/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns_首集剧情检查与选剧边界.md",
+      "size": 1498,
+      "sha256": "9a3deab7535527b010e573b46b7ca1854f552eccfdbe1230fcb7bffe4f4e9641"
+    },
+    {
+      "path": "剧分析/The Unbreakables_ Super Son Returns/all-transcripts.txt",
+      "size": 1537,
+      "sha256": "26cb727e3b4534032df3867ef382287602847606e45237a78db4e53739ed6b2d"
+    },
+    {
+      "path": "剧分析/The Unbreakables_ Super Son Returns/ep01/transcript.json",
+      "size": 45600,
+      "sha256": "12617fc48fc06ae0b49cc88de028a2c8a046405f77b2b9265a06d3118842f94a"
+    },
+    {
+      "path": "剧分析/The Unbreakables_ Super Son Returns/ep01/transcript.txt",
+      "size": 1496,
+      "sha256": "04a280cc1cf627993823ac7c172ccbbe26d180d8bd6e4c48f3e0ea4a576426c6"
+    },
+    {
+      "path": "剧分析/The Unbreakables_ Super Son Returns/ep01/transcription_execution.json",
+      "size": 342,
+      "sha256": "e9262523239e1bb3b9d1d4240e371ec39136097995f4d9d6d2ead16fdf46a8f8"
+    },
+    {
+      "path": "剧分析/The Unbreakables_ Super Son Returns/ep01/visual-index.json",
+      "size": 571,
+      "sha256": "041a71dc99c49ed42f7aaa4e4b32fd99bc8b26937a47380860e6bac018d77c39"
+    },
+    {
+      "path": "剧分析/The Unbreakables_ Super Son Returns/ep01/visual-strip.jpg",
+      "size": 105511,
+      "sha256": "3c25f642517c4839891cc268febd4964ca904d64dea5b1aa69349717c8bc547d"
+    },
+    {
+      "path": "剧分析/The Unbreakables_ Super Son Returns/overview-01.jpg",
+      "size": 105511,
+      "sha256": "3c25f642517c4839891cc268febd4964ca904d64dea5b1aa69349717c8bc547d"
+    },
+    {
+      "path": "剧分析/The Unbreakables_ Super Son Returns/visual-overviews.json",
+      "size": 101,
+      "sha256": "d3ccced09dcde09307711f566f1e52113852a70dd088eb070ea91b48bcac109c"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/Their Brother the Dragon Sacrifice_现有集剧情事件详解.md",
+      "size": 5954,
+      "sha256": "dc11e9367ac56e1d8c56b042548085bd9a844588667da3e53fac3efada57a771"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/Their Brother the Dragon Sacrifice_现有集剧情学习与选剧参考.md",
+      "size": 6828,
+      "sha256": "114355c6c3206c65e0235e94c18dbfdcc7d4308a8fe7b59d1f705ae85db2bc4b"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/all-transcripts.txt",
+      "size": 12358,
+      "sha256": "619863563b6f8cb9cb9a8e942b4d51a9443e0be3d7b8521571c4aec094669685"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep01/transcript.json",
+      "size": 74343,
+      "sha256": "3554ebc17f470066855212b0233ff704c60a94399556e355ba356f8901f8fa26"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep01/transcript.txt",
+      "size": 2587,
+      "sha256": "99f8e54ee8e472933f52b177379d44f9fcaff377d9ee979ec8241bbc4310e570"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep01/transcription_execution.json",
+      "size": 337,
+      "sha256": "2126b3f79eaa7baa20645a5ebafab4da3225808e1514290dbf5ad45715b29005"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep01/visual-index.json",
+      "size": 540,
+      "sha256": "df530f801460248dbe61e723272e051ab3d7f58cba5dbf5261a5eba486403b26"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep01/visual-strip.jpg",
+      "size": 123442,
+      "sha256": "7c8b2fa14b74db2cc7e9dd24daca76998f5e7000262608641b219b6b115b9428"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep02/transcript.json",
+      "size": 24759,
+      "sha256": "282b0aae8dff754d01aa1e285cf5666c94278949da9b876aac9c70d19fb5b483"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep02/transcript.txt",
+      "size": 851,
+      "sha256": "8e52088d850135617060ee570c28d753aaed3f5bba96a4cdf06246c29f5da220"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep02/transcription_execution.json",
+      "size": 335,
+      "sha256": "230a0bc9096158be19250bbfc7c5739833d269d56a4848873cfcac13408aa44f"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep02/visual-index.json",
+      "size": 562,
+      "sha256": "0e6f61a76f58be26ccdd07b4e81c23309b061e6e4dd91b8e32da051d5f96ab50"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep02/visual-strip.jpg",
+      "size": 122273,
+      "sha256": "96fc23b09bf1c82e52197f08f40cb21ab0e2a56a4a5b8ed13e595541d91e96ec"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep03/transcript.json",
+      "size": 31565,
+      "sha256": "50be6c5840e69b18058ad3fe8b71aa8313091a07a872d30eb3d89aaf9eb9ec3f"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep03/transcript.txt",
+      "size": 1130,
+      "sha256": "fd9faa78dd7dc56bb9b10f35e09b49d3fdeff686f350bce4cf2c0fb28ff022de"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep03/transcription_execution.json",
+      "size": 333,
+      "sha256": "b6a587ed1e80092b3ecee99d58d790bc5c29094303fd21a0fdb83e986c692f57"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep03/visual-index.json",
+      "size": 550,
+      "sha256": "5be7bd37b757f7fefdfd0f8fd72dbf3d0e8696897d22a26c853eb20f51afdda4"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep03/visual-strip.jpg",
+      "size": 138457,
+      "sha256": "b5aa48c68b93ac3d7ca54bd0ebde396cbad476ee4bf334ba5b88baa6c0b0ae2c"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep04/transcript.json",
+      "size": 30752,
+      "sha256": "bd705479be4e5fa54d0adf059f0f12420fe647a2dc69484a520e1a21b5326547"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep04/transcript.txt",
+      "size": 1042,
+      "sha256": "438634052c95e1b6638d68a329a392555cafa6463d82fd11afbc7d9c8496602b"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep04/transcription_execution.json",
+      "size": 335,
+      "sha256": "45878ab8fe3d10b5f7411838948487f86794aaf47f5f9f857280f1bfad26fb62"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep04/visual-index.json",
+      "size": 562,
+      "sha256": "20d610fa2678bb94adc862322c42207b8cd8e6b51d98fffc40eb64990203e5cd"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep04/visual-strip.jpg",
+      "size": 99992,
+      "sha256": "245b0d3809e04ed4d9b510a995929bf5e720c3391b48e454a17c48dd17767faf"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep05/transcript.json",
+      "size": 21656,
+      "sha256": "6b2c06e3fdd4e6fb0688453b75d346b99379a117857dbe219d152d52945214b7"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep05/transcript.txt",
+      "size": 693,
+      "sha256": "05b0f41590baac2c7e8665e653a1bf11c3235cf5447c8491dc389eb4d52afde1"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep05/transcription_execution.json",
+      "size": 335,
+      "sha256": "1ba4d3ceec225118d633b21efede8fcc2d137550dac0af4527af0c99dac5c473"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep05/visual-index.json",
+      "size": 550,
+      "sha256": "bd60b441bde41eeb04a3b44c8cb6741cf804c53fdaad9a1d6d029d5064eab98d"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep05/visual-strip.jpg",
+      "size": 138462,
+      "sha256": "b951b2dba20bb477e67a09aab6b756bc76ca00de7a5e5b1ebb6452bd2ccd972e"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep06/transcript.json",
+      "size": 43088,
+      "sha256": "a9aae1dc88b58cae52cbb8c7c2bbb05f318ae5cad2f2a20dc90badf6b2c3c922"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep06/transcript.txt",
+      "size": 1490,
+      "sha256": "c99d2802cce8ff82608497d0c9977c32b2b2f4c90f5e564146f4400dd6a792eb"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep06/transcription_execution.json",
+      "size": 335,
+      "sha256": "01f701f96167fcd6b434967e8924880baedbf9bf3aeaa70508a7c980f2507252"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep06/visual-index.json",
+      "size": 548,
+      "sha256": "5186742ada96775510424454e9ecbbeb5184f5875005a6d7a5a5a1a4bf306a3a"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep06/visual-strip.jpg",
+      "size": 136302,
+      "sha256": "4d75f1a4b4d3c7586da6cd296fa48b68fcc560cd7c76becc3961715af5e7e58f"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep07/transcript.json",
+      "size": 20922,
+      "sha256": "ebda55bec2e4036b99f973292c2ed48b17ad5f156718ad807743944a82100d5a"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep07/transcript.txt",
+      "size": 681,
+      "sha256": "dfd6d3fc843947777b991aef654c0497bbd1828cec276c6a2e626220e878ce98"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep07/transcription_execution.json",
+      "size": 335,
+      "sha256": "b430cbd159aa97d973cfd5c5033d4afc465160a77858cd312317de80119a2d18"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep07/visual-index.json",
+      "size": 562,
+      "sha256": "c648d17c94a06877f37bdb77b5f2b89cfc810f829ac05c0d231a00cacb34d109"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep07/visual-strip.jpg",
+      "size": 124994,
+      "sha256": "3a762f61f10e046bb59df544c88150d376af26ec14d41dafbd0811c9a6a528a3"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep08/transcript.json",
+      "size": 51047,
+      "sha256": "03dbd550f8fa7b307a60b2ce7deb91cae0c5f7823b2c6148517c537473a2601d"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep08/transcript.txt",
+      "size": 1691,
+      "sha256": "83c27b60d15b01f5f601d72dea496e403dce5e69a5ca4abcd1e89264669c0265"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep08/transcription_execution.json",
+      "size": 337,
+      "sha256": "15d31b651bda4f86b805c2bf21135f776c92fd731dab477c9c9b8530fd890835"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep08/visual-index.json",
+      "size": 541,
+      "sha256": "afcfb476b093516c5135b89b577e5dd663ab8255d6899ac0adfa84ddae2ddf90"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep08/visual-strip.jpg",
+      "size": 106621,
+      "sha256": "d4c40d530cb4e0d73bb100b8469420eee70fcf3fd19d414890d93fe028e9cd02"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep10/detail-20-64-2.jpg",
+      "size": 615688,
+      "sha256": "744b0d8cb447f01e56d85c9a26edd06bbdfb07e8ebf0059e4cc3011c68fb9e14"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep10/transcript.json",
+      "size": 57979,
+      "sha256": "1d5bd03c5ade6e30e8b7ea6fec8e7e387f2c90d7ddd4b8fb4793d69bf26f80cc"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep10/transcript.txt",
+      "size": 1829,
+      "sha256": "cf0daad8a103b1fcfca2c98c689b7fa171dd94f0611937d3acb02a7e58777ed8"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep10/transcription_execution.json",
+      "size": 337,
+      "sha256": "d91c15bf7e7bcdedf30b63e31171cb5cc58b54285cf2ddc2c124c2327949b792"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep10/visual-index.json",
+      "size": 552,
+      "sha256": "cd57f67fe7d654be5726cb22ef3652a15b2fdb73c7543ea42d4aa0af1996c687"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/ep10/visual-strip.jpg",
+      "size": 96807,
+      "sha256": "00fa6f5736c72f47f380f66b61a56775b1b78cdf88ca054ac2a69b453b7952e2"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/overview-01.jpg",
+      "size": 373146,
+      "sha256": "c887043f575537dba8bc499c3f62b88d6071482148e9d0cb2217fe5d9456ab6b"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/overview-02.jpg",
+      "size": 363004,
+      "sha256": "05206214b9def80bdc1dbf66c4d52e5857d9bb1fe7cd112f8d527c6daa8c5d04"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/overview-03.jpg",
+      "size": 318741,
+      "sha256": "2c507f6041083c51d7989295641b6d933b0a0c0081b25df58bcb21fa2d7d48da"
+    },
+    {
+      "path": "剧分析/Their Brother the Dragon Sacrifice/visual-overviews.json",
+      "size": 282,
+      "sha256": "867dc4ca6debbfe4ed597765df6e96361149ae7b88dcd9aa5a59be1d412d3b30"
+    }
+  ]
+}

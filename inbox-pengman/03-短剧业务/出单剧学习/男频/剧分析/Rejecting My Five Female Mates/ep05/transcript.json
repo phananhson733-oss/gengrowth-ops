@@ -1,0 +1,3165 @@
+{
+  "text": "(dramatic music) - Who does he think he is? Marrying you would be the best thing that ever happened to him. He's just trying to act tough. He's been crazy about you since we were kids, but he suddenly doesn't want to marry you anymore? I'm not buying it. - Right. He can throw a tantrum all he wants, but he'll still cave and beg you to marry him in the end. He's got no other options. (dramatic music) - Kane. So you finally said yes. - Princess, the black fang is just a minor border pack, and Kane isn't even alpha yet. Why did you insist on a marriage alliance with him? (dramatic music) - Others chase glory. He charges into danger. - I see. - Strength, courage, a sense of duty. A man like that will become the brightest king in the wolf world. And besides, he's not so bad on the ice. Send word. Have the silver moon crest delivered to the black thin pack and tell them to hold the wedding as soon as possible. - The moon god armor, worn by the one who commands the entire army. - No one deserves it more than Kane. - The armor has bended to bone. The blood oath is sealed. Kane, you are now the supreme guardian of the black fair pack. - The coronation hasn't even started, and you're already desperate to wear the armor. It's a standard procedure for the alpha's ascension. - Wow, I really envy you, Kane. You get to wear such cool armor to your ascension ceremony. If I could wear something like that to tonight's dance, I'd die happy. - Sorry, I spoke out of turn. - Kane, do you already heal faster than anyone? Why do you need armor that can stop a blade too? - Kane, take off the moon god armor. Give it to Seth.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 1.7,
+      "text": "(dramatic music)",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.794233
+        },
+        {
+          "word": " (",
+          "start": 0.04,
+          "end": 0.11,
+          "confidence": 0.117367
+        },
+        {
+          "word": "d",
+          "start": 0.11,
+          "end": 0.22,
+          "confidence": 0.1944
+        },
+        {
+          "word": "ram",
+          "start": 0.22,
+          "end": 0.55,
+          "confidence": 0.911397
+        },
+        {
+          "word": "atic",
+          "start": 0.55,
+          "end": 0.99,
+          "confidence": 0.998966
+        },
+        {
+          "word": " music",
+          "start": 1.0,
+          "end": 1.56,
+          "confidence": 0.805966
+        },
+        {
+          "word": ")",
+          "start": 1.56,
+          "end": 1.69,
+          "confidence": 0.972702
+        },
+        {
+          "word": "[_TT_85]",
+          "start": 1.7,
+          "end": 1.7,
+          "confidence": 0.183329
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 1.7,
+      "end": 2.96,
+      "text": "- Who does he think he is?",
+      "words": [
+        {
+          "word": " -",
+          "start": 1.74,
+          "end": 1.75,
+          "confidence": 0.617594
+        },
+        {
+          "word": " Who",
+          "start": 1.75,
+          "end": 1.92,
+          "confidence": 0.998405
+        },
+        {
+          "word": " does",
+          "start": 1.92,
+          "end": 2.14,
+          "confidence": 0.996434
+        },
+        {
+          "word": " he",
+          "start": 2.14,
+          "end": 2.25,
+          "confidence": 0.999241
+        },
+        {
+          "word": " think",
+          "start": 2.25,
+          "end": 2.53,
+          "confidence": 0.999245
+        },
+        {
+          "word": " he",
+          "start": 2.53,
+          "end": 2.63,
+          "confidence": 0.997672
+        },
+        {
+          "word": " is",
+          "start": 2.64,
+          "end": 2.75,
+          "confidence": 0.999523
+        },
+        {
+          "word": "?",
+          "start": 2.75,
+          "end": 2.96,
+          "confidence": 0.944388
+        },
+        {
+          "word": "[_TT_148]",
+          "start": 2.96,
+          "end": 2.96,
+          "confidence": 0.385922
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 2.96,
+      "end": 4.6,
+      "text": "Marrying you would be the best thing",
+      "words": [
+        {
+          "word": " Mar",
+          "start": 3.0,
+          "end": 3.11,
+          "confidence": 0.644209
+        },
+        {
+          "word": "rying",
+          "start": 3.11,
+          "end": 3.36,
+          "confidence": 0.989822
+        },
+        {
+          "word": " you",
+          "start": 3.36,
+          "end": 3.51,
+          "confidence": 0.995004
+        },
+        {
+          "word": " would",
+          "start": 3.51,
+          "end": 3.76,
+          "confidence": 0.996136
+        },
+        {
+          "word": " be",
+          "start": 3.76,
+          "end": 3.88,
+          "confidence": 0.997938
+        },
+        {
+          "word": " the",
+          "start": 3.88,
+          "end": 4.06,
+          "confidence": 0.987311
+        },
+        {
+          "word": " best",
+          "start": 4.06,
+          "end": 4.3,
+          "confidence": 0.99886
+        },
+        {
+          "word": " thing",
+          "start": 4.3,
+          "end": 4.59,
+          "confidence": 0.99272
+        },
+        {
+          "word": "[_TT_230]",
+          "start": 4.6,
+          "end": 4.6,
+          "confidence": 0.349289
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 4.6,
+      "end": 6.32,
+      "text": "that ever happened to him.",
+      "words": [
+        {
+          "word": " that",
+          "start": 4.64,
+          "end": 4.88,
+          "confidence": 0.999512
+        },
+        {
+          "word": " ever",
+          "start": 4.88,
+          "end": 5.16,
+          "confidence": 0.998531
+        },
+        {
+          "word": " happened",
+          "start": 5.16,
+          "end": 5.73,
+          "confidence": 0.998117
+        },
+        {
+          "word": " to",
+          "start": 5.73,
+          "end": 5.87,
+          "confidence": 0.999756
+        },
+        {
+          "word": " him",
+          "start": 5.87,
+          "end": 6.08,
+          "confidence": 0.999748
+        },
+        {
+          "word": ".",
+          "start": 6.09,
+          "end": 6.32,
+          "confidence": 0.902021
+        },
+        {
+          "word": "[_TT_316]",
+          "start": 6.32,
+          "end": 6.32,
+          "confidence": 0.404362
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 6.32,
+      "end": 8.2,
+      "text": "He's just trying to act tough.",
+      "words": [
+        {
+          "word": " He",
+          "start": 6.36,
+          "end": 6.45,
+          "confidence": 0.808724
+        },
+        {
+          "word": "'s",
+          "start": 6.45,
+          "end": 6.58,
+          "confidence": 0.997059
+        },
+        {
+          "word": " just",
+          "start": 6.58,
+          "end": 6.85,
+          "confidence": 0.998814
+        },
+        {
+          "word": " trying",
+          "start": 6.85,
+          "end": 7.25,
+          "confidence": 0.995822
+        },
+        {
+          "word": " to",
+          "start": 7.26,
+          "end": 7.39,
+          "confidence": 0.997208
+        },
+        {
+          "word": " act",
+          "start": 7.39,
+          "end": 7.59,
+          "confidence": 0.999394
+        },
+        {
+          "word": " tough",
+          "start": 7.59,
+          "end": 7.93,
+          "confidence": 0.99919
+        },
+        {
+          "word": ".",
+          "start": 7.93,
+          "end": 8.2,
+          "confidence": 0.98189
+        },
+        {
+          "word": "[_TT_410]",
+          "start": 8.2,
+          "end": 8.2,
+          "confidence": 0.667734
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 8.2,
+      "end": 10.4,
+      "text": "He's been crazy about you since we were kids,",
+      "words": [
+        {
+          "word": " He",
+          "start": 8.24,
+          "end": 8.3,
+          "confidence": 0.986325
+        },
+        {
+          "word": "'s",
+          "start": 8.3,
+          "end": 8.4,
+          "confidence": 0.998955
+        },
+        {
+          "word": " been",
+          "start": 8.4,
+          "end": 8.61,
+          "confidence": 0.999842
+        },
+        {
+          "word": " crazy",
+          "start": 8.61,
+          "end": 8.87,
+          "confidence": 0.999609
+        },
+        {
+          "word": " about",
+          "start": 8.87,
+          "end": 9.13,
+          "confidence": 0.998809
+        },
+        {
+          "word": " you",
+          "start": 9.13,
+          "end": 9.32,
+          "confidence": 0.999771
+        },
+        {
+          "word": " since",
+          "start": 9.32,
+          "end": 9.67,
+          "confidence": 0.943869
+        },
+        {
+          "word": " we",
+          "start": 9.67,
+          "end": 9.81,
+          "confidence": 0.999043
+        },
+        {
+          "word": " were",
+          "start": 9.81,
+          "end": 10.09,
+          "confidence": 0.998702
+        },
+        {
+          "word": " kids",
+          "start": 10.09,
+          "end": 10.4,
+          "confidence": 0.998963
+        },
+        {
+          "word": ",",
+          "start": 10.4,
+          "end": 10.4,
+          "confidence": 0.759037
+        },
+        {
+          "word": "[_TT_520]",
+          "start": 10.4,
+          "end": 10.4,
+          "confidence": 0.741973
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 10.4,
+      "end": 12.72,
+      "text": "but he suddenly doesn't want to marry you anymore?",
+      "words": [
+        {
+          "word": " but",
+          "start": 10.44,
+          "end": 10.55,
+          "confidence": 0.99963
+        },
+        {
+          "word": " he",
+          "start": 10.55,
+          "end": 10.65,
+          "confidence": 0.99942
+        },
+        {
+          "word": " suddenly",
+          "start": 10.65,
+          "end": 11.07,
+          "confidence": 0.967916
+        },
+        {
+          "word": " doesn",
+          "start": 11.07,
+          "end": 11.33,
+          "confidence": 0.999075
+        },
+        {
+          "word": "'t",
+          "start": 11.33,
+          "end": 11.43,
+          "confidence": 0.999992
+        },
+        {
+          "word": " want",
+          "start": 11.43,
+          "end": 11.64,
+          "confidence": 0.99882
+        },
+        {
+          "word": " to",
+          "start": 11.64,
+          "end": 11.74,
+          "confidence": 0.996438
+        },
+        {
+          "word": " marry",
+          "start": 11.74,
+          "end": 12.0,
+          "confidence": 0.999304
+        },
+        {
+          "word": " you",
+          "start": 12.0,
+          "end": 12.15,
+          "confidence": 0.999592
+        },
+        {
+          "word": " anymore",
+          "start": 12.15,
+          "end": 12.46,
+          "confidence": 0.951176
+        },
+        {
+          "word": "?",
+          "start": 12.54,
+          "end": 12.71,
+          "confidence": 0.480963
+        },
+        {
+          "word": "[_TT_636]",
+          "start": 12.72,
+          "end": 12.72,
+          "confidence": 0.682813
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 12.72,
+      "end": 14.6,
+      "text": "I'm not buying it.",
+      "words": [
+        {
+          "word": " I",
+          "start": 12.76,
+          "end": 12.83,
+          "confidence": 0.693888
+        },
+        {
+          "word": "'m",
+          "start": 12.83,
+          "end": 13.05,
+          "confidence": 0.999554
+        },
+        {
+          "word": " not",
+          "start": 13.05,
+          "end": 13.38,
+          "confidence": 0.999851
+        },
+        {
+          "word": " buying",
+          "start": 13.38,
+          "end": 14.04,
+          "confidence": 0.996365
+        },
+        {
+          "word": " it",
+          "start": 14.04,
+          "end": 14.26,
+          "confidence": 0.9995
+        },
+        {
+          "word": ".",
+          "start": 14.26,
+          "end": 14.6,
+          "confidence": 0.846812
+        },
+        {
+          "word": "[_TT_730]",
+          "start": 14.6,
+          "end": 14.6,
+          "confidence": 0.27162
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 14.6,
+      "end": 15.6,
+      "text": "- Right.",
+      "words": [
+        {
+          "word": " -",
+          "start": 14.64,
+          "end": 14.71,
+          "confidence": 0.530533
+        },
+        {
+          "word": " Right",
+          "start": 14.71,
+          "end": 15.26,
+          "confidence": 0.99685
+        },
+        {
+          "word": ".",
+          "start": 15.26,
+          "end": 15.59,
+          "confidence": 0.70169
+        },
+        {
+          "word": "[_TT_780]",
+          "start": 15.6,
+          "end": 15.6,
+          "confidence": 0.775955
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 15.6,
+      "end": 17.56,
+      "text": "He can throw a tantrum all he wants,",
+      "words": [
+        {
+          "word": " He",
+          "start": 15.64,
+          "end": 15.74,
+          "confidence": 0.744195
+        },
+        {
+          "word": " can",
+          "start": 15.74,
+          "end": 15.95,
+          "confidence": 0.998612
+        },
+        {
+          "word": " throw",
+          "start": 15.95,
+          "end": 16.29,
+          "confidence": 0.998254
+        },
+        {
+          "word": " a",
+          "start": 16.29,
+          "end": 16.36,
+          "confidence": 0.994614
+        },
+        {
+          "word": " tant",
+          "start": 16.36,
+          "end": 16.63,
+          "confidence": 0.986344
+        },
+        {
+          "word": "rum",
+          "start": 16.63,
+          "end": 16.83,
+          "confidence": 0.998211
+        },
+        {
+          "word": " all",
+          "start": 16.83,
+          "end": 17.04,
+          "confidence": 0.999043
+        },
+        {
+          "word": " he",
+          "start": 17.04,
+          "end": 17.18,
+          "confidence": 0.999195
+        },
+        {
+          "word": " wants",
+          "start": 17.18,
+          "end": 17.55,
+          "confidence": 0.997975
+        },
+        {
+          "word": ",",
+          "start": 17.56,
+          "end": 17.56,
+          "confidence": 0.870622
+        },
+        {
+          "word": "[_TT_878]",
+          "start": 17.56,
+          "end": 17.56,
+          "confidence": 0.520172
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 17.56,
+      "end": 21.36,
+      "text": "but he'll still cave and beg you to marry him in the end.",
+      "words": [
+        {
+          "word": " but",
+          "start": 17.6,
+          "end": 17.74,
+          "confidence": 0.999436
+        },
+        {
+          "word": " he",
+          "start": 17.74,
+          "end": 17.86,
+          "confidence": 0.99923
+        },
+        {
+          "word": "'ll",
+          "start": 17.86,
+          "end": 18.04,
+          "confidence": 0.996694
+        },
+        {
+          "word": " still",
+          "start": 18.04,
+          "end": 18.34,
+          "confidence": 0.997866
+        },
+        {
+          "word": " cave",
+          "start": 18.34,
+          "end": 18.59,
+          "confidence": 0.990049
+        },
+        {
+          "word": " and",
+          "start": 18.59,
+          "end": 18.74,
+          "confidence": 0.918734
+        },
+        {
+          "word": " beg",
+          "start": 18.74,
+          "end": 18.88,
+          "confidence": 0.998673
+        },
+        {
+          "word": " you",
+          "start": 18.88,
+          "end": 19.04,
+          "confidence": 0.996495
+        },
+        {
+          "word": " to",
+          "start": 19.04,
+          "end": 19.15,
+          "confidence": 0.958186
+        },
+        {
+          "word": " marry",
+          "start": 19.15,
+          "end": 19.42,
+          "confidence": 0.993763
+        },
+        {
+          "word": " him",
+          "start": 19.42,
+          "end": 19.6,
+          "confidence": 0.998595
+        },
+        {
+          "word": " in",
+          "start": 19.6,
+          "end": 19.91,
+          "confidence": 0.966877
+        },
+        {
+          "word": " the",
+          "start": 19.92,
+          "end": 20.4,
+          "confidence": 0.999674
+        },
+        {
+          "word": " end",
+          "start": 20.4,
+          "end": 20.88,
+          "confidence": 0.99955
+        },
+        {
+          "word": ".",
+          "start": 20.88,
+          "end": 21.36,
+          "confidence": 0.992985
+        },
+        {
+          "word": "[_TT_1068]",
+          "start": 21.36,
+          "end": 21.36,
+          "confidence": 0.0529521
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 21.36,
+      "end": 22.84,
+      "text": "He's got no other options.",
+      "words": [
+        {
+          "word": " He",
+          "start": 21.4,
+          "end": 21.48,
+          "confidence": 0.93689
+        },
+        {
+          "word": "'s",
+          "start": 21.48,
+          "end": 21.6,
+          "confidence": 0.999173
+        },
+        {
+          "word": " got",
+          "start": 21.6,
+          "end": 21.78,
+          "confidence": 0.999706
+        },
+        {
+          "word": " no",
+          "start": 21.78,
+          "end": 21.9,
+          "confidence": 0.999317
+        },
+        {
+          "word": " other",
+          "start": 21.9,
+          "end": 22.19,
+          "confidence": 0.999531
+        },
+        {
+          "word": " options",
+          "start": 22.19,
+          "end": 22.63,
+          "confidence": 0.998755
+        },
+        {
+          "word": ".",
+          "start": 22.63,
+          "end": 22.84,
+          "confidence": 0.996896
+        },
+        {
+          "word": "[_TT_1142]",
+          "start": 22.84,
+          "end": 22.84,
+          "confidence": 0.140669
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 24.68,
+      "end": 27.44,
+      "text": "(dramatic music)",
+      "words": [
+        {
+          "word": " (",
+          "start": 24.68,
+          "end": 24.68,
+          "confidence": 0.947816
+        },
+        {
+          "word": "d",
+          "start": 24.68,
+          "end": 24.68,
+          "confidence": 0.529196
+        },
+        {
+          "word": "ram",
+          "start": 24.68,
+          "end": 24.68,
+          "confidence": 0.989858
+        },
+        {
+          "word": "atic",
+          "start": 24.72,
+          "end": 25.57,
+          "confidence": 0.999906
+        },
+        {
+          "word": " music",
+          "start": 25.57,
+          "end": 27.1,
+          "confidence": 0.990879
+        },
+        {
+          "word": ")",
+          "start": 27.1,
+          "end": 27.44,
+          "confidence": 0.980742
+        },
+        {
+          "word": "[_TT_1372]",
+          "start": 27.44,
+          "end": 27.44,
+          "confidence": 0.545273
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 30.84,
+      "end": 32.16,
+      "text": "- Kane.",
+      "words": [
+        {
+          "word": " -",
+          "start": 30.84,
+          "end": 30.84,
+          "confidence": 0.989398
+        },
+        {
+          "word": " Kane",
+          "start": 30.84,
+          "end": 30.84,
+          "confidence": 0.608081
+        },
+        {
+          "word": ".",
+          "start": 30.88,
+          "end": 32.16,
+          "confidence": 0.92815
+        },
+        {
+          "word": "[_TT_108]",
+          "start": 32.16,
+          "end": 32.16,
+          "confidence": 0.414045
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 32.16,
+      "end": 34.12,
+      "text": "So you finally said yes.",
+      "words": [
+        {
+          "word": " So",
+          "start": 32.2,
+          "end": 32.33,
+          "confidence": 0.999947
+        },
+        {
+          "word": " you",
+          "start": 32.33,
+          "end": 32.59,
+          "confidence": 1
+        },
+        {
+          "word": " finally",
+          "start": 32.59,
+          "end": 33.21,
+          "confidence": 1
+        },
+        {
+          "word": " said",
+          "start": 33.21,
+          "end": 33.56,
+          "confidence": 1
+        },
+        {
+          "word": " yes",
+          "start": 33.56,
+          "end": 33.82,
+          "confidence": 1
+        },
+        {
+          "word": ".",
+          "start": 33.82,
+          "end": 34.11,
+          "confidence": 0.999969
+        },
+        {
+          "word": "[_TT_206]",
+          "start": 34.12,
+          "end": 34.12,
+          "confidence": 0.386421
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 34.12,
+      "end": 37.56,
+      "text": "- Princess, the black fang is just a minor border pack,",
+      "words": [
+        {
+          "word": " -",
+          "start": 34.16,
+          "end": 34.19,
+          "confidence": 1
+        },
+        {
+          "word": " Princess",
+          "start": 34.19,
+          "end": 34.77,
+          "confidence": 1
+        },
+        {
+          "word": ",",
+          "start": 34.77,
+          "end": 34.91,
+          "confidence": 0.998521
+        },
+        {
+          "word": " the",
+          "start": 34.91,
+          "end": 35.12,
+          "confidence": 1
+        },
+        {
+          "word": " black",
+          "start": 35.12,
+          "end": 35.48,
+          "confidence": 0.77772
+        },
+        {
+          "word": " f",
+          "start": 35.48,
+          "end": 35.55,
+          "confidence": 0.575682
+        },
+        {
+          "word": "ang",
+          "start": 35.55,
+          "end": 35.75,
+          "confidence": 1
+        },
+        {
+          "word": " is",
+          "start": 35.76,
+          "end": 35.9,
+          "confidence": 1
+        },
+        {
+          "word": " just",
+          "start": 35.9,
+          "end": 36.18,
+          "confidence": 1
+        },
+        {
+          "word": " a",
+          "start": 36.26,
+          "end": 36.26,
+          "confidence": 1
+        },
+        {
+          "word": " minor",
+          "start": 36.27,
+          "end": 36.62,
+          "confidence": 1
+        },
+        {
+          "word": " border",
+          "start": 36.62,
+          "end": 37.05,
+          "confidence": 1
+        },
+        {
+          "word": " pack",
+          "start": 37.05,
+          "end": 37.34,
+          "confidence": 1
+        },
+        {
+          "word": ",",
+          "start": 37.34,
+          "end": 37.56,
+          "confidence": 0.998948
+        },
+        {
+          "word": "[_TT_378]",
+          "start": 37.56,
+          "end": 37.56,
+          "confidence": 0.198075
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 37.56,
+      "end": 39.4,
+      "text": "and Kane isn't even alpha yet.",
+      "words": [
+        {
+          "word": " and",
+          "start": 37.6,
+          "end": 37.76,
+          "confidence": 1
+        },
+        {
+          "word": " Kane",
+          "start": 37.76,
+          "end": 38.02,
+          "confidence": 1
+        },
+        {
+          "word": " isn",
+          "start": 38.02,
+          "end": 38.23,
+          "confidence": 1
+        },
+        {
+          "word": "'t",
+          "start": 38.23,
+          "end": 38.36,
+          "confidence": 1
+        },
+        {
+          "word": " even",
+          "start": 38.36,
+          "end": 38.63,
+          "confidence": 1
+        },
+        {
+          "word": " alpha",
+          "start": 38.63,
+          "end": 38.97,
+          "confidence": 0.999958
+        },
+        {
+          "word": " yet",
+          "start": 38.97,
+          "end": 39.17,
+          "confidence": 1
+        },
+        {
+          "word": ".",
+          "start": 39.17,
+          "end": 39.4,
+          "confidence": 1
+        },
+        {
+          "word": "[_TT_470]",
+          "start": 39.4,
+          "end": 39.4,
+          "confidence": 0.393518
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 39.4,
+      "end": 42.8,
+      "text": "Why did you insist on a marriage alliance with him?",
+      "words": [
+        {
+          "word": " Why",
+          "start": 39.44,
+          "end": 39.63,
+          "confidence": 1
+        },
+        {
+          "word": " did",
+          "start": 39.63,
+          "end": 39.86,
+          "confidence": 1
+        },
+        {
+          "word": " you",
+          "start": 39.86,
+          "end": 40.09,
+          "confidence": 1
+        },
+        {
+          "word": " insist",
+          "start": 40.09,
+          "end": 40.55,
+          "confidence": 1
+        },
+        {
+          "word": " on",
+          "start": 40.55,
+          "end": 40.7,
+          "confidence": 1
+        },
+        {
+          "word": " a",
+          "start": 40.7,
+          "end": 40.77,
+          "confidence": 1
+        },
+        {
+          "word": " marriage",
+          "start": 40.79,
+          "end": 41.38,
+          "confidence": 1
+        },
+        {
+          "word": " alliance",
+          "start": 41.39,
+          "end": 41.99,
+          "confidence": 1
+        },
+        {
+          "word": " with",
+          "start": 41.99,
+          "end": 42.29,
+          "confidence": 0.997257
+        },
+        {
+          "word": " him",
+          "start": 42.29,
+          "end": 42.52,
+          "confidence": 1
+        },
+        {
+          "word": "?",
+          "start": 42.52,
+          "end": 42.8,
+          "confidence": 1
+        },
+        {
+          "word": "[_TT_640]",
+          "start": 42.8,
+          "end": 42.8,
+          "confidence": 0.319505
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 60.0,
+      "end": 62.74,
+      "text": "(dramatic music)",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 60.0,
+          "end": 60.0,
+          "confidence": 0.0179268
+        },
+        {
+          "word": " (",
+          "start": 60.04,
+          "end": 60.18,
+          "confidence": 0.957591
+        },
+        {
+          "word": "d",
+          "start": 60.18,
+          "end": 60.36,
+          "confidence": 0.552396
+        },
+        {
+          "word": "ram",
+          "start": 60.36,
+          "end": 60.9,
+          "confidence": 0.998517
+        },
+        {
+          "word": "atic",
+          "start": 60.9,
+          "end": 61.62,
+          "confidence": 0.999946
+        },
+        {
+          "word": " music",
+          "start": 61.62,
+          "end": 62.53,
+          "confidence": 0.985048
+        },
+        {
+          "word": ")",
+          "start": 62.53,
+          "end": 62.74,
+          "confidence": 0.9926
+        },
+        {
+          "word": "[_TT_137]",
+          "start": 62.74,
+          "end": 62.74,
+          "confidence": 0.169975
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 85.28,
+      "end": 86.48,
+      "text": "- Others chase glory.",
+      "words": [
+        {
+          "word": " -",
+          "start": 85.28,
+          "end": 85.28,
+          "confidence": 0.826467
+        },
+        {
+          "word": " Others",
+          "start": 85.28,
+          "end": 85.28,
+          "confidence": 0.987199
+        },
+        {
+          "word": " chase",
+          "start": 85.28,
+          "end": 85.28,
+          "confidence": 0.826913
+        },
+        {
+          "word": " glory",
+          "start": 85.28,
+          "end": 85.28,
+          "confidence": 0.992531
+        },
+        {
+          "word": ".",
+          "start": 85.32,
+          "end": 86.47,
+          "confidence": 0.936393
+        },
+        {
+          "word": "[_TT_1324]",
+          "start": 86.48,
+          "end": 86.48,
+          "confidence": 0.0391797
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 88.8,
+      "end": 90.26,
+      "text": "He charges into danger.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 88.8,
+          "end": 88.8,
+          "confidence": 0.999996
+        },
+        {
+          "word": " He",
+          "start": 88.84,
+          "end": 88.93,
+          "confidence": 0.556515
+        },
+        {
+          "word": " charges",
+          "start": 88.93,
+          "end": 89.39,
+          "confidence": 0.967612
+        },
+        {
+          "word": " into",
+          "start": 89.39,
+          "end": 89.65,
+          "confidence": 0.948225
+        },
+        {
+          "word": " danger",
+          "start": 89.65,
+          "end": 90.04,
+          "confidence": 0.999558
+        },
+        {
+          "word": ".",
+          "start": 90.04,
+          "end": 90.26,
+          "confidence": 0.994217
+        },
+        {
+          "word": "[_TT_73]",
+          "start": 90.26,
+          "end": 90.26,
+          "confidence": 0.0810177
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 95.68,
+      "end": 96.52,
+      "text": "- I see.",
+      "words": [
+        {
+          "word": " -",
+          "start": 95.68,
+          "end": 95.68,
+          "confidence": 0.869203
+        },
+        {
+          "word": " I",
+          "start": 95.68,
+          "end": 95.68,
+          "confidence": 0.995934
+        },
+        {
+          "word": " see",
+          "start": 95.68,
+          "end": 95.68,
+          "confidence": 0.999336
+        },
+        {
+          "word": ".",
+          "start": 95.72,
+          "end": 96.51,
+          "confidence": 0.975509
+        },
+        {
+          "word": "[_TT_386]",
+          "start": 96.52,
+          "end": 96.52,
+          "confidence": 0.646862
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 97.36,
+      "end": 100.64,
+      "text": "- Strength, courage, a sense of duty.",
+      "words": [
+        {
+          "word": " -",
+          "start": 97.36,
+          "end": 97.36,
+          "confidence": 0.987839
+        },
+        {
+          "word": " Strength",
+          "start": 97.4,
+          "end": 97.57,
+          "confidence": 0.980975
+        },
+        {
+          "word": ",",
+          "start": 97.57,
+          "end": 97.8,
+          "confidence": 0.962549
+        },
+        {
+          "word": " courage",
+          "start": 97.8,
+          "end": 98.62,
+          "confidence": 0.994901
+        },
+        {
+          "word": ",",
+          "start": 98.62,
+          "end": 98.85,
+          "confidence": 0.985505
+        },
+        {
+          "word": " a",
+          "start": 98.85,
+          "end": 98.96,
+          "confidence": 0.992085
+        },
+        {
+          "word": " sense",
+          "start": 98.96,
+          "end": 99.54,
+          "confidence": 0.999725
+        },
+        {
+          "word": " of",
+          "start": 99.54,
+          "end": 99.77,
+          "confidence": 0.999643
+        },
+        {
+          "word": " duty",
+          "start": 99.77,
+          "end": 100.23,
+          "confidence": 0.986368
+        },
+        {
+          "word": ".",
+          "start": 100.24,
+          "end": 100.64,
+          "confidence": 0.563598
+        },
+        {
+          "word": "[_TT_592]",
+          "start": 100.64,
+          "end": 100.64,
+          "confidence": 0.378497
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 100.64,
+      "end": 103.04,
+      "text": "A man like that will become the brightest king",
+      "words": [
+        {
+          "word": " A",
+          "start": 100.68,
+          "end": 100.73,
+          "confidence": 0.986766
+        },
+        {
+          "word": " man",
+          "start": 100.73,
+          "end": 100.99,
+          "confidence": 0.999628
+        },
+        {
+          "word": " like",
+          "start": 100.99,
+          "end": 101.34,
+          "confidence": 0.998548
+        },
+        {
+          "word": " that",
+          "start": 101.34,
+          "end": 101.72,
+          "confidence": 0.999409
+        },
+        {
+          "word": " will",
+          "start": 101.72,
+          "end": 101.88,
+          "confidence": 0.972123
+        },
+        {
+          "word": " become",
+          "start": 101.88,
+          "end": 102.12,
+          "confidence": 0.998112
+        },
+        {
+          "word": " the",
+          "start": 102.12,
+          "end": 102.27,
+          "confidence": 0.806634
+        },
+        {
+          "word": " brightest",
+          "start": 102.28,
+          "end": 102.7,
+          "confidence": 0.986637
+        },
+        {
+          "word": " king",
+          "start": 102.79,
+          "end": 103.04,
+          "confidence": 0.667294
+        },
+        {
+          "word": "[_TT_712]",
+          "start": 103.04,
+          "end": 103.04,
+          "confidence": 0.626526
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 103.04,
+      "end": 104.1,
+      "text": "in the wolf world.",
+      "words": [
+        {
+          "word": " in",
+          "start": 103.08,
+          "end": 103.18,
+          "confidence": 0.999531
+        },
+        {
+          "word": " the",
+          "start": 103.18,
+          "end": 103.39,
+          "confidence": 0.998759
+        },
+        {
+          "word": " wolf",
+          "start": 103.39,
+          "end": 103.66,
+          "confidence": 0.678855
+        },
+        {
+          "word": " world",
+          "start": 103.66,
+          "end": 104.03,
+          "confidence": 0.989717
+        },
+        {
+          "word": ".",
+          "start": 104.03,
+          "end": 104.1,
+          "confidence": 0.664654
+        },
+        {
+          "word": "[_TT_765]",
+          "start": 104.1,
+          "end": 104.1,
+          "confidence": 0.335032
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 105.2,
+      "end": 106.3,
+      "text": "And besides,",
+      "words": [
+        {
+          "word": " And",
+          "start": 105.2,
+          "end": 105.2,
+          "confidence": 0.99643
+        },
+        {
+          "word": " besides",
+          "start": 105.24,
+          "end": 106.19,
+          "confidence": 0.990165
+        },
+        {
+          "word": ",",
+          "start": 106.19,
+          "end": 106.3,
+          "confidence": 0.680692
+        },
+        {
+          "word": "[_TT_875]",
+          "start": 106.3,
+          "end": 106.3,
+          "confidence": 0.251851
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 109.3,
+      "end": 110.8,
+      "text": "he's not so bad on the ice.",
+      "words": [
+        {
+          "word": " he",
+          "start": 109.3,
+          "end": 109.3,
+          "confidence": 0.981019
+        },
+        {
+          "word": "'s",
+          "start": 109.3,
+          "end": 109.3,
+          "confidence": 0.99894
+        },
+        {
+          "word": " not",
+          "start": 109.3,
+          "end": 109.3,
+          "confidence": 0.999752
+        },
+        {
+          "word": " so",
+          "start": 109.3,
+          "end": 109.3,
+          "confidence": 0.998932
+        },
+        {
+          "word": " bad",
+          "start": 109.3,
+          "end": 109.3,
+          "confidence": 0.999047
+        },
+        {
+          "word": " on",
+          "start": 109.3,
+          "end": 109.3,
+          "confidence": 0.997642
+        },
+        {
+          "word": " the",
+          "start": 109.34,
+          "end": 109.6,
+          "confidence": 0.994065
+        },
+        {
+          "word": " ice",
+          "start": 109.6,
+          "end": 110.16,
+          "confidence": 0.808111
+        },
+        {
+          "word": ".",
+          "start": 110.18,
+          "end": 110.8,
+          "confidence": 0.991836
+        },
+        {
+          "word": "[_TT_1100]",
+          "start": 110.8,
+          "end": 110.8,
+          "confidence": 0.13745
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 113.16,
+      "end": 114.6,
+      "text": "Send word.",
+      "words": [
+        {
+          "word": " Send",
+          "start": 113.16,
+          "end": 113.16,
+          "confidence": 0.98439
+        },
+        {
+          "word": " word",
+          "start": 113.2,
+          "end": 113.56,
+          "confidence": 0.991493
+        },
+        {
+          "word": ".",
+          "start": 113.56,
+          "end": 114.6,
+          "confidence": 0.563538
+        },
+        {
+          "word": "[_TT_1290]",
+          "start": 114.6,
+          "end": 114.6,
+          "confidence": 0.403254
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 114.6,
+      "end": 117.68,
+      "text": "Have the silver moon crest delivered to the black thin pack",
+      "words": [
+        {
+          "word": " Have",
+          "start": 114.64,
+          "end": 114.82,
+          "confidence": 0.988925
+        },
+        {
+          "word": " the",
+          "start": 114.82,
+          "end": 114.98,
+          "confidence": 0.976191
+        },
+        {
+          "word": " silver",
+          "start": 114.98,
+          "end": 115.31,
+          "confidence": 0.526946
+        },
+        {
+          "word": " moon",
+          "start": 115.31,
+          "end": 115.53,
+          "confidence": 0.563841
+        },
+        {
+          "word": " crest",
+          "start": 115.53,
+          "end": 115.84,
+          "confidence": 0.882328
+        },
+        {
+          "word": " delivered",
+          "start": 115.84,
+          "end": 116.2,
+          "confidence": 0.963496
+        },
+        {
+          "word": " to",
+          "start": 116.2,
+          "end": 116.36,
+          "confidence": 0.672713
+        },
+        {
+          "word": " the",
+          "start": 116.36,
+          "end": 116.6,
+          "confidence": 0.993978
+        },
+        {
+          "word": " black",
+          "start": 116.6,
+          "end": 117.01,
+          "confidence": 0.845722
+        },
+        {
+          "word": " thin",
+          "start": 117.01,
+          "end": 117.32,
+          "confidence": 0.666667
+        },
+        {
+          "word": " pack",
+          "start": 117.33,
+          "end": 117.68,
+          "confidence": 0.993819
+        },
+        {
+          "word": "[_TT_1444]",
+          "start": 117.68,
+          "end": 117.68,
+          "confidence": 0.502492
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 117.68,
+      "end": 120.08,
+      "text": "and tell them to hold the wedding as soon as possible.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 117.68,
+          "end": 117.68,
+          "confidence": 0.99999
+        },
+        {
+          "word": " and",
+          "start": 117.72,
+          "end": 117.83,
+          "confidence": 0.998553
+        },
+        {
+          "word": " tell",
+          "start": 117.83,
+          "end": 118.03,
+          "confidence": 0.99755
+        },
+        {
+          "word": " them",
+          "start": 118.03,
+          "end": 118.23,
+          "confidence": 0.997078
+        },
+        {
+          "word": " to",
+          "start": 118.23,
+          "end": 118.33,
+          "confidence": 0.998666
+        },
+        {
+          "word": " hold",
+          "start": 118.33,
+          "end": 118.53,
+          "confidence": 0.999767
+        },
+        {
+          "word": " the",
+          "start": 118.53,
+          "end": 118.68,
+          "confidence": 0.998894
+        },
+        {
+          "word": " wedding",
+          "start": 118.68,
+          "end": 119.04,
+          "confidence": 0.997402
+        },
+        {
+          "word": " as",
+          "start": 119.04,
+          "end": 119.14,
+          "confidence": 0.992547
+        },
+        {
+          "word": " soon",
+          "start": 119.14,
+          "end": 119.34,
+          "confidence": 0.999851
+        },
+        {
+          "word": " as",
+          "start": 119.34,
+          "end": 119.44,
+          "confidence": 0.999558
+        },
+        {
+          "word": " possible",
+          "start": 119.44,
+          "end": 119.85,
+          "confidence": 0.999842
+        },
+        {
+          "word": ".",
+          "start": 119.85,
+          "end": 120.08,
+          "confidence": 0.994099
+        },
+        {
+          "word": "[_TT_120]",
+          "start": 120.08,
+          "end": 120.08,
+          "confidence": 0.0483011
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 125.32,
+      "end": 126.92,
+      "text": "- The moon god armor,",
+      "words": [
+        {
+          "word": " -",
+          "start": 125.32,
+          "end": 125.32,
+          "confidence": 0.971434
+        },
+        {
+          "word": " The",
+          "start": 125.32,
+          "end": 125.32,
+          "confidence": 0.997227
+        },
+        {
+          "word": " moon",
+          "start": 125.32,
+          "end": 125.32,
+          "confidence": 0.66866
+        },
+        {
+          "word": " god",
+          "start": 125.32,
+          "end": 125.32,
+          "confidence": 0.247668
+        },
+        {
+          "word": " armor",
+          "start": 125.36,
+          "end": 126.92,
+          "confidence": 0.70587
+        },
+        {
+          "word": ",",
+          "start": 126.92,
+          "end": 126.92,
+          "confidence": 0.519901
+        },
+        {
+          "word": "[_TT_462]",
+          "start": 126.92,
+          "end": 126.92,
+          "confidence": 0.350272
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 126.92,
+      "end": 129.4,
+      "text": "worn by the one who commands the entire army.",
+      "words": [
+        {
+          "word": " worn",
+          "start": 126.96,
+          "end": 127.17,
+          "confidence": 0.990474
+        },
+        {
+          "word": " by",
+          "start": 127.17,
+          "end": 127.29,
+          "confidence": 0.999641
+        },
+        {
+          "word": " the",
+          "start": 127.29,
+          "end": 127.48,
+          "confidence": 0.999371
+        },
+        {
+          "word": " one",
+          "start": 127.48,
+          "end": 127.67,
+          "confidence": 0.992981
+        },
+        {
+          "word": " who",
+          "start": 127.67,
+          "end": 127.85,
+          "confidence": 0.998702
+        },
+        {
+          "word": " commands",
+          "start": 127.86,
+          "end": 128.36,
+          "confidence": 0.992117
+        },
+        {
+          "word": " the",
+          "start": 128.36,
+          "end": 128.55,
+          "confidence": 0.999173
+        },
+        {
+          "word": " entire",
+          "start": 128.55,
+          "end": 128.93,
+          "confidence": 0.999192
+        },
+        {
+          "word": " army",
+          "start": 128.93,
+          "end": 129.18,
+          "confidence": 0.995532
+        },
+        {
+          "word": ".",
+          "start": 129.18,
+          "end": 129.4,
+          "confidence": 0.970841
+        },
+        {
+          "word": "[_TT_586]",
+          "start": 129.4,
+          "end": 129.4,
+          "confidence": 0.502945
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 129.4,
+      "end": 131.08,
+      "text": "- No one deserves it more than Kane.",
+      "words": [
+        {
+          "word": " -",
+          "start": 129.44,
+          "end": 129.45,
+          "confidence": 0.977232
+        },
+        {
+          "word": " No",
+          "start": 129.45,
+          "end": 129.55,
+          "confidence": 0.997752
+        },
+        {
+          "word": " one",
+          "start": 129.55,
+          "end": 129.71,
+          "confidence": 0.985731
+        },
+        {
+          "word": " deserves",
+          "start": 129.71,
+          "end": 130.14,
+          "confidence": 0.997902
+        },
+        {
+          "word": " it",
+          "start": 130.14,
+          "end": 130.23,
+          "confidence": 0.996105
+        },
+        {
+          "word": " more",
+          "start": 130.23,
+          "end": 130.45,
+          "confidence": 0.994744
+        },
+        {
+          "word": " than",
+          "start": 130.45,
+          "end": 130.66,
+          "confidence": 0.997984
+        },
+        {
+          "word": " Kane",
+          "start": 130.66,
+          "end": 130.87,
+          "confidence": 0.975279
+        },
+        {
+          "word": ".",
+          "start": 130.87,
+          "end": 131.08,
+          "confidence": 0.951051
+        },
+        {
+          "word": "[_TT_670]",
+          "start": 131.08,
+          "end": 131.08,
+          "confidence": 0.0454781
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 144.16,
+      "end": 146.08,
+      "text": "- The armor has bended to bone.",
+      "words": [
+        {
+          "word": " -",
+          "start": 144.16,
+          "end": 144.16,
+          "confidence": 0.807339
+        },
+        {
+          "word": " The",
+          "start": 144.16,
+          "end": 144.16,
+          "confidence": 0.995607
+        },
+        {
+          "word": " armor",
+          "start": 144.16,
+          "end": 144.16,
+          "confidence": 0.993265
+        },
+        {
+          "word": " has",
+          "start": 144.16,
+          "end": 144.16,
+          "confidence": 0.994571
+        },
+        {
+          "word": " b",
+          "start": 144.16,
+          "end": 144.16,
+          "confidence": 0.872956
+        },
+        {
+          "word": "ended",
+          "start": 144.16,
+          "end": 144.16,
+          "confidence": 0.990148
+        },
+        {
+          "word": " to",
+          "start": 144.16,
+          "end": 144.16,
+          "confidence": 0.997847
+        },
+        {
+          "word": " bone",
+          "start": 144.2,
+          "end": 144.37,
+          "confidence": 0.959444
+        },
+        {
+          "word": ".",
+          "start": 144.37,
+          "end": 146.08,
+          "confidence": 0.867419
+        },
+        {
+          "word": "[_TT_1420]",
+          "start": 146.08,
+          "end": 146.08,
+          "confidence": 0.762182
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 146.08,
+      "end": 148.12,
+      "text": "The blood oath is sealed.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 146.08,
+          "end": 146.08,
+          "confidence": 0.999994
+        },
+        {
+          "word": " The",
+          "start": 146.12,
+          "end": 146.34,
+          "confidence": 0.877529
+        },
+        {
+          "word": " blood",
+          "start": 146.34,
+          "end": 146.78,
+          "confidence": 0.995059
+        },
+        {
+          "word": " oath",
+          "start": 146.78,
+          "end": 147.13,
+          "confidence": 0.998218
+        },
+        {
+          "word": " is",
+          "start": 147.13,
+          "end": 147.3,
+          "confidence": 0.997687
+        },
+        {
+          "word": " sealed",
+          "start": 147.3,
+          "end": 147.83,
+          "confidence": 0.994843
+        },
+        {
+          "word": ".",
+          "start": 147.83,
+          "end": 148.12,
+          "confidence": 0.629038
+        },
+        {
+          "word": "[_TT_102]",
+          "start": 148.12,
+          "end": 148.12,
+          "confidence": 0.333136
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 148.12,
+      "end": 150.8,
+      "text": "Kane, you are now the supreme guardian",
+      "words": [
+        {
+          "word": " Kane",
+          "start": 148.16,
+          "end": 148.44,
+          "confidence": 0.920962
+        },
+        {
+          "word": ",",
+          "start": 148.44,
+          "end": 148.6,
+          "confidence": 0.925615
+        },
+        {
+          "word": " you",
+          "start": 148.6,
+          "end": 148.84,
+          "confidence": 0.994317
+        },
+        {
+          "word": " are",
+          "start": 148.84,
+          "end": 149.08,
+          "confidence": 0.997851
+        },
+        {
+          "word": " now",
+          "start": 149.08,
+          "end": 149.32,
+          "confidence": 0.997858
+        },
+        {
+          "word": " the",
+          "start": 149.32,
+          "end": 149.56,
+          "confidence": 0.994531
+        },
+        {
+          "word": " supreme",
+          "start": 149.56,
+          "end": 150.12,
+          "confidence": 0.928329
+        },
+        {
+          "word": " guardian",
+          "start": 150.12,
+          "end": 150.8,
+          "confidence": 0.993301
+        },
+        {
+          "word": "[_TT_236]",
+          "start": 150.8,
+          "end": 150.8,
+          "confidence": 0.366084
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 150.8,
+      "end": 152.32,
+      "text": "of the black fair pack.",
+      "words": [
+        {
+          "word": " of",
+          "start": 150.84,
+          "end": 150.94,
+          "confidence": 0.999729
+        },
+        {
+          "word": " the",
+          "start": 150.94,
+          "end": 151.15,
+          "confidence": 0.996854
+        },
+        {
+          "word": " black",
+          "start": 151.15,
+          "end": 151.51,
+          "confidence": 0.729545
+        },
+        {
+          "word": " fair",
+          "start": 151.51,
+          "end": 151.79,
+          "confidence": 0.970463
+        },
+        {
+          "word": " pack",
+          "start": 151.79,
+          "end": 152.07,
+          "confidence": 0.995937
+        },
+        {
+          "word": ".",
+          "start": 152.07,
+          "end": 152.32,
+          "confidence": 0.987383
+        },
+        {
+          "word": "[_TT_312]",
+          "start": 152.32,
+          "end": 152.32,
+          "confidence": 0.0551256
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 169.96,
+      "end": 172.28,
+      "text": "- The coronation hasn't even started,",
+      "words": [
+        {
+          "word": " -",
+          "start": 169.96,
+          "end": 169.96,
+          "confidence": 0.969165
+        },
+        {
+          "word": " The",
+          "start": 169.96,
+          "end": 169.96,
+          "confidence": 0.999182
+        },
+        {
+          "word": " coron",
+          "start": 169.96,
+          "end": 169.96,
+          "confidence": 0.850854
+        },
+        {
+          "word": "ation",
+          "start": 169.96,
+          "end": 169.96,
+          "confidence": 0.997881
+        },
+        {
+          "word": " hasn",
+          "start": 169.96,
+          "end": 169.96,
+          "confidence": 0.996409
+        },
+        {
+          "word": "'t",
+          "start": 169.96,
+          "end": 169.96,
+          "confidence": 0.999847
+        },
+        {
+          "word": " even",
+          "start": 169.96,
+          "end": 169.96,
+          "confidence": 0.99666
+        },
+        {
+          "word": " started",
+          "start": 170.0,
+          "end": 172.28,
+          "confidence": 0.999093
+        },
+        {
+          "word": ",",
+          "start": 172.28,
+          "end": 172.28,
+          "confidence": 0.501935
+        },
+        {
+          "word": "[_TT_1310]",
+          "start": 172.28,
+          "end": 172.28,
+          "confidence": 0.480192
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "start": 172.28,
+      "end": 174.44,
+      "text": "and you're already desperate to wear the armor.",
+      "words": [
+        {
+          "word": " and",
+          "start": 172.32,
+          "end": 172.43,
+          "confidence": 0.998506
+        },
+        {
+          "word": " you",
+          "start": 172.43,
+          "end": 172.58,
+          "confidence": 0.998479
+        },
+        {
+          "word": "'re",
+          "start": 172.58,
+          "end": 172.73,
+          "confidence": 0.994818
+        },
+        {
+          "word": " already",
+          "start": 172.73,
+          "end": 173.08,
+          "confidence": 0.997839
+        },
+        {
+          "word": " desperate",
+          "start": 173.08,
+          "end": 173.54,
+          "confidence": 0.999552
+        },
+        {
+          "word": " to",
+          "start": 173.54,
+          "end": 173.64,
+          "confidence": 0.999033
+        },
+        {
+          "word": " wear",
+          "start": 173.64,
+          "end": 173.84,
+          "confidence": 0.988007
+        },
+        {
+          "word": " the",
+          "start": 173.84,
+          "end": 173.99,
+          "confidence": 0.999478
+        },
+        {
+          "word": " armor",
+          "start": 173.99,
+          "end": 174.23,
+          "confidence": 0.994033
+        },
+        {
+          "word": ".",
+          "start": 174.25,
+          "end": 174.44,
+          "confidence": 0.721577
+        },
+        {
+          "word": "[_TT_1418]",
+          "start": 174.44,
+          "end": 174.44,
+          "confidence": 0.243267
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 174.44,
+      "end": 177.2,
+      "text": "It's a standard procedure for the alpha's ascension.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 174.44,
+          "end": 174.44,
+          "confidence": 0.999994
+        },
+        {
+          "word": " It",
+          "start": 174.48,
+          "end": 174.55,
+          "confidence": 0.384371
+        },
+        {
+          "word": "'s",
+          "start": 174.55,
+          "end": 174.66,
+          "confidence": 0.988206
+        },
+        {
+          "word": " a",
+          "start": 174.66,
+          "end": 174.71,
+          "confidence": 0.958917
+        },
+        {
+          "word": " standard",
+          "start": 174.71,
+          "end": 175.17,
+          "confidence": 0.997822
+        },
+        {
+          "word": " procedure",
+          "start": 175.17,
+          "end": 175.69,
+          "confidence": 0.999256
+        },
+        {
+          "word": " for",
+          "start": 175.69,
+          "end": 175.86,
+          "confidence": 0.998959
+        },
+        {
+          "word": " the",
+          "start": 175.86,
+          "end": 176.03,
+          "confidence": 0.99847
+        },
+        {
+          "word": " alpha",
+          "start": 176.03,
+          "end": 176.32,
+          "confidence": 0.825306
+        },
+        {
+          "word": "'s",
+          "start": 176.32,
+          "end": 176.41,
+          "confidence": 0.999266
+        },
+        {
+          "word": " asc",
+          "start": 176.43,
+          "end": 176.6,
+          "confidence": 0.41284
+        },
+        {
+          "word": "ension",
+          "start": 176.6,
+          "end": 176.95,
+          "confidence": 0.968175
+        },
+        {
+          "word": ".",
+          "start": 176.95,
+          "end": 177.2,
+          "confidence": 0.99475
+        },
+        {
+          "word": "[_TT_138]",
+          "start": 177.2,
+          "end": 177.2,
+          "confidence": 0.313168
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 177.2,
+      "end": 180.2,
+      "text": "- Wow, I really envy you, Kane.",
+      "words": [
+        {
+          "word": " -",
+          "start": 177.24,
+          "end": 177.3,
+          "confidence": 0.936967
+        },
+        {
+          "word": " Wow",
+          "start": 177.3,
+          "end": 177.61,
+          "confidence": 0.996774
+        },
+        {
+          "word": ",",
+          "start": 177.61,
+          "end": 177.81,
+          "confidence": 0.623487
+        },
+        {
+          "word": " I",
+          "start": 177.81,
+          "end": 177.91,
+          "confidence": 0.993824
+        },
+        {
+          "word": " really",
+          "start": 177.91,
+          "end": 178.53,
+          "confidence": 0.999409
+        },
+        {
+          "word": " envy",
+          "start": 178.53,
+          "end": 178.94,
+          "confidence": 0.999521
+        },
+        {
+          "word": " you",
+          "start": 178.94,
+          "end": 179.25,
+          "confidence": 0.998039
+        },
+        {
+          "word": ",",
+          "start": 179.25,
+          "end": 179.45,
+          "confidence": 0.842163
+        },
+        {
+          "word": " Kane",
+          "start": 179.45,
+          "end": 179.86,
+          "confidence": 0.986158
+        },
+        {
+          "word": ".",
+          "start": 179.86,
+          "end": 180.2,
+          "confidence": 0.971923
+        },
+        {
+          "word": "[_TT_288]",
+          "start": 180.2,
+          "end": 180.2,
+          "confidence": 0.399338
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 180.2,
+      "end": 184.04,
+      "text": "You get to wear such cool armor to your ascension ceremony.",
+      "words": [
+        {
+          "word": " You",
+          "start": 180.24,
+          "end": 180.42,
+          "confidence": 0.993314
+        },
+        {
+          "word": " get",
+          "start": 180.42,
+          "end": 180.64,
+          "confidence": 0.997973
+        },
+        {
+          "word": " to",
+          "start": 180.64,
+          "end": 180.78,
+          "confidence": 0.999565
+        },
+        {
+          "word": " wear",
+          "start": 180.78,
+          "end": 181.06,
+          "confidence": 0.998348
+        },
+        {
+          "word": " such",
+          "start": 181.06,
+          "end": 181.36,
+          "confidence": 0.998572
+        },
+        {
+          "word": " cool",
+          "start": 181.36,
+          "end": 181.65,
+          "confidence": 0.994163
+        },
+        {
+          "word": " armor",
+          "start": 181.65,
+          "end": 182.04,
+          "confidence": 0.993227
+        },
+        {
+          "word": " to",
+          "start": 182.04,
+          "end": 182.17,
+          "confidence": 0.505412
+        },
+        {
+          "word": " your",
+          "start": 182.19,
+          "end": 182.47,
+          "confidence": 0.994131
+        },
+        {
+          "word": " asc",
+          "start": 182.57,
+          "end": 182.72,
+          "confidence": 0.944377
+        },
+        {
+          "word": "ension",
+          "start": 182.72,
+          "end": 183.18,
+          "confidence": 0.993617
+        },
+        {
+          "word": " ceremony",
+          "start": 183.18,
+          "end": 183.79,
+          "confidence": 0.998051
+        },
+        {
+          "word": ".",
+          "start": 183.79,
+          "end": 184.04,
+          "confidence": 0.96918
+        },
+        {
+          "word": "[_TT_480]",
+          "start": 184.04,
+          "end": 184.04,
+          "confidence": 0.585321
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "start": 184.04,
+      "end": 186.12,
+      "text": "If I could wear something like that to tonight's dance,",
+      "words": [
+        {
+          "word": " If",
+          "start": 184.08,
+          "end": 184.12,
+          "confidence": 0.996466
+        },
+        {
+          "word": " I",
+          "start": 184.12,
+          "end": 184.16,
+          "confidence": 0.998696
+        },
+        {
+          "word": " could",
+          "start": 184.16,
+          "end": 184.36,
+          "confidence": 0.987027
+        },
+        {
+          "word": " wear",
+          "start": 184.36,
+          "end": 184.52,
+          "confidence": 0.996611
+        },
+        {
+          "word": " something",
+          "start": 184.52,
+          "end": 184.89,
+          "confidence": 0.999641
+        },
+        {
+          "word": " like",
+          "start": 184.89,
+          "end": 185.05,
+          "confidence": 0.993231
+        },
+        {
+          "word": " that",
+          "start": 185.05,
+          "end": 185.24,
+          "confidence": 0.997607
+        },
+        {
+          "word": " to",
+          "start": 185.24,
+          "end": 185.35,
+          "confidence": 0.893039
+        },
+        {
+          "word": " tonight",
+          "start": 185.35,
+          "end": 185.73,
+          "confidence": 0.99677
+        },
+        {
+          "word": "'s",
+          "start": 185.73,
+          "end": 185.83,
+          "confidence": 0.999542
+        },
+        {
+          "word": " dance",
+          "start": 185.83,
+          "end": 186.1,
+          "confidence": 0.996106
+        },
+        {
+          "word": ",",
+          "start": 186.12,
+          "end": 186.12,
+          "confidence": 0.951442
+        },
+        {
+          "word": "[_TT_584]",
+          "start": 186.12,
+          "end": 186.12,
+          "confidence": 0.438052
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "start": 186.12,
+      "end": 187.1,
+      "text": "I'd die happy.",
+      "words": [
+        {
+          "word": " I",
+          "start": 186.16,
+          "end": 186.19,
+          "confidence": 0.999798
+        },
+        {
+          "word": "'d",
+          "start": 186.19,
+          "end": 186.32,
+          "confidence": 0.919875
+        },
+        {
+          "word": " die",
+          "start": 186.32,
+          "end": 186.53,
+          "confidence": 0.995093
+        },
+        {
+          "word": " happy",
+          "start": 186.53,
+          "end": 186.87,
+          "confidence": 0.995792
+        },
+        {
+          "word": ".",
+          "start": 186.87,
+          "end": 187.09,
+          "confidence": 0.996831
+        },
+        {
+          "word": "[_TT_633]",
+          "start": 187.1,
+          "end": 187.1,
+          "confidence": 0.141417
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "start": 188.32,
+      "end": 190.52,
+      "text": "- Sorry, I spoke out of turn.",
+      "words": [
+        {
+          "word": " -",
+          "start": 188.32,
+          "end": 188.32,
+          "confidence": 0.973814
+        },
+        {
+          "word": " Sorry",
+          "start": 188.32,
+          "end": 188.32,
+          "confidence": 0.996029
+        },
+        {
+          "word": ",",
+          "start": 188.32,
+          "end": 188.32,
+          "confidence": 0.868537
+        },
+        {
+          "word": " I",
+          "start": 188.32,
+          "end": 188.32,
+          "confidence": 0.998458
+        },
+        {
+          "word": " spoke",
+          "start": 188.36,
+          "end": 188.92,
+          "confidence": 0.999106
+        },
+        {
+          "word": " out",
+          "start": 188.92,
+          "end": 189.31,
+          "confidence": 0.997208
+        },
+        {
+          "word": " of",
+          "start": 189.31,
+          "end": 189.57,
+          "confidence": 0.998984
+        },
+        {
+          "word": " turn",
+          "start": 189.57,
+          "end": 190.09,
+          "confidence": 0.92643
+        },
+        {
+          "word": ".",
+          "start": 190.09,
+          "end": 190.52,
+          "confidence": 0.994822
+        },
+        {
+          "word": "[_TT_804]",
+          "start": 190.52,
+          "end": 190.52,
+          "confidence": 0.326089
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "start": 190.52,
+      "end": 193.6,
+      "text": "- Kane, do you already heal faster than anyone?",
+      "words": [
+        {
+          "word": " -",
+          "start": 190.56,
+          "end": 190.59,
+          "confidence": 0.996689
+        },
+        {
+          "word": " Kane",
+          "start": 190.59,
+          "end": 190.88,
+          "confidence": 0.99398
+        },
+        {
+          "word": ",",
+          "start": 190.88,
+          "end": 191.02,
+          "confidence": 0.941424
+        },
+        {
+          "word": " do",
+          "start": 191.02,
+          "end": 191.16,
+          "confidence": 0.229829
+        },
+        {
+          "word": " you",
+          "start": 191.16,
+          "end": 191.38,
+          "confidence": 0.984557
+        },
+        {
+          "word": " already",
+          "start": 191.38,
+          "end": 191.89,
+          "confidence": 0.990518
+        },
+        {
+          "word": " heal",
+          "start": 191.89,
+          "end": 192.18,
+          "confidence": 0.985776
+        },
+        {
+          "word": " faster",
+          "start": 192.18,
+          "end": 192.58,
+          "confidence": 0.993794
+        },
+        {
+          "word": " than",
+          "start": 192.66,
+          "end": 192.9,
+          "confidence": 0.997973
+        },
+        {
+          "word": " anyone",
+          "start": 192.9,
+          "end": 193.33,
+          "confidence": 0.982236
+        },
+        {
+          "word": "?",
+          "start": 193.33,
+          "end": 193.6,
+          "confidence": 0.953183
+        },
+        {
+          "word": "[_TT_958]",
+          "start": 193.6,
+          "end": 193.6,
+          "confidence": 0.523277
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "start": 193.6,
+      "end": 196.04,
+      "text": "Why do you need armor that can stop a blade too?",
+      "words": [
+        {
+          "word": " Why",
+          "start": 193.64,
+          "end": 193.78,
+          "confidence": 0.995074
+        },
+        {
+          "word": " do",
+          "start": 193.78,
+          "end": 193.9,
+          "confidence": 0.961979
+        },
+        {
+          "word": " you",
+          "start": 193.9,
+          "end": 194.08,
+          "confidence": 0.996341
+        },
+        {
+          "word": " need",
+          "start": 194.08,
+          "end": 194.32,
+          "confidence": 0.99926
+        },
+        {
+          "word": " armor",
+          "start": 194.32,
+          "end": 194.62,
+          "confidence": 0.994579
+        },
+        {
+          "word": " that",
+          "start": 194.62,
+          "end": 194.86,
+          "confidence": 0.991832
+        },
+        {
+          "word": " can",
+          "start": 194.86,
+          "end": 195.04,
+          "confidence": 0.993428
+        },
+        {
+          "word": " stop",
+          "start": 195.04,
+          "end": 195.28,
+          "confidence": 0.995032
+        },
+        {
+          "word": " a",
+          "start": 195.28,
+          "end": 195.34,
+          "confidence": 0.558478
+        },
+        {
+          "word": " blade",
+          "start": 195.34,
+          "end": 195.64,
+          "confidence": 0.979363
+        },
+        {
+          "word": " too",
+          "start": 195.64,
+          "end": 195.82,
+          "confidence": 0.715849
+        },
+        {
+          "word": "?",
+          "start": 195.82,
+          "end": 196.04,
+          "confidence": 0.985631
+        },
+        {
+          "word": "[_TT_1080]",
+          "start": 196.04,
+          "end": 196.04,
+          "confidence": 0.0675731
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "start": 197.56,
+      "end": 200.08,
+      "text": "- Kane, take off the moon god armor.",
+      "words": [
+        {
+          "word": " -",
+          "start": 197.56,
+          "end": 197.56,
+          "confidence": 0.962448
+        },
+        {
+          "word": " Kane",
+          "start": 197.56,
+          "end": 197.56,
+          "confidence": 0.996182
+        },
+        {
+          "word": ",",
+          "start": 197.56,
+          "end": 197.56,
+          "confidence": 0.957857
+        },
+        {
+          "word": " take",
+          "start": 197.56,
+          "end": 197.56,
+          "confidence": 0.99306
+        },
+        {
+          "word": " off",
+          "start": 197.6,
+          "end": 197.92,
+          "confidence": 0.997661
+        },
+        {
+          "word": " the",
+          "start": 197.92,
+          "end": 198.32,
+          "confidence": 0.999129
+        },
+        {
+          "word": " moon",
+          "start": 198.32,
+          "end": 198.86,
+          "confidence": 0.99124
+        },
+        {
+          "word": " god",
+          "start": 198.86,
+          "end": 199.26,
+          "confidence": 0.960412
+        },
+        {
+          "word": " armor",
+          "start": 199.26,
+          "end": 200.0,
+          "confidence": 0.992042
+        },
+        {
+          "word": ".",
+          "start": 200.0,
+          "end": 200.08,
+          "confidence": 0.892498
+        },
+        {
+          "word": "[_TT_1282]",
+          "start": 200.08,
+          "end": 200.08,
+          "confidence": 0.244888
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "start": 201.44,
+      "end": 204.2,
+      "text": "Give it to Seth.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 201.44,
+          "end": 201.44,
+          "confidence": 0.963414
+        },
+        {
+          "word": " Give",
+          "start": 201.48,
+          "end": 202.34,
+          "confidence": 0.689532
+        },
+        {
+          "word": " it",
+          "start": 202.34,
+          "end": 202.79,
+          "confidence": 0.769754
+        },
+        {
+          "word": " to",
+          "start": 202.8,
+          "end": 203.24,
+          "confidence": 0.943678
+        },
+        {
+          "word": " Seth",
+          "start": 203.24,
+          "end": 204.16,
+          "confidence": 0.969444
+        },
+        {
+          "word": ".",
+          "start": 204.16,
+          "end": 204.2,
+          "confidence": 0.908495
+        },
+        {
+          "word": "[_TT_138]",
+          "start": 204.2,
+          "end": 204.2,
+          "confidence": 0.032531
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 205.312,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/rejecting/ep05/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 31.393
+      }
+    ],
+    "elapsed_s": 31.393
+  },
+  "source": {
+    "episode": 5,
+    "path": "/Users/pengman/Movies/Rejecting My Five Female Mates/Rejecting My Five Female Mates-0005.mp4",
+    "duration": 205.311995,
+    "size": 78885194,
+    "mtime_ns": 1793861597478385749
+  }
+}

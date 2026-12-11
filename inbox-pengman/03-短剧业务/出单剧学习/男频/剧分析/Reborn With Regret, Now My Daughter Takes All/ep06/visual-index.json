@@ -1,0 +1,40 @@
+{
+  "source": {
+    "episode": 6,
+    "path": "/Users/pengman/Movies/daughter mobo/138183322_6.mp4",
+    "size": 24084097,
+    "mtime_ns": 1793866048212556499,
+    "duration": 121.649002,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "25/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format_tags": {}
+  },
+  "sample_times_seconds": [
+    0.0,
+    17.0,
+    34.04,
+    51.08,
+    68.12,
+    85.12,
+    102.16,
+    119.2
+  ],
+  "image": "/Users/pengman/Documents/Codex/2026-11-05/task/daughter-mobo-study/ep06/visual-sheet.jpg",
+  "purpose": "eight representative frames; not continuous viewing"
+}

@@ -1,0 +1,195 @@
+[
+  {
+    "slug": "brother_won",
+    "episode": 6,
+    "file": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/brother_won/ep06/detail-78-120-3.jpg",
+    "sample_times_seconds": [
+      78.0,
+      81.0,
+      84.0,
+      87.0,
+      90.0,
+      93.0,
+      96.0,
+      99.0,
+      102.0,
+      105.0,
+      108.0,
+      111.0,
+      114.0,
+      117.0,
+      120.0
+    ],
+    "frames": 15
+  },
+  {
+    "slug": "brother_won",
+    "episode": 7,
+    "file": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/brother_won/ep07/detail-34-78-4.jpg",
+    "sample_times_seconds": [
+      34.0,
+      38.0,
+      42.0,
+      46.0,
+      50.0,
+      54.0,
+      58.0,
+      62.0,
+      66.0,
+      70.0,
+      74.0,
+      78.0
+    ],
+    "frames": 12
+  },
+  {
+    "slug": "keeper",
+    "episode": 1,
+    "file": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/keeper/ep01/detail-190-235-4.jpg",
+    "sample_times_seconds": [
+      190.0,
+      194.0,
+      198.0,
+      202.0,
+      206.0,
+      210.0,
+      214.0,
+      218.0,
+      222.0,
+      226.0,
+      230.0,
+      234.0
+    ],
+    "frames": 12
+  },
+  {
+    "slug": "keeper",
+    "episode": 2,
+    "file": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/keeper/ep02/detail-80-110-3.jpg",
+    "sample_times_seconds": [
+      80.0,
+      83.0,
+      86.0,
+      89.0,
+      92.0,
+      95.0,
+      98.0,
+      101.0,
+      104.0,
+      107.0,
+      110.0
+    ],
+    "frames": 11
+  },
+  {
+    "slug": "keeper",
+    "episode": 5,
+    "file": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/keeper/ep05/detail-30-81-4.jpg",
+    "sample_times_seconds": [
+      30.0,
+      34.0,
+      38.0,
+      42.0,
+      46.0,
+      50.0,
+      54.0,
+      58.0,
+      62.0,
+      66.0,
+      70.0,
+      74.0,
+      78.0
+    ],
+    "frames": 13
+  },
+  {
+    "slug": "four_seas",
+    "episode": 9,
+    "file": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/four_seas/ep09/detail-44-70-2.jpg",
+    "sample_times_seconds": [
+      44.0,
+      46.0,
+      48.0,
+      50.0,
+      52.0,
+      54.0,
+      56.0,
+      58.0,
+      60.0,
+      62.0,
+      64.0,
+      66.0,
+      68.0,
+      70.0
+    ],
+    "frames": 14
+  },
+  {
+    "slug": "four_seas",
+    "episode": 10,
+    "file": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/four_seas/ep10/detail-18-57-3.jpg",
+    "sample_times_seconds": [
+      18.0,
+      21.0,
+      24.0,
+      27.0,
+      30.0,
+      33.0,
+      36.0,
+      39.0,
+      42.0,
+      45.0,
+      48.0,
+      51.0,
+      54.0,
+      57.0
+    ],
+    "frames": 14
+  },
+  {
+    "slug": "priest",
+    "episode": 3,
+    "file": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/priest/ep03/detail-52-80-2.jpg",
+    "sample_times_seconds": [
+      52.0,
+      54.0,
+      56.0,
+      58.0,
+      60.0,
+      62.0,
+      64.0,
+      66.0,
+      68.0,
+      70.0,
+      72.0,
+      74.0,
+      76.0,
+      78.0,
+      80.0
+    ],
+    "frames": 15
+  },
+  {
+    "slug": "priest",
+    "episode": 4,
+    "file": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/priest/ep04/detail-26-54-2.jpg",
+    "sample_times_seconds": [
+      26.0,
+      28.0,
+      30.0,
+      32.0,
+      34.0,
+      36.0,
+      38.0,
+      40.0,
+      42.0,
+      44.0,
+      46.0,
+      48.0,
+      50.0,
+      52.0,
+      54.0
+    ],
+    "frames": 15
+  }
+]

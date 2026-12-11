@@ -1,0 +1,4 @@
+interface:
+  display_name: "男频短剧选剧评估（试用）"
+  short_description: "根据剧情证据判断男频短剧吸引力、推进与兑现，分开记录内容、切片潜力和商业表现"
+  default_prompt: "使用 $male-drama-review 评价这部男频短剧，说明实际故事、吸引力、具体弱处、已兑现与待核内容，并给出有集数和时间依据的选剧建议；暂不写故事。"

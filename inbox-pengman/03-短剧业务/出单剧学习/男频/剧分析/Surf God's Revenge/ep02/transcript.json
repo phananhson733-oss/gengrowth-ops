@@ -1,0 +1,649 @@
+{
+  "text": "your daughter I've seduced many sailors in my day one had strong swimmers but I'm immortal if I marry your daughter she'll age I won't you could never last five years look after her for five years help her find success on your fifth anniversary spell will break you can surf again and if you love her reveal your true identity okay so this might be weird but your daughter doesn't look like you does she you tell me",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 10.88,
+      "text": "your daughter I've seduced many sailors in my day one had strong swimmers",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.367471
+        },
+        {
+          "word": " your",
+          "start": 0.02,
+          "end": 0.66,
+          "confidence": 0.0714141
+        },
+        {
+          "word": " daughter",
+          "start": 0.66,
+          "end": 1.99,
+          "confidence": 0.995418
+        },
+        {
+          "word": " I",
+          "start": 1.99,
+          "end": 2.12,
+          "confidence": 0.452528
+        },
+        {
+          "word": "'ve",
+          "start": 2.12,
+          "end": 2.48,
+          "confidence": 0.996117
+        },
+        {
+          "word": " sed",
+          "start": 2.48,
+          "end": 2.84,
+          "confidence": 0.980761
+        },
+        {
+          "word": "uced",
+          "start": 2.84,
+          "end": 3.33,
+          "confidence": 0.998395
+        },
+        {
+          "word": " many",
+          "start": 3.33,
+          "end": 3.82,
+          "confidence": 0.996035
+        },
+        {
+          "word": " sailors",
+          "start": 3.82,
+          "end": 4.68,
+          "confidence": 0.986662
+        },
+        {
+          "word": " in",
+          "start": 4.68,
+          "end": 4.92,
+          "confidence": 0.994903
+        },
+        {
+          "word": " my",
+          "start": 4.92,
+          "end": 5.2,
+          "confidence": 0.989544
+        },
+        {
+          "word": " day",
+          "start": 5.2,
+          "end": 7.48,
+          "confidence": 0.978633
+        },
+        {
+          "word": " one",
+          "start": 7.76,
+          "end": 8.18,
+          "confidence": 0.568315
+        },
+        {
+          "word": " had",
+          "start": 8.18,
+          "end": 8.87,
+          "confidence": 0.945886
+        },
+        {
+          "word": " strong",
+          "start": 8.87,
+          "end": 10.3,
+          "confidence": 0.99449
+        },
+        {
+          "word": " sw",
+          "start": 10.3,
+          "end": 10.42,
+          "confidence": 0.691955
+        },
+        {
+          "word": "immers",
+          "start": 10.58,
+          "end": 10.88,
+          "confidence": 0.998521
+        },
+        {
+          "word": "[_TT_544]",
+          "start": 10.88,
+          "end": 10.88,
+          "confidence": 0.0120521
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 10.88,
+      "end": 20.08,
+      "text": "but I'm immortal if I marry your daughter she'll age I won't you could",
+      "words": [
+        {
+          "word": " but",
+          "start": 10.9,
+          "end": 11.99,
+          "confidence": 0.93126
+        },
+        {
+          "word": " I",
+          "start": 11.99,
+          "end": 12.36,
+          "confidence": 0.905346
+        },
+        {
+          "word": "'m",
+          "start": 12.36,
+          "end": 13.1,
+          "confidence": 0.994772
+        },
+        {
+          "word": " immortal",
+          "start": 14.14,
+          "end": 16.08,
+          "confidence": 0.998435
+        },
+        {
+          "word": " if",
+          "start": 16.08,
+          "end": 16.25,
+          "confidence": 0.926567
+        },
+        {
+          "word": " I",
+          "start": 16.25,
+          "end": 16.33,
+          "confidence": 0.948617
+        },
+        {
+          "word": " marry",
+          "start": 16.33,
+          "end": 16.76,
+          "confidence": 0.969652
+        },
+        {
+          "word": " your",
+          "start": 16.76,
+          "end": 17.11,
+          "confidence": 0.995292
+        },
+        {
+          "word": " daughter",
+          "start": 17.11,
+          "end": 17.83,
+          "confidence": 0.977046
+        },
+        {
+          "word": " she",
+          "start": 17.83,
+          "end": 17.97,
+          "confidence": 0.553662
+        },
+        {
+          "word": "'ll",
+          "start": 17.97,
+          "end": 18.1,
+          "confidence": 0.992436
+        },
+        {
+          "word": " age",
+          "start": 18.1,
+          "end": 18.24,
+          "confidence": 0.992287
+        },
+        {
+          "word": " I",
+          "start": 18.24,
+          "end": 18.4,
+          "confidence": 0.956251
+        },
+        {
+          "word": " won",
+          "start": 18.4,
+          "end": 18.88,
+          "confidence": 0.984438
+        },
+        {
+          "word": "'t",
+          "start": 18.96,
+          "end": 19.2,
+          "confidence": 0.999569
+        },
+        {
+          "word": " you",
+          "start": 19.2,
+          "end": 19.53,
+          "confidence": 0.636258
+        },
+        {
+          "word": " could",
+          "start": 19.53,
+          "end": 20.08,
+          "confidence": 0.953153
+        },
+        {
+          "word": "[_TT_1004]",
+          "start": 20.08,
+          "end": 20.08,
+          "confidence": 0.186951
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 20.08,
+      "end": 28.92,
+      "text": "never last five years look after her for five years help her find success on your",
+      "words": [
+        {
+          "word": " never",
+          "start": 20.1,
+          "end": 21.16,
+          "confidence": 0.953023
+        },
+        {
+          "word": " last",
+          "start": 21.16,
+          "end": 22.03,
+          "confidence": 0.997864
+        },
+        {
+          "word": " five",
+          "start": 22.03,
+          "end": 22.9,
+          "confidence": 0.950858
+        },
+        {
+          "word": " years",
+          "start": 23.34,
+          "end": 24.0,
+          "confidence": 0.998851
+        },
+        {
+          "word": " look",
+          "start": 24.0,
+          "end": 24.33,
+          "confidence": 0.970156
+        },
+        {
+          "word": " after",
+          "start": 24.33,
+          "end": 24.74,
+          "confidence": 0.999209
+        },
+        {
+          "word": " her",
+          "start": 24.74,
+          "end": 24.99,
+          "confidence": 0.999184
+        },
+        {
+          "word": " for",
+          "start": 24.99,
+          "end": 25.24,
+          "confidence": 0.982182
+        },
+        {
+          "word": " five",
+          "start": 25.24,
+          "end": 25.57,
+          "confidence": 0.988555
+        },
+        {
+          "word": " years",
+          "start": 25.57,
+          "end": 26.0,
+          "confidence": 0.993066
+        },
+        {
+          "word": " help",
+          "start": 26.0,
+          "end": 26.68,
+          "confidence": 0.8617
+        },
+        {
+          "word": " her",
+          "start": 26.68,
+          "end": 26.8,
+          "confidence": 0.878248
+        },
+        {
+          "word": " find",
+          "start": 26.8,
+          "end": 27.23,
+          "confidence": 0.887168
+        },
+        {
+          "word": " success",
+          "start": 27.23,
+          "end": 28.0,
+          "confidence": 0.989429
+        },
+        {
+          "word": " on",
+          "start": 28.16,
+          "end": 28.28,
+          "confidence": 0.937881
+        },
+        {
+          "word": " your",
+          "start": 28.28,
+          "end": 28.92,
+          "confidence": 0.615798
+        },
+        {
+          "word": "[_TT_1446]",
+          "start": 28.92,
+          "end": 28.92,
+          "confidence": 0.307102
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 28.92,
+      "end": 35.24,
+      "text": "fifth anniversary spell will break you can surf again and if you love her reveal",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 28.92,
+          "end": 28.92,
+          "confidence": 0.99999
+        },
+        {
+          "word": " fifth",
+          "start": 28.94,
+          "end": 29.32,
+          "confidence": 0.910184
+        },
+        {
+          "word": " anniversary",
+          "start": 29.32,
+          "end": 30.21,
+          "confidence": 0.998883
+        },
+        {
+          "word": " spell",
+          "start": 30.21,
+          "end": 30.5,
+          "confidence": 0.375894
+        },
+        {
+          "word": " will",
+          "start": 30.58,
+          "end": 30.93,
+          "confidence": 0.614977
+        },
+        {
+          "word": " break",
+          "start": 30.93,
+          "end": 31.32,
+          "confidence": 0.997476
+        },
+        {
+          "word": " you",
+          "start": 31.32,
+          "end": 31.57,
+          "confidence": 0.952954
+        },
+        {
+          "word": " can",
+          "start": 31.57,
+          "end": 31.81,
+          "confidence": 0.979475
+        },
+        {
+          "word": " surf",
+          "start": 31.81,
+          "end": 32.13,
+          "confidence": 0.817459
+        },
+        {
+          "word": " again",
+          "start": 32.18,
+          "end": 32.6,
+          "confidence": 0.995034
+        },
+        {
+          "word": " and",
+          "start": 32.6,
+          "end": 32.93,
+          "confidence": 0.960005
+        },
+        {
+          "word": " if",
+          "start": 32.93,
+          "end": 33.15,
+          "confidence": 0.998538
+        },
+        {
+          "word": " you",
+          "start": 33.15,
+          "end": 33.48,
+          "confidence": 0.998323
+        },
+        {
+          "word": " love",
+          "start": 33.48,
+          "end": 33.92,
+          "confidence": 0.990008
+        },
+        {
+          "word": " her",
+          "start": 33.92,
+          "end": 34.28,
+          "confidence": 0.989453
+        },
+        {
+          "word": " reveal",
+          "start": 34.28,
+          "end": 35.24,
+          "confidence": 0.92757
+        },
+        {
+          "word": "[_TT_316]",
+          "start": 35.24,
+          "end": 35.24,
+          "confidence": 0.278876
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 35.24,
+      "end": 46.4,
+      "text": "your true identity okay so this might be weird but your daughter doesn't look",
+      "words": [
+        {
+          "word": " your",
+          "start": 35.26,
+          "end": 36.03,
+          "confidence": 0.981762
+        },
+        {
+          "word": " true",
+          "start": 36.04,
+          "end": 36.82,
+          "confidence": 0.998432
+        },
+        {
+          "word": " identity",
+          "start": 36.82,
+          "end": 38.4,
+          "confidence": 0.99983
+        },
+        {
+          "word": " okay",
+          "start": 38.5,
+          "end": 42.48,
+          "confidence": 0.642799
+        },
+        {
+          "word": " so",
+          "start": 42.6,
+          "end": 42.85,
+          "confidence": 0.484402
+        },
+        {
+          "word": " this",
+          "start": 42.85,
+          "end": 43.27,
+          "confidence": 0.999327
+        },
+        {
+          "word": " might",
+          "start": 43.32,
+          "end": 43.8,
+          "confidence": 0.998355
+        },
+        {
+          "word": " be",
+          "start": 43.8,
+          "end": 44.01,
+          "confidence": 0.998654
+        },
+        {
+          "word": " weird",
+          "start": 44.01,
+          "end": 44.56,
+          "confidence": 0.998129
+        },
+        {
+          "word": " but",
+          "start": 44.56,
+          "end": 44.88,
+          "confidence": 0.968673
+        },
+        {
+          "word": " your",
+          "start": 44.88,
+          "end": 45.66,
+          "confidence": 0.964387
+        },
+        {
+          "word": " daughter",
+          "start": 45.82,
+          "end": 45.96,
+          "confidence": 0.924594
+        },
+        {
+          "word": " doesn",
+          "start": 45.96,
+          "end": 46.14,
+          "confidence": 0.89112
+        },
+        {
+          "word": "'t",
+          "start": 46.14,
+          "end": 46.32,
+          "confidence": 0.99996
+        },
+        {
+          "word": " look",
+          "start": 46.32,
+          "end": 46.4,
+          "confidence": 0.95579
+        },
+        {
+          "word": "[_TT_874]",
+          "start": 46.4,
+          "end": 46.4,
+          "confidence": 0.175536
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 46.4,
+      "end": 62.46,
+      "text": "like you does she you tell me",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 46.4,
+          "end": 46.4,
+          "confidence": 0.999981
+        },
+        {
+          "word": " like",
+          "start": 46.42,
+          "end": 49.17,
+          "confidence": 0.992085
+        },
+        {
+          "word": " you",
+          "start": 49.66,
+          "end": 51.28,
+          "confidence": 0.992958
+        },
+        {
+          "word": " does",
+          "start": 51.28,
+          "end": 54.05,
+          "confidence": 0.638654
+        },
+        {
+          "word": " she",
+          "start": 54.48,
+          "end": 56.16,
+          "confidence": 0.991342
+        },
+        {
+          "word": " you",
+          "start": 56.16,
+          "end": 58.24,
+          "confidence": 0.936761
+        },
+        {
+          "word": " tell",
+          "start": 58.82,
+          "end": 61.03,
+          "confidence": 0.997624
+        },
+        {
+          "word": " me",
+          "start": 61.04,
+          "end": 62.46,
+          "confidence": 0.999439
+        },
+        {
+          "word": "[_TT_803]",
+          "start": 62.46,
+          "end": 62.46,
+          "confidence": 0.00403814
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 61.25,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/surf/ep02/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 6.335
+      }
+    ],
+    "elapsed_s": 6.335
+  },
+  "source": {
+    "episode": 2,
+    "path": "/Users/pengman/Movies/Surf God's Revenge/Surf God's Revenge-0002.mp4",
+    "duration": 61.25,
+    "size": 23826604,
+    "mtime_ns": 1793862587753195791
+  }
+}

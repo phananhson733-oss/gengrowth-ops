@@ -1,0 +1,14 @@
+0000.00-0006.06 "Hand over the Mana Quistal.
+0006.06-0007.96 All monsters in the Grove are common property.
+0007.96-0012.46 A heretic priest like you has no right to possess a high tier resource."
+0012.46-0017.36 "Karen killed that monster.
+0017.36-0019.82 Why should Karen hand it over to you?"
+0019.82-0023.08 "Because we come from noble houses.
+0023.08-0025.92 Who do you think you are?"
+0025.92-0033.56 "If you're determined to take it by force, you'll answer for the consequences.
+0033.56-0038.16 You think you can fight back her to fellow disciple and you'll be branded a heritage."
+0038.16-0064.40 "No, no, no."
+0064.40-0067.12 "Something's wrong, someone's hurt at them here."
+0067.12-0068.86 "I know.
+0068.86-0069.86 Harlan's behind you."
+0069.86-0073.30 "Let's see how you die this time."

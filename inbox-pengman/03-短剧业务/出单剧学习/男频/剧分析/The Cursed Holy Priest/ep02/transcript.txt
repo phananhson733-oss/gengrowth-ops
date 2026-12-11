@@ -1,0 +1,34 @@
+0000.00-0012.20 Caren, a heretic priest like you can't heal or save anyone.
+0012.20-0015.34 You only know how to use sinister magic.
+0015.34-0021.16 You're a blight on the city state and a stain on the academy.
+0021.16-0026.84 Drop out while you still can, before you drag the rest of us down.
+0026.84-0031.24 They say, the shadows corrupt the mind.
+0031.24-0034.40 Sooner or later, you'll turn into a monster.
+0034.40-0037.48 Shut up, Caren hasn't done anything!
+0037.48-0038.72 Right?
+0038.72-0040.40 What gives you the right to say that about him?
+0046.52-0048.60 What's it to you keep defending him?
+0048.60-0050.72 And that evil will rub off on you too?
+0055.92-0061.44 From now on, whenever you see me at the academy, you step aside.
+0061.44-0065.68 And when I call, you come running and do whatever chores I give you.
+0065.68-0067.92 Got it?
+0067.92-0068.92 Got it.
+0071.28-0073.40 Harlan, that's enough.
+0073.40-0076.68 A mutated skill doesn't make someone evil.
+0076.68-0078.04 Caren hasn't hurt anyone.
+0078.04-0078.92 Fine.
+0078.92-0082.60 Out of respect for you, instructor.
+0082.60-0083.88 Why didn't you fight back?
+0083.88-0087.88 Your skill could have hurt him.
+0087.88-0093.00 If I strike back now, it'll only confirm that I'm a heritage.
+0093.00-0094.48 The church will take me away.
+0100.40-0103.20 Those bastards, I'm so furious.
+0103.20-0104.40 There's no rush.
+0104.40-0105.52 I can control the skill.
+0105.52-0109.24 It won't hurt you by accident.
+0109.24-0110.84 I know what I'm doing.
+0110.84-0111.56 Really?
+0111.56-0112.76 Really?
+0112.76-0114.48 Let's wait for field training.
+0117.96-0119.80 I won't start trouble.
+0119.80-0123.88 But if they keep pushing me around, they can't blame me for what comes next.

@@ -1,0 +1,2933 @@
+{
+  "text": "\"You said that when you reached the chamber, Sabrina's clothes were already torn, which means the true attacker had fled before you arrived. Is that right?\" \"Yes. Before I entered, I saw a shadow near the courtyard, but I was too focused on saving her to get a good look. Then Dorian burst in with everyone else.\" \"I'll conduct an investigation. If what you say is true, it will come out. One more thing. In the council hall today, the testing stone read nothing from your bloodline. I want to test you again with the ancestral wolf bone, our council's sacred relic.\" \"But my primal soul is more than half depleted. Testing now might-\" \"The ancestral wolf bone measures the nature of your blood, not the strength of your primal soul. If your bloodline is real, it will respond regardless. Put your hand on it.\" \"This, this is the legendary supreme wolf god bloodline, far beyond orange, beyond anything.\" \"Young master, no. My lord, wolf god, I've gravely offended you earlier. Punish me as you see fit, elder. What are you- I'm just call when I put the blood in your veins is the supreme wolf god bloodline, lost to our people for a thousand years. You are Marensa's future. No, the future ruler of all wolf kin.\" \"So that's my true bloodline.\" \"Call when carries the bloodline of the supreme wolf god. I've served as an elder for more than seventy years, and never once have I seen the ancestral bone manifest the image of the wolf god. It's something I've only ever heard of in legends.\" \"What? The supreme wolf god bloodline? You mean the one from the prophecy?\" \"Yes.\" \"The supreme wolf god bloodline has returned to this world.\" \"Oh, hail, the supreme wolf god.\"",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 10.46,
+      "text": "\"You said that when you reached the chamber, Sabrina's clothes were already torn, which",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.819949
+        },
+        {
+          "word": " \"",
+          "start": 0.02,
+          "end": 0.23,
+          "confidence": 0.0542076
+        },
+        {
+          "word": "You",
+          "start": 0.23,
+          "end": 0.91,
+          "confidence": 0.440742
+        },
+        {
+          "word": " said",
+          "start": 0.91,
+          "end": 1.82,
+          "confidence": 0.713925
+        },
+        {
+          "word": " that",
+          "start": 1.82,
+          "end": 2.73,
+          "confidence": 0.942396
+        },
+        {
+          "word": " when",
+          "start": 2.73,
+          "end": 3.64,
+          "confidence": 0.976824
+        },
+        {
+          "word": " you",
+          "start": 3.64,
+          "end": 4.32,
+          "confidence": 0.995363
+        },
+        {
+          "word": " reached",
+          "start": 4.32,
+          "end": 5.91,
+          "confidence": 0.776491
+        },
+        {
+          "word": " the",
+          "start": 5.91,
+          "end": 6.58,
+          "confidence": 0.99017
+        },
+        {
+          "word": " chamber",
+          "start": 6.67,
+          "end": 8.19,
+          "confidence": 0.851607
+        },
+        {
+          "word": ",",
+          "start": 8.22,
+          "end": 8.34,
+          "confidence": 0.675595
+        },
+        {
+          "word": " Sab",
+          "start": 8.34,
+          "end": 8.52,
+          "confidence": 0.919952
+        },
+        {
+          "word": "rina",
+          "start": 8.52,
+          "end": 8.72,
+          "confidence": 0.988653
+        },
+        {
+          "word": "'s",
+          "start": 8.79,
+          "end": 8.88,
+          "confidence": 0.996913
+        },
+        {
+          "word": " clothes",
+          "start": 8.88,
+          "end": 9.31,
+          "confidence": 0.974261
+        },
+        {
+          "word": " were",
+          "start": 9.31,
+          "end": 9.54,
+          "confidence": 0.991227
+        },
+        {
+          "word": " already",
+          "start": 9.55,
+          "end": 9.98,
+          "confidence": 0.98278
+        },
+        {
+          "word": " torn",
+          "start": 9.98,
+          "end": 10.22,
+          "confidence": 0.989414
+        },
+        {
+          "word": ",",
+          "start": 10.22,
+          "end": 10.4,
+          "confidence": 0.467474
+        },
+        {
+          "word": " which",
+          "start": 10.4,
+          "end": 10.46,
+          "confidence": 0.901244
+        },
+        {
+          "word": "[_TT_523]",
+          "start": 10.46,
+          "end": 10.46,
+          "confidence": 0.16753
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 10.46,
+      "end": 13.0,
+      "text": "means the true attacker had fled before you arrived.",
+      "words": [
+        {
+          "word": " means",
+          "start": 10.48,
+          "end": 10.73,
+          "confidence": 0.998443
+        },
+        {
+          "word": " the",
+          "start": 10.73,
+          "end": 10.89,
+          "confidence": 0.986092
+        },
+        {
+          "word": " true",
+          "start": 10.89,
+          "end": 11.11,
+          "confidence": 0.899947
+        },
+        {
+          "word": " attacker",
+          "start": 11.11,
+          "end": 11.55,
+          "confidence": 0.985093
+        },
+        {
+          "word": " had",
+          "start": 11.55,
+          "end": 11.71,
+          "confidence": 0.992977
+        },
+        {
+          "word": " fled",
+          "start": 11.71,
+          "end": 11.93,
+          "confidence": 0.999163
+        },
+        {
+          "word": " before",
+          "start": 11.93,
+          "end": 12.26,
+          "confidence": 0.99559
+        },
+        {
+          "word": " you",
+          "start": 12.26,
+          "end": 12.41,
+          "confidence": 0.996242
+        },
+        {
+          "word": " arrived",
+          "start": 12.42,
+          "end": 12.8,
+          "confidence": 0.996529
+        },
+        {
+          "word": ".",
+          "start": 12.8,
+          "end": 13.0,
+          "confidence": 0.63103
+        },
+        {
+          "word": "[_TT_650]",
+          "start": 13.0,
+          "end": 13.0,
+          "confidence": 0.100798
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 13.0,
+      "end": 14.0,
+      "text": "Is that right?\"",
+      "words": [
+        {
+          "word": " Is",
+          "start": 13.02,
+          "end": 13.13,
+          "confidence": 0.995427
+        },
+        {
+          "word": " that",
+          "start": 13.13,
+          "end": 13.39,
+          "confidence": 0.995556
+        },
+        {
+          "word": " right",
+          "start": 13.39,
+          "end": 13.72,
+          "confidence": 0.998397
+        },
+        {
+          "word": "?\"",
+          "start": 13.72,
+          "end": 14.0,
+          "confidence": 0.815314
+        },
+        {
+          "word": "[_TT_700]",
+          "start": 14.0,
+          "end": 14.0,
+          "confidence": 0.270187
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 14.0,
+      "end": 15.0,
+      "text": "\"Yes.",
+      "words": [
+        {
+          "word": " \"",
+          "start": 14.02,
+          "end": 14.14,
+          "confidence": 0.967888
+        },
+        {
+          "word": "Yes",
+          "start": 14.14,
+          "end": 14.56,
+          "confidence": 0.985825
+        },
+        {
+          "word": ".",
+          "start": 14.56,
+          "end": 15.0,
+          "confidence": 0.718252
+        },
+        {
+          "word": "[_TT_750]",
+          "start": 15.0,
+          "end": 15.0,
+          "confidence": 0.488503
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 15.0,
+      "end": 19.54,
+      "text": "Before I entered, I saw a shadow near the courtyard, but I was too focused on saving",
+      "words": [
+        {
+          "word": " Before",
+          "start": 15.02,
+          "end": 15.38,
+          "confidence": 0.975943
+        },
+        {
+          "word": " I",
+          "start": 15.38,
+          "end": 15.44,
+          "confidence": 0.99215
+        },
+        {
+          "word": " entered",
+          "start": 15.44,
+          "end": 15.89,
+          "confidence": 0.995433
+        },
+        {
+          "word": ",",
+          "start": 15.89,
+          "end": 16.01,
+          "confidence": 0.863594
+        },
+        {
+          "word": " I",
+          "start": 16.01,
+          "end": 16.07,
+          "confidence": 0.99862
+        },
+        {
+          "word": " saw",
+          "start": 16.07,
+          "end": 16.26,
+          "confidence": 0.997638
+        },
+        {
+          "word": " a",
+          "start": 16.26,
+          "end": 16.32,
+          "confidence": 0.995522
+        },
+        {
+          "word": " shadow",
+          "start": 16.32,
+          "end": 16.7,
+          "confidence": 0.984935
+        },
+        {
+          "word": " near",
+          "start": 16.7,
+          "end": 16.95,
+          "confidence": 0.99772
+        },
+        {
+          "word": " the",
+          "start": 16.95,
+          "end": 17.14,
+          "confidence": 0.996892
+        },
+        {
+          "word": " courtyard",
+          "start": 17.14,
+          "end": 17.72,
+          "confidence": 0.994693
+        },
+        {
+          "word": ",",
+          "start": 17.72,
+          "end": 17.83,
+          "confidence": 0.75962
+        },
+        {
+          "word": " but",
+          "start": 17.84,
+          "end": 18.03,
+          "confidence": 0.995091
+        },
+        {
+          "word": " I",
+          "start": 18.03,
+          "end": 18.09,
+          "confidence": 0.994156
+        },
+        {
+          "word": " was",
+          "start": 18.09,
+          "end": 18.28,
+          "confidence": 0.998186
+        },
+        {
+          "word": " too",
+          "start": 18.28,
+          "end": 18.47,
+          "confidence": 0.99179
+        },
+        {
+          "word": " focused",
+          "start": 18.47,
+          "end": 18.92,
+          "confidence": 0.986976
+        },
+        {
+          "word": " on",
+          "start": 18.92,
+          "end": 19.04,
+          "confidence": 0.995727
+        },
+        {
+          "word": " saving",
+          "start": 19.05,
+          "end": 19.54,
+          "confidence": 0.994759
+        },
+        {
+          "word": "[_TT_977]",
+          "start": 19.54,
+          "end": 19.54,
+          "confidence": 0.314699
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 19.54,
+      "end": 21.0,
+      "text": "her to get a good look.",
+      "words": [
+        {
+          "word": " her",
+          "start": 19.56,
+          "end": 19.75,
+          "confidence": 0.998085
+        },
+        {
+          "word": " to",
+          "start": 19.75,
+          "end": 19.89,
+          "confidence": 0.998022
+        },
+        {
+          "word": " get",
+          "start": 19.89,
+          "end": 20.1,
+          "confidence": 0.993756
+        },
+        {
+          "word": " a",
+          "start": 20.1,
+          "end": 20.16,
+          "confidence": 0.993832
+        },
+        {
+          "word": " good",
+          "start": 20.17,
+          "end": 20.46,
+          "confidence": 0.997571
+        },
+        {
+          "word": " look",
+          "start": 20.46,
+          "end": 20.75,
+          "confidence": 0.996046
+        },
+        {
+          "word": ".",
+          "start": 20.75,
+          "end": 21.0,
+          "confidence": 0.567577
+        },
+        {
+          "word": "[_TT_1050]",
+          "start": 21.0,
+          "end": 21.0,
+          "confidence": 0.226824
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 21.0,
+      "end": 23.16,
+      "text": "Then Dorian burst in with everyone else.\"",
+      "words": [
+        {
+          "word": " Then",
+          "start": 21.02,
+          "end": 21.23,
+          "confidence": 0.640928
+        },
+        {
+          "word": " Dor",
+          "start": 21.23,
+          "end": 21.4,
+          "confidence": 0.771276
+        },
+        {
+          "word": "ian",
+          "start": 21.4,
+          "end": 21.57,
+          "confidence": 0.951288
+        },
+        {
+          "word": " burst",
+          "start": 21.57,
+          "end": 21.86,
+          "confidence": 0.920859
+        },
+        {
+          "word": " in",
+          "start": 21.86,
+          "end": 21.96,
+          "confidence": 0.993115
+        },
+        {
+          "word": " with",
+          "start": 21.97,
+          "end": 22.2,
+          "confidence": 0.994676
+        },
+        {
+          "word": " everyone",
+          "start": 22.2,
+          "end": 22.66,
+          "confidence": 0.994383
+        },
+        {
+          "word": " else",
+          "start": 22.66,
+          "end": 22.89,
+          "confidence": 0.999127
+        },
+        {
+          "word": ".\"",
+          "start": 22.89,
+          "end": 23.16,
+          "confidence": 0.872909
+        },
+        {
+          "word": "[_TT_1158]",
+          "start": 23.16,
+          "end": 23.16,
+          "confidence": 0.030605
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 23.16,
+      "end": 26.82,
+      "text": "\"I'll conduct an investigation.",
+      "words": [
+        {
+          "word": " \"",
+          "start": 23.18,
+          "end": 23.28,
+          "confidence": 0.938254
+        },
+        {
+          "word": "I",
+          "start": 23.28,
+          "end": 23.4,
+          "confidence": 0.995216
+        },
+        {
+          "word": "'ll",
+          "start": 23.4,
+          "end": 23.76,
+          "confidence": 0.981862
+        },
+        {
+          "word": " conduct",
+          "start": 23.76,
+          "end": 24.61,
+          "confidence": 0.997872
+        },
+        {
+          "word": " an",
+          "start": 24.61,
+          "end": 24.85,
+          "confidence": 0.998211
+        },
+        {
+          "word": " investigation",
+          "start": 24.85,
+          "end": 26.43,
+          "confidence": 0.99918
+        },
+        {
+          "word": ".",
+          "start": 26.43,
+          "end": 26.82,
+          "confidence": 0.877473
+        },
+        {
+          "word": "[_TT_1341]",
+          "start": 26.82,
+          "end": 26.82,
+          "confidence": 0.034603
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 26.82,
+      "end": 28.92,
+      "text": "If what you say is true, it will come out.",
+      "words": [
+        {
+          "word": " If",
+          "start": 26.84,
+          "end": 26.93,
+          "confidence": 0.894463
+        },
+        {
+          "word": " what",
+          "start": 26.93,
+          "end": 27.16,
+          "confidence": 0.998986
+        },
+        {
+          "word": " you",
+          "start": 27.16,
+          "end": 27.33,
+          "confidence": 0.998376
+        },
+        {
+          "word": " say",
+          "start": 27.33,
+          "end": 27.5,
+          "confidence": 0.988442
+        },
+        {
+          "word": " is",
+          "start": 27.5,
+          "end": 27.61,
+          "confidence": 0.998677
+        },
+        {
+          "word": " true",
+          "start": 27.61,
+          "end": 27.84,
+          "confidence": 0.996219
+        },
+        {
+          "word": ",",
+          "start": 27.84,
+          "end": 27.95,
+          "confidence": 0.808241
+        },
+        {
+          "word": " it",
+          "start": 27.95,
+          "end": 28.06,
+          "confidence": 0.997763
+        },
+        {
+          "word": " will",
+          "start": 28.06,
+          "end": 28.29,
+          "confidence": 0.995873
+        },
+        {
+          "word": " come",
+          "start": 28.29,
+          "end": 28.52,
+          "confidence": 0.999207
+        },
+        {
+          "word": " out",
+          "start": 28.52,
+          "end": 28.69,
+          "confidence": 0.999523
+        },
+        {
+          "word": ".",
+          "start": 28.69,
+          "end": 28.92,
+          "confidence": 0.805959
+        },
+        {
+          "word": "[_TT_1446]",
+          "start": 28.92,
+          "end": 28.92,
+          "confidence": 0.432405
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 28.92,
+      "end": 29.92,
+      "text": "One more thing.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 28.92,
+          "end": 28.92,
+          "confidence": 0.999998
+        },
+        {
+          "word": " One",
+          "start": 28.94,
+          "end": 29.12,
+          "confidence": 0.937846
+        },
+        {
+          "word": " more",
+          "start": 29.12,
+          "end": 29.38,
+          "confidence": 0.998769
+        },
+        {
+          "word": " thing",
+          "start": 29.38,
+          "end": 29.71,
+          "confidence": 0.999277
+        },
+        {
+          "word": ".",
+          "start": 29.71,
+          "end": 29.92,
+          "confidence": 0.554601
+        },
+        {
+          "word": "[_TT_50]",
+          "start": 29.92,
+          "end": 29.92,
+          "confidence": 0.953902
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 29.92,
+      "end": 33.12,
+      "text": "In the council hall today, the testing stone read nothing from your bloodline.",
+      "words": [
+        {
+          "word": " In",
+          "start": 29.94,
+          "end": 30.01,
+          "confidence": 0.987696
+        },
+        {
+          "word": " the",
+          "start": 30.01,
+          "end": 30.14,
+          "confidence": 0.991427
+        },
+        {
+          "word": " council",
+          "start": 30.14,
+          "end": 30.46,
+          "confidence": 0.887121
+        },
+        {
+          "word": " hall",
+          "start": 30.46,
+          "end": 30.64,
+          "confidence": 0.979977
+        },
+        {
+          "word": " today",
+          "start": 30.64,
+          "end": 30.87,
+          "confidence": 0.991953
+        },
+        {
+          "word": ",",
+          "start": 30.87,
+          "end": 30.96,
+          "confidence": 0.637444
+        },
+        {
+          "word": " the",
+          "start": 30.96,
+          "end": 31.09,
+          "confidence": 0.990204
+        },
+        {
+          "word": " testing",
+          "start": 31.09,
+          "end": 31.41,
+          "confidence": 0.984378
+        },
+        {
+          "word": " stone",
+          "start": 31.41,
+          "end": 31.64,
+          "confidence": 0.975678
+        },
+        {
+          "word": " read",
+          "start": 31.64,
+          "end": 31.81,
+          "confidence": 0.983257
+        },
+        {
+          "word": " nothing",
+          "start": 31.82,
+          "end": 32.13,
+          "confidence": 0.986056
+        },
+        {
+          "word": " from",
+          "start": 32.14,
+          "end": 32.32,
+          "confidence": 0.99735
+        },
+        {
+          "word": " your",
+          "start": 32.32,
+          "end": 32.5,
+          "confidence": 0.995112
+        },
+        {
+          "word": " blood",
+          "start": 32.5,
+          "end": 32.73,
+          "confidence": 0.994598
+        },
+        {
+          "word": "line",
+          "start": 32.73,
+          "end": 32.91,
+          "confidence": 0.938169
+        },
+        {
+          "word": ".",
+          "start": 32.91,
+          "end": 33.12,
+          "confidence": 0.949916
+        },
+        {
+          "word": "[_TT_210]",
+          "start": 33.12,
+          "end": 33.12,
+          "confidence": 0.223853
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 33.12,
+      "end": 38.2,
+      "text": "I want to test you again with the ancestral wolf bone, our council's sacred relic.\"",
+      "words": [
+        {
+          "word": " I",
+          "start": 33.14,
+          "end": 33.19,
+          "confidence": 0.997135
+        },
+        {
+          "word": " want",
+          "start": 33.19,
+          "end": 33.47,
+          "confidence": 0.997286
+        },
+        {
+          "word": " to",
+          "start": 33.47,
+          "end": 33.61,
+          "confidence": 0.997801
+        },
+        {
+          "word": " test",
+          "start": 33.61,
+          "end": 33.89,
+          "confidence": 0.998395
+        },
+        {
+          "word": " you",
+          "start": 33.89,
+          "end": 34.1,
+          "confidence": 0.996341
+        },
+        {
+          "word": " again",
+          "start": 34.1,
+          "end": 34.45,
+          "confidence": 0.997343
+        },
+        {
+          "word": " with",
+          "start": 34.45,
+          "end": 34.73,
+          "confidence": 0.508476
+        },
+        {
+          "word": " the",
+          "start": 34.73,
+          "end": 34.94,
+          "confidence": 0.979497
+        },
+        {
+          "word": " ancestral",
+          "start": 34.94,
+          "end": 35.57,
+          "confidence": 0.952641
+        },
+        {
+          "word": " wolf",
+          "start": 35.57,
+          "end": 35.85,
+          "confidence": 0.972646
+        },
+        {
+          "word": " bone",
+          "start": 35.85,
+          "end": 36.13,
+          "confidence": 0.636887
+        },
+        {
+          "word": ",",
+          "start": 36.13,
+          "end": 36.27,
+          "confidence": 0.837082
+        },
+        {
+          "word": " our",
+          "start": 36.27,
+          "end": 36.48,
+          "confidence": 0.985026
+        },
+        {
+          "word": " council",
+          "start": 36.48,
+          "end": 36.97,
+          "confidence": 0.946942
+        },
+        {
+          "word": "'s",
+          "start": 36.97,
+          "end": 37.11,
+          "confidence": 0.90771
+        },
+        {
+          "word": " sacred",
+          "start": 37.11,
+          "end": 37.53,
+          "confidence": 0.998967
+        },
+        {
+          "word": " relic",
+          "start": 37.53,
+          "end": 37.88,
+          "confidence": 0.995743
+        },
+        {
+          "word": ".\"",
+          "start": 37.88,
+          "end": 38.2,
+          "confidence": 0.658315
+        },
+        {
+          "word": "[_TT_464]",
+          "start": 38.2,
+          "end": 38.2,
+          "confidence": 0.0335571
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 38.2,
+      "end": 41.96,
+      "text": "\"But my primal soul is more than half depleted.",
+      "words": [
+        {
+          "word": " \"",
+          "start": 38.22,
+          "end": 38.29,
+          "confidence": 0.967975
+        },
+        {
+          "word": "But",
+          "start": 38.29,
+          "end": 38.56,
+          "confidence": 0.965552
+        },
+        {
+          "word": " my",
+          "start": 38.56,
+          "end": 38.74,
+          "confidence": 0.994818
+        },
+        {
+          "word": " primal",
+          "start": 38.74,
+          "end": 39.28,
+          "confidence": 0.980157
+        },
+        {
+          "word": " soul",
+          "start": 39.28,
+          "end": 39.63,
+          "confidence": 0.995866
+        },
+        {
+          "word": " is",
+          "start": 39.64,
+          "end": 39.82,
+          "confidence": 0.976179
+        },
+        {
+          "word": " more",
+          "start": 39.82,
+          "end": 40.18,
+          "confidence": 0.998643
+        },
+        {
+          "word": " than",
+          "start": 40.18,
+          "end": 40.54,
+          "confidence": 0.98051
+        },
+        {
+          "word": " half",
+          "start": 40.54,
+          "end": 40.9,
+          "confidence": 0.988783
+        },
+        {
+          "word": " depleted",
+          "start": 40.9,
+          "end": 41.63,
+          "confidence": 0.959737
+        },
+        {
+          "word": ".",
+          "start": 41.63,
+          "end": 41.96,
+          "confidence": 0.930882
+        },
+        {
+          "word": "[_TT_652]",
+          "start": 41.96,
+          "end": 41.96,
+          "confidence": 0.253049
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 41.96,
+      "end": 42.96,
+      "text": "Testing now might-\"",
+      "words": [
+        {
+          "word": " Testing",
+          "start": 41.98,
+          "end": 42.37,
+          "confidence": 0.97769
+        },
+        {
+          "word": " now",
+          "start": 42.37,
+          "end": 42.54,
+          "confidence": 0.996879
+        },
+        {
+          "word": " might",
+          "start": 42.54,
+          "end": 42.83,
+          "confidence": 0.668192
+        },
+        {
+          "word": "-\"",
+          "start": 42.83,
+          "end": 42.96,
+          "confidence": 0.169496
+        },
+        {
+          "word": "[_TT_702]",
+          "start": 42.96,
+          "end": 42.96,
+          "confidence": 0.87025
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 42.96,
+      "end": 46.68,
+      "text": "\"The ancestral wolf bone measures the nature of your blood, not the strength of your primal",
+      "words": [
+        {
+          "word": " \"",
+          "start": 42.98,
+          "end": 42.99,
+          "confidence": 0.934481
+        },
+        {
+          "word": "The",
+          "start": 43.0,
+          "end": 43.13,
+          "confidence": 0.811857
+        },
+        {
+          "word": " ancestral",
+          "start": 43.13,
+          "end": 43.52,
+          "confidence": 0.997128
+        },
+        {
+          "word": " wolf",
+          "start": 43.52,
+          "end": 43.69,
+          "confidence": 0.998176
+        },
+        {
+          "word": " bone",
+          "start": 43.69,
+          "end": 43.86,
+          "confidence": 0.985223
+        },
+        {
+          "word": " measures",
+          "start": 43.86,
+          "end": 44.21,
+          "confidence": 0.986809
+        },
+        {
+          "word": " the",
+          "start": 44.21,
+          "end": 44.34,
+          "confidence": 0.996976
+        },
+        {
+          "word": " nature",
+          "start": 44.34,
+          "end": 44.6,
+          "confidence": 0.998034
+        },
+        {
+          "word": " of",
+          "start": 44.6,
+          "end": 44.68,
+          "confidence": 0.997634
+        },
+        {
+          "word": " your",
+          "start": 44.68,
+          "end": 44.85,
+          "confidence": 0.994133
+        },
+        {
+          "word": " blood",
+          "start": 44.85,
+          "end": 45.07,
+          "confidence": 0.998854
+        },
+        {
+          "word": ",",
+          "start": 45.07,
+          "end": 45.15,
+          "confidence": 0.792261
+        },
+        {
+          "word": " not",
+          "start": 45.15,
+          "end": 45.28,
+          "confidence": 0.995746
+        },
+        {
+          "word": " the",
+          "start": 45.28,
+          "end": 45.41,
+          "confidence": 0.99579
+        },
+        {
+          "word": " strength",
+          "start": 45.41,
+          "end": 45.76,
+          "confidence": 0.999028
+        },
+        {
+          "word": " of",
+          "start": 45.76,
+          "end": 45.84,
+          "confidence": 0.99586
+        },
+        {
+          "word": " your",
+          "start": 45.84,
+          "end": 46.09,
+          "confidence": 0.989585
+        },
+        {
+          "word": " primal",
+          "start": 46.1,
+          "end": 46.68,
+          "confidence": 0.884201
+        },
+        {
+          "word": "[_TT_888]",
+          "start": 46.68,
+          "end": 46.68,
+          "confidence": 0.0854874
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 46.68,
+      "end": 47.68,
+      "text": "soul.",
+      "words": [
+        {
+          "word": " soul",
+          "start": 46.7,
+          "end": 47.25,
+          "confidence": 0.998018
+        },
+        {
+          "word": ".",
+          "start": 47.25,
+          "end": 47.68,
+          "confidence": 0.964251
+        },
+        {
+          "word": "[_TT_938]",
+          "start": 47.68,
+          "end": 47.68,
+          "confidence": 0.977265
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 47.68,
+      "end": 51.2,
+      "text": "If your bloodline is real, it will respond regardless.",
+      "words": [
+        {
+          "word": " If",
+          "start": 47.7,
+          "end": 47.82,
+          "confidence": 0.966803
+        },
+        {
+          "word": " your",
+          "start": 47.82,
+          "end": 48.1,
+          "confidence": 0.99201
+        },
+        {
+          "word": " blood",
+          "start": 48.1,
+          "end": 48.45,
+          "confidence": 0.998148
+        },
+        {
+          "word": "line",
+          "start": 48.45,
+          "end": 48.73,
+          "confidence": 0.943748
+        },
+        {
+          "word": " is",
+          "start": 48.73,
+          "end": 48.87,
+          "confidence": 0.998748
+        },
+        {
+          "word": " real",
+          "start": 48.87,
+          "end": 49.15,
+          "confidence": 0.998279
+        },
+        {
+          "word": ",",
+          "start": 49.15,
+          "end": 49.29,
+          "confidence": 0.958863
+        },
+        {
+          "word": " it",
+          "start": 49.29,
+          "end": 49.43,
+          "confidence": 0.997801
+        },
+        {
+          "word": " will",
+          "start": 49.43,
+          "end": 49.71,
+          "confidence": 0.997533
+        },
+        {
+          "word": " respond",
+          "start": 49.71,
+          "end": 50.21,
+          "confidence": 0.996784
+        },
+        {
+          "word": " regardless",
+          "start": 50.21,
+          "end": 50.92,
+          "confidence": 0.914512
+        },
+        {
+          "word": ".",
+          "start": 50.92,
+          "end": 51.2,
+          "confidence": 0.887268
+        },
+        {
+          "word": "[_TT_1114]",
+          "start": 51.2,
+          "end": 51.2,
+          "confidence": 0.188238
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 51.2,
+      "end": 51.96,
+      "text": "Put your hand on it.\"",
+      "words": [
+        {
+          "word": " Put",
+          "start": 51.22,
+          "end": 51.32,
+          "confidence": 0.651707
+        },
+        {
+          "word": " your",
+          "start": 51.32,
+          "end": 51.47,
+          "confidence": 0.996761
+        },
+        {
+          "word": " hand",
+          "start": 51.47,
+          "end": 51.62,
+          "confidence": 0.997697
+        },
+        {
+          "word": " on",
+          "start": 51.62,
+          "end": 51.7,
+          "confidence": 0.998296
+        },
+        {
+          "word": " it",
+          "start": 51.7,
+          "end": 51.78,
+          "confidence": 0.999184
+        },
+        {
+          "word": ".\"",
+          "start": 51.78,
+          "end": 51.96,
+          "confidence": 0.887033
+        },
+        {
+          "word": "[_TT_1152]",
+          "start": 51.96,
+          "end": 51.96,
+          "confidence": 0.0656349
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 58.92,
+      "end": 81.36,
+      "text": "\"This, this is the legendary supreme wolf god bloodline, far beyond orange, beyond",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 58.92,
+          "end": 58.92,
+          "confidence": 0.0257435
+        },
+        {
+          "word": " \"",
+          "start": 58.94,
+          "end": 59.28,
+          "confidence": 0.919383
+        },
+        {
+          "word": "This",
+          "start": 59.28,
+          "end": 60.73,
+          "confidence": 0.93142
+        },
+        {
+          "word": ",",
+          "start": 60.73,
+          "end": 61.45,
+          "confidence": 0.209804
+        },
+        {
+          "word": " this",
+          "start": 61.45,
+          "end": 62.9,
+          "confidence": 0.964571
+        },
+        {
+          "word": " is",
+          "start": 62.9,
+          "end": 63.62,
+          "confidence": 0.988425
+        },
+        {
+          "word": " the",
+          "start": 63.62,
+          "end": 64.71,
+          "confidence": 0.825843
+        },
+        {
+          "word": " legendary",
+          "start": 64.71,
+          "end": 67.97,
+          "confidence": 0.980404
+        },
+        {
+          "word": " supreme",
+          "start": 67.97,
+          "end": 70.51,
+          "confidence": 0.529514
+        },
+        {
+          "word": " wolf",
+          "start": 70.51,
+          "end": 71.94,
+          "confidence": 0.986469
+        },
+        {
+          "word": " god",
+          "start": 71.97,
+          "end": 73.04,
+          "confidence": 0.669488
+        },
+        {
+          "word": " blood",
+          "start": 73.05,
+          "end": 74.86,
+          "confidence": 0.949009
+        },
+        {
+          "word": "line",
+          "start": 74.86,
+          "end": 76.31,
+          "confidence": 0.985885
+        },
+        {
+          "word": ",",
+          "start": 76.31,
+          "end": 77.02,
+          "confidence": 0.196233
+        },
+        {
+          "word": " far",
+          "start": 77.02,
+          "end": 78.12,
+          "confidence": 0.988417
+        },
+        {
+          "word": " beyond",
+          "start": 78.12,
+          "end": 80.36,
+          "confidence": 0.995938
+        },
+        {
+          "word": " orange",
+          "start": 80.36,
+          "end": 80.75,
+          "confidence": 0.895647
+        },
+        {
+          "word": ",",
+          "start": 80.84,
+          "end": 80.92,
+          "confidence": 0.789088
+        },
+        {
+          "word": " beyond",
+          "start": 80.92,
+          "end": 81.36,
+          "confidence": 0.988154
+        },
+        {
+          "word": "[_TT_1122]",
+          "start": 81.36,
+          "end": 81.36,
+          "confidence": 0.031872
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 81.36,
+      "end": 83.32,
+      "text": "anything.\"",
+      "words": [
+        {
+          "word": " anything",
+          "start": 81.38,
+          "end": 82.66,
+          "confidence": 0.981835
+        },
+        {
+          "word": ".\"",
+          "start": 82.66,
+          "end": 83.31,
+          "confidence": 0.614308
+        },
+        {
+          "word": "[_TT_1220]",
+          "start": 83.32,
+          "end": 83.32,
+          "confidence": 0.0591951
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 83.32,
+      "end": 87.92,
+      "text": "\"Young master, no.",
+      "words": [
+        {
+          "word": " \"",
+          "start": 83.34,
+          "end": 83.56,
+          "confidence": 0.431192
+        },
+        {
+          "word": "Young",
+          "start": 83.56,
+          "end": 84.75,
+          "confidence": 0.932951
+        },
+        {
+          "word": " master",
+          "start": 84.76,
+          "end": 86.21,
+          "confidence": 0.636279
+        },
+        {
+          "word": ",",
+          "start": 86.21,
+          "end": 86.69,
+          "confidence": 0.488341
+        },
+        {
+          "word": " no",
+          "start": 86.69,
+          "end": 87.17,
+          "confidence": 0.980939
+        },
+        {
+          "word": ".",
+          "start": 87.17,
+          "end": 87.92,
+          "confidence": 0.830895
+        },
+        {
+          "word": "[_TT_1450]",
+          "start": 87.92,
+          "end": 87.92,
+          "confidence": 0.167517
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 87.92,
+      "end": 91.36,
+      "text": "My lord, wolf god, I've gravely offended you earlier.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 87.92,
+          "end": 87.92,
+          "confidence": 0.999998
+        },
+        {
+          "word": " My",
+          "start": 87.94,
+          "end": 88.06,
+          "confidence": 0.986148
+        },
+        {
+          "word": " lord",
+          "start": 88.06,
+          "end": 88.34,
+          "confidence": 0.777143
+        },
+        {
+          "word": ",",
+          "start": 88.34,
+          "end": 88.48,
+          "confidence": 0.250065
+        },
+        {
+          "word": " wolf",
+          "start": 88.48,
+          "end": 88.76,
+          "confidence": 0.839127
+        },
+        {
+          "word": " god",
+          "start": 88.76,
+          "end": 88.97,
+          "confidence": 0.916139
+        },
+        {
+          "word": ",",
+          "start": 88.97,
+          "end": 89.11,
+          "confidence": 0.441067
+        },
+        {
+          "word": " I",
+          "start": 89.11,
+          "end": 89.18,
+          "confidence": 0.988823
+        },
+        {
+          "word": "'ve",
+          "start": 89.18,
+          "end": 89.39,
+          "confidence": 0.918226
+        },
+        {
+          "word": " grave",
+          "start": 89.39,
+          "end": 89.74,
+          "confidence": 0.95791
+        },
+        {
+          "word": "ly",
+          "start": 89.74,
+          "end": 89.87,
+          "confidence": 0.979795
+        },
+        {
+          "word": " offended",
+          "start": 89.88,
+          "end": 90.44,
+          "confidence": 0.993398
+        },
+        {
+          "word": " you",
+          "start": 90.44,
+          "end": 90.65,
+          "confidence": 0.998251
+        },
+        {
+          "word": " earlier",
+          "start": 90.65,
+          "end": 91.14,
+          "confidence": 0.995646
+        },
+        {
+          "word": ".",
+          "start": 91.14,
+          "end": 91.36,
+          "confidence": 0.898323
+        },
+        {
+          "word": "[_TT_172]",
+          "start": 91.36,
+          "end": 91.36,
+          "confidence": 0.0783021
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 91.36,
+      "end": 93.4,
+      "text": "Punish me as you see fit, elder.",
+      "words": [
+        {
+          "word": " Pun",
+          "start": 91.38,
+          "end": 91.57,
+          "confidence": 0.984561
+        },
+        {
+          "word": "ish",
+          "start": 91.57,
+          "end": 91.78,
+          "confidence": 0.901894
+        },
+        {
+          "word": " me",
+          "start": 91.78,
+          "end": 91.92,
+          "confidence": 0.996778
+        },
+        {
+          "word": " as",
+          "start": 91.92,
+          "end": 92.06,
+          "confidence": 0.978569
+        },
+        {
+          "word": " you",
+          "start": 92.06,
+          "end": 92.27,
+          "confidence": 0.994704
+        },
+        {
+          "word": " see",
+          "start": 92.27,
+          "end": 92.48,
+          "confidence": 0.993352
+        },
+        {
+          "word": " fit",
+          "start": 92.48,
+          "end": 92.69,
+          "confidence": 0.990234
+        },
+        {
+          "word": ",",
+          "start": 92.69,
+          "end": 92.83,
+          "confidence": 0.376563
+        },
+        {
+          "word": " elder",
+          "start": 92.83,
+          "end": 93.18,
+          "confidence": 0.498493
+        },
+        {
+          "word": ".",
+          "start": 93.18,
+          "end": 93.4,
+          "confidence": 0.731822
+        },
+        {
+          "word": "[_TT_274]",
+          "start": 93.4,
+          "end": 93.4,
+          "confidence": 0.0706568
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 93.4,
+      "end": 97.4,
+      "text": "What are you- I'm just call when I put the blood in your veins is the supreme wolf god",
+      "words": [
+        {
+          "word": " What",
+          "start": 93.42,
+          "end": 93.76,
+          "confidence": 0.978931
+        },
+        {
+          "word": " are",
+          "start": 93.76,
+          "end": 94.02,
+          "confidence": 0.970345
+        },
+        {
+          "word": " you",
+          "start": 94.03,
+          "end": 94.3,
+          "confidence": 0.98785
+        },
+        {
+          "word": "-",
+          "start": 94.3,
+          "end": 94.4,
+          "confidence": 0.402705
+        },
+        {
+          "word": " I",
+          "start": 94.4,
+          "end": 94.45,
+          "confidence": 0.74997
+        },
+        {
+          "word": "'m",
+          "start": 94.45,
+          "end": 94.55,
+          "confidence": 0.984055
+        },
+        {
+          "word": " just",
+          "start": 94.55,
+          "end": 94.75,
+          "confidence": 0.996713
+        },
+        {
+          "word": " call",
+          "start": 94.75,
+          "end": 94.95,
+          "confidence": 0.175109
+        },
+        {
+          "word": " when",
+          "start": 94.95,
+          "end": 95.15,
+          "confidence": 0.452968
+        },
+        {
+          "word": " I",
+          "start": 95.15,
+          "end": 95.2,
+          "confidence": 0.919547
+        },
+        {
+          "word": " put",
+          "start": 95.2,
+          "end": 95.35,
+          "confidence": 0.655869
+        },
+        {
+          "word": " the",
+          "start": 95.35,
+          "end": 95.5,
+          "confidence": 0.960844
+        },
+        {
+          "word": " blood",
+          "start": 95.5,
+          "end": 95.75,
+          "confidence": 0.997744
+        },
+        {
+          "word": " in",
+          "start": 95.75,
+          "end": 95.85,
+          "confidence": 0.994211
+        },
+        {
+          "word": " your",
+          "start": 95.85,
+          "end": 96.05,
+          "confidence": 0.993403
+        },
+        {
+          "word": " veins",
+          "start": 96.05,
+          "end": 96.3,
+          "confidence": 0.990169
+        },
+        {
+          "word": " is",
+          "start": 96.3,
+          "end": 96.4,
+          "confidence": 0.571344
+        },
+        {
+          "word": " the",
+          "start": 96.4,
+          "end": 96.55,
+          "confidence": 0.978857
+        },
+        {
+          "word": " supreme",
+          "start": 96.55,
+          "end": 96.9,
+          "confidence": 0.950028
+        },
+        {
+          "word": " wolf",
+          "start": 96.9,
+          "end": 97.16,
+          "confidence": 0.990286
+        },
+        {
+          "word": " god",
+          "start": 97.16,
+          "end": 97.4,
+          "confidence": 0.92475
+        },
+        {
+          "word": "[_TT_474]",
+          "start": 97.4,
+          "end": 97.4,
+          "confidence": 0.156612
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 97.4,
+      "end": 100.76,
+      "text": "bloodline, lost to our people for a thousand years.",
+      "words": [
+        {
+          "word": " blood",
+          "start": 97.42,
+          "end": 97.76,
+          "confidence": 0.998685
+        },
+        {
+          "word": "line",
+          "start": 97.76,
+          "end": 98.05,
+          "confidence": 0.977441
+        },
+        {
+          "word": ",",
+          "start": 98.05,
+          "end": 98.19,
+          "confidence": 0.249998
+        },
+        {
+          "word": " lost",
+          "start": 98.19,
+          "end": 98.48,
+          "confidence": 0.970378
+        },
+        {
+          "word": " to",
+          "start": 98.48,
+          "end": 98.62,
+          "confidence": 0.995739
+        },
+        {
+          "word": " our",
+          "start": 98.62,
+          "end": 98.83,
+          "confidence": 0.995672
+        },
+        {
+          "word": " people",
+          "start": 98.83,
+          "end": 99.26,
+          "confidence": 0.996685
+        },
+        {
+          "word": " for",
+          "start": 99.26,
+          "end": 99.47,
+          "confidence": 0.993714
+        },
+        {
+          "word": " a",
+          "start": 99.47,
+          "end": 99.54,
+          "confidence": 0.854698
+        },
+        {
+          "word": " thousand",
+          "start": 99.54,
+          "end": 100.12,
+          "confidence": 0.990798
+        },
+        {
+          "word": " years",
+          "start": 100.12,
+          "end": 100.48,
+          "confidence": 0.999354
+        },
+        {
+          "word": ".",
+          "start": 100.48,
+          "end": 100.76,
+          "confidence": 0.873266
+        },
+        {
+          "word": "[_TT_642]",
+          "start": 100.76,
+          "end": 100.76,
+          "confidence": 0.47096
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 100.76,
+      "end": 102.2,
+      "text": "You are Marensa's future.",
+      "words": [
+        {
+          "word": " You",
+          "start": 100.78,
+          "end": 100.94,
+          "confidence": 0.997396
+        },
+        {
+          "word": " are",
+          "start": 100.94,
+          "end": 101.12,
+          "confidence": 0.923446
+        },
+        {
+          "word": " M",
+          "start": 101.12,
+          "end": 101.18,
+          "confidence": 0.181837
+        },
+        {
+          "word": "aren",
+          "start": 101.18,
+          "end": 101.41,
+          "confidence": 0.602301
+        },
+        {
+          "word": "sa",
+          "start": 101.41,
+          "end": 101.52,
+          "confidence": 0.108852
+        },
+        {
+          "word": "'s",
+          "start": 101.52,
+          "end": 101.63,
+          "confidence": 0.991622
+        },
+        {
+          "word": " future",
+          "start": 101.63,
+          "end": 101.99,
+          "confidence": 0.984829
+        },
+        {
+          "word": ".",
+          "start": 101.99,
+          "end": 102.19,
+          "confidence": 0.666688
+        },
+        {
+          "word": "[_TT_714]",
+          "start": 102.2,
+          "end": 102.2,
+          "confidence": 0.0744844
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 102.2,
+      "end": 105.32,
+      "text": "No, the future ruler of all wolf kin.\"",
+      "words": [
+        {
+          "word": " No",
+          "start": 102.22,
+          "end": 102.38,
+          "confidence": 0.987251
+        },
+        {
+          "word": ",",
+          "start": 102.38,
+          "end": 102.56,
+          "confidence": 0.692762
+        },
+        {
+          "word": " the",
+          "start": 102.56,
+          "end": 102.82,
+          "confidence": 0.994877
+        },
+        {
+          "word": " future",
+          "start": 102.83,
+          "end": 103.38,
+          "confidence": 0.988385
+        },
+        {
+          "word": " ruler",
+          "start": 103.38,
+          "end": 103.82,
+          "confidence": 0.993081
+        },
+        {
+          "word": " of",
+          "start": 103.82,
+          "end": 104.01,
+          "confidence": 0.992964
+        },
+        {
+          "word": " all",
+          "start": 104.01,
+          "end": 104.28,
+          "confidence": 0.989976
+        },
+        {
+          "word": " wolf",
+          "start": 104.28,
+          "end": 104.64,
+          "confidence": 0.961438
+        },
+        {
+          "word": " kin",
+          "start": 104.64,
+          "end": 104.91,
+          "confidence": 0.521372
+        },
+        {
+          "word": ".\"",
+          "start": 104.91,
+          "end": 105.32,
+          "confidence": 0.456143
+        },
+        {
+          "word": "[_TT_870]",
+          "start": 105.32,
+          "end": 105.32,
+          "confidence": 0.0467836
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 105.32,
+      "end": 108.72,
+      "text": "\"So that's my true bloodline.\"",
+      "words": [
+        {
+          "word": " \"",
+          "start": 105.34,
+          "end": 105.44,
+          "confidence": 0.949193
+        },
+        {
+          "word": "So",
+          "start": 105.44,
+          "end": 105.68,
+          "confidence": 0.985126
+        },
+        {
+          "word": " that",
+          "start": 105.68,
+          "end": 106.16,
+          "confidence": 0.907933
+        },
+        {
+          "word": "'s",
+          "start": 106.16,
+          "end": 106.4,
+          "confidence": 0.979481
+        },
+        {
+          "word": " my",
+          "start": 106.4,
+          "end": 106.64,
+          "confidence": 0.862987
+        },
+        {
+          "word": " true",
+          "start": 106.64,
+          "end": 107.12,
+          "confidence": 0.997581
+        },
+        {
+          "word": " blood",
+          "start": 107.12,
+          "end": 107.72,
+          "confidence": 0.997837
+        },
+        {
+          "word": "line",
+          "start": 107.72,
+          "end": 108.2,
+          "confidence": 0.98857
+        },
+        {
+          "word": ".\"",
+          "start": 108.2,
+          "end": 108.72,
+          "confidence": 0.800208
+        },
+        {
+          "word": "[_TT_1040]",
+          "start": 108.72,
+          "end": 108.72,
+          "confidence": 0.0161856
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 108.72,
+      "end": 113.76,
+      "text": "\"Call when carries the bloodline of the supreme wolf god.",
+      "words": [
+        {
+          "word": " \"",
+          "start": 108.74,
+          "end": 108.82,
+          "confidence": 0.947621
+        },
+        {
+          "word": "Call",
+          "start": 108.82,
+          "end": 109.22,
+          "confidence": 0.510099
+        },
+        {
+          "word": " when",
+          "start": 109.22,
+          "end": 109.62,
+          "confidence": 0.791548
+        },
+        {
+          "word": " carries",
+          "start": 109.62,
+          "end": 110.31,
+          "confidence": 0.974511
+        },
+        {
+          "word": " the",
+          "start": 110.32,
+          "end": 110.61,
+          "confidence": 0.997375
+        },
+        {
+          "word": " blood",
+          "start": 110.62,
+          "end": 111.12,
+          "confidence": 0.99919
+        },
+        {
+          "word": "line",
+          "start": 111.12,
+          "end": 111.52,
+          "confidence": 0.974321
+        },
+        {
+          "word": " of",
+          "start": 111.52,
+          "end": 111.72,
+          "confidence": 0.996862
+        },
+        {
+          "word": " the",
+          "start": 111.72,
+          "end": 112.02,
+          "confidence": 0.996681
+        },
+        {
+          "word": " supreme",
+          "start": 112.02,
+          "end": 112.72,
+          "confidence": 0.97125
+        },
+        {
+          "word": " wolf",
+          "start": 112.72,
+          "end": 113.12,
+          "confidence": 0.994941
+        },
+        {
+          "word": " god",
+          "start": 113.12,
+          "end": 113.42,
+          "confidence": 0.972262
+        },
+        {
+          "word": ".",
+          "start": 113.42,
+          "end": 113.76,
+          "confidence": 0.882554
+        },
+        {
+          "word": "[_TT_1292]",
+          "start": 113.76,
+          "end": 113.76,
+          "confidence": 0.264286
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 113.76,
+      "end": 119.76,
+      "text": "I've served as an elder for more than seventy years, and never once have I seen the ancestral",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 113.76,
+          "end": 113.76,
+          "confidence": 0.999989
+        },
+        {
+          "word": " I",
+          "start": 113.78,
+          "end": 113.83,
+          "confidence": 0.999228
+        },
+        {
+          "word": "'ve",
+          "start": 113.83,
+          "end": 114.06,
+          "confidence": 0.982304
+        },
+        {
+          "word": " served",
+          "start": 114.06,
+          "end": 114.52,
+          "confidence": 0.997432
+        },
+        {
+          "word": " as",
+          "start": 114.52,
+          "end": 114.67,
+          "confidence": 0.998872
+        },
+        {
+          "word": " an",
+          "start": 114.67,
+          "end": 114.82,
+          "confidence": 0.986308
+        },
+        {
+          "word": " elder",
+          "start": 114.82,
+          "end": 115.19,
+          "confidence": 0.989317
+        },
+        {
+          "word": " for",
+          "start": 115.2,
+          "end": 115.43,
+          "confidence": 0.997451
+        },
+        {
+          "word": " more",
+          "start": 115.43,
+          "end": 115.74,
+          "confidence": 0.995264
+        },
+        {
+          "word": " than",
+          "start": 115.74,
+          "end": 116.05,
+          "confidence": 0.996626
+        },
+        {
+          "word": " seventy",
+          "start": 116.05,
+          "end": 116.59,
+          "confidence": 0.452954
+        },
+        {
+          "word": " years",
+          "start": 116.59,
+          "end": 116.97,
+          "confidence": 0.998799
+        },
+        {
+          "word": ",",
+          "start": 116.97,
+          "end": 117.12,
+          "confidence": 0.513328
+        },
+        {
+          "word": " and",
+          "start": 117.12,
+          "end": 117.35,
+          "confidence": 0.973218
+        },
+        {
+          "word": " never",
+          "start": 117.35,
+          "end": 117.73,
+          "confidence": 0.993439
+        },
+        {
+          "word": " once",
+          "start": 117.73,
+          "end": 118.04,
+          "confidence": 0.988514
+        },
+        {
+          "word": " have",
+          "start": 118.04,
+          "end": 118.35,
+          "confidence": 0.995053
+        },
+        {
+          "word": " I",
+          "start": 118.35,
+          "end": 118.42,
+          "confidence": 0.987841
+        },
+        {
+          "word": " seen",
+          "start": 118.42,
+          "end": 118.73,
+          "confidence": 0.996928
+        },
+        {
+          "word": " the",
+          "start": 118.73,
+          "end": 118.95,
+          "confidence": 0.991344
+        },
+        {
+          "word": " ancestral",
+          "start": 118.96,
+          "end": 119.76,
+          "confidence": 0.997014
+        },
+        {
+          "word": "[_TT_300]",
+          "start": 119.76,
+          "end": 119.76,
+          "confidence": 0.206052
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 119.76,
+      "end": 122.88,
+      "text": "bone manifest the image of the wolf god.",
+      "words": [
+        {
+          "word": " bone",
+          "start": 119.78,
+          "end": 120.11,
+          "confidence": 0.997661
+        },
+        {
+          "word": " manifest",
+          "start": 120.11,
+          "end": 120.82,
+          "confidence": 0.990441
+        },
+        {
+          "word": " the",
+          "start": 120.82,
+          "end": 121.08,
+          "confidence": 0.993093
+        },
+        {
+          "word": " image",
+          "start": 121.08,
+          "end": 121.52,
+          "confidence": 0.995201
+        },
+        {
+          "word": " of",
+          "start": 121.52,
+          "end": 121.68,
+          "confidence": 0.998136
+        },
+        {
+          "word": " the",
+          "start": 121.69,
+          "end": 121.95,
+          "confidence": 0.995315
+        },
+        {
+          "word": " wolf",
+          "start": 121.95,
+          "end": 122.3,
+          "confidence": 0.963537
+        },
+        {
+          "word": " god",
+          "start": 122.3,
+          "end": 122.56,
+          "confidence": 0.977989
+        },
+        {
+          "word": ".",
+          "start": 122.56,
+          "end": 122.88,
+          "confidence": 0.820991
+        },
+        {
+          "word": "[_TT_456]",
+          "start": 122.88,
+          "end": 122.88,
+          "confidence": 0.0725235
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 122.88,
+      "end": 125.08,
+      "text": "It's something I've only ever heard of in legends.\"",
+      "words": [
+        {
+          "word": " It",
+          "start": 122.9,
+          "end": 122.97,
+          "confidence": 0.988508
+        },
+        {
+          "word": "'s",
+          "start": 122.97,
+          "end": 123.06,
+          "confidence": 0.99682
+        },
+        {
+          "word": " something",
+          "start": 123.06,
+          "end": 123.49,
+          "confidence": 0.998098
+        },
+        {
+          "word": " I",
+          "start": 123.49,
+          "end": 123.53,
+          "confidence": 0.982263
+        },
+        {
+          "word": "'ve",
+          "start": 123.53,
+          "end": 123.67,
+          "confidence": 0.989368
+        },
+        {
+          "word": " only",
+          "start": 123.67,
+          "end": 123.86,
+          "confidence": 0.993733
+        },
+        {
+          "word": " ever",
+          "start": 123.86,
+          "end": 124.05,
+          "confidence": 0.958821
+        },
+        {
+          "word": " heard",
+          "start": 124.05,
+          "end": 124.29,
+          "confidence": 0.998294
+        },
+        {
+          "word": " of",
+          "start": 124.29,
+          "end": 124.37,
+          "confidence": 0.996033
+        },
+        {
+          "word": " in",
+          "start": 124.37,
+          "end": 124.47,
+          "confidence": 0.989481
+        },
+        {
+          "word": " legends",
+          "start": 124.47,
+          "end": 124.8,
+          "confidence": 0.907192
+        },
+        {
+          "word": ".\"",
+          "start": 124.81,
+          "end": 125.08,
+          "confidence": 0.886972
+        },
+        {
+          "word": "[_TT_566]",
+          "start": 125.08,
+          "end": 125.08,
+          "confidence": 0.082164
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 125.08,
+      "end": 126.08,
+      "text": "\"What?",
+      "words": [
+        {
+          "word": " \"",
+          "start": 125.1,
+          "end": 125.2,
+          "confidence": 0.981253
+        },
+        {
+          "word": "What",
+          "start": 125.2,
+          "end": 125.69,
+          "confidence": 0.905922
+        },
+        {
+          "word": "?",
+          "start": 125.69,
+          "end": 126.08,
+          "confidence": 0.441933
+        },
+        {
+          "word": "[_TT_616]",
+          "start": 126.08,
+          "end": 126.08,
+          "confidence": 0.628491
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 126.08,
+      "end": 128.32,
+      "text": "The supreme wolf god bloodline?",
+      "words": [
+        {
+          "word": " The",
+          "start": 126.1,
+          "end": 126.31,
+          "confidence": 0.955983
+        },
+        {
+          "word": " supreme",
+          "start": 126.31,
+          "end": 126.85,
+          "confidence": 0.951874
+        },
+        {
+          "word": " wolf",
+          "start": 126.85,
+          "end": 127.15,
+          "confidence": 0.996972
+        },
+        {
+          "word": " god",
+          "start": 127.15,
+          "end": 127.38,
+          "confidence": 0.980181
+        },
+        {
+          "word": " blood",
+          "start": 127.38,
+          "end": 127.76,
+          "confidence": 0.990713
+        },
+        {
+          "word": "line",
+          "start": 127.76,
+          "end": 128.06,
+          "confidence": 0.977428
+        },
+        {
+          "word": "?",
+          "start": 128.06,
+          "end": 128.32,
+          "confidence": 0.84015
+        },
+        {
+          "word": "[_TT_728]",
+          "start": 128.32,
+          "end": 128.32,
+          "confidence": 0.201634
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 128.32,
+      "end": 130.04,
+      "text": "You mean the one from the prophecy?\"",
+      "words": [
+        {
+          "word": " You",
+          "start": 128.34,
+          "end": 128.48,
+          "confidence": 0.996833
+        },
+        {
+          "word": " mean",
+          "start": 128.48,
+          "end": 128.69,
+          "confidence": 0.99964
+        },
+        {
+          "word": " the",
+          "start": 128.69,
+          "end": 128.85,
+          "confidence": 0.800468
+        },
+        {
+          "word": " one",
+          "start": 128.85,
+          "end": 129.01,
+          "confidence": 0.995904
+        },
+        {
+          "word": " from",
+          "start": 129.01,
+          "end": 129.22,
+          "confidence": 0.996592
+        },
+        {
+          "word": " the",
+          "start": 129.22,
+          "end": 129.38,
+          "confidence": 0.992333
+        },
+        {
+          "word": " prophecy",
+          "start": 129.38,
+          "end": 129.8,
+          "confidence": 0.991199
+        },
+        {
+          "word": "?\"",
+          "start": 129.8,
+          "end": 130.04,
+          "confidence": 0.928874
+        },
+        {
+          "word": "[_TT_814]",
+          "start": 130.04,
+          "end": 130.04,
+          "confidence": 0.0531005
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 130.04,
+      "end": 131.04,
+      "text": "\"Yes.\"",
+      "words": [
+        {
+          "word": " \"",
+          "start": 130.06,
+          "end": 130.16,
+          "confidence": 0.98301
+        },
+        {
+          "word": "Yes",
+          "start": 130.16,
+          "end": 130.53,
+          "confidence": 0.989322
+        },
+        {
+          "word": ".\"",
+          "start": 130.53,
+          "end": 131.04,
+          "confidence": 0.765431
+        },
+        {
+          "word": "[_TT_864]",
+          "start": 131.04,
+          "end": 131.04,
+          "confidence": 0.931002
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 131.04,
+      "end": 134.08,
+      "text": "\"The supreme wolf god bloodline has returned to this world.\"",
+      "words": [
+        {
+          "word": " \"",
+          "start": 131.06,
+          "end": 131.09,
+          "confidence": 0.86879
+        },
+        {
+          "word": "The",
+          "start": 131.09,
+          "end": 131.26,
+          "confidence": 0.990415
+        },
+        {
+          "word": " supreme",
+          "start": 131.26,
+          "end": 131.66,
+          "confidence": 0.988736
+        },
+        {
+          "word": " wolf",
+          "start": 131.66,
+          "end": 131.88,
+          "confidence": 0.997642
+        },
+        {
+          "word": " god",
+          "start": 131.88,
+          "end": 132.05,
+          "confidence": 0.992381
+        },
+        {
+          "word": " blood",
+          "start": 132.05,
+          "end": 132.33,
+          "confidence": 0.998483
+        },
+        {
+          "word": "line",
+          "start": 132.33,
+          "end": 132.55,
+          "confidence": 0.966361
+        },
+        {
+          "word": " has",
+          "start": 132.55,
+          "end": 132.72,
+          "confidence": 0.996755
+        },
+        {
+          "word": " returned",
+          "start": 132.72,
+          "end": 133.17,
+          "confidence": 0.992691
+        },
+        {
+          "word": " to",
+          "start": 133.17,
+          "end": 133.28,
+          "confidence": 0.996592
+        },
+        {
+          "word": " this",
+          "start": 133.28,
+          "end": 133.5,
+          "confidence": 0.997244
+        },
+        {
+          "word": " world",
+          "start": 133.5,
+          "end": 133.78,
+          "confidence": 0.99783
+        },
+        {
+          "word": ".\"",
+          "start": 133.78,
+          "end": 134.08,
+          "confidence": 0.900957
+        },
+        {
+          "word": "[_TT_1016]",
+          "start": 134.08,
+          "end": 134.08,
+          "confidence": 0.00998409
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 134.08,
+      "end": 144.16,
+      "text": "\"Oh, hail, the supreme wolf god.\"",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 134.08,
+          "end": 134.08,
+          "confidence": 0.999994
+        },
+        {
+          "word": " \"",
+          "start": 134.1,
+          "end": 134.39,
+          "confidence": 0.891902
+        },
+        {
+          "word": "Oh",
+          "start": 134.39,
+          "end": 135.01,
+          "confidence": 0.524344
+        },
+        {
+          "word": ",",
+          "start": 135.01,
+          "end": 135.63,
+          "confidence": 0.28282
+        },
+        {
+          "word": " hail",
+          "start": 135.63,
+          "end": 136.89,
+          "confidence": 0.734404
+        },
+        {
+          "word": ",",
+          "start": 136.89,
+          "end": 137.51,
+          "confidence": 0.438214
+        },
+        {
+          "word": " the",
+          "start": 137.51,
+          "end": 138.45,
+          "confidence": 0.978952
+        },
+        {
+          "word": " supreme",
+          "start": 138.45,
+          "end": 140.65,
+          "confidence": 0.982482
+        },
+        {
+          "word": " wolf",
+          "start": 140.75,
+          "end": 141.9,
+          "confidence": 0.993164
+        },
+        {
+          "word": " god",
+          "start": 141.91,
+          "end": 142.84,
+          "confidence": 0.988571
+        },
+        {
+          "word": ".\"",
+          "start": 142.85,
+          "end": 144.16,
+          "confidence": 0.668774
+        },
+        {
+          "word": "[_TT_504]",
+          "start": 144.16,
+          "end": 144.16,
+          "confidence": 0.0549308
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 149.099,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/outcast/ep07/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 19.459
+      }
+    ],
+    "elapsed_s": 19.459
+  },
+  "source": {
+    "episode": 7,
+    "path": "/Users/pengman/Movies/The Outcast Returns_ Supreme Wolf God/The Outcast Returns_ Supreme Wolf God-0007.mp4",
+    "duration": 149.099002,
+    "size": 58296278,
+    "mtime_ns": 1793863429753778416
+  }
+}

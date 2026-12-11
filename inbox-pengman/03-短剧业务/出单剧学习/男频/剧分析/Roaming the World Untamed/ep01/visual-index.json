@@ -1,0 +1,19 @@
+{
+  "source": {
+    "episode": 1,
+    "path": "/Users/pengman/Movies/Roaming the World Untamed/Roaming the World Untamed-0001.mp4",
+    "duration": 237.140998,
+    "size": 92612074,
+    "mtime_ns": 1793862200641351958
+  },
+  "sample_times_seconds": [
+    0.0,
+    42.666666666666664,
+    90.08333333333333,
+    137.54166666666666,
+    184.95833333333334,
+    232.375
+  ],
+  "image": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/roaming/ep01/visual-strip.jpg",
+  "purpose": "six representative frames; not continuous viewing"
+}

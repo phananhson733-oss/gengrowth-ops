@@ -1,0 +1,18 @@
+{
+  "title": "Weak in Sight Keeper in Secret",
+  "source_episode_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "duration_seconds": 733.6379929999999,
+  "asr_complete_nonempty": true,
+  "representative_frames_viewed": 40,
+  "focused_frames_viewed": 36,
+  "continuous_viewing": false,
+  "manual_every_line_listening": false,
+  "market_observation": "user statement; not independently quantified",
+  "original_stats_unchanged": true
+}

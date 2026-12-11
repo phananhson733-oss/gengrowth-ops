@@ -1,0 +1,897 @@
+{
+  "text": "I can't believe she's marrying some sponger simp. I gave it 6 months. We look so cute. I do wish you had listened to me and not worn that shirt though. Someone just commented sponger in a stupid shirt. I thought you didn't care that I don't serve. I don't, I don't. Spoiler alert, she did care and that wasn't her only complaint about me but I made a vow to stay with her for 5 years and I was determined to keep that vow no matter how hard it was and it was very hard.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 25.52,
+      "text": "I can't believe she's marrying some sponger simp.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.779584
+        },
+        {
+          "word": " I",
+          "start": 0.02,
+          "end": 2.0,
+          "confidence": 0.0184847
+        },
+        {
+          "word": " can",
+          "start": 2.0,
+          "end": 4.09,
+          "confidence": 0.509224
+        },
+        {
+          "word": "'t",
+          "start": 4.11,
+          "end": 5.49,
+          "confidence": 0.992279
+        },
+        {
+          "word": " believe",
+          "start": 5.5,
+          "end": 10.38,
+          "confidence": 0.991198
+        },
+        {
+          "word": " she",
+          "start": 10.39,
+          "end": 12.49,
+          "confidence": 0.986905
+        },
+        {
+          "word": "'s",
+          "start": 12.49,
+          "end": 13.88,
+          "confidence": 0.928196
+        },
+        {
+          "word": " marrying",
+          "start": 13.88,
+          "end": 19.48,
+          "confidence": 0.987914
+        },
+        {
+          "word": " some",
+          "start": 19.48,
+          "end": 22.24,
+          "confidence": 0.987253
+        },
+        {
+          "word": " sp",
+          "start": 22.34,
+          "end": 22.54,
+          "confidence": 0.518034
+        },
+        {
+          "word": "ong",
+          "start": 22.54,
+          "end": 22.77,
+          "confidence": 0.762839
+        },
+        {
+          "word": "er",
+          "start": 22.86,
+          "end": 23.06,
+          "confidence": 0.930123
+        },
+        {
+          "word": " sim",
+          "start": 23.09,
+          "end": 23.41,
+          "confidence": 0.802626
+        },
+        {
+          "word": "p",
+          "start": 23.41,
+          "end": 23.54,
+          "confidence": 0.918201
+        },
+        {
+          "word": ".",
+          "start": 23.56,
+          "end": 25.32,
+          "confidence": 0.768064
+        },
+        {
+          "word": "[_TT_1276]",
+          "start": 25.52,
+          "end": 25.52,
+          "confidence": 0.0757755
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 25.52,
+      "end": 39.22,
+      "text": "I gave it 6 months.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 25.52,
+          "end": 25.52,
+          "confidence": 0.999996
+        },
+        {
+          "word": " I",
+          "start": 25.54,
+          "end": 26.37,
+          "confidence": 0.96546
+        },
+        {
+          "word": " gave",
+          "start": 26.37,
+          "end": 29.76,
+          "confidence": 0.291133
+        },
+        {
+          "word": " it",
+          "start": 29.83,
+          "end": 31.38,
+          "confidence": 0.996297
+        },
+        {
+          "word": " 6",
+          "start": 31.51,
+          "end": 34.01,
+          "confidence": 0.410412
+        },
+        {
+          "word": " months",
+          "start": 34.01,
+          "end": 39.12,
+          "confidence": 0.987963
+        },
+        {
+          "word": ".",
+          "start": 39.12,
+          "end": 39.22,
+          "confidence": 0.906962
+        },
+        {
+          "word": "[_TT_685]",
+          "start": 39.22,
+          "end": 39.22,
+          "confidence": 0.0166874
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 39.22,
+      "end": 41.72,
+      "text": "We look so cute.",
+      "words": [
+        {
+          "word": " We",
+          "start": 39.24,
+          "end": 39.55,
+          "confidence": 0.95259
+        },
+        {
+          "word": " look",
+          "start": 39.55,
+          "end": 40.21,
+          "confidence": 0.973314
+        },
+        {
+          "word": " so",
+          "start": 40.21,
+          "end": 40.53,
+          "confidence": 0.995101
+        },
+        {
+          "word": " cute",
+          "start": 40.54,
+          "end": 41.2,
+          "confidence": 0.996624
+        },
+        {
+          "word": ".",
+          "start": 41.2,
+          "end": 41.72,
+          "confidence": 0.900342
+        },
+        {
+          "word": "[_TT_810]",
+          "start": 41.72,
+          "end": 41.72,
+          "confidence": 0.157255
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 41.72,
+      "end": 46.44,
+      "text": "I do wish you had listened to me and not worn that shirt though.",
+      "words": [
+        {
+          "word": " I",
+          "start": 41.74,
+          "end": 41.8,
+          "confidence": 0.995315
+        },
+        {
+          "word": " do",
+          "start": 41.8,
+          "end": 41.97,
+          "confidence": 0.991098
+        },
+        {
+          "word": " wish",
+          "start": 41.97,
+          "end": 42.32,
+          "confidence": 0.997446
+        },
+        {
+          "word": " you",
+          "start": 42.32,
+          "end": 42.58,
+          "confidence": 0.951922
+        },
+        {
+          "word": " had",
+          "start": 42.58,
+          "end": 42.84,
+          "confidence": 0.903237
+        },
+        {
+          "word": " listened",
+          "start": 42.84,
+          "end": 43.55,
+          "confidence": 0.990384
+        },
+        {
+          "word": " to",
+          "start": 43.55,
+          "end": 43.72,
+          "confidence": 0.992231
+        },
+        {
+          "word": " me",
+          "start": 43.72,
+          "end": 43.89,
+          "confidence": 0.991883
+        },
+        {
+          "word": " and",
+          "start": 43.89,
+          "end": 44.15,
+          "confidence": 0.94458
+        },
+        {
+          "word": " not",
+          "start": 44.15,
+          "end": 44.41,
+          "confidence": 0.989413
+        },
+        {
+          "word": " worn",
+          "start": 44.41,
+          "end": 44.76,
+          "confidence": 0.8653
+        },
+        {
+          "word": " that",
+          "start": 44.77,
+          "end": 45.07,
+          "confidence": 0.978392
+        },
+        {
+          "word": " shirt",
+          "start": 45.15,
+          "end": 45.55,
+          "confidence": 0.998917
+        },
+        {
+          "word": " though",
+          "start": 45.55,
+          "end": 46.08,
+          "confidence": 0.76192
+        },
+        {
+          "word": ".",
+          "start": 46.09,
+          "end": 46.44,
+          "confidence": 0.985276
+        },
+        {
+          "word": "[_TT_1046]",
+          "start": 46.44,
+          "end": 46.44,
+          "confidence": 0.0557537
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 46.44,
+      "end": 50.28,
+      "text": "Someone just commented sponger in a stupid shirt.",
+      "words": [
+        {
+          "word": " Someone",
+          "start": 46.46,
+          "end": 47.05,
+          "confidence": 0.985863
+        },
+        {
+          "word": " just",
+          "start": 47.05,
+          "end": 47.39,
+          "confidence": 0.98015
+        },
+        {
+          "word": " commented",
+          "start": 47.39,
+          "end": 48.17,
+          "confidence": 0.996364
+        },
+        {
+          "word": " sp",
+          "start": 48.17,
+          "end": 48.34,
+          "confidence": 0.430748
+        },
+        {
+          "word": "ong",
+          "start": 48.34,
+          "end": 48.6,
+          "confidence": 0.997529
+        },
+        {
+          "word": "er",
+          "start": 48.6,
+          "end": 48.77,
+          "confidence": 0.968282
+        },
+        {
+          "word": " in",
+          "start": 48.77,
+          "end": 48.94,
+          "confidence": 0.749867
+        },
+        {
+          "word": " a",
+          "start": 48.94,
+          "end": 49.02,
+          "confidence": 0.983507
+        },
+        {
+          "word": " stupid",
+          "start": 49.02,
+          "end": 49.54,
+          "confidence": 0.993669
+        },
+        {
+          "word": " shirt",
+          "start": 49.54,
+          "end": 49.97,
+          "confidence": 0.997575
+        },
+        {
+          "word": ".",
+          "start": 49.97,
+          "end": 50.28,
+          "confidence": 0.960778
+        },
+        {
+          "word": "[_TT_1238]",
+          "start": 50.28,
+          "end": 50.28,
+          "confidence": 0.0987351
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 50.28,
+      "end": 52.68,
+      "text": "I thought you didn't care that I don't serve.",
+      "words": [
+        {
+          "word": " I",
+          "start": 50.3,
+          "end": 50.34,
+          "confidence": 0.972676
+        },
+        {
+          "word": " thought",
+          "start": 50.34,
+          "end": 50.77,
+          "confidence": 0.978971
+        },
+        {
+          "word": " you",
+          "start": 50.77,
+          "end": 50.95,
+          "confidence": 0.991775
+        },
+        {
+          "word": " didn",
+          "start": 50.95,
+          "end": 51.19,
+          "confidence": 0.995604
+        },
+        {
+          "word": "'t",
+          "start": 51.19,
+          "end": 51.31,
+          "confidence": 0.999527
+        },
+        {
+          "word": " care",
+          "start": 51.31,
+          "end": 51.55,
+          "confidence": 0.995404
+        },
+        {
+          "word": " that",
+          "start": 51.55,
+          "end": 51.79,
+          "confidence": 0.957379
+        },
+        {
+          "word": " I",
+          "start": 51.79,
+          "end": 51.85,
+          "confidence": 0.986128
+        },
+        {
+          "word": " don",
+          "start": 51.85,
+          "end": 52.03,
+          "confidence": 0.979907
+        },
+        {
+          "word": "'t",
+          "start": 52.03,
+          "end": 52.15,
+          "confidence": 0.999106
+        },
+        {
+          "word": " serve",
+          "start": 52.15,
+          "end": 52.45,
+          "confidence": 0.570378
+        },
+        {
+          "word": ".",
+          "start": 52.45,
+          "end": 52.68,
+          "confidence": 0.880797
+        },
+        {
+          "word": "[_TT_1358]",
+          "start": 52.68,
+          "end": 52.68,
+          "confidence": 0.146763
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 52.68,
+      "end": 55.76,
+      "text": "I don't, I don't.",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 52.68,
+          "end": 52.68,
+          "confidence": 0.999996
+        },
+        {
+          "word": " I",
+          "start": 52.71,
+          "end": 52.86,
+          "confidence": 0.938225
+        },
+        {
+          "word": " don",
+          "start": 52.86,
+          "end": 53.4,
+          "confidence": 0.992845
+        },
+        {
+          "word": "'t",
+          "start": 53.4,
+          "end": 53.76,
+          "confidence": 0.999333
+        },
+        {
+          "word": ",",
+          "start": 53.76,
+          "end": 54.11,
+          "confidence": 0.403713
+        },
+        {
+          "word": " I",
+          "start": 54.12,
+          "end": 54.3,
+          "confidence": 0.986993
+        },
+        {
+          "word": " don",
+          "start": 54.3,
+          "end": 54.84,
+          "confidence": 0.999062
+        },
+        {
+          "word": "'t",
+          "start": 54.84,
+          "end": 55.2,
+          "confidence": 0.999828
+        },
+        {
+          "word": ".",
+          "start": 55.2,
+          "end": 55.76,
+          "confidence": 0.969355
+        },
+        {
+          "word": "[_TT_154]",
+          "start": 55.76,
+          "end": 55.76,
+          "confidence": 0.0553239
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 55.76,
+      "end": 61.3,
+      "text": "Spoiler alert, she did care and that wasn't her only complaint about me but I made a vow",
+      "words": [
+        {
+          "word": " Spoiler",
+          "start": 55.78,
+          "end": 56.33,
+          "confidence": 0.909677
+        },
+        {
+          "word": " alert",
+          "start": 56.33,
+          "end": 56.73,
+          "confidence": 0.962793
+        },
+        {
+          "word": ",",
+          "start": 56.73,
+          "end": 56.89,
+          "confidence": 0.621597
+        },
+        {
+          "word": " she",
+          "start": 56.89,
+          "end": 57.13,
+          "confidence": 0.986976
+        },
+        {
+          "word": " did",
+          "start": 57.13,
+          "end": 57.37,
+          "confidence": 0.992542
+        },
+        {
+          "word": " care",
+          "start": 57.37,
+          "end": 57.69,
+          "confidence": 0.999123
+        },
+        {
+          "word": " and",
+          "start": 57.69,
+          "end": 57.93,
+          "confidence": 0.213928
+        },
+        {
+          "word": " that",
+          "start": 57.93,
+          "end": 58.25,
+          "confidence": 0.988142
+        },
+        {
+          "word": " wasn",
+          "start": 58.25,
+          "end": 58.57,
+          "confidence": 0.985005
+        },
+        {
+          "word": "'t",
+          "start": 58.57,
+          "end": 58.72,
+          "confidence": 0.999691
+        },
+        {
+          "word": " her",
+          "start": 58.72,
+          "end": 58.97,
+          "confidence": 0.986171
+        },
+        {
+          "word": " only",
+          "start": 58.97,
+          "end": 59.29,
+          "confidence": 0.99335
+        },
+        {
+          "word": " complaint",
+          "start": 59.29,
+          "end": 60.01,
+          "confidence": 0.907891
+        },
+        {
+          "word": " about",
+          "start": 60.07,
+          "end": 60.42,
+          "confidence": 0.988719
+        },
+        {
+          "word": " me",
+          "start": 60.43,
+          "end": 60.68,
+          "confidence": 0.997054
+        },
+        {
+          "word": " but",
+          "start": 60.68,
+          "end": 60.78,
+          "confidence": 0.294708
+        },
+        {
+          "word": " I",
+          "start": 60.78,
+          "end": 60.81,
+          "confidence": 0.982287
+        },
+        {
+          "word": " made",
+          "start": 60.81,
+          "end": 60.94,
+          "confidence": 0.98894
+        },
+        {
+          "word": " a",
+          "start": 60.95,
+          "end": 61.0,
+          "confidence": 0.987462
+        },
+        {
+          "word": " vow",
+          "start": 61.0,
+          "end": 61.3,
+          "confidence": 0.934735
+        },
+        {
+          "word": "[_TT_431]",
+          "start": 61.3,
+          "end": 61.3,
+          "confidence": 0.12767
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 61.3,
+      "end": 67.04,
+      "text": "to stay with her for 5 years and I was determined to keep that vow no matter how hard it was",
+      "words": [
+        {
+          "word": " to",
+          "start": 61.33,
+          "end": 61.45,
+          "confidence": 0.99782
+        },
+        {
+          "word": " stay",
+          "start": 61.45,
+          "end": 61.76,
+          "confidence": 0.996451
+        },
+        {
+          "word": " with",
+          "start": 61.76,
+          "end": 62.07,
+          "confidence": 0.993991
+        },
+        {
+          "word": " her",
+          "start": 62.07,
+          "end": 62.3,
+          "confidence": 0.998323
+        },
+        {
+          "word": " for",
+          "start": 62.3,
+          "end": 62.53,
+          "confidence": 0.994966
+        },
+        {
+          "word": " 5",
+          "start": 62.53,
+          "end": 62.76,
+          "confidence": 0.694887
+        },
+        {
+          "word": " years",
+          "start": 62.76,
+          "end": 63.14,
+          "confidence": 0.997638
+        },
+        {
+          "word": " and",
+          "start": 63.14,
+          "end": 63.37,
+          "confidence": 0.868646
+        },
+        {
+          "word": " I",
+          "start": 63.37,
+          "end": 63.44,
+          "confidence": 0.955407
+        },
+        {
+          "word": " was",
+          "start": 63.44,
+          "end": 63.67,
+          "confidence": 0.969792
+        },
+        {
+          "word": " determined",
+          "start": 63.67,
+          "end": 64.44,
+          "confidence": 0.997238
+        },
+        {
+          "word": " to",
+          "start": 64.44,
+          "end": 64.59,
+          "confidence": 0.996871
+        },
+        {
+          "word": " keep",
+          "start": 64.59,
+          "end": 64.9,
+          "confidence": 0.998683
+        },
+        {
+          "word": " that",
+          "start": 64.9,
+          "end": 65.2,
+          "confidence": 0.987135
+        },
+        {
+          "word": " vow",
+          "start": 65.2,
+          "end": 65.42,
+          "confidence": 0.976233
+        },
+        {
+          "word": " no",
+          "start": 65.43,
+          "end": 65.59,
+          "confidence": 0.719205
+        },
+        {
+          "word": " matter",
+          "start": 65.67,
+          "end": 66.05,
+          "confidence": 0.997314
+        },
+        {
+          "word": " how",
+          "start": 66.05,
+          "end": 66.27,
+          "confidence": 0.988644
+        },
+        {
+          "word": " hard",
+          "start": 66.28,
+          "end": 66.58,
+          "confidence": 0.995
+        },
+        {
+          "word": " it",
+          "start": 66.58,
+          "end": 66.74,
+          "confidence": 0.991439
+        },
+        {
+          "word": " was",
+          "start": 66.74,
+          "end": 67.04,
+          "confidence": 0.997141
+        },
+        {
+          "word": "[_TT_718]",
+          "start": 67.04,
+          "end": 67.04,
+          "confidence": 0.037639
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 67.04,
+      "end": 67.96,
+      "text": "and it was very hard.",
+      "words": [
+        {
+          "word": " and",
+          "start": 67.07,
+          "end": 67.21,
+          "confidence": 0.983415
+        },
+        {
+          "word": " it",
+          "start": 67.21,
+          "end": 67.32,
+          "confidence": 0.980626
+        },
+        {
+          "word": " was",
+          "start": 67.32,
+          "end": 67.49,
+          "confidence": 0.993195
+        },
+        {
+          "word": " very",
+          "start": 67.49,
+          "end": 67.71,
+          "confidence": 0.994835
+        },
+        {
+          "word": " hard",
+          "start": 67.71,
+          "end": 67.96,
+          "confidence": 0.999245
+        },
+        {
+          "word": ".",
+          "start": 67.96,
+          "end": 67.96,
+          "confidence": 0.977661
+        },
+        {
+          "word": "[_TT_764]",
+          "start": 67.96,
+          "end": 67.96,
+          "confidence": 0.0978205
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 69.333,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/surf/ep03/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 6.966
+      }
+    ],
+    "elapsed_s": 6.966
+  },
+  "source": {
+    "episode": 3,
+    "path": "/Users/pengman/Movies/Surf God's Revenge/Surf God's Revenge-0003.mp4",
+    "duration": 69.333333,
+    "size": 25864439,
+    "mtime_ns": 1793862589156581958
+  }
+}

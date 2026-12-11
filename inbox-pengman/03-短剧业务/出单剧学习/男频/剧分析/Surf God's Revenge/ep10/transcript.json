@@ -1,0 +1,1613 @@
+{
+  "text": "[MUSIC] >> Now, bro, you're caking it on. You're gonna glue her feet to the board. >> That's right for cold water like Malibu. On a warm break like ours, soft and wax will be greased by noon. >> This sponger's lecturing a gold medal surfer on wax. >> Not on wax, on the water I live on. [MUSIC] >> Being a townie who's never left the island isn't something to brag about Duke. [MUSIC] >> I hope I'd find you here. [MUSIC] >> She looks pretty good with you yesterday, Chad. Let's see how she looks on her own. >> Angela, that bikini. >> That bikini. >> Still being worn by your boss. [MUSIC] >> There she goes. [MUSIC] >> I told her that fish can't make the drop on a barrel. It's a purling. [MUSIC]",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": "[MUSIC]",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.720663
+        },
+        {
+          "word": " [",
+          "start": 0.23,
+          "end": 0.72,
+          "confidence": 0.397357
+        },
+        {
+          "word": "M",
+          "start": 0.72,
+          "end": 1.43,
+          "confidence": 0.366193
+        },
+        {
+          "word": "US",
+          "start": 1.43,
+          "end": 2.85,
+          "confidence": 0.993025
+        },
+        {
+          "word": "IC",
+          "start": 2.85,
+          "end": 4.27,
+          "confidence": 0.999461
+        },
+        {
+          "word": "]",
+          "start": 4.27,
+          "end": 5.0,
+          "confidence": 0.342101
+        },
+        {
+          "word": "[_TT_250]",
+          "start": 5.0,
+          "end": 5.0,
+          "confidence": 0.136047
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 5.0,
+      "end": 7.68,
+      "text": ">> Now, bro, you're caking it on.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 5.17,
+          "end": 5.17,
+          "confidence": 0.515042
+        },
+        {
+          "word": " Now",
+          "start": 5.22,
+          "end": 5.42,
+          "confidence": 0.787955
+        },
+        {
+          "word": ",",
+          "start": 5.42,
+          "end": 5.58,
+          "confidence": 0.60518
+        },
+        {
+          "word": " bro",
+          "start": 5.59,
+          "end": 5.84,
+          "confidence": 0.940417
+        },
+        {
+          "word": ",",
+          "start": 5.84,
+          "end": 6.01,
+          "confidence": 0.944289
+        },
+        {
+          "word": " you",
+          "start": 6.01,
+          "end": 6.26,
+          "confidence": 0.986619
+        },
+        {
+          "word": "'re",
+          "start": 6.26,
+          "end": 6.51,
+          "confidence": 0.994446
+        },
+        {
+          "word": " c",
+          "start": 6.51,
+          "end": 6.58,
+          "confidence": 0.718928
+        },
+        {
+          "word": "aking",
+          "start": 6.58,
+          "end": 7.02,
+          "confidence": 0.593373
+        },
+        {
+          "word": " it",
+          "start": 7.02,
+          "end": 7.19,
+          "confidence": 0.989262
+        },
+        {
+          "word": " on",
+          "start": 7.19,
+          "end": 7.36,
+          "confidence": 0.990951
+        },
+        {
+          "word": ".",
+          "start": 7.36,
+          "end": 7.68,
+          "confidence": 0.908262
+        },
+        {
+          "word": "[_TT_384]",
+          "start": 7.68,
+          "end": 7.68,
+          "confidence": 0.0364262
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.68,
+      "end": 9.4,
+      "text": "You're gonna glue her feet to the board.",
+      "words": [
+        {
+          "word": " You",
+          "start": 7.82,
+          "end": 7.82,
+          "confidence": 0.902051
+        },
+        {
+          "word": "'re",
+          "start": 7.9,
+          "end": 7.96,
+          "confidence": 0.995627
+        },
+        {
+          "word": " gonna",
+          "start": 7.96,
+          "end": 8.2,
+          "confidence": 0.639708
+        },
+        {
+          "word": " glue",
+          "start": 8.2,
+          "end": 8.39,
+          "confidence": 0.974722
+        },
+        {
+          "word": " her",
+          "start": 8.39,
+          "end": 8.53,
+          "confidence": 0.62302
+        },
+        {
+          "word": " feet",
+          "start": 8.53,
+          "end": 8.72,
+          "confidence": 0.997307
+        },
+        {
+          "word": " to",
+          "start": 8.72,
+          "end": 8.81,
+          "confidence": 0.998176
+        },
+        {
+          "word": " the",
+          "start": 8.81,
+          "end": 8.95,
+          "confidence": 0.997723
+        },
+        {
+          "word": " board",
+          "start": 8.95,
+          "end": 9.19,
+          "confidence": 0.993194
+        },
+        {
+          "word": ".",
+          "start": 9.19,
+          "end": 9.4,
+          "confidence": 0.924001
+        },
+        {
+          "word": "[_TT_470]",
+          "start": 9.4,
+          "end": 9.4,
+          "confidence": 0.059638
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 9.4,
+      "end": 11.36,
+      "text": ">> That's right for cold water like Malibu.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 9.44,
+          "end": 9.47,
+          "confidence": 0.579068
+        },
+        {
+          "word": " That",
+          "start": 9.61,
+          "end": 9.61,
+          "confidence": 0.997048
+        },
+        {
+          "word": "'s",
+          "start": 9.62,
+          "end": 9.67,
+          "confidence": 0.999443
+        },
+        {
+          "word": " right",
+          "start": 9.67,
+          "end": 9.84,
+          "confidence": 0.998062
+        },
+        {
+          "word": " for",
+          "start": 9.84,
+          "end": 9.96,
+          "confidence": 0.733022
+        },
+        {
+          "word": " cold",
+          "start": 9.96,
+          "end": 10.21,
+          "confidence": 0.950758
+        },
+        {
+          "word": " water",
+          "start": 10.21,
+          "end": 10.52,
+          "confidence": 0.995898
+        },
+        {
+          "word": " like",
+          "start": 10.52,
+          "end": 10.77,
+          "confidence": 0.874504
+        },
+        {
+          "word": " Mal",
+          "start": 10.77,
+          "end": 10.96,
+          "confidence": 0.955231
+        },
+        {
+          "word": "ibu",
+          "start": 10.96,
+          "end": 11.15,
+          "confidence": 0.991944
+        },
+        {
+          "word": ".",
+          "start": 11.15,
+          "end": 11.36,
+          "confidence": 0.806803
+        },
+        {
+          "word": "[_TT_568]",
+          "start": 11.36,
+          "end": 11.36,
+          "confidence": 0.0898566
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 11.36,
+      "end": 14.68,
+      "text": "On a warm break like ours, soft and wax will be greased by noon.",
+      "words": [
+        {
+          "word": " On",
+          "start": 11.48,
+          "end": 11.48,
+          "confidence": 0.729358
+        },
+        {
+          "word": " a",
+          "start": 11.54,
+          "end": 11.54,
+          "confidence": 0.996999
+        },
+        {
+          "word": " warm",
+          "start": 11.58,
+          "end": 11.77,
+          "confidence": 0.959349
+        },
+        {
+          "word": " break",
+          "start": 11.77,
+          "end": 12.06,
+          "confidence": 0.922314
+        },
+        {
+          "word": " like",
+          "start": 12.06,
+          "end": 12.29,
+          "confidence": 0.988523
+        },
+        {
+          "word": " ours",
+          "start": 12.29,
+          "end": 12.52,
+          "confidence": 0.997433
+        },
+        {
+          "word": ",",
+          "start": 12.52,
+          "end": 12.68,
+          "confidence": 0.953672
+        },
+        {
+          "word": " soft",
+          "start": 12.68,
+          "end": 12.93,
+          "confidence": 0.41022
+        },
+        {
+          "word": " and",
+          "start": 12.93,
+          "end": 13.11,
+          "confidence": 0.407722
+        },
+        {
+          "word": " wax",
+          "start": 13.11,
+          "end": 13.29,
+          "confidence": 0.92833
+        },
+        {
+          "word": " will",
+          "start": 13.29,
+          "end": 13.54,
+          "confidence": 0.866549
+        },
+        {
+          "word": " be",
+          "start": 13.54,
+          "end": 13.66,
+          "confidence": 0.996003
+        },
+        {
+          "word": " gre",
+          "start": 13.66,
+          "end": 13.84,
+          "confidence": 0.961854
+        },
+        {
+          "word": "ased",
+          "start": 13.84,
+          "end": 14.08,
+          "confidence": 0.993546
+        },
+        {
+          "word": " by",
+          "start": 14.08,
+          "end": 14.19,
+          "confidence": 0.99704
+        },
+        {
+          "word": " noon",
+          "start": 14.2,
+          "end": 14.45,
+          "confidence": 0.766061
+        },
+        {
+          "word": ".",
+          "start": 14.45,
+          "end": 14.68,
+          "confidence": 0.995589
+        },
+        {
+          "word": "[_TT_734]",
+          "start": 14.68,
+          "end": 14.68,
+          "confidence": 0.117306
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 14.68,
+      "end": 17.84,
+      "text": ">> This sponger's lecturing a gold medal surfer on wax.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 14.81,
+          "end": 14.81,
+          "confidence": 0.742196
+        },
+        {
+          "word": " This",
+          "start": 14.9,
+          "end": 15.07,
+          "confidence": 0.989736
+        },
+        {
+          "word": " sp",
+          "start": 15.07,
+          "end": 15.2,
+          "confidence": 0.716808
+        },
+        {
+          "word": "ong",
+          "start": 15.2,
+          "end": 15.39,
+          "confidence": 0.95217
+        },
+        {
+          "word": "er",
+          "start": 15.39,
+          "end": 15.52,
+          "confidence": 0.475223
+        },
+        {
+          "word": "'s",
+          "start": 15.52,
+          "end": 15.65,
+          "confidence": 0.698943
+        },
+        {
+          "word": " lect",
+          "start": 15.65,
+          "end": 15.91,
+          "confidence": 0.985342
+        },
+        {
+          "word": "uring",
+          "start": 15.91,
+          "end": 16.23,
+          "confidence": 0.998898
+        },
+        {
+          "word": " a",
+          "start": 16.23,
+          "end": 16.29,
+          "confidence": 0.959959
+        },
+        {
+          "word": " gold",
+          "start": 16.29,
+          "end": 16.55,
+          "confidence": 0.976312
+        },
+        {
+          "word": " medal",
+          "start": 16.55,
+          "end": 16.87,
+          "confidence": 0.5858
+        },
+        {
+          "word": " sur",
+          "start": 16.87,
+          "end": 17.06,
+          "confidence": 0.967052
+        },
+        {
+          "word": "fer",
+          "start": 17.06,
+          "end": 17.25,
+          "confidence": 0.999066
+        },
+        {
+          "word": " on",
+          "start": 17.25,
+          "end": 17.38,
+          "confidence": 0.978735
+        },
+        {
+          "word": " wax",
+          "start": 17.38,
+          "end": 17.57,
+          "confidence": 0.963619
+        },
+        {
+          "word": ".",
+          "start": 17.57,
+          "end": 17.84,
+          "confidence": 0.697398
+        },
+        {
+          "word": "[_TT_892]",
+          "start": 17.84,
+          "end": 17.84,
+          "confidence": 0.257486
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 17.84,
+      "end": 20.28,
+      "text": ">> Not on wax, on the water I live on.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 18.06,
+          "end": 18.06,
+          "confidence": 0.828022
+        },
+        {
+          "word": " Not",
+          "start": 18.07,
+          "end": 18.4,
+          "confidence": 0.995786
+        },
+        {
+          "word": " on",
+          "start": 18.4,
+          "end": 18.62,
+          "confidence": 0.996856
+        },
+        {
+          "word": " wax",
+          "start": 18.62,
+          "end": 18.96,
+          "confidence": 0.996265
+        },
+        {
+          "word": ",",
+          "start": 18.96,
+          "end": 19.2,
+          "confidence": 0.688085
+        },
+        {
+          "word": " on",
+          "start": 19.2,
+          "end": 19.29,
+          "confidence": 0.981032
+        },
+        {
+          "word": " the",
+          "start": 19.29,
+          "end": 19.46,
+          "confidence": 0.998751
+        },
+        {
+          "word": " water",
+          "start": 19.46,
+          "end": 19.72,
+          "confidence": 0.998946
+        },
+        {
+          "word": " I",
+          "start": 19.72,
+          "end": 19.77,
+          "confidence": 0.990199
+        },
+        {
+          "word": " live",
+          "start": 19.77,
+          "end": 19.98,
+          "confidence": 0.99878
+        },
+        {
+          "word": " on",
+          "start": 19.98,
+          "end": 20.08,
+          "confidence": 0.999293
+        },
+        {
+          "word": ".",
+          "start": 20.08,
+          "end": 20.28,
+          "confidence": 0.994315
+        },
+        {
+          "word": "[_TT_1014]",
+          "start": 20.28,
+          "end": 20.28,
+          "confidence": 0.0284835
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 20.28,
+      "end": 24.84,
+      "text": "[MUSIC]",
+      "words": [
+        {
+          "word": " [",
+          "start": 20.5,
+          "end": 20.93,
+          "confidence": 0.797618
+        },
+        {
+          "word": "M",
+          "start": 20.93,
+          "end": 21.58,
+          "confidence": 0.871288
+        },
+        {
+          "word": "US",
+          "start": 21.58,
+          "end": 22.88,
+          "confidence": 0.999877
+        },
+        {
+          "word": "IC",
+          "start": 22.88,
+          "end": 24.18,
+          "confidence": 0.999759
+        },
+        {
+          "word": "]",
+          "start": 24.18,
+          "end": 24.84,
+          "confidence": 0.99919
+        },
+        {
+          "word": "[_TT_1242]",
+          "start": 24.84,
+          "end": 24.84,
+          "confidence": 0.207093
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 24.84,
+      "end": 27.96,
+      "text": ">> Being a townie who's never left the island isn't something to brag about Duke.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 24.88,
+          "end": 24.92,
+          "confidence": 0.898333
+        },
+        {
+          "word": " Being",
+          "start": 25.06,
+          "end": 25.15,
+          "confidence": 0.994509
+        },
+        {
+          "word": " a",
+          "start": 25.15,
+          "end": 25.19,
+          "confidence": 0.975403
+        },
+        {
+          "word": " town",
+          "start": 25.19,
+          "end": 25.37,
+          "confidence": 0.816014
+        },
+        {
+          "word": "ie",
+          "start": 25.37,
+          "end": 25.46,
+          "confidence": 0.62942
+        },
+        {
+          "word": " who",
+          "start": 25.46,
+          "end": 25.59,
+          "confidence": 0.973574
+        },
+        {
+          "word": "'s",
+          "start": 25.59,
+          "end": 25.68,
+          "confidence": 0.9791
+        },
+        {
+          "word": " never",
+          "start": 25.68,
+          "end": 25.9,
+          "confidence": 0.998298
+        },
+        {
+          "word": " left",
+          "start": 25.9,
+          "end": 26.08,
+          "confidence": 0.99662
+        },
+        {
+          "word": " the",
+          "start": 26.08,
+          "end": 26.21,
+          "confidence": 0.982257
+        },
+        {
+          "word": " island",
+          "start": 26.21,
+          "end": 26.52,
+          "confidence": 0.967769
+        },
+        {
+          "word": " isn",
+          "start": 26.52,
+          "end": 26.66,
+          "confidence": 0.908174
+        },
+        {
+          "word": "'t",
+          "start": 26.66,
+          "end": 26.76,
+          "confidence": 0.999817
+        },
+        {
+          "word": " something",
+          "start": 26.76,
+          "end": 27.04,
+          "confidence": 0.942891
+        },
+        {
+          "word": " to",
+          "start": 27.04,
+          "end": 27.14,
+          "confidence": 0.925348
+        },
+        {
+          "word": " br",
+          "start": 27.14,
+          "end": 27.24,
+          "confidence": 0.949384
+        },
+        {
+          "word": "ag",
+          "start": 27.24,
+          "end": 27.33,
+          "confidence": 0.998611
+        },
+        {
+          "word": " about",
+          "start": 27.34,
+          "end": 27.59,
+          "confidence": 0.974273
+        },
+        {
+          "word": " Duke",
+          "start": 27.59,
+          "end": 27.79,
+          "confidence": 0.818784
+        },
+        {
+          "word": ".",
+          "start": 27.79,
+          "end": 27.95,
+          "confidence": 0.981882
+        },
+        {
+          "word": "[_TT_1398]",
+          "start": 27.96,
+          "end": 27.96,
+          "confidence": 0.0508499
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 27.96,
+      "end": 32.64,
+      "text": "[MUSIC]",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 27.96,
+          "end": 27.96,
+          "confidence": 0.999996
+        },
+        {
+          "word": " [",
+          "start": 28.18,
+          "end": 28.63,
+          "confidence": 0.752077
+        },
+        {
+          "word": "M",
+          "start": 28.63,
+          "end": 29.29,
+          "confidence": 0.930977
+        },
+        {
+          "word": "US",
+          "start": 29.29,
+          "end": 30.62,
+          "confidence": 0.999978
+        },
+        {
+          "word": "IC",
+          "start": 30.62,
+          "end": 31.95,
+          "confidence": 0.999903
+        },
+        {
+          "word": "]",
+          "start": 31.95,
+          "end": 32.64,
+          "confidence": 0.999731
+        },
+        {
+          "word": "[_TT_234]",
+          "start": 32.64,
+          "end": 32.64,
+          "confidence": 0.0649776
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 32.64,
+      "end": 33.96,
+      "text": ">> I hope I'd find you here.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 32.75,
+          "end": 32.75,
+          "confidence": 0.572872
+        },
+        {
+          "word": " I",
+          "start": 32.8,
+          "end": 32.8,
+          "confidence": 0.993528
+        },
+        {
+          "word": " hope",
+          "start": 32.86,
+          "end": 33.01,
+          "confidence": 0.811327
+        },
+        {
+          "word": " I",
+          "start": 33.01,
+          "end": 33.06,
+          "confidence": 0.433165
+        },
+        {
+          "word": "'d",
+          "start": 33.06,
+          "end": 33.16,
+          "confidence": 0.823284
+        },
+        {
+          "word": " find",
+          "start": 33.16,
+          "end": 33.37,
+          "confidence": 0.998595
+        },
+        {
+          "word": " you",
+          "start": 33.37,
+          "end": 33.53,
+          "confidence": 0.981998
+        },
+        {
+          "word": " here",
+          "start": 33.53,
+          "end": 33.74,
+          "confidence": 0.989983
+        },
+        {
+          "word": ".",
+          "start": 33.74,
+          "end": 33.96,
+          "confidence": 0.984106
+        },
+        {
+          "word": "[_TT_300]",
+          "start": 33.96,
+          "end": 33.96,
+          "confidence": 0.0719682
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 33.96,
+      "end": 41.48,
+      "text": "[MUSIC]",
+      "words": [
+        {
+          "word": " [",
+          "start": 34.19,
+          "end": 35.04,
+          "confidence": 0.959655
+        },
+        {
+          "word": "M",
+          "start": 35.04,
+          "end": 36.11,
+          "confidence": 0.992616
+        },
+        {
+          "word": "US",
+          "start": 36.11,
+          "end": 38.25,
+          "confidence": 0.999987
+        },
+        {
+          "word": "IC",
+          "start": 38.25,
+          "end": 40.39,
+          "confidence": 0.99993
+        },
+        {
+          "word": "]",
+          "start": 40.39,
+          "end": 41.48,
+          "confidence": 0.999636
+        },
+        {
+          "word": "[_TT_676]",
+          "start": 41.48,
+          "end": 41.48,
+          "confidence": 0.101926
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 41.48,
+      "end": 43.8,
+      "text": ">> She looks pretty good with you yesterday, Chad.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 41.52,
+          "end": 41.57,
+          "confidence": 0.68689
+        },
+        {
+          "word": " She",
+          "start": 41.7,
+          "end": 41.73,
+          "confidence": 0.990314
+        },
+        {
+          "word": " looks",
+          "start": 41.73,
+          "end": 41.98,
+          "confidence": 0.468412
+        },
+        {
+          "word": " pretty",
+          "start": 41.98,
+          "end": 42.28,
+          "confidence": 0.99778
+        },
+        {
+          "word": " good",
+          "start": 42.28,
+          "end": 42.48,
+          "confidence": 0.998761
+        },
+        {
+          "word": " with",
+          "start": 42.48,
+          "end": 42.68,
+          "confidence": 0.996246
+        },
+        {
+          "word": " you",
+          "start": 42.68,
+          "end": 42.83,
+          "confidence": 0.995177
+        },
+        {
+          "word": " yesterday",
+          "start": 42.83,
+          "end": 43.29,
+          "confidence": 0.975703
+        },
+        {
+          "word": ",",
+          "start": 43.29,
+          "end": 43.39,
+          "confidence": 0.725474
+        },
+        {
+          "word": " Chad",
+          "start": 43.39,
+          "end": 43.59,
+          "confidence": 0.959978
+        },
+        {
+          "word": ".",
+          "start": 43.59,
+          "end": 43.8,
+          "confidence": 0.877857
+        },
+        {
+          "word": "[_TT_792]",
+          "start": 43.8,
+          "end": 43.8,
+          "confidence": 0.109626
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 43.8,
+      "end": 45.4,
+      "text": "Let's see how she looks on her own.",
+      "words": [
+        {
+          "word": " Let",
+          "start": 43.96,
+          "end": 43.96,
+          "confidence": 0.958565
+        },
+        {
+          "word": "'s",
+          "start": 44.02,
+          "end": 44.06,
+          "confidence": 0.995209
+        },
+        {
+          "word": " see",
+          "start": 44.06,
+          "end": 44.22,
+          "confidence": 0.996812
+        },
+        {
+          "word": " how",
+          "start": 44.22,
+          "end": 44.37,
+          "confidence": 0.998978
+        },
+        {
+          "word": " she",
+          "start": 44.38,
+          "end": 44.54,
+          "confidence": 0.998586
+        },
+        {
+          "word": " looks",
+          "start": 44.54,
+          "end": 44.8,
+          "confidence": 0.997811
+        },
+        {
+          "word": " on",
+          "start": 44.8,
+          "end": 44.9,
+          "confidence": 0.998258
+        },
+        {
+          "word": " her",
+          "start": 44.9,
+          "end": 45.06,
+          "confidence": 0.989579
+        },
+        {
+          "word": " own",
+          "start": 45.06,
+          "end": 45.22,
+          "confidence": 0.999283
+        },
+        {
+          "word": ".",
+          "start": 45.22,
+          "end": 45.4,
+          "confidence": 0.962599
+        },
+        {
+          "word": "[_TT_872]",
+          "start": 45.4,
+          "end": 45.4,
+          "confidence": 0.179244
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 45.4,
+      "end": 46.88,
+      "text": ">> Angela, that bikini.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 45.59,
+          "end": 45.59,
+          "confidence": 0.995733
+        },
+        {
+          "word": " Angela",
+          "start": 45.63,
+          "end": 46.16,
+          "confidence": 0.992063
+        },
+        {
+          "word": ",",
+          "start": 46.16,
+          "end": 46.36,
+          "confidence": 0.768242
+        },
+        {
+          "word": " that",
+          "start": 46.36,
+          "end": 46.52,
+          "confidence": 0.953466
+        },
+        {
+          "word": " bikini",
+          "start": 46.52,
+          "end": 46.76,
+          "confidence": 0.995585
+        },
+        {
+          "word": ".",
+          "start": 46.76,
+          "end": 46.88,
+          "confidence": 0.808112
+        },
+        {
+          "word": "[_TT_946]",
+          "start": 46.88,
+          "end": 46.88,
+          "confidence": 0.0819675
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 46.88,
+      "end": 47.4,
+      "text": ">> That bikini.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 46.89,
+          "end": 46.94,
+          "confidence": 0.993547
+        },
+        {
+          "word": " That",
+          "start": 47.07,
+          "end": 47.07,
+          "confidence": 0.480206
+        },
+        {
+          "word": " bikini",
+          "start": 47.1,
+          "end": 47.27,
+          "confidence": 0.506861
+        },
+        {
+          "word": ".",
+          "start": 47.27,
+          "end": 47.4,
+          "confidence": 0.772865
+        },
+        {
+          "word": "[_TT_972]",
+          "start": 47.4,
+          "end": 47.4,
+          "confidence": 0.0275719
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 47.4,
+      "end": 49.08,
+      "text": ">> Still being worn by your boss.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 47.51,
+          "end": 47.51,
+          "confidence": 0.9947
+        },
+        {
+          "word": " Still",
+          "start": 47.62,
+          "end": 47.79,
+          "confidence": 0.539051
+        },
+        {
+          "word": " being",
+          "start": 47.79,
+          "end": 48.07,
+          "confidence": 0.998083
+        },
+        {
+          "word": " worn",
+          "start": 48.07,
+          "end": 48.3,
+          "confidence": 0.952165
+        },
+        {
+          "word": " by",
+          "start": 48.3,
+          "end": 48.41,
+          "confidence": 0.963885
+        },
+        {
+          "word": " your",
+          "start": 48.41,
+          "end": 48.64,
+          "confidence": 0.995323
+        },
+        {
+          "word": " boss",
+          "start": 48.64,
+          "end": 48.86,
+          "confidence": 0.996748
+        },
+        {
+          "word": ".",
+          "start": 48.87,
+          "end": 49.08,
+          "confidence": 0.983307
+        },
+        {
+          "word": "[_TT_1056]",
+          "start": 49.08,
+          "end": 49.08,
+          "confidence": 0.0435292
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 49.08,
+      "end": 53.04,
+      "text": "[MUSIC]",
+      "words": [
+        {
+          "word": " [",
+          "start": 49.3,
+          "end": 49.65,
+          "confidence": 0.849627
+        },
+        {
+          "word": "M",
+          "start": 49.65,
+          "end": 50.21,
+          "confidence": 0.726977
+        },
+        {
+          "word": "US",
+          "start": 50.21,
+          "end": 51.32,
+          "confidence": 0.999896
+        },
+        {
+          "word": "IC",
+          "start": 51.33,
+          "end": 52.45,
+          "confidence": 0.999923
+        },
+        {
+          "word": "]",
+          "start": 52.45,
+          "end": 53.04,
+          "confidence": 0.999346
+        },
+        {
+          "word": "[_TT_1254]",
+          "start": 53.04,
+          "end": 53.04,
+          "confidence": 0.185056
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 53.04,
+      "end": 53.84,
+      "text": ">> There she goes.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 53.08,
+          "end": 53.12,
+          "confidence": 0.698272
+        },
+        {
+          "word": " There",
+          "start": 53.26,
+          "end": 53.36,
+          "confidence": 0.960684
+        },
+        {
+          "word": " she",
+          "start": 53.36,
+          "end": 53.5,
+          "confidence": 0.996512
+        },
+        {
+          "word": " goes",
+          "start": 53.5,
+          "end": 53.68,
+          "confidence": 0.999125
+        },
+        {
+          "word": ".",
+          "start": 53.68,
+          "end": 53.84,
+          "confidence": 0.992593
+        },
+        {
+          "word": "[_TT_1294]",
+          "start": 53.84,
+          "end": 53.84,
+          "confidence": 0.0261677
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 53.84,
+      "end": 61.16,
+      "text": "[MUSIC]",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 53.84,
+          "end": 53.84,
+          "confidence": 0.999989
+        },
+        {
+          "word": " [",
+          "start": 54.07,
+          "end": 54.89,
+          "confidence": 0.917284
+        },
+        {
+          "word": "M",
+          "start": 54.89,
+          "end": 55.93,
+          "confidence": 0.932336
+        },
+        {
+          "word": "US",
+          "start": 55.93,
+          "end": 58.01,
+          "confidence": 0.999976
+        },
+        {
+          "word": "IC",
+          "start": 58.01,
+          "end": 60.09,
+          "confidence": 0.999925
+        },
+        {
+          "word": "]",
+          "start": 60.09,
+          "end": 61.16,
+          "confidence": 0.999645
+        },
+        {
+          "word": "[_TT_366]",
+          "start": 61.16,
+          "end": 61.16,
+          "confidence": 0.0648638
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 61.16,
+      "end": 64.28,
+      "text": ">> I told her that fish can't make the drop on a barrel.",
+      "words": [
+        {
+          "word": " >>",
+          "start": 61.29,
+          "end": 61.29,
+          "confidence": 0.731233
+        },
+        {
+          "word": " I",
+          "start": 61.35,
+          "end": 61.35,
+          "confidence": 0.997208
+        },
+        {
+          "word": " told",
+          "start": 61.38,
+          "end": 61.62,
+          "confidence": 0.997419
+        },
+        {
+          "word": " her",
+          "start": 61.62,
+          "end": 61.82,
+          "confidence": 0.998715
+        },
+        {
+          "word": " that",
+          "start": 61.82,
+          "end": 62.09,
+          "confidence": 0.993134
+        },
+        {
+          "word": " fish",
+          "start": 62.09,
+          "end": 62.36,
+          "confidence": 0.995837
+        },
+        {
+          "word": " can",
+          "start": 62.36,
+          "end": 62.56,
+          "confidence": 0.987718
+        },
+        {
+          "word": "'t",
+          "start": 62.56,
+          "end": 62.68,
+          "confidence": 0.997556
+        },
+        {
+          "word": " make",
+          "start": 62.69,
+          "end": 62.96,
+          "confidence": 0.99285
+        },
+        {
+          "word": " the",
+          "start": 62.96,
+          "end": 63.16,
+          "confidence": 0.967089
+        },
+        {
+          "word": " drop",
+          "start": 63.16,
+          "end": 63.43,
+          "confidence": 0.995636
+        },
+        {
+          "word": " on",
+          "start": 63.43,
+          "end": 63.56,
+          "confidence": 0.992583
+        },
+        {
+          "word": " a",
+          "start": 63.56,
+          "end": 63.62,
+          "confidence": 0.974014
+        },
+        {
+          "word": " barrel",
+          "start": 63.62,
+          "end": 64.02,
+          "confidence": 0.988542
+        },
+        {
+          "word": ".",
+          "start": 64.02,
+          "end": 64.27,
+          "confidence": 0.771909
+        },
+        {
+          "word": "[_TT_522]",
+          "start": 64.28,
+          "end": 64.28,
+          "confidence": 0.0299006
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 64.28,
+      "end": 65.16,
+      "text": "It's a purling.",
+      "words": [
+        {
+          "word": " It",
+          "start": 64.39,
+          "end": 64.39,
+          "confidence": 0.916639
+        },
+        {
+          "word": "'s",
+          "start": 64.5,
+          "end": 64.5,
+          "confidence": 0.998748
+        },
+        {
+          "word": " a",
+          "start": 64.5,
+          "end": 64.55,
+          "confidence": 0.570176
+        },
+        {
+          "word": " pur",
+          "start": 64.55,
+          "end": 64.72,
+          "confidence": 0.277291
+        },
+        {
+          "word": "ling",
+          "start": 64.72,
+          "end": 64.95,
+          "confidence": 0.691975
+        },
+        {
+          "word": ".",
+          "start": 64.95,
+          "end": 65.16,
+          "confidence": 0.978023
+        },
+        {
+          "word": "[_TT_566]",
+          "start": 65.16,
+          "end": 65.16,
+          "confidence": 0.0229417
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 65.16,
+      "end": 73.64,
+      "text": "[MUSIC]",
+      "words": [
+        {
+          "word": " [",
+          "start": 65.39,
+          "end": 66.38,
+          "confidence": 0.971982
+        },
+        {
+          "word": "M",
+          "start": 66.38,
+          "end": 67.58,
+          "confidence": 0.979065
+        },
+        {
+          "word": "US",
+          "start": 67.58,
+          "end": 69.99,
+          "confidence": 0.999969
+        },
+        {
+          "word": "IC",
+          "start": 69.99,
+          "end": 72.4,
+          "confidence": 0.999926
+        },
+        {
+          "word": "]",
+          "start": 72.4,
+          "end": 73.64,
+          "confidence": 0.999495
+        },
+        {
+          "word": "[_TT_990]",
+          "start": 73.64,
+          "end": 73.64,
+          "confidence": 0.0068721
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 72.375,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/surf/ep10/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 10.792
+      }
+    ],
+    "elapsed_s": 10.792
+  },
+  "source": {
+    "episode": 10,
+    "path": "/Users/pengman/Movies/Surf God's Revenge/Surf God's Revenge-0010.mp4",
+    "duration": 72.375,
+    "size": 29366478,
+    "mtime_ns": 1793862630723712833
+  }
+}

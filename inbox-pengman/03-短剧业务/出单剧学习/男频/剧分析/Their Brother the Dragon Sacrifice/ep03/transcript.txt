@@ -1,0 +1,22 @@
+0000.00-0016.04 Thank you.
+0016.04-0019.66 Just as I had hoped, the manor was quiet this early.
+0019.66-0025.44 There would be no family around to see me arriving from my secret trip to the capital.
+0025.44-0028.68 Though perhaps I've spoken too soon.
+0028.68-0029.68 They seem angry.
+0029.68-0033.32 And where have you been?
+0033.32-0035.06 There are dragons on the loose boy.
+0035.06-0040.20 You should be guarding this manor with your life, not disappearing like a common coward.
+0040.20-0042.92 Forgive me, my lord.
+0042.92-0044.96 A stable rat dressed as a prince.
+0044.96-0047.08 You probably stole these clothes.
+0047.08-0048.16 You're lying.
+0048.16-0050.44 A thief in fancy clothes.
+0050.44-0052.80 Are the clothes we give you not enough?
+0052.80-0061.96 Could you have to go steal these?
+0061.96-0064.08 Yet again you embarrass our family.
+0064.08-0066.64 Your stolen clothes don't look so nice now.
+0066.64-0067.64 Come on, Kaya.
+0067.64-0068.64 Ignore him.
+0068.64-0070.64 You are just a stable boy.
+0070.64-0079.68 The mud is where you belongs and where you should stay.
+0079.68-0080.76 In three days I will be gone.

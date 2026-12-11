@@ -1,0 +1,1369 @@
+{
+  "text": "[gasps] Dan, is this the waiting room for Hell? Oh, my little man. Did you have a nightmare? Look at you, your pajamas are soaked. Mom? That's impossible. You died ten years ago. What the hell? Move, Arthur. [screams] Arthur, what's gotten into you today? It's Dan Pout at sea. Put your coat on. I'm not dead. I'm back on the Victoria ten years ago. Sweetheart, you look terrible. We need to get a doctor. 8.15pm. Damn it. I remember the disaster happened at exactly ten. We have less than two hours left. If God sent me back to my mother than this time, no one is taking her away from me. Not even Satan.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 1.0,
+      "text": "[gasps]",
+      "words": [
+        {
+          "word": "[_BEG_]",
+          "start": 0.0,
+          "end": 0.0,
+          "confidence": 0.639104
+        },
+        {
+          "word": " [",
+          "start": 0.05,
+          "end": 0.14,
+          "confidence": 0.273582
+        },
+        {
+          "word": "gas",
+          "start": 0.14,
+          "end": 0.56,
+          "confidence": 0.220507
+        },
+        {
+          "word": "ps",
+          "start": 0.56,
+          "end": 0.84,
+          "confidence": 0.997764
+        },
+        {
+          "word": "]",
+          "start": 0.84,
+          "end": 1.0,
+          "confidence": 0.975876
+        },
+        {
+          "word": "[_TT_50]",
+          "start": 1.0,
+          "end": 1.0,
+          "confidence": 0.203384
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 1.0,
+      "end": 4.0,
+      "text": "Dan, is this the waiting room for Hell?",
+      "words": [
+        {
+          "word": " Dan",
+          "start": 1.06,
+          "end": 1.25,
+          "confidence": 0.431223
+        },
+        {
+          "word": ",",
+          "start": 1.25,
+          "end": 1.42,
+          "confidence": 0.743774
+        },
+        {
+          "word": " is",
+          "start": 1.42,
+          "end": 1.59,
+          "confidence": 0.981916
+        },
+        {
+          "word": " this",
+          "start": 1.59,
+          "end": 1.93,
+          "confidence": 0.998723
+        },
+        {
+          "word": " the",
+          "start": 1.93,
+          "end": 2.18,
+          "confidence": 0.987828
+        },
+        {
+          "word": " waiting",
+          "start": 2.18,
+          "end": 2.77,
+          "confidence": 0.988561
+        },
+        {
+          "word": " room",
+          "start": 2.77,
+          "end": 3.11,
+          "confidence": 0.999539
+        },
+        {
+          "word": " for",
+          "start": 3.11,
+          "end": 3.36,
+          "confidence": 0.998521
+        },
+        {
+          "word": " Hell",
+          "start": 3.36,
+          "end": 3.7,
+          "confidence": 0.306527
+        },
+        {
+          "word": "?",
+          "start": 3.7,
+          "end": 4.0,
+          "confidence": 0.988823
+        },
+        {
+          "word": "[_TT_200]",
+          "start": 4.0,
+          "end": 4.0,
+          "confidence": 0.0703575
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Oh, my little man.",
+      "words": [
+        {
+          "word": " Oh",
+          "start": 6.0,
+          "end": 6.0,
+          "confidence": 0.902083
+        },
+        {
+          "word": ",",
+          "start": 6.0,
+          "end": 6.0,
+          "confidence": 0.794458
+        },
+        {
+          "word": " my",
+          "start": 6.0,
+          "end": 6.0,
+          "confidence": 0.986171
+        },
+        {
+          "word": " little",
+          "start": 6.06,
+          "end": 6.65,
+          "confidence": 0.993161
+        },
+        {
+          "word": " man",
+          "start": 6.65,
+          "end": 7.31,
+          "confidence": 0.986158
+        },
+        {
+          "word": ".",
+          "start": 7.31,
+          "end": 8.0,
+          "confidence": 0.55348
+        },
+        {
+          "word": "[_TT_400]",
+          "start": 8.0,
+          "end": 8.0,
+          "confidence": 0.380366
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Did you have a nightmare?",
+      "words": [
+        {
+          "word": " Did",
+          "start": 8.06,
+          "end": 8.26,
+          "confidence": 0.989323
+        },
+        {
+          "word": " you",
+          "start": 8.26,
+          "end": 8.52,
+          "confidence": 0.999131
+        },
+        {
+          "word": " have",
+          "start": 8.52,
+          "end": 8.86,
+          "confidence": 0.999378
+        },
+        {
+          "word": " a",
+          "start": 8.86,
+          "end": 8.93,
+          "confidence": 0.99686
+        },
+        {
+          "word": " nightmare",
+          "start": 8.94,
+          "end": 9.72,
+          "confidence": 0.993983
+        },
+        {
+          "word": "?",
+          "start": 9.72,
+          "end": 10.0,
+          "confidence": 0.994067
+        },
+        {
+          "word": "[_TT_500]",
+          "start": 10.0,
+          "end": 10.0,
+          "confidence": 0.834695
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Look at you, your pajamas are soaked.",
+      "words": [
+        {
+          "word": " Look",
+          "start": 10.05,
+          "end": 10.23,
+          "confidence": 0.997541
+        },
+        {
+          "word": " at",
+          "start": 10.23,
+          "end": 10.34,
+          "confidence": 0.997238
+        },
+        {
+          "word": " you",
+          "start": 10.34,
+          "end": 10.5,
+          "confidence": 0.993066
+        },
+        {
+          "word": ",",
+          "start": 10.51,
+          "end": 10.61,
+          "confidence": 0.757109
+        },
+        {
+          "word": " your",
+          "start": 10.62,
+          "end": 10.85,
+          "confidence": 0.96917
+        },
+        {
+          "word": " p",
+          "start": 10.85,
+          "end": 10.9,
+          "confidence": 0.935366
+        },
+        {
+          "word": "aj",
+          "start": 10.9,
+          "end": 11.01,
+          "confidence": 0.998
+        },
+        {
+          "word": "amas",
+          "start": 11.01,
+          "end": 11.24,
+          "confidence": 0.99976
+        },
+        {
+          "word": " are",
+          "start": 11.24,
+          "end": 11.41,
+          "confidence": 0.990921
+        },
+        {
+          "word": " soaked",
+          "start": 11.41,
+          "end": 11.76,
+          "confidence": 0.988348
+        },
+        {
+          "word": ".",
+          "start": 11.76,
+          "end": 12.0,
+          "confidence": 0.931763
+        },
+        {
+          "word": "[_TT_600]",
+          "start": 12.0,
+          "end": 12.0,
+          "confidence": 0.722841
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 13.0,
+      "end": 16.0,
+      "text": "Mom? That's impossible.",
+      "words": [
+        {
+          "word": " Mom",
+          "start": 13.0,
+          "end": 13.0,
+          "confidence": 0.926849
+        },
+        {
+          "word": "?",
+          "start": 13.05,
+          "end": 13.97,
+          "confidence": 0.672772
+        },
+        {
+          "word": " That",
+          "start": 13.99,
+          "end": 14.42,
+          "confidence": 0.657972
+        },
+        {
+          "word": "'s",
+          "start": 14.42,
+          "end": 14.63,
+          "confidence": 0.991811
+        },
+        {
+          "word": " impossible",
+          "start": 14.63,
+          "end": 15.68,
+          "confidence": 0.998201
+        },
+        {
+          "word": ".",
+          "start": 15.68,
+          "end": 16.0,
+          "confidence": 0.657955
+        },
+        {
+          "word": "[_TT_800]",
+          "start": 16.0,
+          "end": 16.0,
+          "confidence": 0.873731
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 16.0,
+      "end": 18.0,
+      "text": "You died ten years ago.",
+      "words": [
+        {
+          "word": " You",
+          "start": 16.06,
+          "end": 16.28,
+          "confidence": 0.995581
+        },
+        {
+          "word": " died",
+          "start": 16.28,
+          "end": 16.66,
+          "confidence": 0.997959
+        },
+        {
+          "word": " ten",
+          "start": 16.66,
+          "end": 16.93,
+          "confidence": 0.711155
+        },
+        {
+          "word": " years",
+          "start": 16.94,
+          "end": 17.41,
+          "confidence": 0.9989
+        },
+        {
+          "word": " ago",
+          "start": 17.41,
+          "end": 17.69,
+          "confidence": 0.999607
+        },
+        {
+          "word": ".",
+          "start": 17.69,
+          "end": 18.0,
+          "confidence": 0.663604
+        },
+        {
+          "word": "[_TT_900]",
+          "start": 18.0,
+          "end": 18.0,
+          "confidence": 0.917142
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 20.0,
+      "end": 22.0,
+      "text": "What the hell?",
+      "words": [
+        {
+          "word": " What",
+          "start": 20.0,
+          "end": 20.0,
+          "confidence": 0.883345
+        },
+        {
+          "word": " the",
+          "start": 20.0,
+          "end": 20.0,
+          "confidence": 0.9969
+        },
+        {
+          "word": " hell",
+          "start": 20.05,
+          "end": 21.13,
+          "confidence": 0.978829
+        },
+        {
+          "word": "?",
+          "start": 21.13,
+          "end": 21.99,
+          "confidence": 0.621858
+        },
+        {
+          "word": "[_TT_1100]",
+          "start": 22.0,
+          "end": 22.0,
+          "confidence": 0.879595
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 31.0,
+      "end": 32.0,
+      "text": "Move, Arthur.",
+      "words": [
+        {
+          "word": " Move",
+          "start": 31.0,
+          "end": 31.0,
+          "confidence": 0.187195
+        },
+        {
+          "word": ",",
+          "start": 31.0,
+          "end": 31.0,
+          "confidence": 0.17366
+        },
+        {
+          "word": " Arthur",
+          "start": 31.0,
+          "end": 31.0,
+          "confidence": 0.980659
+        },
+        {
+          "word": ".",
+          "start": 31.05,
+          "end": 31.97,
+          "confidence": 0.57175
+        },
+        {
+          "word": "[_TT_100]",
+          "start": 32.0,
+          "end": 32.0,
+          "confidence": 0.570116
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 32.0,
+      "end": 34.0,
+      "text": "[screams]",
+      "words": [
+        {
+          "word": " [",
+          "start": 32.05,
+          "end": 32.22,
+          "confidence": 0.715885
+        },
+        {
+          "word": "sc",
+          "start": 32.22,
+          "end": 32.66,
+          "confidence": 0.803491
+        },
+        {
+          "word": "ream",
+          "start": 32.66,
+          "end": 33.54,
+          "confidence": 0.993318
+        },
+        {
+          "word": "s",
+          "start": 33.54,
+          "end": 33.76,
+          "confidence": 0.445053
+        },
+        {
+          "word": "]",
+          "start": 33.76,
+          "end": 34.0,
+          "confidence": 0.976247
+        },
+        {
+          "word": "[_TT_200]",
+          "start": 34.0,
+          "end": 34.0,
+          "confidence": 0.720028
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 35.0,
+      "end": 37.0,
+      "text": "Arthur, what's gotten into you today?",
+      "words": [
+        {
+          "word": " Arthur",
+          "start": 35.0,
+          "end": 35.0,
+          "confidence": 0.993414
+        },
+        {
+          "word": ",",
+          "start": 35.0,
+          "end": 35.0,
+          "confidence": 0.965685
+        },
+        {
+          "word": " what",
+          "start": 35.02,
+          "end": 35.02,
+          "confidence": 0.992865
+        },
+        {
+          "word": "'s",
+          "start": 35.05,
+          "end": 35.19,
+          "confidence": 0.994141
+        },
+        {
+          "word": " gotten",
+          "start": 35.19,
+          "end": 35.7,
+          "confidence": 0.93396
+        },
+        {
+          "word": " into",
+          "start": 35.7,
+          "end": 36.03,
+          "confidence": 0.970819
+        },
+        {
+          "word": " you",
+          "start": 36.03,
+          "end": 36.29,
+          "confidence": 0.998791
+        },
+        {
+          "word": " today",
+          "start": 36.29,
+          "end": 36.71,
+          "confidence": 0.995936
+        },
+        {
+          "word": "?",
+          "start": 36.71,
+          "end": 37.0,
+          "confidence": 0.981352
+        },
+        {
+          "word": "[_TT_350]",
+          "start": 37.0,
+          "end": 37.0,
+          "confidence": 0.626748
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 37.0,
+      "end": 39.0,
+      "text": "It's Dan Pout at sea.",
+      "words": [
+        {
+          "word": " It",
+          "start": 37.05,
+          "end": 37.21,
+          "confidence": 0.988148
+        },
+        {
+          "word": "'s",
+          "start": 37.21,
+          "end": 37.41,
+          "confidence": 0.99935
+        },
+        {
+          "word": " Dan",
+          "start": 37.41,
+          "end": 37.72,
+          "confidence": 0.812845
+        },
+        {
+          "word": " P",
+          "start": 37.72,
+          "end": 37.82,
+          "confidence": 0.325713
+        },
+        {
+          "word": "out",
+          "start": 37.82,
+          "end": 38.13,
+          "confidence": 0.743543
+        },
+        {
+          "word": " at",
+          "start": 38.13,
+          "end": 38.34,
+          "confidence": 0.562848
+        },
+        {
+          "word": " sea",
+          "start": 38.34,
+          "end": 38.65,
+          "confidence": 0.872421
+        },
+        {
+          "word": ".",
+          "start": 38.65,
+          "end": 39.0,
+          "confidence": 0.866963
+        },
+        {
+          "word": "[_TT_450]",
+          "start": 39.0,
+          "end": 39.0,
+          "confidence": 0.575221
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 39.0,
+      "end": 40.0,
+      "text": "Put your coat on.",
+      "words": [
+        {
+          "word": " Put",
+          "start": 39.05,
+          "end": 39.18,
+          "confidence": 0.99548
+        },
+        {
+          "word": " your",
+          "start": 39.18,
+          "end": 39.43,
+          "confidence": 0.997485
+        },
+        {
+          "word": " coat",
+          "start": 39.43,
+          "end": 39.68,
+          "confidence": 0.998963
+        },
+        {
+          "word": " on",
+          "start": 39.68,
+          "end": 39.8,
+          "confidence": 0.998858
+        },
+        {
+          "word": ".",
+          "start": 39.8,
+          "end": 40.0,
+          "confidence": 0.862079
+        },
+        {
+          "word": "[_TT_500]",
+          "start": 40.0,
+          "end": 40.0,
+          "confidence": 0.899679
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 40.0,
+      "end": 41.0,
+      "text": "I'm not dead.",
+      "words": [
+        {
+          "word": " I",
+          "start": 40.05,
+          "end": 40.07,
+          "confidence": 0.989936
+        },
+        {
+          "word": "'m",
+          "start": 40.07,
+          "end": 40.22,
+          "confidence": 0.996474
+        },
+        {
+          "word": " not",
+          "start": 40.22,
+          "end": 40.44,
+          "confidence": 0.998226
+        },
+        {
+          "word": " dead",
+          "start": 40.44,
+          "end": 40.75,
+          "confidence": 0.999651
+        },
+        {
+          "word": ".",
+          "start": 40.75,
+          "end": 41.0,
+          "confidence": 0.956136
+        },
+        {
+          "word": "[_TT_550]",
+          "start": 41.0,
+          "end": 41.0,
+          "confidence": 0.784794
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 41.0,
+      "end": 44.0,
+      "text": "I'm back on the Victoria ten years ago.",
+      "words": [
+        {
+          "word": " I",
+          "start": 41.05,
+          "end": 41.08,
+          "confidence": 0.995412
+        },
+        {
+          "word": "'m",
+          "start": 41.08,
+          "end": 41.25,
+          "confidence": 0.995042
+        },
+        {
+          "word": " back",
+          "start": 41.25,
+          "end": 41.6,
+          "confidence": 0.993536
+        },
+        {
+          "word": " on",
+          "start": 41.6,
+          "end": 41.77,
+          "confidence": 0.995072
+        },
+        {
+          "word": " the",
+          "start": 41.77,
+          "end": 42.03,
+          "confidence": 0.971538
+        },
+        {
+          "word": " Victoria",
+          "start": 42.03,
+          "end": 42.72,
+          "confidence": 0.936881
+        },
+        {
+          "word": " ten",
+          "start": 42.72,
+          "end": 42.99,
+          "confidence": 0.869571
+        },
+        {
+          "word": " years",
+          "start": 42.99,
+          "end": 43.41,
+          "confidence": 0.995695
+        },
+        {
+          "word": " ago",
+          "start": 43.48,
+          "end": 43.69,
+          "confidence": 0.999636
+        },
+        {
+          "word": ".",
+          "start": 43.69,
+          "end": 44.0,
+          "confidence": 0.590331
+        },
+        {
+          "word": "[_TT_700]",
+          "start": 44.0,
+          "end": 44.0,
+          "confidence": 0.905282
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 44.0,
+      "end": 46.0,
+      "text": "Sweetheart, you look terrible.",
+      "words": [
+        {
+          "word": " Sweet",
+          "start": 44.06,
+          "end": 44.33,
+          "confidence": 0.982382
+        },
+        {
+          "word": "heart",
+          "start": 44.33,
+          "end": 44.66,
+          "confidence": 0.989539
+        },
+        {
+          "word": ",",
+          "start": 44.66,
+          "end": 44.79,
+          "confidence": 0.851632
+        },
+        {
+          "word": " you",
+          "start": 44.79,
+          "end": 44.98,
+          "confidence": 0.967229
+        },
+        {
+          "word": " look",
+          "start": 44.99,
+          "end": 45.25,
+          "confidence": 0.854132
+        },
+        {
+          "word": " terrible",
+          "start": 45.25,
+          "end": 45.78,
+          "confidence": 0.999068
+        },
+        {
+          "word": ".",
+          "start": 45.78,
+          "end": 46.0,
+          "confidence": 0.561196
+        },
+        {
+          "word": "[_TT_800]",
+          "start": 46.0,
+          "end": 46.0,
+          "confidence": 0.739739
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 46.0,
+      "end": 47.0,
+      "text": "We need to get a doctor.",
+      "words": [
+        {
+          "word": " We",
+          "start": 46.05,
+          "end": 46.09,
+          "confidence": 0.997799
+        },
+        {
+          "word": " need",
+          "start": 46.09,
+          "end": 46.28,
+          "confidence": 0.999193
+        },
+        {
+          "word": " to",
+          "start": 46.28,
+          "end": 46.37,
+          "confidence": 0.99838
+        },
+        {
+          "word": " get",
+          "start": 46.37,
+          "end": 46.5,
+          "confidence": 0.999188
+        },
+        {
+          "word": " a",
+          "start": 46.51,
+          "end": 46.54,
+          "confidence": 0.997527
+        },
+        {
+          "word": " doctor",
+          "start": 46.55,
+          "end": 46.83,
+          "confidence": 0.984746
+        },
+        {
+          "word": ".",
+          "start": 46.83,
+          "end": 47.0,
+          "confidence": 0.829967
+        },
+        {
+          "word": "[_TT_850]",
+          "start": 47.0,
+          "end": 47.0,
+          "confidence": 0.631659
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 48.0,
+      "end": 49.0,
+      "text": "8.15pm.",
+      "words": [
+        {
+          "word": " 8",
+          "start": 48.0,
+          "end": 48.0,
+          "confidence": 0.809485
+        },
+        {
+          "word": ".",
+          "start": 48.0,
+          "end": 48.0,
+          "confidence": 0.673529
+        },
+        {
+          "word": "15",
+          "start": 48.06,
+          "end": 48.4,
+          "confidence": 0.960905
+        },
+        {
+          "word": "pm",
+          "start": 48.4,
+          "end": 48.61,
+          "confidence": 0.484724
+        },
+        {
+          "word": ".",
+          "start": 48.62,
+          "end": 49.0,
+          "confidence": 0.775967
+        },
+        {
+          "word": "[_TT_950]",
+          "start": 49.0,
+          "end": 49.0,
+          "confidence": 0.734477
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 50.0,
+      "end": 51.0,
+      "text": "Damn it.",
+      "words": [
+        {
+          "word": " Damn",
+          "start": 50.0,
+          "end": 50.0,
+          "confidence": 0.665956
+        },
+        {
+          "word": " it",
+          "start": 50.06,
+          "end": 50.32,
+          "confidence": 0.958574
+        },
+        {
+          "word": ".",
+          "start": 50.32,
+          "end": 50.97,
+          "confidence": 0.921482
+        },
+        {
+          "word": "[_TT_1050]",
+          "start": 51.0,
+          "end": 51.0,
+          "confidence": 0.891069
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 51.0,
+      "end": 53.0,
+      "text": "I remember the disaster happened at exactly ten.",
+      "words": [
+        {
+          "word": " I",
+          "start": 51.04,
+          "end": 51.04,
+          "confidence": 0.996858
+        },
+        {
+          "word": " remember",
+          "start": 51.06,
+          "end": 51.41,
+          "confidence": 0.925565
+        },
+        {
+          "word": " the",
+          "start": 51.41,
+          "end": 51.54,
+          "confidence": 0.97879
+        },
+        {
+          "word": " disaster",
+          "start": 51.54,
+          "end": 51.9,
+          "confidence": 0.998481
+        },
+        {
+          "word": " happened",
+          "start": 51.91,
+          "end": 52.28,
+          "confidence": 0.961582
+        },
+        {
+          "word": " at",
+          "start": 52.28,
+          "end": 52.37,
+          "confidence": 0.987374
+        },
+        {
+          "word": " exactly",
+          "start": 52.37,
+          "end": 52.69,
+          "confidence": 0.988342
+        },
+        {
+          "word": " ten",
+          "start": 52.69,
+          "end": 52.82,
+          "confidence": 0.928649
+        },
+        {
+          "word": ".",
+          "start": 52.82,
+          "end": 53.0,
+          "confidence": 0.917582
+        },
+        {
+          "word": "[_TT_1150]",
+          "start": 53.0,
+          "end": 53.0,
+          "confidence": 0.899806
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 55.0,
+      "end": 57.0,
+      "text": "We have less than two hours left.",
+      "words": [
+        {
+          "word": " We",
+          "start": 55.0,
+          "end": 55.0,
+          "confidence": 0.991499
+        },
+        {
+          "word": " have",
+          "start": 55.0,
+          "end": 55.0,
+          "confidence": 0.977771
+        },
+        {
+          "word": " less",
+          "start": 55.0,
+          "end": 55.0,
+          "confidence": 0.991923
+        },
+        {
+          "word": " than",
+          "start": 55.0,
+          "end": 55.0,
+          "confidence": 0.991219
+        },
+        {
+          "word": " two",
+          "start": 55.06,
+          "end": 55.33,
+          "confidence": 0.9498
+        },
+        {
+          "word": " hours",
+          "start": 55.33,
+          "end": 56.01,
+          "confidence": 0.999352
+        },
+        {
+          "word": " left",
+          "start": 56.01,
+          "end": 56.56,
+          "confidence": 0.999666
+        },
+        {
+          "word": ".",
+          "start": 56.56,
+          "end": 57.0,
+          "confidence": 0.738804
+        },
+        {
+          "word": "[_TT_1350]",
+          "start": 57.0,
+          "end": 57.0,
+          "confidence": 0.900717
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 61.0,
+      "end": 64.0,
+      "text": "If God sent me back to my mother than this time,",
+      "words": [
+        {
+          "word": " If",
+          "start": 61.0,
+          "end": 61.0,
+          "confidence": 0.621649
+        },
+        {
+          "word": " God",
+          "start": 61.0,
+          "end": 61.0,
+          "confidence": 0.968038
+        },
+        {
+          "word": " sent",
+          "start": 61.0,
+          "end": 61.0,
+          "confidence": 0.996196
+        },
+        {
+          "word": " me",
+          "start": 61.0,
+          "end": 61.0,
+          "confidence": 0.993
+        },
+        {
+          "word": " back",
+          "start": 61.0,
+          "end": 61.0,
+          "confidence": 0.99751
+        },
+        {
+          "word": " to",
+          "start": 61.0,
+          "end": 61.0,
+          "confidence": 0.995402
+        },
+        {
+          "word": " my",
+          "start": 61.0,
+          "end": 61.0,
+          "confidence": 0.992288
+        },
+        {
+          "word": " mother",
+          "start": 61.06,
+          "end": 61.42,
+          "confidence": 0.988736
+        },
+        {
+          "word": " than",
+          "start": 61.42,
+          "end": 62.13,
+          "confidence": 0.746961
+        },
+        {
+          "word": " this",
+          "start": 62.13,
+          "end": 62.83,
+          "confidence": 0.995399
+        },
+        {
+          "word": " time",
+          "start": 62.83,
+          "end": 63.55,
+          "confidence": 0.995342
+        },
+        {
+          "word": ",",
+          "start": 63.55,
+          "end": 64.0,
+          "confidence": 0.824044
+        },
+        {
+          "word": "[_TT_200]",
+          "start": 64.0,
+          "end": 64.0,
+          "confidence": 0.430917
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 64.0,
+      "end": 67.0,
+      "text": "no one is taking her away from me.",
+      "words": [
+        {
+          "word": " no",
+          "start": 64.05,
+          "end": 64.2,
+          "confidence": 0.957379
+        },
+        {
+          "word": " one",
+          "start": 64.2,
+          "end": 64.5,
+          "confidence": 0.954412
+        },
+        {
+          "word": " is",
+          "start": 64.51,
+          "end": 64.71,
+          "confidence": 0.97524
+        },
+        {
+          "word": " taking",
+          "start": 64.71,
+          "end": 65.33,
+          "confidence": 0.991408
+        },
+        {
+          "word": " her",
+          "start": 65.33,
+          "end": 65.64,
+          "confidence": 0.996656
+        },
+        {
+          "word": " away",
+          "start": 65.64,
+          "end": 66.04,
+          "confidence": 0.998995
+        },
+        {
+          "word": " from",
+          "start": 66.05,
+          "end": 66.45,
+          "confidence": 0.998034
+        },
+        {
+          "word": " me",
+          "start": 66.48,
+          "end": 66.66,
+          "confidence": 0.998662
+        },
+        {
+          "word": ".",
+          "start": 66.66,
+          "end": 67.0,
+          "confidence": 0.674366
+        },
+        {
+          "word": "[_TT_350]",
+          "start": 67.0,
+          "end": 67.0,
+          "confidence": 0.357516
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 67.0,
+      "end": 69.0,
+      "text": "Not even Satan.",
+      "words": [
+        {
+          "word": " Not",
+          "start": 67.06,
+          "end": 67.4,
+          "confidence": 0.994964
+        },
+        {
+          "word": " even",
+          "start": 67.4,
+          "end": 67.93,
+          "confidence": 0.99806
+        },
+        {
+          "word": " Satan",
+          "start": 67.93,
+          "end": 68.59,
+          "confidence": 0.650587
+        },
+        {
+          "word": ".",
+          "start": 68.59,
+          "end": 69.0,
+          "confidence": 0.911725
+        },
+        {
+          "word": "[_TT_450]",
+          "start": 69.0,
+          "end": 69.0,
+          "confidence": 0.829663
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "duration": 70.75,
+  "provider": "whisper.cpp-local",
+  "model": "/Users/pengman/.codex/models/whisper/ggml-base.en.bin",
+  "execution": {
+    "requested_device": "cpu",
+    "backend": "cpu",
+    "cpu_fallback": false,
+    "attempts": [
+      {
+        "device": "cpu",
+        "log": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/four_seas/ep02/whisper_cpu.log",
+        "status": "ok",
+        "backend": "cpu",
+        "elapsed_s": 8.547
+      }
+    ],
+    "elapsed_s": 8.547
+  },
+  "source": {
+    "episode": 2,
+    "path": "/Users/pengman/Movies/King of the Four Seas_ Legend Reborn/King of the Four Seas_ Legend Reborn-0002.mp4",
+    "size": 26241206,
+    "mtime_ns": 1793875158007767583,
+    "duration": 70.75,
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+0000.00-0007.00 Sickly weakling, I suggest you walk off yourself, save yourself the trouble of crawling after I'm done with you.
+0007.00-0010.50 So much talking, I waste a lot of energy.
+0010.50-0013.00 Looking for death?
+0018.00-0021.00 All that fuss, and this is all you've got.
+0021.00-0024.00 Is that all you can do? Hide!
+0024.00-0028.00 I'm standing right here, and you still can't hit me.
+0030.00-0033.00 No!
+0033.00-0035.00 No!
+0051.00-0053.00 Interesting.
+0059.00-0062.00 That footwork.
+0062.00-0065.00 Was it him on the train?
+0070.00-0073.00 Victor! Luca's shovel.
+0073.00-0076.00 Did he just use basic hand to hand?
+0076.00-0081.00 A sickly weakling, using combat techniques, defeated demerian of the lightning plan.
+0081.00-0084.00 Thanks for going easy on this.
+0090.00-0095.00 Next match, Luca Sevely vs Adrian Walker.
+0095.00-0100.00 Pathetic. One lucky win off a cheap shot, and he's strutting like he owns the ring.
+0100.00-0103.00 Go. You know what to do.
+0110.00-0115.00 You think beating Damien makes you something? You're nothing.
+0115.00-0118.00 There you are. I've been waiting.
+0119.00-0121.58 (gentle music)

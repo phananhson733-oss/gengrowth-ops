@@ -1,0 +1,15 @@
+{
+  "requested_device": "cpu",
+  "backend": "cpu",
+  "cpu_fallback": false,
+  "attempts": [
+    {
+      "device": "cpu",
+      "log": "/Users/pengman/Documents/Codex/2026-11-05/task/low-discussion-study/priest/ep02/whisper_cpu.log",
+      "status": "ok",
+      "backend": "cpu",
+      "elapsed_s": 20.972
+    }
+  ],
+  "elapsed_s": 20.972
+}

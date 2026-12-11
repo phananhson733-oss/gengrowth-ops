@@ -1,0 +1,49 @@
+{
+  "videos": 769,
+  "plays": 4006153,
+  "active_ids": 28,
+  "cps_rows": 139,
+  "orders_reported": 176,
+  "amount_usd_raw": "935.813077880",
+  "share_usd_raw": "527.891488537",
+  "recorded_snapshot_increment": 5066212,
+  "daily_duplicate_groups": [
+    {
+      "date": "2026-11-01",
+      "owner": "高璇",
+      "record_ids": [
+        "reczz28U4og2Ny5n",
+        "reczz28U4qdiIXZY"
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "owner": "彭满",
+      "record_ids": [
+        "reczz28U4opVo9wk",
+        "reczz28U4qpXLfNY"
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "owner": "张凯风",
+      "record_ids": [
+        "reczz28U4ox7jjd1",
+        "reczz28U4qsi3Imy"
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "owner": "马博洋",
+      "record_ids": [
+        "reczz28U4p50nJ8H",
+        "reczz28U4r0P07sq"
+      ]
+    }
+  ],
+  "daily_matches_after_group_dedup": true,
+  "cps_multirow_groups": 4,
+  "read_start": "2026-11-02T13:37:44.649695+08:00",
+  "read_end": "2026-11-02T13:38:18.034141+08:00",
+  "report_path": "/Users/pengman/gengrowth-ops/inbox-pengman/02-生产/03-data-review/2026-10-26至11-01-短剧运营周报.md"
+}

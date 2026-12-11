@@ -1,0 +1,19 @@
+{
+  "source": {
+    "episode": 1,
+    "path": "/Users/pengman/Movies/The Unbreakables_ Super Son Returns/The Unbreakables_ Super Son Returns-0001.mp4",
+    "duration": 196.500998,
+    "size": 75559933,
+    "mtime_ns": 1793862035890346499
+  },
+  "sample_times_seconds": [
+    0.0,
+    35.333333333333336,
+    74.66666666666667,
+    113.95833333333333,
+    153.25,
+    192.54166666666666
+  ],
+  "image": "/Users/pengman/Documents/Codex/2026-11-05/task/male-drama-study/unbreakables/ep01/visual-strip.jpg",
+  "purpose": "six representative frames; not continuous viewing"
+}
